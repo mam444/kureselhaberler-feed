@@ -9,6 +9,7 @@ import { fcmTopicForCategory, sendAndroidPush } from './fcm.mjs';
 import { jaccardSimilarity } from './similarity.mjs';
 import { decodeHtmlEntities } from './html-text.mjs';
 import { classifyArticleCategory, isBreakingArticle } from './category.mjs';
+import { repairTurkishHeadline } from './turkish-headline.mjs';
 
 const FEED_PATH = path.resolve('docs/haberler.json');
 // The feed runs every ten minutes. Keep a per-run and rolling-hour cap based
@@ -559,14 +560,19 @@ async function main() {
       const wasTranslatedToTurkish = article.lang === 'en'
         && (Boolean(article.imageUrl)
           || (Array.isArray(article.highlights) && article.highlights.length > 0));
+      const decodedHeadline = decodeHtmlEntities(article.headline);
+      const decodedBody = article.body ? decodeHtmlEntities(article.body) : article.body;
+      const headline = article.lang === 'tr' || wasTranslatedToTurkish
+        ? repairTurkishHeadline(decodedHeadline, decodedBody)
+        : decodedHeadline;
       return {
         ...article,
         // Retain credited Unsplash stock imagery and images explicitly supplied
         // by the article's RSS item; discard uncredited legacy publisher URLs.
         imageUrl: hasPreservableImageCredit(article.imageCredit) ? article.imageUrl : null,
         imageCredit: hasPreservableImageCredit(article.imageCredit) ? article.imageCredit : null,
-        headline: decodeHtmlEntities(article.headline),
-        body: article.body ? decodeHtmlEntities(article.body) : article.body,
+        headline,
+        body: decodedBody,
         lang: wasTranslatedToTurkish ? 'tr' : article.lang,
         category: classifyArticleCategory({
           headline: article.headline, body: article.body,
