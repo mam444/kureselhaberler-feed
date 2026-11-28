@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T19:04:29.647Z",
+  "generatedAt": "2026-11-28T19:14:27.200Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/canli-yayin-redesing/bakan-uraloglu-acikladi-10-dakikalik-yol-1-5-dakikaya-dustu-3499176",
+      "headline": "Bakan Uraloğlu açıkladı: 10 dakikalık yol 1,5 dakikaya düştü",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0afea3b21c353890157e8f.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/canli-yayin-redesing/bakan-uraloglu-acikladi-10-dakikalik-yol-1-5-dakikaya-dustu-3499176"
+      },
+      "timeAgo": "şimdi",
+      "body": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Sinop'ta yapımı tamamlanan 2,1 kilometrelik Türkeli Şehir Geçişi'nin hizmete açıldığını açıkladı. Türkeli Şehir Geçişi Açılış Töreni'nde konuşan Uraloğlu, 2 gidiş ve 2 geliş olmak üzere 4 şeritli bitümlü sıcak asfalt karışımı kaplamalı bölünmüş yol standardında yapılan projeyle ilçe merkezindeki trafik yükünün hafifletildiğini belirtti.\n\nYapılan yeni yol sayesinde daha önce 10 dakika süren şehir geçişinin 1,5 dakikaya indirildiğini vurgulayan Bakan Uraloğlu, bu sayede zamandan 23 milyon lira ve akaryakıttan 2 milyon lira olmak üzere yıllık toplam 25 milyon lira tasarruf sağlanacağını bildirdi. Ayrıca projeyle karbon salımının yılda 117 ton azaltılacağı ifade edildi.\n\nUraloğlu, açılışı yapılan yolun Sinop'un batı yönündeki ulaşım kapasitesini artırdığını ve Kastamonu ile Sinop arasında seyahat standartlarını yükselttiğini kaydetti. Törenin ardından yapılan duanın ve kurdele kesiminin ardından Türkeli Şehir Geçişi ulaşıma açıldı. Açılış programına AK Parti Sinop Milletvekili Nazım Maviş, kaymakamlar, belediye başkanları, siyasi parti temsilcileri ve vatandaşlar katıldı.",
+      "highlights": [
+        "Sinop'ta 2,1 kilometre uzunluğundaki Türkeli Şehir Geçişi hizmete açıldı.",
+        "Yol ile 10 dakika süren şehir geçişi 1,5 dakikaya düştü.",
+        "Proje sayesinde yıllık toplam 25 milyon lira tasarruf sağlanacak."
+      ],
+      "externalUrl": "https://www.cnnturk.com/canli-yayin-redesing/bakan-uraloglu-acikladi-10-dakikalik-yol-1-5-dakikaya-dustu-3499176",
+      "publishedAt": "2026-11-28T19:19:06.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/msb-5-adet-f-16-savas-ucagimiz-blok-73-gorevi-icin-romanyada-7710046",
       "headline": "Türk F-16'ları Romanya'da: MSB yeni görevi duyurdu",
@@ -23,7 +47,8 @@
       "publishedAt": "2026-11-28T18:58:51.000Z",
       "category": "Gündem",
       "isBreaking": true,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T19:14:23.307Z"
     },
     {
       "id": "https://www.cnnturk.com/magazin/masterchef-eleme-adayi-28-kasim-2026-masterchefte-eleme-adayi-kim-oldu-dokunulmazlik-oyununu-hangi-takim-kazandi-3499174",
@@ -3193,16 +3218,16 @@
       "timeAgo": "şimdi",
       "body": "UEFA, Beşiktaş'ın Gürcistan'da İsrail ekibi Hapoel Beer Sheva ile oynadığı UEFA Avrupa Ligi karşılaşmasında yaşanan olaylar nedeniyle soruşturma başlatıldığını açıkladı. Siyah-beyazlıların galibiyetiyle sonuçlanan mücadelede, 25. dakikada tribünde açılan Filistin bayrağı ve sonrasında yaşanan arbede nedeniyle gerilim tırmandı. Gürcistan polisinin müdahalesi ve biber gazı kullanmasıyla taraftarlar ile güvenlik güçleri arasında yaşanan gerginlik sonucu bazı taraftarlar gözaltına alındı. Yaşanan olaylar sebebiyle 26. dakikada duran karşılaşma yaklaşık 30 dakika boyunca oynanmadı. Maçın ardından UEFA, olayların araştırılması amacıyla etik ve disiplin müfettişlerinin atandığını duyurdu. Kurumun internet sitesi üzerinden yapılan açıklamada, stadyumdaki şiddet ve düzensizlik olaylarının şiddetle kınandığı bildirildi.",
       "highlights": [
-        "Beşiktaş ile Hapoel Beer Sheva arasında oynanan UEFA Avrupa Ligi maçında olaylar çıktı.",
-        "Tribünde yaşanan arbede ve biber gazı müdahalesi nedeniyle maç yaklaşık 30 dakika durdu.",
-        "UEFA, stadyumdaki şiddet ve düzensizlik olaylarının ardından soruşturma başlattı."
+        "Beşiktaş'ın Gürcistan'da Hapoel Beer Sheva ile oynadığı maçta çıkan olaylar nedeniyle UEFA soruşturma başlattı.",
+        "Maç sırasında tribünde yaşanan arbede ve müdahale sonrasında 25. dakikada duran karşılaşma yaklaşık 30 dakika sonra devam etti ve Beşiktaş maçtan 2-1 galip ayrıldı.",
+        "Gözaltına alınan 16 Beşiktaş taraftarı serbest bırakılırken, UEFA olayları incelemek üzere etik ve disiplin müfettişleri atadı."
       ],
       "externalUrl": "https://www.cnnturk.com/video/spor/futbol/uefadan-besiktasa-kustah-sorusturma-3498958",
       "publishedAt": "2026-11-27T18:57:44.000Z",
       "category": "Spor",
       "isBreaking": false,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-27T19:04:24.045Z"
+      "sourceTextAttemptedAt": "2026-11-28T19:14:23.307Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
@@ -14033,55 +14058,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/sanliurfa-ceylanpinarda-feci-kaza-olu-ve-yaralilar-var-7705271",
-      "headline": "Şanlıurfa Ceylanpınar'da iki otomobil çarpıştı: Ölü ve yaralılar var",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1713623311317-d3c43a4be4cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8dHJhZmZpYyUyMGFjY2lkZW50fGVufDF8MHx8fDE3OTUyODg0NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Anthony Maw",
-        "photographerUrl": "https://unsplash.com/@anthonymaw",
-        "unsplashUrl": "https://unsplash.com/photos/a-car-that-has-crashed-into-another-car-XcjVef6uvYA"
-      },
-      "timeAgo": "4 dk önce",
-      "body": "Şanlıurfa'nın Ceylanpınar ilçesinde meydana gelen trafik kazasında ölü ve yaralıların olduğu bildirildi. Alınan bilgilere göre, Murat Akan yönetimindeki 47 AFE 443 plakalı otomobil ile Mehmet Bitmez'in kullandığı 27 D 657 plakalı otomobil, Ceylanpınar-Kızıltepe kara yolunun Saraççeşme Mahallesi mevkisinde çarpıştı.\n\nYaşanan feci kazanın ardından çevredeki kişilerin ihbarı üzerine olay yerine ivedilikle sağlık, itfaiye ve jandarma ekipleri sevk edildi. Olay yerine ulaşan ekipler kaza mahallinde güvenlik önlemleri alarak müdahalelerde bulundu.\n\nGerçekleşen kazada otomobil sürücülerinden Mehmet Bitmez ile birlikte Fatma Bitmez olay yerinde hayatını kaybetti. Kazada yaralanan toplam 5 kişi ise sağlık ekiplerinin ilk müdahalesinin ardından Ceylanpınar ve Kızıltepe'deki hastanelere kaldırılarak tedavi altına alındı. Öte yandan metinde yer alan bilgilere göre, kazayla ilgili gelişmeler takip ediliyor.",
-      "highlights": [
-        "Ceylanpınar-Kızıltepe kara yolunda iki otomobil çarpıştı",
-        "Mehmet Bitmez ve Fatma Bitmez hayatını kaybetti",
-        "Yaralanan 5 kişi hastanelere kaldırıldı"
-      ],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/sanliurfa-ceylanpinarda-feci-kaza-olu-ve-yaralilar-var-7705271",
-      "publishedAt": "2026-11-21T19:09:56.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T19:24:27.020Z"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/taiwan-warns-canada-faces-china-risks-carney-cautioned-138346706",
-      "headline": "Tayvan'dan Kanada'ya Çin uyarısı",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1728981850041-e3d9daffa910?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8VGFpd2FuJTIwZmxhZ3xlbnwxfDB8fHwxNzk1Mjg4NDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Winston Chen",
-        "photographerUrl": "https://unsplash.com/@winstonchen",
-        "unsplashUrl": "https://unsplash.com/photos/a-group-of-military-helicopters-flying-over-a-flag-jqwA9NQjddI"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Tayvan Dışişleri Bakan Yardımcısı Chen Ming-chi, Kanada Başbakanı Mark Carney'nin Çin ile ticaret ilişkilerini derinleştirerek kendisinin de karşı uyardığı ekonomik baskı riskleriyle karşı karşıya olduğunu belirtti. Halifax Uluslararası Güvenlik Forumu'nda Associated Press'e konuşan Chen, Pekin'e bağımlılığın sonuçları olduğunu acı tecrübelerle öğrendiklerini ifade etti.\n\nCarney'nin daha önce büyük güçlerin ekonomik entegrasyonu silah olarak kullandığı yönündeki uyarılarına atıfta bulunan Chen, Kanada'nın demokratik değerleri paylaşmayan ülkelerle ilişkilerini derinleştirip derinleştirmemesi gerektiğini sorguladı. Chen ayrıca Kanada'nın eski diplomat Michael Kovrig ile iş insanı Michael Spavor'un Çin'deki tutukluluk geçmişini hatırlattı.\n\nUyarılar, Carney'nin Shenzhen'de Çin Devlet Başkanı Xi Jinping ile görüşmesinden ve ek tarife indirimlerinde anlaşmasından günler sonra geldi. Carney, ABD ile müzakerelerin başarısız olması durumunda Çinli otom üreticilerine yönelebileceklerini belirtmişti. Chen ise Çin elektrikli araçlarının Kanada üreticilerini tehdit edebileceğini ve bağlantılı teknolojileri nedeniyle gözetim riskleri barındırabileceğini kaydetti.\n\nTayvan'ın Pekin'in ticari kısıtlamalarını siyasi baskı aracı olarak kullanmasının ardından Çin'e olan ekonomik bağımlılığını önemli ölçüde azalttığını belirten Chen, Çin'in karşılıklı bağımlılığı silahlandırmakta çok başarılı olduğunu söyledi. Chen ayrıca Çin'in Tayvan çevresindeki askeri operasyonlarını yoğunlaştırdığını ifade ederken, Carney'nin Tayvan ile uzun süredir geciken bir ticaret iş birliği anlaşması imzalama taahhüdünü memnuniyetle karşıladıklarını belirtti.",
-      "highlights": [
-        "Tayvan Dışişleri Bakan Yardımcısı Chen Ming-chi, Kanada'nın Çin ile ticaret ilişkilerini derinleştirerek ekonomik baskı riskine maruz kaldığını belirtti.",
-        "Chen, Çin elektrikli araçlarının Kanada üreticilerini tehdit edebileceğini ve gözetim riskleri taşıyabileceğini uyardı.",
-        "Tayvan, Pekin'in ticari kısıtlamaları siyasi baskı aracı olarak kullanması nedeniyle Çin'e olan ekonomik bağımlılığını azalttığını açıkladı."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/taiwan-warns-canada-faces-china-risks-carney-cautioned-138346706",
-      "publishedAt": "2026-11-21T19:07:12.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -14321,6 +14297,7 @@
     "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
   ]
 }
