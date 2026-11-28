@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T17:07:07.339Z",
+  "generatedAt": "2026-11-28T17:15:01.774Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/magazin/ozan-akbaba-ile-sinem-unsal-new-yorktan-dondu-3499157",
+      "headline": "Ozan Akbaba ile Sinem Ünsal New York'tan döndü",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0ae1f36b516b82fe25a501.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/magazin/ozan-akbaba-ile-sinem-unsal-new-yorktan-dondu-3499157"
+      },
+      "timeAgo": "şimdi",
+      "body": "“Uzak Şehir” dizisinin başrol oyuncuları Ozan Akbaba ve Sinem Ünsal, New York’ta gerçekleştirilen 54. Uluslararası Emmy Ödülleri töreninde Türkiye’yi temsil etti.\n\nOrganizasyonun ardından yurda dönüş yapan ikili, önceki gün İstanbul Havalimanı’nda kameralara yansıdı.\n\nBasın mensuplarının sorularını yanıtlayan Ozan Akbaba, ödüle aday gösterilmenin kendisi için çok önemli olduğunu belirterek uluslararası bir organizasyonda yer almanın gururunu yaşadığını dile getirdi.\n\nSinem Ünsal ise Amerika seyahati sırasında kendilerine gösterilen ilgiden duyduğu memnuniyeti paylaştı. Ünsal, karşılanma biçimlerinin kendilerini son derece mutlu ettiğini ifade etti.",
+      "highlights": [
+        "Ozan Akbaba ve Sinem Ünsal New York'tan döndü",
+        "Uluslararası Emmy Ödülleri'nde Türkiye'yi temsil ettiler",
+        "İstanbul Havalimanı'nda görüntülendiler"
+      ],
+      "externalUrl": "https://www.cnnturk.com/magazin/ozan-akbaba-ile-sinem-unsal-new-yorktan-dondu-3499157",
+      "publishedAt": "2026-11-28T17:15:41.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/turkiye/adiyamanda-ataturk-barajina-giren-genc-kayboldu-3499152",
       "headline": "Adıyaman'da Atatürk Barajı'na giren genç kayboldu",
@@ -15,13 +39,38 @@
       "timeAgo": "şimdi",
       "body": "Adıyaman'da arkadaşlarıyla balık tutmak için Atatürk Barajı'na giden 21 yaşındaki Ramazan Gürbüz, yemleme botunu almak amacıyla suya girdiği sırada kayboldu. Olay, Adıyaman merkeze bağlı İncebağ köyü kırsalında gerçekleşti.\n\nEdinilen bilgilere göre, 3 arkadaşıyla birlikte bölgeye giden Gürbüz, yemleme botunu almak için suya girdikten bir süre sonra gözden kayboldu. Genç kişinin arkadaşlarının durumu bildirmesi üzerine olay yerine sağlık, jandarma, AFAD ve UMKE ekipleri sevk edildi.\n\nEkiplerin yanı sıra Adıyaman İl Emniyet Müdürlüğü dalgıç polisleri de bölgeye yönlendirilerek arama çalışmalarına katıldı. Saatlerdir sürdürülen çalışmalara rağmen Ramazan Gürbüz'e henüz ulaşılamadığı ve dalgıç ekiplerinin barajdaki arama faaliyetlerini sürdürdüğü bildirildi.\n\nYaşanan olayın ardından yetkililer tarafından soruşturma başlatıldı. Ekiplerin göldeki arama ve kurtarma çalışmaları devam ediyor.",
       "highlights": [
-        "21 yaşındaki Ramazan Gürbüz balık tutmak için gittiği Atatürk Barajı'nda kayboldu",
-        "Gencin yemleme botunu almak için suya girdiği belirtildi",
-        "Jandarma, AFAD, UMKE ve dalgıç polisleri bölgede arama çalışması başlattı"
+        "21 yaşındaki Ramazan Gürbüz Atatürk Barajı'nda kayboldu",
+        "Yemleme botunu almak için suya girdiği bildirildi",
+        "Ekipler tarafından arama çalışmaları başlatıldı"
       ],
       "externalUrl": "https://www.cnnturk.com/turkiye/adiyamanda-ataturk-barajina-giren-genc-kayboldu-3499152",
       "publishedAt": "2026-11-28T17:09:38.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T17:14:57.675Z"
+    },
+    {
+      "id": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "headline": "Pakistan ile Sri Lanka, ACC Men's Asia Cup Rising Stars 2026 finalinde karşı karşıya geliyor",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8Y3JpY2tldCUyMG1hdGNofGVufDF8MHx8fDE3OTU4ODYwOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Alessandro Bogliari",
+        "photographerUrl": "https://unsplash.com/@theinfluencermarketingfactory",
+        "unsplashUrl": "https://unsplash.com/photos/shallow-focus-photography-of-red-cricket-ball-oDs_AxeR5g4"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Son şampiyon ve rekortmen üç kez kazanan Pakistan takımı, iki kez şampiyon olan Sri Lanka ile ACC Asia Cup Rising Stars final mücadelesinde karşı karşıya geliyor. Turnuvanın final karşılaşmasında bu iki iddialı takım şampiyonluk için sahaya çıkıyor.",
+      "highlights": [
+        "Pakistan ve Sri Lanka finalde karşılaşıyor",
+        "Pakistan turnuvanın üç kez kazananı ve son şampiyonu",
+        "Sri Lanka turnuvanın iki kez şampiyonu"
+      ],
+      "externalUrl": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "publishedAt": "2026-11-28T17:07:44.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -96,7 +145,8 @@
       "publishedAt": "2026-11-28T16:43:01.000Z",
       "category": "Dünya",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T17:14:57.675Z"
     },
     {
       "id": "https://www.cnnturk.com/video/dunya/libyada-birlik-icin-yeni-hamle-saddam-hafter-gecis-sureci-artik-sona-ermeli-3499148",
@@ -14079,54 +14129,6 @@
       "isBreaking": true,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T18:04:20.886Z"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/disisleri-bakani-hakan-fidan-ve-mit-baskani-ibrahim-kalin-libya-milli-birlik-hukumeti-basbakani-dibeybe-ile-gorustu-7705227",
-      "headline": "Dışişleri Bakanı Hakan Fidan ve MİT Başkanı İbrahim Kalın, Libya Başbakanı Dibeybe ile İstanbul'da görüştü",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1717054807574-11a3d7735d5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8SGFrYW4lMjBGaWRhbnxlbnwxfDB8fHwxNzk1MjgxMjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Miroslav Vicena",
-        "photographerUrl": "https://unsplash.com/@bacabaca21",
-        "unsplashUrl": "https://unsplash.com/photos/a-black-and-white-photo-of-a-large-group-of-houses-MbVzzU3Hz9A"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Dışişleri Bakanı Hakan Fidan, Libya Milli Birlik Hükümeti Başbakanı Abdülhamid Dibeybe ile İstanbul'da bir araya geldi. Gerçekleştirilen görüşmede Milli Birlik Hükümeti İletişim ve Siyasi İşlerden Sorumlu Devlet Bakanı Velid Lafi ile Başbakan’ın Ulusal Güvenlik Danışmanı İbrahim Dibeybe de hazır bulundu. Öte yandan söz konusu toplantıya Milli İstihbarat Teşkilatı (MİT) Başkanı İbrahim Kalın da katılım sağladı.",
-      "highlights": [
-        "Dışişleri Bakanı Hakan Fidan ve MİT Başkanı İbrahim Kalın İstanbul'da görüştü",
-        "Libya Başbakanı Abdülhamid Dibeybe görüşmede yer aldı"
-      ],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/disisleri-bakani-hakan-fidan-ve-mit-baskani-ibrahim-kalin-libya-milli-birlik-hukumeti-basbakani-dibeybe-ile-gorustu-7705227",
-      "publishedAt": "2026-11-21T17:12:08.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T17:24:20.351Z"
-    },
-    {
-      "id": "https://www.dw.com/en/russian-helicopter-suspected-of-violating-finnish-airspace/a-80010133?maca=en-rss-en-world-4025-xml-mrss",
-      "headline": "Rus helikopterinin Finlandiya hava sahasını ihlal ettiğinden şüpheleniliyor",
-      "source": "DW English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
-      "imageUrl": "https://images.unsplash.com/photo-1629533102183-f3c5492468d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8UnVzc2lhbiUyMGhlbGljb3B0ZXJ8ZW58MXwwfHx8MTc5NTI4MTg2NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Aleksei Zaitcev",
-        "photographerUrl": "https://unsplash.com/@laowai66",
-        "unsplashUrl": "https://unsplash.com/photos/man-in-white-shirt-and-blue-denim-jeans-standing-on-green-and-brown-boat-during-daytime-nRySqgDSWMo"
-      },
-      "timeAgo": "16 dk önce",
-      "body": "Finlandiya Savunma Bakanlığı, cumartesi günü yaptığı açıklamada bir Rus helikopterinin Finlandiya hava sahasını ihlal ettiğinden şüphelenildiğini bildirdi. Olayın, Finlandiya Körfezi'nde bir Rus kargo gemisinin dron saldırısıyla alev almasından birkaç saat sonra gerçekleştiği belirtildi.\n\nSavunma Bakanlığına göre ihlal, yerel saatle 12.34'te güney kıyısındaki Loviisa kasabası açıklarında meydana geldi. Helikopterin Finlandiya topraklarına 4,1 kilometreye kadar girmiş olabileceği ifade edildi. Savunma Bakanı Antti Hakkanen, yayın kuruluşu YLE'ye yaptığı açıklamada, bu sözde hava sahası ihlalinin Finlandiya'nın kargo gemisinde meydana gelen hasar sonrasında yürüttüğü kurtarma veya gözetleme operasyonlarıyla bağlantılı olabileceğini söyledi. Bakanlık, denizcilik veya halk için başka bir tehlike bulunmadığını kaydetti.\n\nCumartesi gününün erken saatlerinde, NATO üyesi Finlandiya, Rusya'nın Kaliningrad bölgesine giden bir Rus kargo gemisinin Finlandiya Körfezi'nde dronlarca vurularak yangın çıkardığını duyurdu. Finlandiya ordusu, Sparta II adlı geminin Rusya'nın Gogland adasının batısında hasar gördüğünü ve ardından Finlandiya karasularına sürüklendiğini aktardı. Finlandiya Sınır Muhafız Komutanı Ilja Iljin, YLE'ye yaptığı açıklamada, Rus ordusuyla bağlantılı olduğu bilinen geminin Rus sularındayken Ukrayna dronları tarafından vurulduğunu belirtti. Geminin ABD'nin yaptırım listesinde olduğu bilgisi yer alırken, Sınır Muhafızları mürettebatın can sallarına ve kurtarma botuna tahliye edildiğini bildirdi.\n\nFinlandiya Başbakanı Petteri Orpo X üzerinden yaptığı paylaşımda, Ukrayna savaşının komşu bölgelere sıçradığını belirterek endişesini dile getirdi ve Ukrayna'nın saldırgana karşı savaşma hakkı olduğunu ifade etti. Finlandiya hükümeti, Doğu Finlandiya Körfezi'ndeki havacılık ve deniz trafiğine geçici kısıtlamalar getirdi. Savunma Bakanlığı, yaşanan olayla ilgili müttefiklerin bilgilendirildiğini açıkladı.",
-      "highlights": [
-        "Rus helikopterinin Finlandiya hava sahasını ihlal ettiğinden şüpheleniliyor.",
-        "Rus kargo gemisi Finlandiya Körfezi'nde dron saldırısıyla alev aldı.",
-        "Finlandiya hükümeti Doğu Finlandiya Körfezi'ndeki trafik akışına geçici kısıtlamalar getirdi."
-      ],
-      "externalUrl": "https://www.dw.com/en/russian-helicopter-suspected-of-violating-finnish-airspace/a-80010133?maca=en-rss-en-world-4025-xml-mrss",
-      "publishedAt": "2026-11-21T17:08:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
