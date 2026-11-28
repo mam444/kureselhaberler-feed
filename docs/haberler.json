@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T14:05:59.905Z",
+  "generatedAt": "2026-11-28T14:15:18.604Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/turkiye/boluda-otomobil-patates-yuklu-romorka-carpti-surucu-kacti-3499121",
+      "headline": "Bolu'da otomobil patates yüklü römorka çarptı, sürücü kaçtı",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0ab838ac2111579c202a56.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/turkiye/boluda-otomobil-patates-yuklu-romorka-carpti-surucu-kacti-3499121"
+      },
+      "timeAgo": "şimdi",
+      "body": "Bolu'da D-100 kara yolunun Kuruçay mevkisinde gece saatlerinde bir kaza meydana geldi. Alınan bilgilere göre, Bolu yönünde ilerleyen 14 AH 565 plakalı otomobil, sürücüsünün direksiyon hakimiyetini kaybetmesi sonucu yol kenarında park halinde bulunan patates yüklü traktör römorkuna çarptı.\n\nÇarpışmanın şiddetiyle otomobilde hasar oluşurken, römorkta bulunan patates çuvalları yola saçıldı. Olay yerinin yakınlarında bulunan polis ekipleri, kazayı fark ederek hemen bölgeye yönlendirildi.\n\nEkiplerin olay yerine geldiğini gören otomobil sürücüsü, aracını olay yerinde bırakarak hızla kaçtı. Kazanın ardından yaşanan olayla ilgili olarak güvenlik güçleri tarafından inceleme başlatıldı.",
+      "highlights": [
+        "Otomobil park halindeki patates yüklü traktör römorkuna çarptı",
+        "Çarpışmanın etkisiyle patates çuvalları yola savruldu",
+        "Polis ekiplerinin geldiğini fark eden sürücü aracını bırakıp kaçtı"
+      ],
+      "externalUrl": "https://www.cnnturk.com/turkiye/boluda-otomobil-patates-yuklu-romorka-carpti-surucu-kacti-3499121",
+      "publishedAt": "2026-11-28T14:17:45.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/ekonomi/2027-ocak-memur-zammi-ne-kadar-olacak-6-aylik-enflasyon-farki-memur-ve-memur-emeklisi-maasi-ne-kadar-olacak-ocak-2027-memur-zammi-3499117",
       "headline": "2027 Ocak Memur Zammı İçin Gözler Enflasyon Verilerinde",
@@ -39,15 +63,16 @@
       "timeAgo": "6 dk önce",
       "body": "Fransa genelinde, kadına yönelik şiddeti kınayan gösterilerin cumartesi günü binlerce kişiyi bir araya getirmesi bekleniyor. Feminist örgütlerin, sendikaların, öğrencilerin ve Sarı Yelekliler aktivistlerinin eylemlere katılması öngörülüyor.\n\nSöz konusu yürüyüşler, hayat pahalılığı protestolarının yedinci haftasına girmesiyle birlikte daha geniş bir toplumsal huzursuzluk dalgasının ortasında gerçekleşiyor.\n\nEylemlerin organize edildiği süreç, Fransa'daki kadına yönelik şiddetle mücadele gündemini ve çeşitli toplumsal kesimlerin tepkilerini bir kez daha gözler önüne seriyor.",
       "highlights": [
-        "Kadına yönelik şiddeti kınayan gösteriler için binlerce kişinin katılması bekleniyor",
-        "Protestolara feminist örgütler, sendikalar, öğrenciler ve Sarı Yelekliler katılıyor",
-        "Yürüyüşler, hayat pahalılığı protestolarının yedinci haftasında düzenleniyor"
+        "Fransa'da kadına yönelik şiddete karşı protestolar düzenleniyor",
+        "Yürüyüşlere feminist örgütler, sendikalar, öğrenciler ve Sarı Yelekliler katılıyor",
+        "Protestolar, geçim sıkıntısı gösterilerinin yedinci haftasında gerçekleşiyor"
       ],
       "externalUrl": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
       "publishedAt": "2026-11-28T14:00:25.000Z",
       "category": "Dünya",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T14:15:11.275Z"
     },
     {
       "id": "https://www.yenisafak.com/video/gundem/batum-havalimaninda-turk-taraftarlara-yeni-provokasyon-israilli-aile-bayrak-acip-tahrik-etti-4877483",
@@ -101,8 +126,32 @@
       "sourceTextAttemptedAt": "2026-11-28T14:05:53.888Z"
     },
     {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+      "headline": "Putin yeni nükleer denizaltının hizmete alınma törenine katıldı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1632703880077-938acd1d1f91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8bnVjbGVhciUyMHN1Ym1hcmluZXxlbnwxfDB8fHwxNzk1ODc1MzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Jonathan Cooper",
+        "photographerUrl": "https://unsplash.com/@theshuttervision",
+        "unsplashUrl": "https://unsplash.com/photos/a-large-boat-sitting-in-a-parking-lot-next-to-a-body-of-water-gUAT0aO0gWI"
+      },
+      "videoEmbedAttemptedAt": "2026-11-28T14:15:11.335Z",
+      "timeAgo": "42 dk önce",
+      "body": "Rusya Devlet Başkanı Vladimir Putin, Rusya'da gerçekleştirilen nükleer enerjili denizaltının hizmete alınma töreninde hazır bulundu. Düzenlenen etkinlikle birlikte yeni nükleer denizaltı resmen görevine başladı. Rusya'nın bu hamlesiyle ilgili başka bir ayrıntı veya resmi açıklama ise haber metninde yer almadı.",
+      "highlights": [
+        "Putin nükleer denizaltının hizmete alınma törenine katıldı",
+        "Tören Rusya'da gerçekleştirildi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+      "publishedAt": "2026-11-28T13:32:51.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
-      "headline": "Gazze'de Sınır Tanımayan Doktorlar'ın iki çalışanının öldürüldüğü İsrail saldırısı kınandı",
+      "headline": "Gazze'de Sınır Tanımayan Doktorlar'a ait tesise düzenlenen İsrail saldırısında iki sağlık çalışanı hayatını kaybetti",
       "source": "France 24",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
       "imageUrl": "https://s.france24.com/media/display/e20b4c64-eb28-11f1-9523-81bc2b1dcd65/w:1024/p:16x9/AP26332352952177.jpg",
@@ -112,17 +161,18 @@
         "sourceUrl": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders"
       },
       "timeAgo": "2 dk önce",
-      "body": "Cuma gecesi Gazze Şehri'nde Sınır Tanımayan Doktorlar'a (MSF) ait bir kliniğe düzenlenen İsrail saldırısında iki sağlık çalışanı hayatını kaybetti. Olay, Birleşmiş Milletler Dünya Sağlık Örgütü (WHO) dahil olmak üzere geniş çaplı kınamalara yol açtı.\n\nSınır Tanımayan Doktorlar, iki çalışanın ölümünden dolayı derin üzüntü duyduklarını belirterek organizasyonun doğrudan hedef alındığını açıkladı. Açıklamada, binanın MSF logolarıyla açıkça işaretlendiği ve konumunun İsrail ordusuna önceden bildirildiği vurgulandı.\n\nİsrail ordusu ise ölen kişilerin Ahmad Abou Hassira ve Hamas topçu hücresi komutanı Moaz Sobh olduğunu iddia etti. Ordu, bu kişilerin terörist olarak faaliyet gösterirken aynı zamanda MSF tarafından işletilen bir kliniğin güvenlik görevlileri olarak çalıştıklarını öne sürdü. Ayrıca ordunun açıklamasında, saldırının bir hastaneyi hedef almadığı ve bölgedeki tıbbi altyapının zarar görmediği ifade edildi.\n\nWHO Başkanı Tedros Adhanom Ghebreyesus, saldırıyı kınayarak sağlık tesislerine ve insani yardım personeline yönelik saldırıların kabul edilemez olduğunu belirtti. Sınır Tanımayan Doktorlar, bu olayla birlikte Gazze'de hayatını kaybeden çalışanlarının sayısının 17'ye ulaştığını kaydetti. Grup, terör bağlantısı iddialarını ciddiye aldıklarını ve askeri faaliyette bulunan kişileri bilerek asla işe almayacaklarını bildirdi.",
+      "body": "Gazze Şehri'nde Cuma gecesi Sınır Tanımayan Doktorlar (MSF) bünyesinde görev yapan iki sağlık çalışanı, İsrail'in düzenlediği hava saldırısı sonucunda yaşamını yitirdi. Yaşanan olay, aralarında Dünya Sağlık Örgütü (WHO) başkanı da olmak üzere uluslararası alanda geniş tepki ve kınamalara yol açtı.\n\nSınır Tanımayan Doktorlar (MSF) örgütü, saldırı nedeniyle büyük bir üzüntü ve öfke duyduklarını belirterek durumu kınadı. Örgüt, tesislerinin üzerinde MSF logolarının açıkça yer aldığını ve konumlarının İsrail ordusu tarafından bilindiğini ifade etti. Örgüt tarafından yapılan açıklamada, Gazze'deki toplam çalışan kayıp sayısının bu olayla birlikte 17'ye ulaştığı bildirildi.\n\nİsrail ordusu ise hedef alınan kişilerin Hamas \"teröristleri\" olduğunu iddia etti. Yapılan açıklamada, ölen kişilerin Ahmad Abou Hassira ve Hamas topçu hücresi komutanı Moaz Sobh olduğu belirtilerek, her iki ismin de aynı zamanda Sınır Tanımayan Doktorlar tarafından işletilen bir klinikte güvenlik görevlisi olarak çalıştığı öne sürüldü. Ordu, saldırının bir hastaneyi hedef almadığını ve bölgedeki tıbbi altyapının zarar görmediğini savundu.\n\nDünya Sağlık Örgütü (WHO) Başkanı Tedros Adhanom Ghebreyesus, sosyal medya üzerinden yaptığı açıklamada Gazze'deki sağlık tesislerine, çalışanlarına ve insani yardım personeline yönelik saldırıların kabul edilemez olduğunu vurguladı. Filistin'in Fransa Büyükelçisi Hala Abou Hassira ise hayatını kaybedenler arasında 25 yaşındaki kuzeninin de bulunduğunu belirtti. Ölen çalışanın yakınları, kendisinin siyasi veya askeri bir örgütle bağı olmayan silahsız bir sivil olduğunu dile getirdi.",
       "highlights": [
-        "İsrail'in Gazze'deki saldırısında Sınır Tanımayan Doktorlar'ın iki çalışanı hayatını kaybetti.",
-        "İsrail ordusu hayatını kaybeden kişilerin Hamas üyesi olduğunu iddia etti.",
-        "Dünya Sağlık Örgütü başkanı saldırıyı kınayarak insani yardım personeline yönelik saldırıların durması gerektiğini belirtti."
+        "Gazze Şehri'nde Sınır Tanımayan Doktorlar'a ait tesise düzenlenen İsrail saldırısında iki çalışan hayatını kaybetti.",
+        "İsrail ordusu, ölen kişilerin Hamas ile bağlantılı olduğunu iddia etti.",
+        "Dünya Sağlık Örgütü ve Sınır Tanımayan Doktorlar saldırıya tepki gösterdi."
       ],
       "externalUrl": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
       "publishedAt": "2026-11-28T13:32:17.000Z",
       "category": "Sağlık",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T14:15:11.275Z"
     },
     {
       "id": "https://www.ntv.com.tr/turkiye/galeri-tel-orgulerden-atlayip-sahaya-girmisti-cesme-belediye-baskani-lal-denizli-hakkinda-islem-baslatildi-1753011",
@@ -14386,55 +14436,6 @@
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-11-21T23:11:36.491Z",
       "sourceTextAttemptedAt": "2026-11-21T15:24:28.300Z"
-    },
-    {
-      "id": "https://www.cnnturk.com/spor/futbol/galatasaraydan-var-atamasina-tepki-3496210",
-      "headline": "Galatasaray'dan VAR atamasına tepki",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1649001863283-0ce7ca4e8754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8Zm9vdGJhbGwlMjB2YXIlMjByZWZlcmVlfGVufDF8MHx8fDE3OTUyNzA0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "nygi",
-        "photographerUrl": "https://unsplash.com/@nyegi",
-        "unsplashUrl": "https://unsplash.com/photos/a-man-standing-in-a-field-with-a-frisbee-in-his-hand-e6fv9G0AJBg"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Galatasaray Sportif A.Ş Başkan Vekili Maruf Güneş, Trendyol Süper Lig'in 12'nci haftasında Samsunspor ile oynanacak maç için VAR hakemi olarak atanan Erkan Engin'e yönelik açıklamalarda bulundu.\n\nGüneş, daha önceki Gençlerbirliği maçında Erkan Engin'in net bir penaltıda orta hakemi uyarmadığını belirterek, tüm tartışmalara rağmen aynı ismin Samsunspor maçına atanmasını eleştirdi. TFF Başkanı İbrahim Hacıosmanoğlu'nun geçmişteki \"Sahadaki insani hataları kabul ederim ama VAR’daki hatayı kabul etmiyorum\" sözlerini hatırlatan Güneş, bu konudaki ısrarın sebebini sordu.\n\nAçıklamasında yabancı VAR atamalarına da değinen Güneş, Kocaelispor-Fenerbahçe maçına yabancı VAR hakemi atanırken bu sezon ilk defa kendi iç saha maçlarında yabancı VAR atanmamasını sorguladı. Bunun gerekçesini merak ettiklerini ifade eden Güneş, yaşananların tesadüf mü yoksa ön kesme çabası mı olduğunu göreceklerini belirtti.\n\nKimseye ayrıcalık istemediklerini, yalnızca adil ve eşit yönetim talep ettiklerini vurgulayan Galatasaray Başkan Vekili, uyarılarına devam edeceklerini ve tartışmalı kararların sorumluluğunun bu tercihlerde ısrar edenlerde olacağını kaydetti. Galatasaray ile Samsunspor mücadelesi Başakşehir Fatih Terim Stadyumu'nda oynanacak.",
-      "highlights": [
-        "Galatasaray Sportif A.Ş Başkan Vekili Maruf Güneş, Samsunspor maçının VAR atamasına tepki gösterdi.",
-        "Güneş, Gençlerbirliği maçında VAR hakemi Erkan Engin'in penaltı pozisyonunda orta hakemi uyarmadığını ifade etti.",
-        "TFF Başkanı Hacıosmanoğlu'nun VAR hatalarını kabul etmediğine yönelik açıklaması hatırlatıldı."
-      ],
-      "externalUrl": "https://www.cnnturk.com/spor/futbol/galatasaraydan-var-atamasina-tepki-3496210",
-      "publishedAt": "2026-11-21T14:12:49.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T14:24:24.169Z"
-    },
-    {
-      "id": "https://www.theguardian.com/us-news/2026/nov/21/usda-fbi-outages-cyber-attack",
-      "headline": "ABD Tarım Bakanlığı ve FBI'ın bilgisayar korsanları tarafından ihlal edildiği bildirildi",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1562813733-b31f71025d54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8Y3liZXIlMjBhdHRhY2t8ZW58MXwwfHx8MTc5NTI3MDQ4OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Clint Patterson",
-        "photographerUrl": "https://unsplash.com/@cbpsc1",
-        "unsplashUrl": "https://unsplash.com/photos/man-siting-facing-laptop-dYEuFB8KQJk"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "Ulusal medyada Cuma günü yer alan haberlere göre, ABD Tarım Bakanlığı (USDA) ve FBI bilgisayar korsanları tarafından hedef alındı. NBC News ve CNN'in haberlerinde, bu sızma girişimlerinin birbiriyle bağlantılı olup olmadığını ve sorumluların kimliğini henüz netlik kazanmadı. USDA'daki siber saldırının çiftçilere ödeme yapmayı sağlayan bir sistemi hedef aldığı, eski yetkililer tarafından bildirildi.\n\nAyrıca CNN'in haberine göre FBI, Eylül ayından bu yana ikinci kez saldırıya uğradı. FBI'ın, Ulusal Suç Bilgi Merkezi'ne (NCIC) yönelik bir ihlali incelediği aktarıldı. NCIC veritabanının federal, eyalet ve yerel kolluk kuvvetlerini birbirine bağladığı ve arama emirleri ile geçmiş kontrolleri için kullanıldığı belirtildi. Olaylar, ABD'deki anahtar kurumları etkileyen teknoloji kesintilerinin yaşandığı bir dönemde meydana geldi.\n\nEski yetkililer, USDA ödeme sisteminin daha hassas bilgilere erişim için bir arka kapı olarak kullanılabileceğinden endişe duyduklarını ifade etti. FBI Direktörü Kash Patel ise Perşembe günü Fox News'e katılarak siber saldırıları engellemek için hayata geçirilen önlemlerden bahsetmişti. ABD'de son haftalarda seyahat, iletişim ve e-ticareti etkileyen büyük kesintiler de yaşanmıştı. Donald Trump halkı sakin olmaya çağırırken, yetkililer çeşitli kesintilerin suç faaliyetleriyle bağlantılı olmadığını bildirdi. Öte yandan Trump yönetimi, artan kesinti eleştirileri üzerine siber güvenlik şefi Sean Cairncross'u görevden aldı. AFP, FBI ve USDA'dan konuyla ilgili yorum talep etti.",
-      "highlights": [
-        "USDA ve FBI'ın bilgisayar korsanları tarafından ihlal edildiği bildirildi.",
-        "USDA'da çiftçi ödeme sisteminin hedef alındığı aktarıldı.",
-        "FBI'ın Ulusal Suç Bilgi Merkezi'ne yönelik bir ihlali incelediği belirtildi."
-      ],
-      "externalUrl": "https://www.theguardian.com/us-news/2026/nov/21/usda-fbi-outages-cyber-attack",
-      "publishedAt": "2026-11-21T14:09:02.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
