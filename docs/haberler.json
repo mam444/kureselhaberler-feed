@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-11-28T18:14:29.621Z",
+  "generatedAt": "2026-11-28T18:24:28.469Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/spor/futbol/fenerbahceden-stat-ve-maltepe-aciklamasi-kongre-olacak-mi-3499169",
+      "headline": "Fenerbahçe’den Maltepe stadyum iddialarına ve kongre açıklaması",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0af149b21c353890157e6d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/spor/futbol/fenerbahceden-stat-ve-maltepe-aciklamasi-kongre-olacak-mi-3499169"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Fenerbahçe kulübü, stadın Maltepe’ye taşınacağı yönündeki iddialara ve bu konunun genel kurula taşınarak kongre üyelerine sorulacağı haberlerine resmi bir açıklamayla yanıt verdi. Sarı-lacivertli kulüp, Maltepe’de inşa edilmesi planlanan ve maçlara ev sahipliği yapıp yapmayacağı tartışılan projeyle ilgili yetkili mercilerden kulüplerine iletilmiş herhangi bir teklif bulunmadığını bildirdi.\n\nKulüp tarafından yapılan açıklamada, ilgili projeye dair yalnızca geçmiş dönem yönetimlerinin yetkili mercilerle gerçekleştirdiği görüşmelerin söz konusu olduğu vurgulandı. Yönetim Kurulunun gündeminde konuyla ilgili herhangi bir kongre planlamasının yer almadığı, basına yansıyan haber ve iddiaların gerçeği yansıtmadığı ifade edildi.\n\nFenerbahçe yönetimi, projenin kongrenin gündemine taşınabilecek somut bir teklife dönüşmesi durumunda görüşlerini açık ve net bir şekilde ortaya koyacağını belirtti. Ayrıca nihai kararın her zaman olduğu gibi kongrenin iradesine ait olacağı kaydedildi.",
+      "highlights": [
+        "Fenerbahçe, Maltepe stadyum projesi için kulübe iletilmiş resmi bir teklif olmadığını açıkladı.",
+        "Yönetim Kurulunun gündeminde konuyla ilgili bir kongre planlaması bulunmadığı belirtildi.",
+        "Somut bir teklif olması durumunda nihai kararın kongrenin iradesine ait olacağı ifade edildi."
+      ],
+      "externalUrl": "https://www.cnnturk.com/spor/futbol/fenerbahceden-stat-ve-maltepe-aciklamasi-kongre-olacak-mi-3499169",
+      "publishedAt": "2026-11-28T18:22:33.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+      "headline": "Ukrayna, Rus saldırılarının etkisine yönelik haberlere kısıtlama getirdi",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/1800e8dc-eb57-11f1-a749-81bc2b1dcd65/w:1024/p:16x9/EN-20261128-180246-180738-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Ukrayna, Rusya'nın kış mevsimi öncesinde bombardımanlarını artırmasıyla birlikte, kritik altyapı tesislerine yönelik Rus saldırılarının etkisine dair ayrıntıların medya kuruluşları tarafından yayımlanmasının kısıtlanacağını duyurdu.\n\nFRANCE 24'ün Kiev'den canlı yayın yapan Ukrayna muhabiri Gulliver Cragg, söz konusu uygulamanın amacını aktardı.\n\nCragg, alınan bu kararla ilgili olarak, \"Mesele, Rusların vuruşlarının ne kadar başarılı olduğunu anlamalarını olabildiğince zorlaştırmaktır\" değerlendirmesinde bulundu.",
+      "highlights": [
+        "Ukrayna kritik altyapı saldırılarının haberleştirilmesini kısıtladı",
+        "Moskova kış öncesi bombardımanlarını artırıyor",
+        "Uygulama Rusların vuruş başarısını anlamasını zorlaştırmayı amaçlıyor"
+      ],
+      "externalUrl": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+      "publishedAt": "2026-11-28T18:18:41.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.yenisafak.com/galeri/gundem/gaziantepte-elekcilik-meslegi-yok-oluyor-50-yillik-usta-cirak-bulamiyor-4877503",
       "headline": "50 yıldır elekçilik yapan Mehmet Eşgiler mesleğin son temsilcileri arasında yer alıyor",
@@ -23,7 +71,8 @@
       "publishedAt": "2026-11-28T18:05:48.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T18:24:24.783Z"
     },
     {
       "id": "https://www.milliyet.com.tr/dunya/arnavutlukta-sokaklar-karisti-baskent-tiran-savas-alannina-dondu-7709985",
@@ -3101,7 +3150,7 @@
       "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-27T18:24:17.287Z"
+      "sourceTextAttemptedAt": "2026-11-28T18:24:24.783Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
@@ -14008,80 +14057,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T18:44:21.544Z"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/kirmizi-bultenle-araniyordu-uluslararasi-suc-orgutu-uyesi-istanbul-buyukcekmecede-yakalandi-7705240",
-      "headline": "Kırmızı bültenle aranıyordu! Uluslararası suç örgütü üyesi İstanbul Büyükçekmece'de yakalandı",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1531168301421-0f2e507f2d2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8SXN0YW5idWwlMjBUdXJrZXklMjBza3lsaW5lfGVufDF8MHx8fDE3OTU4NjkyNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Meriç Dağlı",
-        "photographerUrl": "https://unsplash.com/@meric",
-        "unsplashUrl": "https://unsplash.com/photos/a-seagull-sitting-on-top-of-a-rock-overlooking-a-city-QftSqhkLWrw"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Milli İstihbarat Teşkilatı Başkanlığı ve İstanbul Emniyet Müdürlüğü İstihbarat Şube Müdürlüğü koordinesinde, Organize Suçlarla Mücadele Şube Müdürlüğünce yürütülen çalışmalar kapsamında, başta Danimarka olmak üzere birçok Avrupa ülkesinde suç faaliyetlerine karıştığı belirlenen ve Interpol tarafından kırmızı bültenle aranan uluslararası suç örgütü üyesi M.O.'nun Büyükçekmece'de bulunduğu tespit edildi. Zanlı, özel…",
-      "highlights": [
-        "Interpol tarafından kırmızı bültenle aranan M.O. Büyükçekmece'de yakalandı",
-        "Operasyonda M.O. ile birlikte 2 şüpheli daha gözaltına alındı",
-        "Adreslerde yapılan aramalarda 2 tabanca, çelik yelek ve fişek ele geçirildi"
-      ],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/kirmizi-bultenle-araniyordu-uluslararasi-suc-orgutu-uyesi-istanbul-buyukcekmecede-yakalandi-7705240",
-      "publishedAt": "2026-11-21T18:22:11.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T18:44:21.544Z",
-      "imageSearchAttemptedAt": "2026-11-28T12:44:24.720Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-      "headline": "Rusya'ya giden kargo gemisi Finlandiya Körfezi'nde dron saldırısına uğradı",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://images.unsplash.com/photo-1692969094159-c2941ce80c4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8Y2FyZ28lMjBzaGlwJTIwZmlyZXxlbnwxfDB8fHwxNzk1Mjg2NjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Pim de Boer",
-        "photographerUrl": "https://unsplash.com/@puntertje",
-        "unsplashUrl": "https://unsplash.com/photos/a-large-cargo-ship-in-the-ocean-with-a-tug-boat-nearby-MNk7lWH0IXQ"
-      },
-      "timeAgo": "22 dk önce",
-      "body": "Rusya'nın Baltık'taki Kaliningrad bölgesine gitmekte olan Sparta II adlı Rus kargo gemisi, Finlandiya Körfezi'nin doğusunda bir dron saldırısına uğradı. Rus ve Finlandiyalı yetkililerin açıklamasına göre, cumartesi günü gerçekleşen saldırının ardından gemide yangın çıktı ve gemi Finlandiya sularına sürüklendi. Finlandiya savunma kuvvetleri saldırının arkasında muhtemelen Ukrayna'nın olduğunu belirtti.\n\nKaliningrad Valisi Alexei Besprozvannykh, ön bilgilere göre iki dronun kullanıldığını ve tedarikler açısından herhangi bir tehdit bulunmadığını ifade etti. Sparta II adlı gemi, ABD tarafından 2022'de ve bu yılın başlarında Ukrayna tarafından yaptırım listesine alınmıştı. Öte yandan Finlandiya savunma bakanlığı, olaydan kısa süre sonra bir Rus helikopterinin kurtarma veya takip operasyonlarıyla bağlantılı olabilecek şekilde ülkenin hava sahasını ihlal etmiş olabileceğinden şüphelenildiğini açıkladı.\n\nKaliningrad valisi Telegram üzerinden yaptığı açıklamada, Rus bir kurtarma gemisinin gemiye yaklaştığını, mürettebatın tahliye edilmeye ihtiyaçları olmadığını belirttiğini ve mürettebatın çalışmalarına devam ederek yola devam etmeyi planladığını aktardı. Finlandiya Sınır Muhafızları da mürettebatın gemiyi terk etmek zorunda kalmadığını, herhangi bir çevre kirliliği tespit edilmediğini ve deniz trafiği ya da insanlar için tehlike olmadığını bildirdi.\n\nFinlandiya Savunma Bakanı Antti Häkkänen, saldırıyla ilgili soruşturmanın Finlandiya Sınır Muhafızları tarafından yürütüldüğünü ve diğer ilgili makamlarla işbirliği yapıldığını kaydetti. Savunma bakanlığı ayrıca NATO'nun da bilgilendirildiğini belirtti. Finlandiya Sınır Muhafızları'nın liderliğindeki operasyonlar sürerken, olayla ilgili soruşturma ve incelemeler devam ediyor.",
-      "highlights": [
-        "Rusya'ya giden Sparta II kargo gemisi Finlandiya Körfezi'nde dron saldırısına uğradı.",
-        "Saldırı sonucu gemide yangın çıktı ve gemi Finlandiya sularına sürüklendi.",
-        "Finlandiya savunma kuvvetleri saldırının arkasında muhtemelen Ukrayna'nın olduğunu belirtti."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-21T18:22:09.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.theguardian.com/uk-news/2026/nov/21/suffolk-village-votes-to-leave-the-uk-over-plans-to-house-asylum-seekers-nearby",
-      "headline": "Suffolk’taki bir köy, sığınmacı planlarına tepki olarak ‘İngiltere’den ayrılma’ oylaması yaptı",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1768383236149-dc2c07c2fc8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8dmlsbGFnZSUyMHJlZmVyZW5kdW0lMjBwcm90ZXN0fGVufDF8MHx8fDE3OTUyODYwNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "T",
-        "photographerUrl": "https://unsplash.com/@tanyabarrow",
-        "unsplashUrl": "https://unsplash.com/photos/brick-cottages-with-blue-doors-and-red-phone-booth-STVJFIQL5Mw"
-      },
-      "timeAgo": "14 dk önce",
-      "body": "İngiltere'nin Suffolk bölgesine bağlı Barnham köyünde sakinler, yakındaki eski bir askeri üsse 930 sığınmacının yerleştirilmesi planlarına tepki olarak düzenlenen sembolik referandumda “İngiltere'den ayrılma” yönünde oy kullandı. Yaklaşık 500 seçmenin oy kullanma ehliyetine sahip olduğu oylamada 257 kişi bağımsızlık lehine oy verirken, 16 kişi karşı oy kullandı ve bir oy geçersiz sayıldı.\n\nReferandumda sakinlere, Jersey, Guernsey ve Man Adası'na benzer şekilde “krala sadakati korumayı” ancak İçişleri Bakanlığı yetki alanından çıkmayı sağlayacak “taç bağımlılığı statüsü” arayıp aramadıkları soruldu. Barnham sakinleri daha önce benzer bir oylamanın Eylül ayında Oxfordshire'a bağlı Piddington'da da yapıldığını, oradaki köylülerin de benzer planlar üzerine benzer bir karar aldığını belirtti.\n\nEski RAF Barnham üssü, haziran ayında hükümet tarafından sığınmacılar için yeni yerleşim yerleri olarak belirlenen üç Savunma Bakanlığı sahasından biriydi. Oylama öncesinde inşaat firması Kier'in RAF Barnham'daki yeni kampı tasarlayacağı açıklanmıştı. Yerel milletvekili Dr. Peter Prinsley projeye karşı olduğunu belirterek sahanın planlama izni almasının zor olabileceğine dikkat çekti ve bölgedeki taş kılavuz kuşları gibi nadir türler ile tehlikeli yola vurgu yaptı. Prinsley ayrıca planlara yönelik meşru eleştirilerin muhalefet partileri tarafından ırksal anlaşmazlık kışkırtmak amacıyla kullanılmaya çalışıldığını ifade etti.\n\nÖte yandan bir İçişleri Bakanlığı sözcüsü, yerel topluluklardaki hassasiyetlerin farkında olduklarını ve endişeleri dikkatle dinlediklerini belirtti. Hükümetin otelleri kapatarak eski askeri alanlar dahil alternatif konaklamalara yöneldiğini ve bu alanların yerel topluluklar üzerindeki etkiyi azaltmak amacıyla tasarlandığını kaydetti.",
-      "highlights": [
-        "Barnham köyünde düzenlenen sembolik referandumda 257 kişi bağımsızlık yönünde oy kullandı.",
-        "Oylama, eski askeri üsse sığınmacı yerleştirilmesi planlarına tepki olarak gerçekleştirildi.",
-        "Yerel milletvekili Dr. Peter Prinsley projenin çevresel ve yapısal sorunlarına dikkat çekti."
-      ],
-      "externalUrl": "https://www.theguardian.com/uk-news/2026/nov/21/suffolk-village-votes-to-leave-the-uk-over-plans-to-house-asylum-seekers-nearby",
-      "publishedAt": "2026-11-21T18:20:37.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
