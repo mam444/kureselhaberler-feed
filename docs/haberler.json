@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-11-28T16:25:09.634Z",
+  "generatedAt": "2026-11-28T17:04:39.255Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/spor/futbol/galatasarayin-eski-baskani-mustafa-cengiz-kabri-basinda-anildi-3499151",
+      "headline": "Galatasaray'ın eski başkanı Mustafa Cengiz kabri başında anıldı",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0adfbc4e094da32235d06d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/spor/futbol/galatasarayin-eski-baskani-mustafa-cengiz-kabri-basinda-anildi-3499151"
+      },
+      "timeAgo": "şimdi",
+      "body": "Galatasaray Spor Kulübü'nün 37. Başkanı Mustafa Cengiz, vefatının 5. yıl dönümünde kabri başında düzenlenen bir törenle anıldı.\n\nUlus Mezarlığı'nda gerçekleştirilen anma törenine Galatasaray Başkanı Dursun Özbek, Başkan Yardımcısı Eray Yazgan, Yönetim Kurulu Genel Sekreteri Can Natan, sarı-kırmızılı kulübün eski yöneticileri, Mustafa Cengiz'in ailesi ve sevenleri katılım gösterdi.\n\nTörende dualar okundu ve ardından Galatasaray Başkanı Dursun Özbek ile Mustafa Cengiz'in oğlu Sarper Cengiz birer konuşma gerçekleştirdi.",
+      "highlights": [
+        "Galatasaray'ın 37. Başkanı Mustafa Cengiz vefatının 5. yıl dönümünde anıldı",
+        "Anma töreni Ulus Mezarlığı'nda gerçekleştirildi",
+        "Törende Başkan Dursun Özbek ve Sarper Cengiz konuşma yaptı"
+      ],
+      "externalUrl": "https://www.cnnturk.com/spor/futbol/galatasarayin-eski-baskani-mustafa-cengiz-kabri-basinda-anildi-3499151",
+      "publishedAt": "2026-11-28T17:06:21.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+      "headline": "İsrail Başbakanı Netanyahu'dan Gadi Eisenkot'a Dönüşümlü Başbakanlık Teklifi",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/c77663d6-eb49-11f1-89bd-77d069279b82/w:1024/p:16x9/2026-11-25T165209Z-706498775-RC24VOAQAWSW-RTRMADP-3-ISRAEL-POLITICS-NETANYAHU-CORRUPTION.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
+      },
+      "timeAgo": "12 dk önce",
+      "body": "İsrail Başbakanı Benjamin Netanyahu, Cumartesi günü yaptığı açıklamada, muhalefet lideri Gadi Eisenkot'un önerilen ulusal birlik hükümetinde ilk olarak başbakanlık görevini üstlenmesine razı olduğunu belirtti. Netanyahu, iki ismin başbakanlığı dönüşümlü olarak paylaşması konusunda anlaşabileceğini ifade etti.\n\nNetanyahu, ülkenin karşı karşıya olduğu varoluşsal tehditler nedeniyle, en büyük partinin hükümeti kurması geleneğini bir kenara bırakmayı göze aldığını kaydetti. X platformu üzerinden bir paylaşım yapan Netanyahu, lider olarak sorumluluğunun her şeyi bir tarafa bırakmayı gerektirdiğini vurguladı.\n\nPaylaşımında, Gadi Eisenkot'un dönemin başında ilk olarak başbakan olarak görev yapmasını, kendisinin ise alternatif başbakan olmasını kabul etmeye hazır olduğunu ifade etti. Bu teklifin, İsrail'in bekasına yönelik tehditler gerekçe gösterilerek sunulduğu aktarıldı.",
+      "highlights": [
+        "Netanyahu, muhalefet lideri Gadi Eisenkot'a dönüşümlü başbakanlık teklif etti.",
+        "Eisenkot'un hükümetin başında ilk sırada yer alabileceğini belirtti.",
+        "Netanyahu, ülkenin varoluşsal tehditlerle karşı karşıya olduğunu ifade etti."
+      ],
+      "externalUrl": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+      "publishedAt": "2026-11-28T16:52:58.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/video/dunya/libyada-birlik-icin-yeni-hamle-saddam-hafter-gecis-sureci-artik-sona-ermeli-3499148",
       "headline": "Libya'da birlik için yeni hamle! Saddam Hafter: geçiş süreci artık sona ermeli",
@@ -3226,7 +3274,7 @@
       "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-27T16:54:33.924Z"
+      "sourceTextAttemptedAt": "2026-11-28T17:04:30.343Z"
     },
     {
       "id": "https://www.france24.com/en/sport/20261127-turkey-summons-georgian-envoy-after-football-fans-pro-palestine-protest-sparks-clashes",
@@ -3240,18 +3288,18 @@
         "sourceUrl": "https://www.france24.com/en/sport/20261127-turkey-summons-georgian-envoy-after-football-fans-pro-palestine-protest-sparks-clashes"
       },
       "timeAgo": "8 dk önce",
-      "body": "Türkiye, Beşiktaş ile İsrail temsilcisi Hapoel Beer-Sheva arasında Batum'da oynanan UEFA Avrupa Ligi maçında yaşanan şiddet olayları sonrasında Gürcistan'ın büyükelçisini dışişleri bakanlığına çağırdı. Güvenlik gerekçesiyle İstanbul'dan Batum'a alınan karşılaşmada, Beşiktaş taraftarlarının Filistin yanlısı pankart açması ve sloganlar atması sonrasında olaylar çıkmış ve maç durdurulmuştu. Dışişleri kaynaklarına göre, Türk tarafı olaylarla ilgili tepkisini ileterek kapsamlı bir soruşturma talep etti ve vatandaşlara yönelik orantısız güç kullanımından sorumlu olanlar hakkında yasal işlem başlatılmasını istedi. Maç sırasında yaşanan olaylarda polis biber gazı kullanmış, Gürcistan içişleri bakanlığı üç polisin yaralandığını ve 16 kişinin gözaltına alındığını açıklamıştı.\n\nOlayların ardından Gürcistan içişleri bakanlığı gözaltına alınan Türk taraftarların Cuma günü serbest bırakıldığını bildirdi. Türkiye'nin resmi ajansı Anadolu, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Adalet Bakanı Akın Gürlek'e talimat verdiğini aktardı. UEFA olayla ilgili soruşturma başlatırken, Beşiktaş kulübü de polisin orantısız güç kullandığı gerekçesiyle UEFA'ya şikayette bulunduğunu duyurdu. Türkiye Futbol Federasyonu ile ülkedeki diğer kulüpler de yaşananları kınayan açıklamalar yaptı.",
+      "body": "Türkiye, Gürcistan'ın Batum kentinde oynanan Beşiktaş ile İsrail temsilcisi Hapoel Be'er Sheva arasındaki UEFA Avrupa Ligi maçı sırasında yaşanan şiddet olayları nedeniyle Gürcistan'ın Ankara büyükelçisini dışişleri bakanlığına çağırdı. Güvenlik gerekçesiyle İstanbul'dan Batum'a alındığı belirtilen karşılaşma, tribünlerdeki olaylar sebebiyle 26. dakikada durduruldu ve maçın hakemi takımları soyunma odasına gönderdi.\n\nKarşılaşma esnasında Beşiktaş taraftarlarının Filistin lehine pankart açması ve slogan atmasıyla başlayan süreçte, taraftarlar ile polis arasında arbede yaşandı. Gürcistan İçişleri Bakanlığı, taraftarların şiddet eylemleri sonucunda 3 polisin yaralandığını ve 16 kişinin gözaltına alındığını açıkladı. Gürcü yetkililer, polisin müdahalesinin pankartlar nedeniyle değil, taraftarların stadyuma yürürken ve stat içinde polise koltuk fırlatması gibi şiddet eylemlerinden kaynaklandığını belirtti.\n\nBuna karşın Türkiye Futbol Federasyonu ve Beşiktaş Kulübü, Gürcü polisinin taraftarlara karşı aşırı güç kullandığını belirterek bu tutumu kınadı ve UEFA'ya resmi şikayette bulundu. Dışişleri Bakanı Hakan Fidan'ın olayın ardından Gürcü mevkidaşı Maka Botchorishvili ile görüştüğü, Türkiye'nin olayların kapsamlı bir şekilde soruşturulmasını ve sorumlular hakkında adli işlem başlatılmasını talep ettiği bildirildi.\n\nGözaltına alınan 16 Türk taraftarın Cuma günü serbest bırakıldığı açıklandı. Anadolu Ajansı, Cumhurbaşkanı Recep Tayyip Erdoğan'ın taraftarların serbest bırakılması için Adalet Bakanı Akın Gürlek'e talimat verdiğini duyururken, Beşiktaş maçı 2-1 kazandı. Olayların ardından Türkiye'den siyasi isimler ve diğer futbol kulüpleri Beşiktaş'a destek mesajları iletti.",
       "highlights": [
-        "Türkiye, Batum'daki maçta yaşanan olaylar nedeniyle Gürcistan'ın büyükelçisini çağırdı.",
-        "Beşiktaş taraftarlarının açtığı Filistin yanlısı pankart ve yaşanan arbede sonrası 16 kişi gözaltına alındıktan sonra serbest bırakıldı.",
-        "UEFA olayla ilgili soruşturma başlatırken, Beşiktaş kulübü orantısız güç kullanımı nedeniyle şikayette bulundu."
+        "Beşiktaş ile Hapoel Be'er Sheva maçında çıkan olaylar nedeniyle Gürcistan'ın Ankara büyükelçisi dışişleri bakanlığına çağrıldı.",
+        "Gürcistan İçişleri Bakanlığı, olaylarda 3 polisin yaralandığını ve gözaltına alınan 16 Türk taraftarın Cuma günü serbest bırakıldığını açıkladı.",
+        "Beşiktaş Kulübü ve Türkiye Futbol Federasyonu, emniyet güçlerinin taraftarlara karşı aşırı güç kullandığını belirterek tepki gösterdi."
       ],
       "externalUrl": "https://www.france24.com/en/sport/20261127-turkey-summons-georgian-envoy-after-football-fans-pro-palestine-protest-sparks-clashes",
       "publishedAt": "2026-11-27T16:37:29.000Z",
       "category": "Spor",
       "isBreaking": false,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-27T16:54:33.924Z"
+      "sourceTextAttemptedAt": "2026-11-28T17:04:30.343Z"
     },
     {
       "id": "https://www.cnnturk.com/video/dunya/atinanin-gozu-washingtonda-turkiyenin-f-35-hamlesinden-endiseleniyor-3498931",
@@ -14057,203 +14105,6 @@
       "sourceTextAttemptedAt": "2026-11-21T17:14:25.900Z",
       "videoEmbedUrl": "https://www.cnnturk.com/video/embed/?vid=3496245",
       "videoEmbedAttemptedAt": "2026-11-26T17:24:22.618Z"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/yuksekovada-30-yillik-ayakkabi-ustaligi-fabrikasyona-karsi-el-emegini-yasatiyor-3496244",
-      "headline": "Yüksekova'da 30 yıllık ayakkabı ustalığı! Fabrikasyona karşı el emeğini yaşatıyor",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1787005241178-c9006ea9610b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8c2hvZW1ha2VyJTIwd29ya3Nob3B8ZW58MXwwfHx8MTc5NTI4MDEwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Cohen Berg",
-        "photographerUrl": "https://unsplash.com/@cohenberg",
-        "unsplashUrl": "https://unsplash.com/photos/person-tracing-leather-pattern-with-pen-GPdWubhjq-Q"
-      },
-      "timeAgo": "şimdi",
-      "body": "Hakkari'nin Yüksekova ilçesinde ayakkabı ustalığı yapan Lokman İyinç, fabrikasyon üretimin yaygınlaşmasına rağmen yaklaşık 30 yıldır geleneksel ayakkabı tamirciliğini sürdürmeye devam ediyor. Atölyesinde el emeğiyle ayakkabı diken ve onaran İyinç, özellikle kış mevsimi yaklaşırken artan taleplere yetişmek için çalışıyor.\n\nTeknoloji ve fabrikasyon üretimle kısa sürede binlerce ürünün piyasaya sunulduğu günümüzde el işçiliğinin önemine dikkat çeken İyinç, mesleğini yaklaşık 25-30 yıldır icra ettiğini belirtiyor. Yüksekova'daki atölyesinde tezgahının başına geçen usta, sabır ve titizlik gerektiren tamir ve dikim işleriyle geleneksel zanaatın ilçedeki temsilcileri arasında yer alıyor.\n\nİşin niteliğine ve yoğunluğuna bağlı olarak değişiklik gösterdiğini anlatan usta, günlük ortalama 20 ila 30 çift ayakkabının dikim ve onarımını gerçekleştiriyor. Kış mevsiminin yaklaşmasıyla atölyedeki hareketliliğin arttığı, yeni ayakkabı almak yerine yıpranmış bot ve ayakkabılarını tamir ettirmek isteyen vatandaşların ustanın kapısını çaldığı ifade ediliyor.\n\nMesleğinin hem zor hem de güzel yanları olduğunu dile getiren Lokman İyinç, kış aylarında vatandaşların artan masraflarına dikkat çekerek, insanların çocuklarına bot ve kışlık ihtiyaçlar alacağını, bu nedenle ellerinden geldiğince yardımcı olmaya çalıştıklarını söyledi. İşin durumuna göre bazen bir iki çift ayakkabı için 2-3 saat emek harcadıklarını, bazen de bir saatte 20-30 çift ayakkabının dikişini yapabildiklerini belirten usta, günlük iş yoğunluğu ile maliyetlerin bu farklılıklara göre değiştiğini kaydetti.",
-      "highlights": [
-        "Lokman İyinç, Hakkari Yüksekova'da yaklaşık 25-30 yıldır ayakkabı ustalığı yapıyor.",
-        "Usta, işin yoğunluğuna göre günde ortalama 20 ila 30 çift ayakkabının dikim ve onarımını gerçekleştiriyor.",
-        "Kış mevsimi öncesinde vatandaşlar yeni ayakkabı almak yerine yıpranmış bot ve ayakkabılarını tamir ettiriyor."
-      ],
-      "externalUrl": "https://www.cnnturk.com/turkiye/yuksekovada-30-yillik-ayakkabi-ustaligi-fabrikasyona-karsi-el-emegini-yasatiyor-3496244",
-      "publishedAt": "2026-11-21T16:59:27.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/video/turkiye/diyarbakir-turizmde-rekora-gidiyor-3496240",
-      "headline": "Diyarbakır turizmde rekora gidiyor",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1637088059591-980f8be0847f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8RGl5YXJiYWslQzQlQjFyJTIwdHVyaXptZGUlMjByZWtvcmElMjBnaWRpeW9yfGVufDF8MHx8fDE3OTUyNzk0NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Levi Meir Clancy",
-        "photographerUrl": "https://unsplash.com/@levimeirclancy",
-        "unsplashUrl": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-under-a-cloudy-sky-2TEBQTKqKQE"
-      },
-      "timeAgo": "şimdi",
-      "body": "Terörsüz Türkiye süreciyle birlikte Doğu ve Güneydoğu Anadolu bölgelerinde turizm hareketliliği hız kazandı. Güvenlik endişeleriyle anılan ve uluslararası seyahat uyarılarında riskli gösterilen Diyarbakır, Avrupa'daki turizm çevrelerinin de dikkatini çekmeye başladı. Kentte 2024 yılında yaklaşık 1,1 milyon olan ziyaretçi sayısı, 2026 yılının ilk sekiz ayında 1,3 milyona ulaştı. Diyarbakır için 2026 yılındaki hedef ise 2 milyon ziyaretçiye ulaşmak.\n\nUNESCO Dünya Mirası Listesi'nde yer alan Diyarbakır Surları ve Hevsel Bahçeleri'nin yanı sıra tarihi hanlar, taş konaklar ve ibadethaneler de ziyaretçilerin ilgi odağı oluyor. Seyahat sigortası konusundaki engellerin aşılmasıyla birlikte Avrupa pazarından kente gelen ilginin arttığı belirtiliyor. TURSAB Yönetim Kurulu Üyesi ve Sekreteri Recep Koyuncu, sürecin etkisiyle turist sayısında ciddi artışlar yaşandığını ve esnaf ile otellerin önemli gelir elde ettiğini ifade etti.\n\nArtan turizm hareketliliği Diyarbakır mutfağına da yansıyor. Közde pişen ciğer kebabı, burma kadayıf ve kaburga dolması gibi yöresel lezzetler gelen ziyaretçilere sunuluyor. Öte yandan, Hukukçular Derneği Diyarbakır İl Temsilciliği tarafından \"Ortak Gelecek ve Hukuk\" başlığıyla düzenlenen programda terörsüz Türkiye süreci hukuki çerçevede ele alındı.",
-      "highlights": [
-        "Diyarbakır'da 2026 yılı için belirlenen turizm hedefi 2 milyon ziyaretçi olarak açıklandı.",
-        "Kent, 2026 yılının ilk 8 ayında 1,3 milyon ziyaretçi ağırladı.",
-        "Terörsüz Türkiye süreciyle birlikte Avrupa'dan gelen ilgide artış yaşandığı belirtildi."
-      ],
-      "externalUrl": "https://www.cnnturk.com/video/turkiye/diyarbakir-turizmde-rekora-gidiyor-3496240",
-      "publishedAt": "2026-11-21T16:45:46.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T16:54:58.204Z",
-      "videoEmbedUrl": "https://www.cnnturk.com/video/embed/?vid=3496240",
-      "videoEmbedAttemptedAt": "2026-11-26T17:24:22.618Z"
-    },
-    {
-      "id": "https://www.rfi.fr/en/france/20261121-students-and-unions-unite-for-sixth-weekend-of-protests-across-france",
-      "headline": "Fransa genelinde artan yaşam maliyetleri ve eşitsizliğe karşı protestolar altıncı haftasında",
-      "source": "RFI English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
-      "imageUrl": "https://images.unsplash.com/photo-1531949436674-f35be9281b45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8cHJvdGVzdCUyMGZyYW5jZXxlbnwxfDB8fHwxNzk1MjgwMTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Howard Bouchevereau",
-        "photographerUrl": "https://unsplash.com/@howardbouchevereau",
-        "unsplashUrl": "https://unsplash.com/photos/group-of-people-standing-between-houses-z6kGdHpSum8"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "Fransa'da artan yaşam maliyetleri, kötüleşen kamu hizmetleri ve büyüyen eşitsizliğe karşı düzenlenen protestolar altıncı ardışık haftasındadır. Cumartesi günü binlerce eylemci ülke genelinde sokaklara dökülürken, Paris'teki République Meydanı'nda toplanan kalabalıklar arasında öğrenciler, sendika üyeleri, siyasi aktivistler ve Sarı Yelekliler yer aldı.\n\nEylül ayında lise öğrencilerinin daha iyi öğrenim koşulları ve eğitim sisteminde iyileştirme talebiyle başlattığı eylemler, zamanla artan fiyatlar, yetersiz kamu hizmetleri ve polis müdahalelerine karşı geniş tabanlı bir harekete dönüştü. Paris'teki gösterilerde müzisyenler ve renkli kostümlü katılımcılar yer alırken, eylemciler eğitim, sağlık ve sosyal korumaya daha fazla yatırım yapılmasını talep eden pankartlar taşıdı.\n\nUnef öğrenci sendikası genel sekreteri Manon Moret, gençlerin birçok ülkede güvencesizlik yaşadığını ve barınma, sağlık ile beslenme arasında seçim yapmak zorunda kaldığını belirtti. Fransa'daki eylemler, Avrupa genelinde ekonomik güvencesizlik ve hükümet politikalarına karşı düzenlenen benzer mitinglerin ardından geldi.\n\nCumartesi günkü gösteriler, Fransa parlamentosunun polislere ateşli silah kullanımı konusunda daha güçlü yasal korumalar sağlayan tartışmalı yasayı kabul etmesinden bir gün sonra gerçekleşti. Hükümet ve muhafazakâr milletvekillerinin desteklediği yasa sol çevreler tarafından eleştirilirken, protestocular arasında polisin hesap verebilirliğine dair endişeleri artırdı.\n\nİçişleri Bakanı Laurent Nuñez bölgesel valiliklere kolluk kuvvetlerine karşı gruplara karşı dikkatli olunması talimatını verirken, İçişleri Bakanlığı son eylemlerin genel olarak sakin bir atmosferde başladığını ve katılımın önceki gösterilere kıyasla daha düşük olduğunu bildirdi. Eylemler, Sarı Yelekliler hareketinin sekizinci yıl dönümüne denk geldi.",
-      "highlights": [
-        "Binlerce eylemci artan yaşam maliyetleri ve eşitsizliğe karşı altıncı haftada sokaklara döküldü.",
-        "Eylemler Eylül ayında öğrenci gösterileri olarak başlayıp geniş bir harekete dönüştü.",
-        "Parlamento polise silah kullanımı konusunda ek yasal korumalar getiren yasayı kabul etti."
-      ],
-      "externalUrl": "https://www.rfi.fr/en/france/20261121-students-and-unions-unite-for-sixth-weekend-of-protests-across-france",
-      "publishedAt": "2026-11-21T16:43:57.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/tv-shows/a-week-in-france/20261121-french-police-officers-convicted-of-racist-assault",
-      "headline": "French police officers convicted of racist assault",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://images.unsplash.com/photo-1557081999-0ea3e23579d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8RnJlbmNoJTIwcG9saWNlJTIwb2ZmaWNlcnMlMjBjb252aWN0ZWQlMjBvZiUyMHJhY2lzdCUyMGFzc2F1bHR8ZW58MXwwfHx8MTc5NTI3OTQ3MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "ev",
-        "photographerUrl": "https://unsplash.com/@ev",
-        "unsplashUrl": "https://unsplash.com/photos/grayscale-photo-of-police-standing-and-leaning-on-wall-pqkGQboKSeM"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "A French court on Friday sentenced three policemen to serve time over the beating of a black music producer in 2020. It also recognized the assault on Michelle Zecler was racially motivated.",
-      "highlights": [
-        "Fransız mahkemesi üç polisi siyahi müzik yapımcısına yönelik ırkçı saldırıdan mahkum etti",
-        "Eski Başbakan Dominique de Villepin Fransa cumhurbaşkanlığı yarışına katıldı",
-        "RFI soruşturması Fransız birliklerinin Ukrayna'da gizli bir misyonda yer aldığını ortaya koydu"
-      ],
-      "externalUrl": "https://www.france24.com/en/tv-shows/a-week-in-france/20261121-french-police-officers-convicted-of-racist-assault",
-      "publishedAt": "2026-11-21T16:41:49.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T17:24:20.351Z"
-    },
-    {
-      "id": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
-      "headline": "Anthropic matematikçisi, 19. yüzyıldan kalma Riemann hipotezini kanıtlamak için Claude'u kullandığını iddia etti",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMG1hdGhlbWF0aWNzfGVufDF8MHx8fDE3OTUyNTc4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Steve A Johnson",
-        "photographerUrl": "https://unsplash.com/@steve_j",
-        "unsplashUrl": "https://unsplash.com/photos/a-computer-circuit-board-with-a-brain-on-it-_0iV9LmPDn0"
-      },
-      "timeAgo": "25 dk önce",
-      "body": "Anthropic şirketinde görev yapan Türk asıllı Amerikan matematikçi Levent Alpöge, kişisel internet sitesinde yaptığı açıklamada, yapay zeka aracı Claude'un 19. yüzyıldan kalma Riemann hipotezinin kanıtlanmasına yardımcı olduğunu öne sürdü. Alpöge, asal sayılarla ilgili bu matematik problemini çözmek için yapay zeka yazılımını kullandığının yaklaşık altı hafta sürdüğünü belirtti. Alpöge, bulguların doğrulanabileceğini savunduğu Lean adlı bir dille yazılmış bilgisayar koduna da yer verdi. İddianın doğrulanması durumunda bu gelişmenin karmaşık matematik problemlerinde yapay zeka kullanımı açısından önemli bir dönüm noktası olabileceği ifade ediliyor. Ancak bazı matematikçilerin, son derece karlı özel şirketlerin bu tür teknolojilere milyonlarca dolar harcamasından duydukları rahatsızlığı dile getirdiği de belirtildi.\n\nAlpöge, notunu Anthropic'in Nasdaq borsa endeksinde halka açılmasından yalnızca bir gün sonra yayımladı. Zamanlamanın kötü olduğunu belirten Alpöge, elinde olsaydı çalışmayı çok daha erken bitirmek istediğini kaydetti. Alman matematikçi Bernhard Riemann tarafından 1859'da öne sürülen Riemann hipotezi, asal sayıların sıklığını ve sayı doğrusu üzerindeki dağılımını ele alan yaklaşık 170 yıllık bir matematik problemi olarak biliniyor. Bu problem, Clay Matematik Enstitüsü tarafından 2000 yılında seçilen yedi Milenyum ödüllü matematik probleminden biri olma özelliği taşıyor ve enstitü çözülen her problem için 1 milyon dolar teklif ediyor. Öte yandan, İtalya'daki bağımsız matematikçi Alessandro Masullo'nun da yapay zekaya güvenmediği gerekçesiyle AI kullanmadan üzerinde çalıştığı eksik bir kanıtı cuma günü yayımladığı bildirildi. Diğer bazı matematikçiler de yapay zekaya güvenmenin rahatsızlık yarattığını belirtirken, bu durumun dev teknoloji şirketlerinin modellerini sergilemek için kaynak tüketmesi olarak eleştirildiği aktarıldı. Alpöge'nin iddiası sonrasında matematikçiler bulguların doğrulanıp doğrulanamayacağını incelemeye başladı.",
-      "highlights": [
-        "Anthropic matematikçisi Levent Alpöge, Claude yazılımının yardımıyla Riemann hipotezini kanıtladığını öne sürdü.",
-        "Alpöge, bulguların doğrulanabileceğini belirttiği Lean dilinde yazılmış bilgisayar kodunu paylaştı.",
-        "Riemann hipotezi, 1859'da Bernhard Riemann tarafından öne sürülen ve Clay Matematik Enstitüsü'nün Milenyum ödüllü problemleri arasında yer alan yaklaşık 170 yıllık bir matematik problemidir."
-      ],
-      "externalUrl": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
-      "publishedAt": "2026-11-21T16:39:49.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
-      "headline": "Otonom Silahların Kontrolüne İlişkin Uluslararası BM Görüşmeleri Çöküntüye Uğradı",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1756929009327-c02f06b50a84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8SW50ZXJuYXRpb25hbCUyMFVOJTIwdGFsa3MlMjBvbiUyMGNvbnRyb2xsaW5nJTIwdXNlJTIwb2YlMjBhdXRvbm9tb3VzJTIwd2VhcG9ucyUyMGNvbGxhcHNlfGVufDF8MHx8fDE3OTUyODEyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Gabriel Vasiliu",
-        "photographerUrl": "https://unsplash.com/@gabimedia",
-        "unsplashUrl": "https://unsplash.com/photos/a-military-missile-launcher-on-display-outdoors-IMCxZfyDmz0"
-      },
-      "timeAgo": "38 dk önce",
-      "body": "Cenevre'de düzenlenen Belirli Konvansiyonel Silahlar Sözleşmesi kapsamındaki BM görüşmelerinde, otonom silahların kullanımını kontrol altına alacak yasal olarak bağlayıcı uluslararası bir anlaşma hedefi başarısızlıkla sonuçlandı. Bütün gece süren ve sabaha karşı sona eren müzakereler, Rusya'nın itirazları ve engelleme taktikleri nedeniyle sonuçsuz kaldı.\n\nKonferansa katılan devletlerin ezici bir çoğunluğu yasal bağlayıcılığı olan bir anlaşma için müzakere yetkisi verilmesini isterken, oy birliği kuralı zorunluluğu daha zayıf bir seçeneğin kabul edilmesine yol açtı. Kabul edilen metin, ülkelerden yasal yükümlülük taşıyıp taşımadığı belirsiz bir aracı oy birliğiyle detaylandırmasını talep etti. Rusya sürecin önünü tıkayan baş aktör olurken, ABD gibi yapay zeka savaşına yatırım yapan diğer askeri güçler de sivil koruma sağlayacak bağlayıcı bir protokole mesafeli durdu.\n\n100'den fazla devlet, bu silahların tamamen yeni zorluklar yarattığını belirterek yeni bir yasa talep etmişti. Ukrayna, Çin ve İran'ın da aralarında bulunduğu Avrupalı ve NATO'lu devletler yeni bir protokole destek veya isteklilik bildirdi. Ancak Güney Kore, Japonya, Türkiye, İngiltere, Fransa ve Almanya gibi savunma teknolojisinde önde gelen güçler de bağlayıcı yeni bir yasaya karşı direnç göstererek bağlayıcılığı olmayan bir anlaşmayı savundu.\n\nBM forumu olan sözleşme, tüm tarafların oy birliğiyle anlaşmasını gerektiren bir sistemle çalışıyor. Bu yüksek eşik nedeniyle sözleşme son 30 yıldır silahları düzenleyen yeni bir yasa geçiremedi. Diplomatlar Rusya'nın kasıtlı olarak süreci uzattığını ve iyi niyetle çalışmadığını belirtirken, eleştirmenler bu sonucu kaçırılmış bir fırsat olarak nitelendirdi. Konferansın son gününde bazı üye olmayan ülkelerin dışlanması salonda protestoya neden olurken, uzmanlar otonom silahların halihazırda kullanımda olduğuna ve acil kurallara ihtiyaç duyulduğuna dikkat çekti.",
-      "highlights": [
-        "Otonom silahların kontrolüne yönelik BM görüşmeleri Rusya'nın itirazları ve oy birliği kuralı nedeniyle sonuçsuz kaldı.",
-        "Yüzden fazla devlet yasal olarak bağlayıcı yeni bir anlaşma talep ederken, ABD ve İngiltere gibi bazı askeri güçler bağlayıcı olmayan anlaşmaları savundu.",
-        "Uzmanlar ve diplomatlar, otonom silahların halihazırda kullanımda olduğunu ve acil uluslararası kurallara ihtiyaç duyulduğunu belirtti."
-      ],
-      "externalUrl": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
-      "publishedAt": "2026-11-21T16:36:11.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/spor/futbol/genclerbirligi-gaziantep-fkyi-tek-golle-gecti-3496243",
-      "headline": "Gençlerbirliği, Gaziantep FK’yi tek golle geçti",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8Zm9vdGJhbGwlMjBtYXRjaHxlbnwxfDB8fHwxNzk1Mjc4ODY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Abigail  Keenan",
-        "photographerUrl": "https://unsplash.com/@akeenster",
-        "unsplashUrl": "https://unsplash.com/photos/group-of-people-playing-soccer-on-soccer-field-8-s5QuUBtyM"
-      },
-      "timeAgo": "şimdi",
-      "body": "Trendyol Süper Lig'in 12. haftasında Gençlerbirliği ile Gaziantep FK, Eryaman Stadı’nda karşı karşıya geldi. Ev sahibi başkent temsilcisi Gençlerbirliği, sahasında ağırladığı Gaziantep FK karşısında galibiyete uzandı.\n\nKarşılaşmanın 9’uncu dakikasında Adama Traore’nin kaydettiği golle müsabakayı 1-0 kazanmayı başaran Ankara ekibi, bu sonucun ardından puanını 14’e yükseltti.\n\nYeni teknik direktörü Volkan Demirel yönetimindeki ilk mücadelesinden yenilgiyle ayrılan Gaziantep FK ise bu maçın ardından 8 puanda kaldı.",
-      "highlights": [
-        "Gençlerbirliği, Gaziantep FK'yi 1-0 mağlup etti.",
-        "Ev sahibi ekibe galibiyeti getiren golü 9. dakikada Adama Traore kaydetti.",
-        "Gaziantep FK, yeni teknik direktörü Volkan Demirel yönetimindeki ilk maçında puan çıkaramadı."
-      ],
-      "externalUrl": "https://www.cnnturk.com/spor/futbol/genclerbirligi-gaziantep-fkyi-tek-golle-gecti-3496243",
-      "publishedAt": "2026-11-21T16:35:07.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T16:44:27.668Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss",
-      "headline": "FBI, suç veritabanına yönelik olduğu iddia edilen siber saldırıyı araştırıyor",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://images.unsplash.com/photo-1523841589119-b55aee0f66e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8RkJJJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NTI3ODg2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Kyle Glenn",
-        "photographerUrl": "https://unsplash.com/@kylejglenn",
-        "unsplashUrl": "https://unsplash.com/photos/mans-eyeview-of-multi-storey-building-zC5WkZVIv4A"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "ABD medyasının konuya ilişkin bilgi sahibi iki kaynağa dayandırdığı haberlerine göre FBI, suç bilgileri veritabanında meydana gelen olası bir ihlali soruşturuyor. Federal ve yerel kolluk kuvvetlerinin yakalama kararları ile güvenlik soruşturmaları hakkında bilgi paylaşmak için kullandığı Ulusal Suç Bilgi Merkezi (NCIC) veritabanı hedef alındı. FBI konuyla ilgili BBC'nin yorum talebine hemen yanıt vermedi.\n\nCumartesi günü Fox News'e verdiği röportajda saldırı hakkında sorulan bir soruya yanıt veren ABD Başkanı Donald Trump, olaydan \"yeni haberdar olduğunu\" söyledi. Trump, durumun iyi olmadığını ve bunu beğenmediğini belirterek, \"Ama belki de başka türlü asla öğrenemeyeceğimiz şeyleri öğreniriz\" dedi.\n\nFBI veritabanındaki bu ihlal iddiası, geçen hafta ABD'de bankacılık, hava trafik kontrolü ve diğer sektörleri etkileyen bir dizi teknoloji kesintisinin ardından geldi. Yetkililer bu kesintilerin siber saldırılardan kaynaklanmadığını ifade ederken, olaylar milletvekillerinin incelemesini tetikledi. Beyaz Saray Ulusal Siber Güvenlik Direktörü Sean Cairncross bu hafta görevden alındı ve Başkan Trump kendisinin yeterince iyi olmadığını söyledi.\n\nEylül ayında FBI, yaklaşık 38.000 büro personelinin hassas bilgilerini çaldığını iddia eden ShinyHunters adlı siber suç grubunun düzenlediği iddia edilen bir ihlali soruşturduğunu açıklamıştı. Öte yandan NBC'nin haberine göre, ABD Tarım Bakanlığı'na (USDA) yönelik ayrı bir siber saldırı düzenlendi ve çalışanlara perşembe günü çiftlik ödeme sisteminin hedef alındığı bildirildi. USDA konu hakkında kamuoyuna herhangi bir açıklama yapmadı.",
-      "highlights": [
-        "ABD medyasına göre FBI, suç veritabanındaki olası bir ihlali araştırıyor.",
-        "Başkan Donald Trump, saldırıdan yeni haberdar olduğunu ve durumu iyi bulmadığını söyledi.",
-        "NBC, ABD Tarım Bakanlığı'nın çiftlik ödeme sisteminin de hedef alındığını bildirdi."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-21T16:27:14.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
