@@ -6,11 +6,15 @@ const ENGLISH_HEADLINE_SIGNALS = new Set([
   'just', 'killed', 'launches', 'most', 'new', 'of', 'our', 'over', 'plans',
   'says', 'sees', 'seeks', 'spark', 'sparks', 'still', 'than', 'their', 'this',
   'under', 'who', 'will', 'would', 'warns',
+  'activist', 'confronts', 'former', 'intelligence', 'chief', 'over',
+  'attacks', 'report', 'says', 'case', 'remains', 'review',
 ]);
 
 const ENGLISH_BODY_SIGNALS = new Set([
   'a', 'about', 'after', 'also', 'an', 'and', 'are', 'as', 'at', 'be', 'been',
   'but', 'by', 'could', 'during', 'for', 'from', 'had', 'has', 'have', 'he',
+  'activist', 'confronts', 'former', 'intelligence', 'chief', 'attacks',
+  'report', 'case', 'remains', 'review',
   'her', 'his', 'in', 'into', 'is', 'it', 'its', 'more', 'new', 'not', 'of',
   'on', 'or', 'our', 'said', 'she', 'that', 'the', 'their', 'they', 'this',
   'to', 'was', 'were', 'which', 'while', 'who', 'will', 'with', 'would',

@@ -238,9 +238,12 @@ async function rewriteAndIllustrate(raw) {
         isBreaking: isBreakingArticle({
           headline: raw.headline, sourceCategory: raw.category, isBreaking: raw.isBreaking,
         }),
-        // Gemini's editorial prompt always produces Turkish, even when its
-        // source item comes from an English-language international feed.
-        lang: 'tr',
+        // The rewrite normally produces Turkish. Verify its body before
+        // assigning the display language; some provider responses can retain
+        // source-language copy despite the Turkish rewrite prompt.
+        lang: hasTurkishBodyEvidence(rewritten.body)
+          && !isLikelyEnglishBody(rewritten.body) ? 'tr'
+            : isLikelyEnglishBody(rewritten.body) ? 'en' : (raw.lang ?? 'tr'),
       },
       permanentlyRejected: false,
     };

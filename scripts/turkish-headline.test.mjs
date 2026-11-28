@@ -13,6 +13,10 @@ test('detects English copy that was mislabeled as Turkish', () => {
     true,
   );
   assert.equal(
+    isLikelyEnglishBody('An activist confronts the former intelligence chief over attacks. The report says the case remains under review.'),
+    true,
+  );
+  assert.equal(
     isLikelyEnglishBody('Diyarbakır’ın Silvan ilçesinde yürütülen çalışmalar sonucunda önemli bir gelişme yaşandı.'),
     false,
   );
