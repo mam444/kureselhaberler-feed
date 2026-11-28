@@ -9,7 +9,11 @@ import { fcmTopicForCategory, sendAndroidPush } from './fcm.mjs';
 import { jaccardSimilarity } from './similarity.mjs';
 import { decodeHtmlEntities } from './html-text.mjs';
 import { classifyArticleCategory, isBreakingArticle } from './category.mjs';
-import { repairTurkishHeadline } from './turkish-headline.mjs';
+import {
+  hasTurkishBodyEvidence,
+  isLikelyEnglishBody,
+  repairTurkishHeadline,
+} from './turkish-headline.mjs';
 
 const FEED_PATH = path.resolve('docs/haberler.json');
 // The feed runs every ten minutes. Keep a per-run and rolling-hour cap based
@@ -557,14 +561,17 @@ async function main() {
       // Historical Gemini translations were incorrectly tagged with their
       // publisher's source language and English world category. The app
       // filters by display language/category, so expose them as Turkish news.
-      const wasTranslatedToTurkish = article.lang === 'en'
-        && (Boolean(article.imageUrl)
-          || (Array.isArray(article.highlights) && article.highlights.length > 0));
       const decodedHeadline = decodeHtmlEntities(article.headline);
       const decodedBody = article.body ? decodeHtmlEntities(article.body) : article.body;
-      const headline = article.lang === 'tr' || wasTranslatedToTurkish
+      const bodyIsTurkish = hasTurkishBodyEvidence(decodedBody)
+        && !isLikelyEnglishBody(decodedBody);
+      const bodyIsEnglish = isLikelyEnglishBody(decodedBody);
+      const headline = bodyIsTurkish
         ? repairTurkishHeadline(decodedHeadline, decodedBody)
         : decodedHeadline;
+      const language = bodyIsTurkish ? 'tr'
+        : bodyIsEnglish ? 'en'
+          : article.lang;
       return {
         ...article,
         // Retain credited Unsplash stock imagery and images explicitly supplied
@@ -573,10 +580,10 @@ async function main() {
         imageCredit: hasPreservableImageCredit(article.imageCredit) ? article.imageCredit : null,
         headline,
         body: decodedBody,
-        lang: wasTranslatedToTurkish ? 'tr' : article.lang,
+        lang: language,
         category: classifyArticleCategory({
           headline: article.headline, body: article.body,
-          sourceCategory: article.category, url: article.externalUrl, lang: article.lang,
+          sourceCategory: article.category, url: article.externalUrl, lang: language,
         }),
         isBreaking: isBreakingArticle({
           headline: article.headline, sourceCategory: article.category, isBreaking: article.isBreaking,

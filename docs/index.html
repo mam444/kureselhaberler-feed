@@ -2851,7 +2851,7 @@ async function loadNewsFeed() {
         try {
           const cached = JSON.parse(storageGet(FEED_CACHE_KEY) || 'null');
           if (cached && Array.isArray(cached.articles) && cached.articles.length) {
-            allArticles = cached.articles;
+            allArticles = cached.articles.filter(article => article?.lang === 'tr');
             feedGeneratedAt = cached.generatedAt || null;
             startTicker();
             route();
@@ -2874,7 +2874,8 @@ async function loadNewsFeed() {
       const data = await response.json();
       if (!data || !Array.isArray(data.articles)) throw new Error('Haber akışı biçimi geçersiz');
       const articles = data.articles
-        .filter(article => article && typeof article.id === 'string' && typeof article.headline === 'string')
+        .filter(article => article?.lang === 'tr'
+          && typeof article.id === 'string' && typeof article.headline === 'string')
         .map(article => ({
           ...article,
           category: canonicalCategory(article.category),
