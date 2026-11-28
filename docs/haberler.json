@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T18:54:19.998Z",
+  "generatedAt": "2026-11-28T19:04:29.647Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/gundem/msb-5-adet-f-16-savas-ucagimiz-blok-73-gorevi-icin-romanyada-7710046",
+      "headline": "Türk F-16'ları Romanya'da: MSB yeni görevi duyurdu",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b0b2185545758672f57a3f6.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/msb-5-adet-f-16-savas-ucagimiz-blok-73-gorevi-icin-romanyada-7710046"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Milli Savunma Bakanlığı, NATO'nun Geliştirilmiş Hava Polisliği görevi çerçevesinde Romanya'ya gönderilen F-16 savaş uçakları ve personelin görev süresine ilişkin açıklama yaptı. Yapılan açıklamaya göre, Hava Kuvvetleri Komutanlığına bağlı 5'inci Ana Jet Üs Komutanlığından hareket eden 5 adet F-16 savaş uçağı ve 109 personel, 26 Kasım 2026 tarihinde Romanya'nın Feteşti kentindeki Borcea 86'ncı Hava Üssüne intikal etti. \n\n27 Kasım 2026 tarihinde düzenlenen Devir Teslim Töreni ile birlikte görevi devralan Türk birliği, NATO Geliştirilmiş Hava Polisliği (Enhanced Air Policing-eAP) Blok-73 görevi kapsamında faaliyet yürütecek. \n\nBirlik, 1 Nisan 2027 tarihine kadar 7 gün 24 saat esasına göre alarm reaksiyon nöbeti tutacak. Ayrıca bu süreçte NATO ve Romanya Hava Kuvvetleri ile ortak görevler icra edeceği belirtildi.",
+      "highlights": [
+        "5 Türk F-16 savaş uçağı ve 109 personel Romanya'ya intikal etti",
+        "Birlik görevi 1 Nisan 2027 tarihine kadar sürdürecek",
+        "7/24 alarm reaksiyon nöbeti tutulacak ve ortak görevler icra edilecek"
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/msb-5-adet-f-16-savas-ucagimiz-blok-73-gorevi-icin-romanyada-7710046",
+      "publishedAt": "2026-11-28T18:58:51.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/magazin/masterchef-eleme-adayi-28-kasim-2026-masterchefte-eleme-adayi-kim-oldu-dokunulmazlik-oyununu-hangi-takim-kazandi-3499174",
       "headline": "MasterChef'te 28 Kasım 2026 Eleme Adayı ve Dokunulmazlık Oyunu Sonucu Merak Ediliyor",
@@ -16,14 +40,15 @@
       "body": "Mehmet Yalçınkaya, Danilo Zanna ve Somer Sivrioğlu'nun jüri üyeliğini üstlendiği MasterChef Türkiye yarışmasında, 28 Kasım 2026 tarihinde dokunulmazlık oyununu hangi takımın kazandığı ve eleme adayının kim olduğu izleyiciler tarafından merakla araştırılıyor.\n\nYarışmanın 28 Kasım 2026 tarihli bölümünde yarışmacılar dokunulmazlık mücadelesi için tezgah başına geçerek hünerlerini sergiledi. Ancak dokunulmazlık oyununun kazananı ve yeni eleme adayı haberin hazırlandığı an itibarıyla henüz netlik kazanmadı.\n\nProgramın resmi açıklamaları sonrasında dokunulmazlık oyununu kazanan takım ile eleme potasına giren son ismin netleşeceği belirtildi.\n\nÖte yandan yarışmada daha önce belirlenen haftanın ilk eleme adayları Bahar, Ayşe ve Eyyüp Can olarak açıklanmıştı. Gelişmeler resmi açıklamaların ardından güncellenecektir.",
       "highlights": [
         "Mehmet Yalçınkaya, Danilo Zanna ve Somer Sivrioğlu jüri üyeliğini yapmaktadır.",
-        "Haftanın ilk eleme adayları Bahar, Ayşe ve Eyyüp Can olarak kaydedilmiştir.",
-        "28 Kasım 2026 tarihli dokunulmazlık oyunu ve yeni eleme adayı sonuçları henüz açıklanmamıştır."
+        "Daha önce belirlenen ilk üç eleme adayı Bahar, Ayşe ve Eyyüp Can'dır.",
+        "Dokunulmazlık oyununu kazanan takım ve yeni eleme adayı henüz açıklanmamıştır."
       ],
       "externalUrl": "https://www.cnnturk.com/magazin/masterchef-eleme-adayi-28-kasim-2026-masterchefte-eleme-adayi-kim-oldu-dokunulmazlik-oyununu-hangi-takim-kazandi-3499174",
       "publishedAt": "2026-11-28T18:55:42.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.cnnturk.com/video/turkiye/boludaki-olaya-iliskin-sorusturma-bakan-ciftciden-cnn-turke-ozel-aciklamalar-3499171",
@@ -318,6 +343,30 @@
       "externalUrl": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
       "publishedAt": "2026-11-28T17:37:54.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.rfi.fr/en/france/20261128-france-protests-violence-against-women-and-cost-of-living",
+      "headline": "Fransa'da kadına şiddet ve artan yaşam maliyetine karşı protestolar düzenlendi",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/d915efda-eb3f-11f1-b6c9-1991d4929b54/w:1024/p:16x9/2026-11-28T131612Z-448377214-RC2ZWOAFE2XA-RTRMADP-3-FRANCE-PROTEST.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/france/20261128-france-protests-violence-against-women-and-cost-of-living"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "Fransa genelinde kadın haklarını savunmak ve cinsel ile cinsiyetçi şiddete karşı çıkmak amacıyla soğuk havada 44 binden fazla insan sokaklara döküldü. Paris, Lille, Lyon ve Marsilya dahil olmak üzere birçok kasaba ve şehirde gerçekleştirilen eylemler, 25 Kasım Kadına Yönelik Şiddetin Ortadan Kaldırılması İçin Uluslararası Mücadele Günü'nün ardından düzenlendi. Bu gösteriler, okullardaki kötü koşullar ve yükselen yaşam maliyeti nedeniyle art arda yapılan protestoların yedinci haftasını oluşturdu.\n\nPolis ülke genelindeki katılımın 12 bin 500'ü Paris'te olmak üzere toplam 44 bin 500 kişi olduğunu bildirdi. Paris'te iki ayrı yürüyüş gerçekleştirildi. Feminist kolektif #NousToutes cinsiyet, sosyal ve devlet şiddetini kınamak için bir yürüyüş düzenlerken, Feminist Strike kolektifine bağlı sendikalar ve dernekler de kadına yönelik şiddetin ortadan kaldırılmasını talep etti. Göstericiler feminist sloganlar içeren mor pankartlar taşıdı.\n\nEylemlerin öncesinde CGT sendikasının genel sekreteri Sophie Binet feminist bir dalga örgütlenme çağrısında bulundu. Çarşamba günü yayımlanan resmi bir raporda, geçen yıl yüzden fazla kadın cinayeti işlendiği, 2024 yılında 272 bin kadının tecavüze ve 1,3 milyon kadının ise cinsel tacize uğradığı açıklandı. CFDT sendikasının başkanı Marilyse Léon eşit ücret meselesinin ve cinsiyetçi şiddetle mücadelenin hükümetin öncelikleri arasında olması gerektiğini belirtti.\n\nMarsilya'da yaklaşık bin kişi izinsiz bir yürüyüş düzenledi ve yürüyüş çevik kuvvet polisinin attığı göz yaşartıcı gazlarla dağıtıldı. İçişleri Bakanı Laurent Nunez, Biarritz kentindeki olaylarda yedi polis memurunun yaralandığını ve bir polisin hastaneye kaldırıldığını açıkladı. Yılın başlarında Ulusal Meclis'ten geçen kadına ve çocuklara yönelik kapsamlı bir yasa tasarısının ocak ayında Senato'da görüşülmesi planlanıyor.\n\nYetkililer ve organizatörler tarafından kaydedilen gösterici sayısının son haftalarda düştüğü ve hareketin ivme kaybettiği görüldü. 17 Ekim'deki ilk büyük protesto resmi rakamlara göre yarım milyondan fazla insanı sokaklara çekmişti.",
+      "highlights": [
+        "Fransa'nın çeşitli şehirlerinde kadına şiddet ve artan yaşam maliyetine karşı protestolar düzenlendi.",
+        "Polis ülke genelindeki katılımcı sayısının 44 bin 500 olduğunu açıkladı.",
+        "Son haftalarda eylemlere katılımın düştüğü ve protestoların ivme kaybettiği bildirildi."
+      ],
+      "externalUrl": "https://www.rfi.fr/en/france/20261128-france-protests-violence-against-women-and-cost-of-living",
+      "publishedAt": "2026-11-28T17:32:06.000Z",
+      "category": "Yaşam",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3238,7 +3287,7 @@
         "sourceName": "CNN Türk",
         "sourceUrl": "https://www.cnnturk.com/video/finans-haberler/sermaye-piyasasi-kanunu-degisiyor-calisma-tamamlandi-iste-detaylar-3498954"
       },
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z",
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
       "timeAgo": "şimdi",
       "body": "Fon piyasasında meydana gelen sorunların ardından sermaye piyasasını güçlendirmek amacıyla önemli bir adım atılıyor. Konuya ilişkin Sermaye Piyasası Kanunu'nda yapılması öngörülen değişikliklere dair çalışmaların tamamlandığı bildirildi. Hazırlanan yeni düzenlemenin yakın bir zamanda Meclis Başkanlığına sunulması bekleniyor.",
       "highlights": [
@@ -3324,7 +3373,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-27T18:24:17.287Z"
+      "sourceTextAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.france24.com/en/africa/20261127-uganda-withdraw-troops-dr-congo-town-after-army-chief-threat-row",
@@ -3388,7 +3437,7 @@
         "photographerUrl": "https://unsplash.com/@sammannfilms",
         "unsplashUrl": "https://unsplash.com/photos/people-in-a-white-boat-during-daytime-41eo5e8jW08"
       },
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z",
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
       "timeAgo": "10 dk önce",
       "body": "İspanya Askeri Acil Durum Birimi, El Hierro adasına karaya çıkarılan göçmenleri tedavi etmek amacıyla bölgeye gönderildi. Kanarya Adaları'na yüzlerce göçmenin ulaşmasının ardından yetkililer harekete geçti. Göçmenlerin ada kıyılarına getirilmesiyle birlikte sağlık müdahaleleri ve yardım çalışmaları başlatıldı. İspanyol ekipler, sahile ulaşan kişilerin sağlık durumlarıyla ilgilenmek üzere sahada görev yapıyor.",
       "highlights": [
@@ -5026,7 +5075,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T08:54:21.101Z",
       "imageSearchAttemptedAt": "2026-11-26T16:14:22.334Z",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z",
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -5400,7 +5449,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T10:04:15.903Z",
       "imageSearchAttemptedAt": "2026-11-25T17:24:30.478Z",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z"
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.aljazeera.com/sports/liveblog/2026/11/25/sporting-lisbon-vs-manchester-united-live-uefa-champions-league?traffic_source=rss",
@@ -5747,7 +5796,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T13:55:47.025Z",
       "imageSearchAttemptedAt": "2026-11-27T07:29:26.140Z",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z",
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
       "videoCoverAttemptedAt": "2026-11-27T07:29:26.140Z"
     },
     {
@@ -6593,7 +6642,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-25T09:38:35.637Z",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z"
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.cnnturk.com/dunya/kolombiyada-silahli-saldiri-25-kisi-rehin-alindi-3497702",
@@ -6982,7 +7031,7 @@
       "isBreaking": false,
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-11-25T17:24:30.478Z",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z",
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -7065,7 +7114,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z"
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.france24.com/en/senegal-reinstated-as-afcon-2025-winners",
@@ -7171,7 +7220,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z"
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.france24.com/en/asia-pacific/20261124-un-condemns-iran-flogging-singer-parastoo-ahmadi",
@@ -7321,7 +7370,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T20:34:26.073Z",
       "imageSearchAttemptedAt": "2026-11-26T17:54:36.907Z",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z",
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -7851,7 +7900,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T18:14:22.342Z",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z"
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.cnnturk.com/video/dunya/abdden-dev-sanayi-hamlesi-pentagon-iha-uretimi-icin-otomotiv-devleriyle-masada-3497553",
@@ -7947,7 +7996,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr",
-      "videoEmbedAttemptedAt": "2026-11-28T12:54:23.269Z"
+      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
     },
     {
       "id": "https://www.cnnturk.com/video/dunya/ingiliz-basinindan-antalyaya-ovgu-the-telegraph-subatta-gidin-ve-kazak-giymeyin-3497633",
@@ -14031,79 +14080,6 @@
       "externalUrl": "https://abcnews.com/International/wireStory/taiwan-warns-canada-faces-china-risks-carney-cautioned-138346706",
       "publishedAt": "2026-11-21T19:07:12.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/spor/futbol/amedspor-sahasinda-ilk-kez-caykur-rizespora-maglup-3496269",
-      "headline": "Amedspor, sahasında ilk kez Çaykur Rizespor’a mağlup",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1434648957308-5e6a859697e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8Zm9vdGJhbGwlMjBtYXRjaHxlbnwxfDB8fHwxNzk1MjgyNDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Fancy Crave",
-        "photographerUrl": "https://unsplash.com/@fancycrave",
-        "unsplashUrl": "https://unsplash.com/photos/people-watching-soccer-arena-qowyMze7jqg"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Trendyol Süper Lig’in 12. haftasında Amed Sportif Faaliyetler ile Çaykur Rizespor, Diyarbakır Stadı’nda karşı karşıya geldi. Mücadelede Çaykur Rizespor, deplasmanda rakibini 2-0 mağlup etmeyi başardı.\n\nKaradeniz temsilcisine galibiyeti getiren golleri Ali Sowe kaydetti. Bu sonuçla Çaykur Rizespor puanını 17’ye yükseltti.\n\nBu sezon sahasında ilk kez mağlup olan Diyarbakır ekibi Amedspor ise haftayı 23 puanla kapattı.",
-      "highlights": [
-        "Amed Sportif Faaliyetler ile Çaykur Rizespor Diyarbakır Stadı'nda karşılaştı",
-        "Çaykur Rizespor rakibini deplasmanda 2-0 mağlup etti",
-        "Galibiyeti getiren golleri Ali Sowe kaydetti"
-      ],
-      "externalUrl": "https://www.cnnturk.com/spor/futbol/amedspor-sahasinda-ilk-kez-caykur-rizespora-maglup-3496269",
-      "publishedAt": "2026-11-21T19:02:47.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T19:14:18.351Z"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/nov/22/queensland-health-ambulance-deaths-lnp-labor-ntwnfb",
-      "headline": "Queensland’s LNP faces reckoning over broken health system amid preventable deaths",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1773720262167-c4bc68b961b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8UXVlZW5zbGFuZCUyMGhvc3BpdGFsJTIwYW1idWxhbmNlfGVufDF8MHx8fDE3OTUyODkwNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Stewart Munro",
-        "photographerUrl": "https://unsplash.com/@stewartmunro",
-        "unsplashUrl": "https://unsplash.com/photos/queensland-irish-association-float-at-a-parade-xQ93zK_bCTE"
-      },
-      "timeAgo": "24 dk önce",
-      "body": "Queensland's LNP government has faced intense political pressure and a parliamentary barrage regarding the state's healthcare system. During the parliamentary sitting week, the opposition accused the government of overseeing a broken system following reports of multiple deaths of individuals waiting for medical attention.\n\nParliament heard that six people had died while waiting for an ambulance over the previous three weeks, with some enduring hours-long waits despite being triaged as urgent. Additionally, a man died by suicide in the emergency department of the Prince Charles hospital after taking three hours for staff to locate him.\n\nHealth Minister Tim Nicholls struggled to respond to the opposition's questioning in parliament. Initially, Nicholls criticized questions regarding ambulance ramping and gave incorrect information before later correcting the parliamentary record to confirm that four ambulances were waiting on the ramp at Townsville University hospital.\n\nNicholls attempted to deflect blame toward the federal government, the former Labor state government, and overwhelmed hospitals. Amid mounting pressure, he attended an emergency meeting with Premier David Crisafulli, health department director general David Rosengren, and ambulance service commissioner Craig Emery, later promising to reinvest in health services.\n\nFormer health minister and opposition leader Steven Miles lashed out at the government over the preventable deaths, stating that Queenslanders were left waiting hours for ambulances. The political fallout has left the LNP government confronting accountability for health system failures.",
-      "highlights": [
-        "Queensland's LNP government faced scrutiny over a broken health system.",
-        "Six people reportedly died waiting for an ambulance over a three-week period.",
-        "Health Minister Tim Nicholls promised to reinvest in health services."
-      ],
-      "externalUrl": "https://www.theguardian.com/australia-news/2026/nov/22/queensland-health-ambulance-deaths-lnp-labor-ntwnfb",
-      "publishedAt": "2026-11-21T19:00:08.000Z",
-      "category": "Sağlık",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/nov/22/cigarette-platter-bondi-copini-beauty-event-investigation",
-      "headline": "Bondi'deki 'temiz' güzellik markasının dudak parlatıcısı lansmanındaki sigaralar incelemeye alındı",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1631214524115-9942bf927d4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8bGlwJTIwZ2xvc3MlMjBjaWdhcmV0dGVzfGVufDF8MHx8fDE3OTUyOTA4NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Ashley Piszek",
-        "photographerUrl": "https://unsplash.com/@missswiss",
-        "unsplashUrl": "https://unsplash.com/photos/pink-lipstick-on-pink-surface-QM77NRAFVOg"
-      },
-      "timeAgo": "54 dk önce",
-      "body": "\"Cilt tahriş edicilerden arındırılmış\" temiz içerikler vadettiğini belirten Avustralyalı bir güzellik şirketi, sahil kenarındaki bir dudak parlatıcısı lansmanında konuklara sigara sunduğu görüldüğü için eyalet sağlık düzenleyicilerine sevk edildi. Sydney'in Bondi semtinde kasım ayı başlarında düzenlenen bir etkinlikten paylaşılan fotoğraflarda, gümüş bir tepsi üzerinde sağlık uyarısı içermeyen gevşek sigaraların bir kase dudak parlatıcısının yanında sergilendiği görüldü.\n\nCopini Beauty'nin resmi Instagram hesabından yapılan paylaşımlarda, markaya ait kibrit kutuları, dudak parlatıcıları ve şarap kadehlerinin yanı sıra sigara olduğu görülen ürünlerin sergilendiği belirtildi. Etkinlik, influencer Casey James ve ürün geliştiricisi Carla McGraw tarafından ortaklaşa kurulan Copini markasına ait.\n\nAvustralya yasalarına göre tütün ürünlerinin reklamını yapmak veya bunları teşvik etmek, ayrıca işletmelerin ücretsiz tütün ürünü sunması veya dağıtması yasaklanmıştır. Lansmanda yer alan sigaraların filtrelerinde zorunlu grafik sağlık uyarılarının bulunmadığı ve yasa dışı tütün ürünlerinde yaygın olan Manchester markası ambalajını taşıdığı görüldü.\n\nNew South Wales (NSW) Sağlık Bakanı'nın sözcüsü, durumun NSW Sağlık Düzenleme ve Uygulama Merkezi'ne sevk edildiğini belirtti. Federal sağlık departmanından bir sözcü ise tütün kullanımını özendiren veya normalleştiren reklamlardan dolayı derin endişe duyduklarını ifade etti.\n\nFederal yasalara göre tütün reklamcılığı veya sponsorluğunun bireyler için 728.000 dolara, şirketler için ise 7,2 milyon dolara kadar cezası bulunuyor. Copini şirketi ise konuyla ilgili yorum taleplerine yanıt vermedi. Sydney Üniversitesi'nden tütün kontrolü profesörü Becky Freeman, popüler kültürde ve yerel etkinliklerde sigaranın yeniden görülmesinin şoke edici olduğunu belirtti.",
-      "highlights": [
-        "Copini Beauty'nin lansmanındaki görüntüler incelemeye sevk edildi",
-        "Sigaraların üzerinde zorunlu sağlık uyarılarının yer almadığı görüldü",
-        "Federal ve eyalet yetkilileri tütün promosyonlarına karşı derin endişe duyduklarını belirtti"
-      ],
-      "externalUrl": "https://www.theguardian.com/australia-news/2026/nov/22/cigarette-platter-bondi-copini-beauty-event-investigation",
-      "publishedAt": "2026-11-21T19:00:07.000Z",
-      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     }
