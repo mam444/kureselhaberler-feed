@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T18:04:27.215Z",
+  "generatedAt": "2026-11-28T18:14:29.621Z",
   "articles": [
+    {
+      "id": "https://www.yenisafak.com/galeri/gundem/gaziantepte-elekcilik-meslegi-yok-oluyor-50-yillik-usta-cirak-bulamiyor-4877503",
+      "headline": "50 yıldır elekçilik yapan Mehmet Eşgiler mesleğin son temsilcileri arasında yer alıyor",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/11/28/50df8c2e-vrj2n1ez0wk32qt15l8gnc.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/galeri/gundem/gaziantepte-elekcilik-meslegi-yok-oluyor-50-yillik-usta-cirak-bulamiyor-4877503"
+      },
+      "timeAgo": "9 dk önce",
+      "body": "Tarihi Bakırcılar Çarşısı'nda geleneksel yöntemlerle elek üretimi yapan 61 yaşındaki Mehmet Eşgiler, 11 yaşında başladığı mesleğini yarım asırdır sürdürüyor. Teknolojinin gelişmesi ve modern tarım araçlarının yaygınlaşmasıyla birlikte kırsal kesimde mutfakların vazgeçilmezi olan elekler eski rağbetini kaybetti.\n\nGünümüzde müşteri sayısının azaldığını, mesleğe ilgi duyan gençlerin bulunmadığını ve yetiştirecek çırak bulamadığını belirten Eşgiler, mesleğin son temsilcileri arasında yer alıyor. Üretimini artık çoğunlukla sipariş üzerine yapıyor.\n\nBir eleğin yapımının 5 dakika sürdüğünü anlatan Eşgiler, ağacın kesilmesi, ölçülmesi, mıhlanması, naylonun takılması ve demirinin ayarlanması aşamalarını aktardı. Daha önce günde 100 adet elek ürettiğini, bugün ise ayda 10 tane bile üretmediğini ifade etti.\n\nEşgiler, çocuklarının rızkını bu meslekten çıkardıkları için işlerini severek yaptıklarını dile getirdi. Çırak yetişmediği için işin alım satıma döndüğünü, kendi çocuklarının dahi elekçilik yapmadığını söyledi.\n\nDaha önce Doğu illerine de elek gönderdiklerini ancak şu an bırakma noktasına geldiklerini belirten Eşgiler, günlük ne kadar verilirse verilsin çalışacak eleman bulamadıklarını vurguladı. Ürünleri günümüzde genellikle şehir içindeki ilçe ve köylerden gelenler satın alıyor.",
+      "highlights": [
+        "Mehmet Eşgiler 11 yaşında başladığı elekçilik mesleğini 50 yıldır sürdürüyor",
+        "Teknolojinin gelişmesi ve modern tarım araçlarının yaygınlaşmasıyla elekler eski rağbetini kaybetti",
+        "Çırak yetişmediği için günlük ne kadar verilirse verilsin çalışacak eleman bulunamıyor"
+      ],
+      "externalUrl": "https://www.yenisafak.com/galeri/gundem/gaziantepte-elekcilik-meslegi-yok-oluyor-50-yillik-usta-cirak-bulamiyor-4877503",
+      "publishedAt": "2026-11-28T18:05:48.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/dunya/arnavutlukta-sokaklar-karisti-baskent-tiran-savas-alannina-dondu-7709985",
       "headline": "Arnavutluk'ta sokaklar karıştı: Başkent Tiran'da protestolar sürüyor",
@@ -23,7 +47,8 @@
       "publishedAt": "2026-11-28T18:01:56.000Z",
       "category": "Dünya",
       "isBreaking": true,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T18:14:24.516Z"
     },
     {
       "id": "https://www.yenisafak.com/gundem/barajda-kaybolan-ramazan-gurbuzun-cesedine-ulasildi-4877501",
@@ -95,6 +120,30 @@
       "externalUrl": "https://www.rfi.fr/en/international/20261128-more-people-turn-to-ai-for-news-but-questions-remain-over-its-reliability",
       "publishedAt": "2026-11-28T17:42:38.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+      "headline": "Silahlı kişiler Somali açıklarında BAE bağlantılı kargo gemisini kaçırdı",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1613690399151-65ea69478674?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8Y2FyZ28lMjBzaGlwJTIwb2NlYW58ZW58MXwwfHx8MTc5NTg4OTY2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Venti Views",
+        "photographerUrl": "https://unsplash.com/@ventiviews",
+        "unsplashUrl": "https://unsplash.com/photos/aerial-view-of-boat-on-water-1cqIcrWFQBI"
+      },
+      "timeAgo": "37 dk önce",
+      "body": "Somali'nin yarı özerk eyaleti Puntland'den bir deniz polisi memurunun Associated Press'e aktardığı bilgiye göre, cumartesi günü Aden Körfezi'nde silahlı kişiler BAE merkezli bir şirkete ait olan ve Panama bayrağı taşıyan bir kargo gemisini kaçırdı. Medyaya konuşma yetkisi olmadığı için ismini vermeyen yetkili, MV Marsa Virgo adlı geminin altı silahlı kişi tarafından ele geçirildiğini belirtti. Açıklamaya göre, içeriği açıklanmayan konteynerler taşıyan gemi, BAE merkezli Marsa Ocean Shipping şirketine ait.\n\nİngiltere Deniz Ticareti Operasyonları ajansı (UKMTO), gemi kaptanının yerel saatle 0630 GMT'de, Yemen'deki Balhaf'ın yaklaşık 64 deniz mili güneybatısında gemiye silahlı kişilerin bindiğini bildirdiğini açıkladı. Avrupa Birliği'nin Hint Okyanusu Deniz Güvenliği Merkezi'nden yapılan ayrı bir uyarıda ise altı silahlı korsanın Somali'nin Bosaso kentinin yaklaşık 120 deniz mili kuzeybatısında bir ticaret gemisine bindiği aktarıldı. Mürettebatın güvenli bir bölmeye sığındığı ve yaralanma bildirilmediği ifade edildi. Uyarılar benzer konum ve zamanlara işaret etse de, olayların aynı gemiyle ilgili olup olmadığı hemen netlik kazanmadı. AB'nin Atalanta deniz operasyonunun konuyu araştırdığı bildirildi.\n\nOlay, Somali ve BAE arasında diplomatik gerilimlerin yaşandığı bir dönemde gerçekleşti. Somali, ülkenin egemenliğine saygı gösterilmediği gerekçesiyle geçen hafta BAE büyükelçisinin ülkeyi terk etmesini istemişti. Öte yandan uzmanlar, Somali korsanlığının son yıllardaki göreceli sakinliğin ardından bu yıl yeniden tırmanışa geçtiğine dikkat çekiyor. UKMTO'nun 20 Kasım tarihli değerlendirmesinde, Temmuz ayında kaçırılan Asana adlı tanker gemisinin 18 Kasım itibarıyla hâlâ korsanların kontrolünde olduğu bilgisi yer almıştı.",
+      "highlights": [
+        "Silahlı kişiler BAE bağlantılı kargo gemisini kaçırdı.",
+        "Mürettebat güvenli bir bölmeye sığındı ve yaralanma bildirilmedi.",
+        "Somali ve BAE arasında diplomatik gerilimler bulunuyor."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+      "publishedAt": "2026-11-28T17:37:54.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3178,7 +3227,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-27T18:04:20.691Z"
+      "sourceTextAttemptedAt": "2026-11-28T18:14:24.516Z"
     },
     {
       "id": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
@@ -14031,128 +14080,6 @@
       "externalUrl": "https://www.theguardian.com/uk-news/2026/nov/21/suffolk-village-votes-to-leave-the-uk-over-plans-to-house-asylum-seekers-nearby",
       "publishedAt": "2026-11-21T18:20:37.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/turkiye/iett-otobusunde-bicakla-yolculari-tehdit-eden-zanli-yakalandi-964089.html",
-      "headline": "İETT otobüsünde bıçakla yolcuları tehdit eden zanlı yakalandı",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://images.unsplash.com/photo-1761070822445-2803cadc4e9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8YnVzJTIwa25pZmUlMjBwb2xpY2V8ZW58MXwwfHx8MTc5NTI4NDg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "David Trinks",
-        "photographerUrl": "https://unsplash.com/@dtrinksrph",
-        "unsplashUrl": "https://unsplash.com/photos/armored-police-rescue-vehicle-parked-outdoors-uj3YxFAoay8"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Beykoz ilçesinde seyir halinde olan bir İETT otobüsünde yolcuları bıçakla tehdit ettiği belirtilen şüpheli güvenlik güçleri tarafından yakalandı. Olayla ilgili edinilen bilgilere göre, otobüste bulunan yolcuların korku ve panik yaşamasına neden olan bıçaklı şüpheli gözaltına alındı. Yaşanan bu gelişme sonrasında zanlının emniyetteki işlemleri sürerken, olayla ilgili soruşturma yetkililer tarafından takip ediliyor. Basına yansıyan bilgilere göre olay 21 Kasım 2026 tarihinde akşam saatlerinde gerçekleşti.",
-      "highlights": [
-        "Beykoz'da seyir halindeki İETT otobüsünde yaşandı",
-        "Şüpheli yolcuları bıçakla tehdit etti",
-        "Zanlı gözaltına alındı"
-      ],
-      "externalUrl": "https://www.trthaber.com/haber/turkiye/iett-otobusunde-bicakla-yolculari-tehdit-eden-zanli-yakalandi-964089.html",
-      "publishedAt": "2026-11-21T18:13:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T18:24:24.546Z"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/istanbulda-kritik-gazze-gorusmesi-mit-baskani-ibrahim-kalin-hamas-heyetiyle-bir-araya-geldi-3496261",
-      "headline": "İstanbul'da kritik Gazze görüşmesi: MİT Başkanı İbrahim Kalın, Hamas heyetiyle bir araya geldi",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1623613229313-5e59f698526f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8SXN0YW5idWwlMjBtZWV0aW5nfGVufDF8MHx8fDE3OTUyODQ1NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Ibrahim Uzun",
-        "photographerUrl": "https://unsplash.com/@ibuzn",
-        "unsplashUrl": "https://unsplash.com/photos/galata-tower-skyline-in-istanbul-XupGtwWXw5g"
-      },
-      "timeAgo": "şimdi",
-      "body": "Milli İstihbarat Teşkilatı (MİT) Başkanı İbrahim Kalın, İstanbul'da Hamas Siyasi Büro Başkanı Halil el-Hayye liderliğindeki üst düzey bir heyetle görüştü. Güvenlik kaynaklarından edinilen bilgilere göre, gerçekleşen toplantıda Gazze'deki ateşkesin uygulanması ve bölgedeki gelişmeler ele alındı.\n\nİsrail'in Gazze Şeridi ile Batı Şeria'daki artan saldırıları, Mescid-i Aksa'ya yönelik ihlalleri, Sarı Hat'ı ihlal eden son askeri operasyonları ve ateşkese aykırı uygulamaları görüşmenin önemli başlıkları arasında yer aldı. Ayrıca İsrailli yerleşimcilerin Filistinlilere yönelik saldırıları ve göçe zorlayan uygulamalar da gündeme getirildi.\n\nToplantıda, İsrail'in ihlalleri sebebiyle sekteye uğrayan Barış Planı'nın yeniden ilerletilmesi için atılabilecek adımlar değerlendirildi. Kış şartlarının etkisiyle Gazze'de giderek ağırlaşan insani kriz de ele alınarak yardımların ihtiyaç sahiplerine ulaştırılmasının önemi vurgulandı.\nMİT Başkanı Kalın, görüşmede Türkiye'nin Filistin halkına olan desteğini yineledi. Türkiye'nin Gazze'ye insani yardım ulaştırılması için diğer arabulucular ve uluslararası ortaklarla yürüttüğü çalışmalar da toplantıda aktarıldı.",
-      "highlights": [
-        "MİT Başkanı İbrahim Kalın, İstanbul'da Hamas Siyasi Büro Başkanı Halil el-Hayye liderliğindeki heyetle görüştü.",
-        "Görüşmede İsrail'in saldırıları, ateşkes ihlalleri, Barış Planı ve kış şartlarıyla ağırlaşan insani kriz ele alındı.",
-        "MİT Başkanı Kalın, Türkiye'nin Filistin halkına desteğini ve uluslararası ortaklarla yürütülen yardım çalışmalarını yineledi."
-      ],
-      "externalUrl": "https://www.cnnturk.com/turkiye/istanbulda-kritik-gazze-gorusmesi-mit-baskani-ibrahim-kalin-hamas-heyetiyle-bir-araya-geldi-3496261",
-      "publishedAt": "2026-11-21T18:12:42.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T18:54:25.550Z"
-    },
-    {
-      "id": "https://www.npr.org/2026/11/21/nx-s1-6049672/cartel-boss-el-chapo-isidro-detained",
-      "headline": "Meksika'da Kartel Lideri 'El Chapo Isidro'nun Yakalanması Şiddet Olaylarını Tetikledi",
-      "source": "NPR",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
-      "imageUrl": "https://images.unsplash.com/photo-1743464714966-fc09275a90f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8TWV4aWNvJTIwcG9saWNlJTIwY2FydGVsfGVufDF8MHx8fDE3OTUyODQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Charles Zhang",
-        "photographerUrl": "https://unsplash.com/@charleszyh",
-        "unsplashUrl": "https://unsplash.com/photos/police-officer-on-a-motorcycle-near-a-car-wh2u2dn6bq4"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "Meksika'nın Sinaloa eyaletinde, ABD'ye uyuşturucu kaçakçılığı yapmakla suçlanan ve FBI'ın en çok aranan 10 kaçağı arasında yer alan kartel lideri Fausto Isidro Meza Flores, namı diğer 'El Chapo Isidro', güvenlik güçlerinin düzenlediği operasyonla yakalandı. Operasyonun ardından bölgede çatışmalar çıktı, araçlar ve iş yerleri ateşe verildi.\n\nMeksika hükümeti, operasyonda Trump yönetiminden sağlanan istihbaratın etkili olduğunu açıkladı. Gizlilik ve unsur sürpriziyle gerçekleştirildiği belirtilen operasyonda güvenlik güçleri, binaya düzenlenen silahlı ve patlayıcılı saldırıların ardından Meza Flores'i gözaltına aldı. Gözaltı kararının ardından sokaklarda yanan araçlarla kurulan barikatlar nedeniyle Meza Flores'in Guasave'den çıkarılması cumartesi sabaha karşı gerçekleştirilebildi.\n\nGuasave kentinde yaşanan çatışmalar nedeniyle binlerce kişinin marketlerde ve güvenli yerlerde saklandığı, itfaiye ekiplerinin ise ancak sabah saatlerinde görev yapabildiği bildirildi. Güvenlik Sekreteri Omar García Harfuch, sivilleri korumak amacıyla eyaletteki askeri varlığın süreceğini duyurdu.\n\nABD ve Meksika hükümetleri yakalama kararını güvenlik başarısı olarak kutlarken, DEA operasyonun önemine dikkat çekti. Ancak uzmanlar ve analistler, liderlerin yakalanmasının örgütün tamamını ortadan kaldırmadığını ve halihazırda kartel grupları arasında yaşanan iktidar mücadelesi ile şiddet dalgasını daha da tırmandırabileceği konusunda uyarıda bulundu. Meksika Devlet Başkanı Claudia Sheinbaum'un suç gruplarına karşı daha agresif bir politika izlediği, bu durumun ABD Başkanı Donald Trump'ın baskısıyla hız kazandığı ifade edildi.",
-      "highlights": [
-        "Meksika güçleri, aranan kartel lideri 'El Chapo Isidro'yu Sinaloa'da yakaladı.",
-        "Operasyon ve liderin tutuklanması bölgede şiddet dalgasını ve çatışmaları tetikledi.",
-        "ABD ve Meksika operasyonu güvenlik başarısı olarak kutlarken uzmanlar yeni şiddet dalgası konusunda uyarıda bulundu."
-      ],
-      "externalUrl": "https://www.npr.org/2026/11/21/nx-s1-6049672/cartel-boss-el-chapo-isidro-detained",
-      "publishedAt": "2026-11-21T18:08:55.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.theguardian.com/us-news/2026/nov/21/trump-contractors-congress-executive-order",
-      "headline": "Trump'tan Federal Müteahhitlere Kongre Soruşturmaları İçin Beyaz Saray Talimatı",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1485394595691-5411947d63a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8RG9uYWxkJTIwVHJ1bXAlMjBXaGl0ZSUyMEhvdXNlfGVufDF8MHx8fDE3OTUyODU0NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "David Everett Strickler",
-        "photographerUrl": "https://unsplash.com/@mktgmantra",
-        "unsplashUrl": "https://unsplash.com/photos/white-house-washington-dc-igCBFrMd11I"
-      },
-      "timeAgo": "16 dk önce",
-      "body": "ABD Başkanı Donald Trump, Cuma günü geç saatlerde yayımladığı bir kararnamede, federal müteahhitler ile alt yüklenicilerin Kongre'den gelen sorular konusunda yönetimle görüşmesini ve Beyaz Saray tarafından imtiyazlı görülen iletişimlerin gizli tutulmasını emretti.\n\nSöz konusu kararnameye göre şirketler, bu tür taleplere verilecek uygun yanıtlar konusunda Beyaz Saray ve ABD ajanslarıyla koordinasyon sağlamak zorundadır. Beyaz Saray, bu kurala uymayan şirketlerin sözleşmelerinin feshedilebileceğini ve gelecekteki federal çalışmalarının askıya alınabileceğini belirtti.\n\nCuma günü imzalanan kararname, Ocak ayında Kongre'yi devralmaları beklenen Demokratların geniş kapsamlı ve agresif denetim çabalarına karşı yönetimin direniş gösterme çabalarının son adımı olarak değerlendiriliyor. Demokratlar, federal fonların özellikle Pentagon'da Trump'ın ailesiyle bağlantılı şirketlere akmasını işaret ederek hükümet sözleşmelerini en önemli soruşturma hedeflerinden biri haline getirdi.\n\nBeyaz Saray yetkilileri, Ocak ayında Demokratların iktidara gelmesiyle birlikte soruşturma dalgası yaşanmasını beklediklerini belirterek ajansların ve yetkililerin Kongre taleplerine yanıt verme süreçleri üzerinde daha fazla kontrol sağlamak için adımlar atmaya başladı. Beyaz Saray avukatı Will Scharf, ABD ajanslarına Pazartesi günü yaptığı açıklamada, Kongre önünde ifade vermeyi kabul etmeden önce kendi ofisinden ve Beyaz Saray yasama işleri ofisinden onay almaları gerektiğini bildirdi.\n\nBeyaz Saray hazırladığı bilgi notunda, yeni gereklilikleri yürütme ayrıcalıklarını Kongre'nin aşırı müdahalelerinden korumak olarak nitelendirdi. Cuma günkü kararname, on binlerce işletmeyi kapsayan tüm müteahhit ve alt yüklenicileri hedef alıyor.",
-      "highlights": [
-        "Trump, federal müteahhitlerin Kongre sorgularını Beyaz Saray ile koordine etmesini isteyen bir kararname imzaladı.",
-        "Uymayan şirketlerin federal sözleşmelerinin feshedilebileceği ve gelecekteki işlerinin askıya alınabileceği uyarısı yapıldı.",
-        "Kararname, Ocak ayında Kongre'de çoğunluğu ele alması beklenen Demokratların denetim çabalarına karşı atıldı."
-      ],
-      "externalUrl": "https://www.theguardian.com/us-news/2026/nov/21/trump-contractors-congress-executive-order",
-      "publishedAt": "2026-11-21T18:08:30.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/spor/futbol/live-galatasaray-2-1-samsunspor-mac-ozeti-aslan-basaksehirde-rekor-kirdi-3496119",
-      "headline": "Galatasaray 2-1 Samsunspor | Maç Özeti | Aslan, Başakşehir'de rekor kırdı!",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1779809139896-9264f785185f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8R2FsYXRhc2FyYXklMjBtYXRjaCUyMGZvb3RiYWxsfGVufDF8MHx8fDE3OTUyODQyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Mahmut Yıldız",
-        "photographerUrl": "https://unsplash.com/@iammahmutyildiz",
-        "unsplashUrl": "https://unsplash.com/photos/crowds-of-people-on-a-bustling-city-street-at-night-Wej_MbSXtt0"
-      },
-      "timeAgo": "şimdi",
-      "body": "Trendyol Süper Lig'in 12. haftasında lider Galatasaray, Başakşehir Fatih Terim Stadı'nda Samsunspor'u konuk etti. Hakem Ali Şansalan'ın yönettiği karşılaşma saat 16.00'da başladı. RAMS Park'ın zeminindeki bakım çalışmaları nedeniyle mücadele bu statta oynandı.\n\nKarşılaşmanın henüz 4. dakikasında sarı-kırmızılılar öne geçti. Serbest vuruş organizasyonunda arka direkte Singo'nun çevirdiği topu karambolde tamamlayan Lucas Torreira takımını 1-0 öne geçirdi. İlk yarı bu skorla tamamlanırken, Samsunspor'un Coulibaly ile bulduğu bir gol ise ofsayt gerekçesiyle iptal edildi. Ayrıca Samsunsporlu futbolcular, kadına yönelik şiddete dikkat çekmek amacıyla sırtında \"2446\" yazan özel formalarla sahaya çıktı.\n\nİkinci yarının hemen başında, 53. dakikada Galatasaray farkı ikiye çıkardı. Sara'nın pasında savunmanın arkasına sarkan Yunus Akgün, şık bir aşırtma vuruşla topu ağlara göndererek durumu 2-0 yaptı. Samsunspor bu gole 57. dakikada yanıt verdi. Mendes'in sağ kanattan yaptığı ortaya sert vuran Bayo, meşin yuvarlağı kaleci Uğurcan'ın yanından ağlarla buluşturarak farkı bire indirdi.\n\nKalan dakikalarda her iki takım da gol arasa da başka skor değişmedi ve mücadele Galatasaray'ın 2-1 üstünlüğüyle sona erdi. Bu sonuçla birlikte ligde evinde oynadığı 42 maçtır yenilmeyen sarı-kırmızılı ekip rekor kırdı. Maçın bitiş düdüğünün ardından ise Galatasaray Teknik Direktörü Okan Buruk kırmızı kart gördü.",
-      "highlights": [
-        "Galatasaray, Samsunspor'u 2-1 mağlup etti.",
-        "Sarı-kırmızılıların gollerini Lucas Torreira ve Yunus Akgün kaydetti.",
-        "Evinde 42 maçtır yenilmeyen Galatasaray rekor kırdı."
-      ],
-      "externalUrl": "https://www.cnnturk.com/spor/futbol/live-galatasaray-2-1-samsunspor-mac-ozeti-aslan-basaksehirde-rekor-kirdi-3496119",
-      "publishedAt": "2026-11-21T18:04:54.000Z",
-      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     }
