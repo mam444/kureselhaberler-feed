@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-28T17:04:39.255Z",
+  "generatedAt": "2026-11-28T17:07:07.339Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/turkiye/adiyamanda-ataturk-barajina-giren-genc-kayboldu-3499152",
+      "headline": "Adıyaman'da Atatürk Barajı'na giren genç kayboldu",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0ae024ac2111579c202aa0.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/turkiye/adiyamanda-ataturk-barajina-giren-genc-kayboldu-3499152"
+      },
+      "timeAgo": "şimdi",
+      "body": "Adıyaman'da arkadaşlarıyla balık tutmak için Atatürk Barajı'na giden 21 yaşındaki Ramazan Gürbüz, yemleme botunu almak amacıyla suya girdiği sırada kayboldu. Olay, Adıyaman merkeze bağlı İncebağ köyü kırsalında gerçekleşti.\n\nEdinilen bilgilere göre, 3 arkadaşıyla birlikte bölgeye giden Gürbüz, yemleme botunu almak için suya girdikten bir süre sonra gözden kayboldu. Genç kişinin arkadaşlarının durumu bildirmesi üzerine olay yerine sağlık, jandarma, AFAD ve UMKE ekipleri sevk edildi.\n\nEkiplerin yanı sıra Adıyaman İl Emniyet Müdürlüğü dalgıç polisleri de bölgeye yönlendirilerek arama çalışmalarına katıldı. Saatlerdir sürdürülen çalışmalara rağmen Ramazan Gürbüz'e henüz ulaşılamadığı ve dalgıç ekiplerinin barajdaki arama faaliyetlerini sürdürdüğü bildirildi.\n\nYaşanan olayın ardından yetkililer tarafından soruşturma başlatıldı. Ekiplerin göldeki arama ve kurtarma çalışmaları devam ediyor.",
+      "highlights": [
+        "21 yaşındaki Ramazan Gürbüz balık tutmak için gittiği Atatürk Barajı'nda kayboldu",
+        "Gencin yemleme botunu almak için suya girdiği belirtildi",
+        "Jandarma, AFAD, UMKE ve dalgıç polisleri bölgede arama çalışması başlattı"
+      ],
+      "externalUrl": "https://www.cnnturk.com/turkiye/adiyamanda-ataturk-barajina-giren-genc-kayboldu-3499152",
+      "publishedAt": "2026-11-28T17:09:38.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/spor/futbol/galatasarayin-eski-baskani-mustafa-cengiz-kabri-basinda-anildi-3499151",
       "headline": "Galatasaray'ın eski başkanı Mustafa Cengiz kabri başında anıldı",
@@ -15,15 +39,16 @@
       "timeAgo": "şimdi",
       "body": "Galatasaray Spor Kulübü'nün 37. Başkanı Mustafa Cengiz, vefatının 5. yıl dönümünde kabri başında düzenlenen bir törenle anıldı.\n\nUlus Mezarlığı'nda gerçekleştirilen anma törenine Galatasaray Başkanı Dursun Özbek, Başkan Yardımcısı Eray Yazgan, Yönetim Kurulu Genel Sekreteri Can Natan, sarı-kırmızılı kulübün eski yöneticileri, Mustafa Cengiz'in ailesi ve sevenleri katılım gösterdi.\n\nTörende dualar okundu ve ardından Galatasaray Başkanı Dursun Özbek ile Mustafa Cengiz'in oğlu Sarper Cengiz birer konuşma gerçekleştirdi.",
       "highlights": [
-        "Galatasaray'ın 37. Başkanı Mustafa Cengiz vefatının 5. yıl dönümünde anıldı",
-        "Anma töreni Ulus Mezarlığı'nda gerçekleştirildi",
-        "Törende Başkan Dursun Özbek ve Sarper Cengiz konuşma yaptı"
+        "Galatasaray'ın 37. Başkanı Mustafa Cengiz, vefatının 5. yıl dönümünde anıldı.",
+        "Anma töreni Ulus Mezarlığı'ndaki kabri başında gerçekleştirildi.",
+        "Törende Başkan Dursun Özbek ve merhumun oğlu Sarper Cengiz birer konuşma yaptı."
       ],
       "externalUrl": "https://www.cnnturk.com/spor/futbol/galatasarayin-eski-baskani-mustafa-cengiz-kabri-basinda-anildi-3499151",
       "publishedAt": "2026-11-28T17:06:21.000Z",
       "category": "Spor",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T17:07:01.734Z"
     },
     {
       "id": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
@@ -39,12 +64,36 @@
       "timeAgo": "12 dk önce",
       "body": "İsrail Başbakanı Benjamin Netanyahu, Cumartesi günü yaptığı açıklamada, muhalefet lideri Gadi Eisenkot'un önerilen ulusal birlik hükümetinde ilk olarak başbakanlık görevini üstlenmesine razı olduğunu belirtti. Netanyahu, iki ismin başbakanlığı dönüşümlü olarak paylaşması konusunda anlaşabileceğini ifade etti.\n\nNetanyahu, ülkenin karşı karşıya olduğu varoluşsal tehditler nedeniyle, en büyük partinin hükümeti kurması geleneğini bir kenara bırakmayı göze aldığını kaydetti. X platformu üzerinden bir paylaşım yapan Netanyahu, lider olarak sorumluluğunun her şeyi bir tarafa bırakmayı gerektirdiğini vurguladı.\n\nPaylaşımında, Gadi Eisenkot'un dönemin başında ilk olarak başbakan olarak görev yapmasını, kendisinin ise alternatif başbakan olmasını kabul etmeye hazır olduğunu ifade etti. Bu teklifin, İsrail'in bekasına yönelik tehditler gerekçe gösterilerek sunulduğu aktarıldı.",
       "highlights": [
-        "Netanyahu, muhalefet lideri Gadi Eisenkot'a dönüşümlü başbakanlık teklif etti.",
-        "Eisenkot'un hükümetin başında ilk sırada yer alabileceğini belirtti.",
-        "Netanyahu, ülkenin varoluşsal tehditlerle karşı karşıya olduğunu ifade etti."
+        "Netanyahu, muhalefet lideri Gadi Eisenkot'a ilk başbakanlık teklifini sundu.",
+        "Teklif, başbakanlığın dönüşümlü olarak yapılmasını öngörüyor.",
+        "Netanyahu, ülkenin varoluşsal tehditlerle karşı karşıya olduğunu belirtti."
       ],
       "externalUrl": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
       "publishedAt": "2026-11-28T16:52:58.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-28T17:07:01.734Z"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "headline": "ABD'nin İsrail'e askeri yardımlarının sonlandırılması çağrısı yapan reklamın NBC tarafından yayından kaldırıldığı bildirildi",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1513757378314-e46255f6ed16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8YWR2ZXJ0aXNlbWVudCUyMGJpbGxib2FyZHxlbnwxfDB8fHwxNzk1ODg1NjIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Kate Trysh",
+        "photographerUrl": "https://unsplash.com/@katetrysh",
+        "unsplashUrl": "https://unsplash.com/photos/rectangular-blank-billboard-Dnkr_lmdKi8"
+      },
+      "timeAgo": "24 dk önce",
+      "body": "IMEU Policy Project, reklamın bir daha yayınlanmayacağına dair çıkan haberlerin ardından NBC'den henüz bir yanıt alamadığını Al Jazeera'ye bildirdi.",
+      "highlights": [
+        "IMEU Policy Project, reklamın bir daha yayınlanmayacağına dair haberler aldı.",
+        "Kuruluş, NBC'den henüz bir yanıt almadığını açıkladı."
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "publishedAt": "2026-11-28T16:43:01.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -14078,33 +14127,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/video/turkiye/rtukten-televizyon-gunu-kutlamasi-televizyon-yuzde-82-ile-en-takip-edilen-mecra-haberde-en-guvenilir-kaynak-3496245",
-      "headline": "RTÜK'ten Televizyon Günü kutlaması: \"Televizyon yüzde 82 ile en takip edilen mecra, haberde en güvenilir kaynak\"",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1651465531201-7e430660fd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8dGVsZXZpc2lvbiUyMHN0dWRpb3xlbnwxfDB8fHwxNzk1MjgwNjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Brad Weaver",
-        "photographerUrl": "https://unsplash.com/@bweaver",
-        "unsplashUrl": "https://unsplash.com/photos/a-room-with-a-camera-and-equipment-qhamVJdrkRs"
-      },
-      "timeAgo": "şimdi",
-      "body": "Radyo ve Televizyon Üst Kurulu (RTÜK), 21 Kasım Dünya Televizyon Günü dolayısıyla kutlama mesajları yayımladı. RTÜK Başkanı Mehmet Daniş, teknolojisi zamanla değişse de televizyonun sevinçlerin, hüzünlerin ve tarihe tanıklık edilen anların taşıyıcısı olmaya devam ettiğini vurguladı.\n\nDaniş, Üst Kurul'un Medyametre 2025 araştırmasının sonuçlarını paylaştı. Araştırmaya göre televizyon, yüzde 82,5 oranla en çok takip edilen mecra olurken, haber kaynaklarına duyulan güvende de ilk sırada yer aldı. Daniş, bu güvenin sorumluluğunu taşıyan yayıncı kuruluş yöneticilerine ve ekran arkasındaki çalışanlara teşekkür etti.\n\nRadyo ve Televizyon Üst Kurul Üyesi Hasan Davulcu da konuyla ilgili açıklama yaptı. Davulcu, daralan reklam gelirleri ve zorlaşan rekabet koşullarının sektörü yakından ilgilendirdiğini belirterek, güçlü ve sürdürülebilir bir yayıncılık için tüm paydaşlar arasında iş birliği ve dayanışmanın önemine inandıklarını kaydetti.",
-      "highlights": [
-        "Televizyon yüzde 82,5 ile en çok takip edilen mecra oldu",
-        "Haber kaynaklarına duyulan güvende televizyon ilk sırada yer aldı",
-        "RTÜK üyeleri sektörün geleceği ve dayanışma vurgusu yaptı"
-      ],
-      "externalUrl": "https://www.cnnturk.com/video/turkiye/rtukten-televizyon-gunu-kutlamasi-televizyon-yuzde-82-ile-en-takip-edilen-mecra-haberde-en-guvenilir-kaynak-3496245",
-      "publishedAt": "2026-11-21T17:05:45.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-21T17:14:25.900Z",
-      "videoEmbedUrl": "https://www.cnnturk.com/video/embed/?vid=3496245",
-      "videoEmbedAttemptedAt": "2026-11-26T17:24:22.618Z"
     }
   ],
   "rejectedIds": [
