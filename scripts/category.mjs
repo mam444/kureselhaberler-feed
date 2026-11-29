@@ -13,6 +13,9 @@ const CATEGORY_ALIASES = new Map([
   ['egitim', 'Eğitim'], ['education', 'Eğitim'],
   ['son dakika', 'Son Dakika'], ['breaking news', 'Son Dakika'],
 ]);
+const COMBINED_SCIENCE_TECH_KEYS = new Set([
+  'bilim ve teknoloji', 'science and technology',
+]);
 
 export function categoryKey(value) {
   return String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '')
@@ -80,24 +83,32 @@ function categoryFromUrl(url) {
 export function classifyArticleCategory({
   headline = '', body = '', sourceCategory = '', feedCategories = [], url = '', lang = 'tr',
 } = {}) {
-  const feedLabels = (Array.isArray(feedCategories) ? feedCategories : [feedCategories])
-    .map(normalizeCategory).filter(Boolean);
-  const explicitFeedCategory = feedLabels.find((label) => CATEGORY_ALIASES.has(categoryKey(label))
-    && !GENERIC_CATEGORIES.has(label));
+  const rawFeedLabels = (Array.isArray(feedCategories) ? feedCategories : [feedCategories])
+    .map((label) => String(label ?? '').trim()).filter(Boolean);
+  const explicitFeedCategory = rawFeedLabels
+    .filter((label) => !COMBINED_SCIENCE_TECH_KEYS.has(categoryKey(label)))
+    .map(normalizeCategory)
+    .find((label) => CATEGORY_ALIASES.has(categoryKey(label)) && !GENERIC_CATEGORIES.has(label));
   if (explicitFeedCategory) return explicitFeedCategory;
 
   const headlineText = categoryKey(headline);
+  const bodyText = categoryKey(body);
   const scores = Object.entries(TOPIC_TERMS).map(([category, terms]) => {
-    let score = 0;
+    let headlineScore = 0;
+    let bodyScore = 0;
+    const seenTerms = new Set();
     for (const term of terms) {
       const key = categoryKey(term);
-      if (key.length < 4) continue;
+      if (key.length < 4 || seenTerms.has(key)) continue;
+      seenTerms.add(key);
       // Match complete normalized words/phrases. Substring matching made
       // unrelated Turkish words such as "toplantısı" look like "tıp".
       const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      if (new RegExp(`(?:^| )${escaped}[a-z]*(?: |$)`).test(headlineText)) score += key.includes(' ') ? 4 : 3;
+      const expression = new RegExp(`(?:^| )${escaped}[a-z]*(?: |$)`);
+      if (expression.test(headlineText)) headlineScore += key.includes(' ') ? 4 : 3;
+      else if (expression.test(bodyText)) bodyScore += 1;
     }
-    return { category, score };
+    return { category, score: headlineScore + Math.min(bodyScore, 4) };
   }).sort((a, b) => b.score - a.score);
   if (scores[0]?.score >= 3 && scores[0].score > (scores[1]?.score ?? 0)) {
     return scores[0].category;
@@ -105,7 +116,8 @@ export function classifyArticleCategory({
 
   const pathCategory = categoryFromUrl(url);
   const sourceLabel = normalizeCategory(sourceCategory);
-  if (sourceLabel && !GENERIC_CATEGORIES.has(sourceLabel)) return sourceLabel;
+  const combinedScienceTechSource = COMBINED_SCIENCE_TECH_KEYS.has(categoryKey(sourceCategory));
+  if (sourceLabel && !GENERIC_CATEGORIES.has(sourceLabel) && !combinedScienceTechSource) return sourceLabel;
 
   // International publishers label their entire Turkish-language section as
   // World. A concrete Turkish city or country name is stronger evidence for
@@ -114,6 +126,7 @@ export function classifyArticleCategory({
 
   if (pathCategory && pathCategory !== 'Gündem') return pathCategory;
   if (pathCategory) return pathCategory;
+  if (combinedScienceTechSource) return 'Teknoloji';
   if (sourceLabel === 'Dünya' || String(sourceCategory).toLowerCase() === 'world' || lang === 'en') {
     return 'Dünya';
   }

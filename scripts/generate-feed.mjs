@@ -384,10 +384,8 @@ async function main() {
   }
 
   // A single fast-refreshing (or always-recent-pubDate) source can otherwise
-  // fill every slot on every run and starve every other outlet out
-  // indefinitely — round-robin one pick per source instead of a flat "most
-  // recent overall" cut, so every source (including the international/world
-  // ones) gets a fair turn each run rather than one feed monopolizing it.
+  // fill every slot on every run. Keep one pick per source and, within each
+  // language pool, prefer categories with fewer stories in the last 24 hours.
   const bySource = new Map();
   for (const a of unseen) {
     if (!bySource.has(a.source)) bySource.set(a.source, []);
@@ -399,14 +397,34 @@ async function main() {
     languagePools[language].push(list);
   }
   const languagePoolCursors = { tr: 0, en: 0 };
+  const categoryCountsLast24Hours = new Map();
+  for (const article of previous) {
+    const publishedAt = Date.parse(article.publishedAt ?? '');
+    const category = String(article.category ?? '').trim();
+    if (Number.isFinite(publishedAt) && publishedAt > now - 24 * 60 * 60 * 1000 && category) {
+      categoryCountsLast24Hours.set(category, (categoryCountsLast24Hours.get(category) ?? 0) + 1);
+    }
+  }
   const takeFromLanguage = (language) => {
     const pool = languagePools[language];
     if (!pool.length) return null;
+    const available = pool.filter((list) => list.length > 0);
+    if (!available.length) return null;
+    const leastRepresentedCount = Math.min(...available.map((list) =>
+      categoryCountsLast24Hours.get(String(list[0].category ?? '').trim()) ?? 0,
+    ));
     for (let checked = 0; checked < pool.length; checked += 1) {
       const index = (languagePoolCursors[language] + checked) % pool.length;
-      if (pool[index].length) {
+      const article = pool[index][0];
+      if (article && (categoryCountsLast24Hours.get(String(article.category ?? '').trim()) ?? 0)
+        === leastRepresentedCount) {
         languagePoolCursors[language] = (index + 1) % pool.length;
-        return pool[index].shift();
+        const selected = pool[index].shift();
+        const category = String(selected.category ?? '').trim();
+        if (category) {
+          categoryCountsLast24Hours.set(category, (categoryCountsLast24Hours.get(category) ?? 0) + 1);
+        }
+        return selected;
       }
     }
     return null;
