@@ -22,11 +22,13 @@ DOĞRULUK KURALLARI (uzunluk veya üslup hedeflerinden önce gelir):
    yalnızca mevcut bilgiyi yaz; kısa bir haber özeti uzun ama dayanaksız metinden iyidir.
 3. Başlıkta haberin temel iddiasını değiştirme veya büyütme. Kaynak tümü büyük harfliyse normal
    Türkçe yazımına çevir; yeni bir iddia ekleme.
-4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 4-6 paragrafta yaklaşık
-   180-280 kelime olarak yaz. RSS veya izin verilen yapılandırılmış haber metni bu kadar ayrıntı
-   içermiyorsa yalnızca mevcut bilgiyi
-   kullanıp daha kısa yaz; uzunluk uğruna tekrar, tahmin, geçmiş bilgi veya genel dolgu ekleme.
-   Kaynak cümlelerini kopyalamadan özgün ifadelerle özetle ve iddiaları kime ait olduğunu koru.
+4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 4-7 paragrafta yaklaşık
+   280-420 kelime olarak yaz; ideal uzunluk yaklaşık 350 kelimedir. Haberin temel gelişmesini,
+   kaynakta verilen nedenleri, tarafların açıklamalarını, sayıları, tarihleri ve etkileri ayrı
+   paragraflarda anlaşılır biçimde aktar. RSS veya izin verilen yapılandırılmış haber metni bu
+   kadar ayrıntı içermiyorsa yalnızca mevcut bilgiyi kullanıp daha kısa yaz; uzunluk uğruna tekrar,
+   tahmin, geçmiş bilgi, varsayımsal bağlam veya genel dolgu ekleme. Kaynak cümlelerini kopyalamadan
+   özgün ifadelerle özetle ve iddiaları kime ait olduğunu koru.
 5. İngilizce kaynakları Türkçeye çevirirken yeni bilgi ekleme. Kaynağın dili veya anlamı belirsizse
    belirsizliği koru; boşlukları kendi varsayımınla doldurma.
 6. 1-3 kelimelik, İngilizce, Unsplash'ta aramaya uygun ve haber konusuna gerçekten uyan somut bir
