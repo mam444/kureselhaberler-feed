@@ -7,6 +7,7 @@
 // project's active values in Google AI Studio: https://ai.dev/rate-limit.
 const MODEL = 'gemini-3.5-flash-lite';
 const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 
 const SYSTEM_PROMPT = `Sen Küresel Haberler için kaynak metne sadık bir haber editörüsün. Sana bir haberin
 başlığı ve RSS kaynağının sağladığı metin veya tarama kuralları izin verdiğinde yayıncının yapılandırılmış
@@ -161,7 +162,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const first = await parseResponse(await generateContent(payload, apiKey, retries));
   const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
   const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
-  if (sourceWordCount < 220 || firstWordCount >= 600) return first;
+  if (sourceWordCount < MIN_SOURCE_WORDS_FOR_LONG_FORM || firstWordCount >= 600) return first;
 
   // Ask for one fuller pass only when the publisher supplied substantial
   // source material. Keep the first verified rewrite if a retry fails or
@@ -174,7 +175,11 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan 600-800 kelimelik, özgün ve 7-10 paragraflı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
       }],
     }, apiKey, retries));
-    if (fuller.body.split(/\s+/u).filter(Boolean).length > firstWordCount) return fuller;
+    const fullerWordCount = fuller.body.split(/\s+/u).filter(Boolean).length;
+    if (fullerWordCount > firstWordCount) {
+      console.log(`[gemini] Uzun haber taslağı ${firstWordCount} kelimeden ${fullerWordCount} kelimeye genişletildi.`);
+      return fuller;
+    }
   } catch (error) {
     console.warn(`[gemini] uzun sürüm yeniden üretilemedi; ilk taslak korunuyor: ${error.message}`);
   }
