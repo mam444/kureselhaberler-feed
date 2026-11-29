@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-11-29T09:24:40.514Z",
+  "generatedAt": "2026-11-29T09:35:06.953Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/teknoloji/googlein-yapay-zeka-politikasina-okullardan-rest-googlein-yapay-zeka-ozetleri-engellendi-7710289",
+      "headline": "Google'ın yapay zeka politikasına okullardan rest: Yapay zeka özetleri engellendi",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6aec383a0e691fff90b20792.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/teknoloji/googlein-yapay-zeka-politikasina-okullardan-rest-googlein-yapay-zeka-ozetleri-engellendi-7710289"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "HABER MERKEZİ - Yapay zekanın kullanım oranı her sektörde tartışma konusu olmaya devam ederken, asıl tartışmalar ise eğitim kurumları ve firmalar arasında yaşanıyor. Yaklaşık 500 bin öğrencinin eğitim gördüğü Los Angeles Birleşik Okul Bölgesi, Google aramalarında kullanıcıların karşısına çıkan yapay zeka destekli AI Overview (Yapay zeka özetleri) özelliğini geçici olarak engellemeyi başardı. Google'ın desteği olmadan gerçekleştirilen bu işlemde üçüncü taraf bir yazılımdan yararlanıldı. Kullanılan sistemin teknik detayları ve hangi şirket tarafından geliştirildiği ise açıklanmadı. Los Angeles Times'a açıklama yapan okul yönetimi, alınan kararın öğrencilerin çevrim içi deneyimlerini yaşlarına uygun ve güvenli hale getirme çalışmalarının bir…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/teknoloji/googlein-yapay-zeka-politikasina-okullardan-rest-googlein-yapay-zeka-ozetleri-engellendi-7710289",
+      "publishedAt": "2026-11-29T09:29:37.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/video/hava-durumu/cnn-turk-hava-durumu/hava-durumu-29-11-2026-3499235",
       "headline": "Hava Durumu (29-11-2026)",
@@ -47,6 +67,31 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T09:15:55.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+      "headline": "Suudi Arabistan liderliğindeki koalisyon Yemen'deki Husileri hedef aldı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1656416584402-b720e0d786dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8WWVtZW4lMjBhaXJzdHJpa2VzfGVufDF8MHx8fDE3OTU5NDQ4Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "asamw",
+        "photographerUrl": "https://unsplash.com/@asamw",
+        "unsplashUrl": "https://unsplash.com/photos/a-city-with-many-buildings-vNTrQ49rByg"
+      },
+      "videoEmbedAttemptedAt": "2026-11-29T09:34:26.209Z",
+      "timeAgo": "29 dk önce",
+      "body": "Suudi Arabistan liderliğindeki koalisyon güçleri, Yemen'de Husi hedeflerine yönelik hava saldırıları düzenledi. Koalisyon tarafından yapılan açıklamada ve yayınlanan videoda, söz konusu saldırıların Yemen'deki bazı noktaları hedef aldığı belirtildi. Görüntülerde, operasyonların Husilerin füze üretimine ait hayati kaynakları hedef aldığı kaydedildi. Saldırıların zamanlaması ve sahadaki güncel duruma ilişkin başka bir ayrıntı veya resmi makamların ek açıklaması kaynak metinde yer almadı. Operasyon sonrasında meydana gelen olası hasar ya da kayıplar hakkında da herhangi bir bilgi paylaşılmadı. Bölgedeki gelişmeler koalisyon güçlerinin açıklamaları doğrultusunda takip edilirken, füze üretimiyle ilgili altyapının hedef alındığı bilgisi paylaşılan tek detay olarak öne çıktı.",
+      "highlights": [
+        "Suudi Arabistan liderliğindeki koalisyon Yemen'de saldırılar düzenledi.",
+        "Saldırılar Husilerin füze üretimine ait hayati kaynakları hedef aldı.",
+        "Operasyon anına ait görüntüler koalisyon tarafından paylaşıldı."
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+      "publishedAt": "2026-11-29T09:05:49.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
