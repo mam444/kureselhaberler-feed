@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-11-29T08:04:25.196Z",
+  "generatedAt": "2026-11-29T08:14:41.402Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/teknoloji/belcikada-siber-saldiridan-etkilenen-belediyelerin-sayisi-120yi-asti-7710255",
+      "headline": "Belçika'da siber saldırıdan etkilenen belediyelerin sayısı 120'yi aştı",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b07f913545758672f579a33.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/teknoloji/belcikada-siber-saldiridan-etkilenen-belediyelerin-sayisi-120yi-asti-7710255"
+      },
+      "timeAgo": "3 dk önce",
+      "body": "Belçika genelinde belediyeleri hedef alan ve büyük yankı uyandıran siber saldırıların kapsamı her geçen gün genişliyor. Ülke basınına yansıyan son bilgilere göre, siber güvenlik şirketi Secutec'in Üst Yöneticisi Geert Baudewijns konuyla ilgili yeni bir değerlendirmede bulundu. Yapılan son incelemeler, daha evvel 86 olarak duyurulan etkilenen belediye sayısının artık 120 sınırını geride bırakmış olabileceğini ortaya koydu.\n\nSecutec CEO'su Geert Baudewijns, ilk etapta paylaşılan sayıların doğrulanması nispeten daha kolay olan veriler üzerine kurulduğunu aktardı. Güncel aşamada ise Belçika Siber Güvenlik Merkezi ile yakın bir koordinasyon içinde çalıştıklarını vurgulayan Baudewijns, çok daha karmaşık veri kümelerinin detaylıca tetkik edildiğini dile getirdi.\n\nSüreçteki teknik zorluklara değinen Secutec yöneticisi, farklı klasörlerin tek tek elden geçirilmesi gerektiğini ifade etti. Belediyelerin isimlerinin kamuoyuna duyurulması konusunda son derece titiz davrandıklarını belirten yetkili, kurumların adlarının yalnızca yüzde yüzlük bir kesinliğe ulaşıldığı zaman açıklandığının altını çizdi.\n\nSaldırının tablosunun tam olarak ne anlama geldiğinin önümüzdeki birkaç gün zarfında netleşmesi öngörülüyor. Bu netleşme sürecinin ardından Belçika Siber Güvenlik Merkezi'nin, durumdan olumsuz etkilenen belediyelere resmi bildirimlerde bulunması bekleniyor. Öte yandan ülkenin kamu yayın kuruluşu VRT, bu resmi bilgilendirmelerin 1 Aralık tarihinde gerçekleştirilebileceğini duyurdu.\n\nYaşanan bu siber güvenlik krizinin arka planında ise yaklaşık 1,2 milyon vatandaşın kişisel bilgilerinin çalınması yer alıyor. Secutec ile bir diğer siber güvenlik kuruluşu SOCRadar, 25 Kasım tarihindeki açıklamalarında Flaman Bölgesi'ndeki 82 farklı belediyede yaşayan yaklaşık 1,2 milyon kişinin verilerinin yapay zeka destekli bir saldırıyla ele geçirildiğini bildirmişti.\n\nSaldırganların izlediği yöntem de güvenlik raporlarında yer aldı. Buna göre kötü niyetli kişiler, doğrudan belediyelerin kendi altyapılarına sızmak yerine, geri dönüşüm merkezlerine ait verileri ve şifreleri barındıran harici bir hizmet sağlayıcısının zayıf güvenlik önlemlerine sahip sunucusunu hedef aldı.\n\nBu güvenlik açığı yoluyla sızan kişisel veriler arasında vatandaşların isimleri, açık adresleri, doğum tarihleri, ulusal sicil numaraları ve kimlik kartı numaraları bulunuyor. Ayrıca uluslararası banka hesap numaraları olan IBAN bilgileri ile belirli araçların plaka verilerinin de ele geçirilen bilgiler arasında yer aldığı kaydedildi.\n\nSöz konusu olayların hemen ardından saldırıdan zarar gören belediye sayısının ilk olarak 86'ya çıktığı bilgisi paylaşılmıştı. Gelişmeler sürerken, kamuoyunda yer alan eksik ve yanıltıcı bilgilerin, yerel yönetimlerin durumlarını tespit etmesini ve vatandaşlarına bilgi vermesini zorlaştırdığına dikkat çekildi.\n\nBu kafa karışıklığının önüne geçmek amacıyla Secutec ve SOCRadar ekipleri, etkilenen belediyelerin güncel listesini kamuoyuyla paylaştı. Yetkililer, veri güvenliği konusundaki incelemelerin ve teyit çalışmalarının titizlikle sürdürüldüğünü belirtti.",
+      "highlights": [
+        "Siber güvenlik şirketi Secutec, etkilenen belediye sayısının 120'yi aşmış olabileceğini açıkladı.",
+        "Flaman Bölgesi'ndeki 82 belediyede yaklaşık 1,2 milyon kişinin kişisel verileri çalınmıştı.",
+        "Saldırganların geri dönüşüm merkezlerine ait verileri barındıran bir hizmet sağlayıcısının sunucusuna eriştiği belirtildi."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/teknoloji/belcikada-siber-saldiridan-etkilenen-belediyelerin-sayisi-120yi-asti-7710255",
+      "publishedAt": "2026-11-29T08:12:06.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+      "headline": "İspanya, Konut ve Göçmenlik Tartışmalarının Öne Çıktığı Erken Genel Seçim İçin Sandık Başında",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1632504102568-fb9282ec920f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8U3BhaW4lMjBlbGVjdGlvbnxlbnwxfDB8fHwxNzk1OTMwMjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Max Harlynking",
+        "photographerUrl": "https://unsplash.com/@harlynkingm",
+        "unsplashUrl": "https://unsplash.com/photos/the-spanish-flag-is-flying-high-in-the-sky-hElvpgJam3U"
+      },
+      "timeAgo": "13 dk önce",
+      "body": "İspanya genelinde kritik bir erken genel seçim için sandıkların açıldığı bildirildi. Ülke genelindeki seçmenler, büyük önem taşıyan bu seçimde oylarını kullanmak üzere sandık başlarına gitti.\n\nSöz konusu yüksek riskli genel seçimin, aşırı sağcı bir siyasi hareketin ulusal hükümete ortak olmasına yol açabileceği ihtimali üzerinde duruluyor.\n\nSeçim sürecini domine eden ana konuların ise konut ve göçmenlik meseleleri olduğu aktarılıyor.\n\nDemokratik katılımın gerçekleştiği bu seçimlerin sonuçları, İspanya'nın siyasi geleceği açısından büyük bir merakla bekleniyor.\n\nSandıkların kapanmasının ardından oy sayım işlemine geçilmesi ve sonuçların netleşmesi öngörülüyor.",
+      "highlights": [
+        "İspanya'da erken genel seçim için sandıklar açıldı",
+        "Seçimlerin aşırı sağın ulusal hükümete gelmesine yol açabileceği belirtiliyor",
+        "Seçimlere konut ve göçmenlik sorunları damga vurdu"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+      "publishedAt": "2026-11-29T08:01:46.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.aa.com.tr/tr/ekonomi/iranda-abdnin-son-yaptirimlari-sonrasi-dolar-serbest-piyasada-300-bin-tumen-sinirina-ulasti/4141839",
       "headline": "İran'da ABD'nin son yaptırımları sonrası dolar serbest piyasada 300 bin tümen sınırına ulaştı",
@@ -14156,56 +14204,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/ekonomi/turkiye-elektrikli-battaniye-ihracatiyla-dis-ticaretine-sicaklik-kazandirdi/4133379",
-      "headline": "Türkiye, elektrikli battaniye ihracatıyla dış ticaretine sıcaklık kazandırdı",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1686828752370-c0398d724e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8ZWxlY3RyaWMlMjBibGFua2V0fGVufDF8MHx8fDE3OTUzMzUyODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Slaapwijsheid.nl",
-        "photographerUrl": "https://unsplash.com/@slaapwijsheid",
-        "unsplashUrl": "https://unsplash.com/photos/a-woman-sleeping-in-a-bed-with-a-white-comforter-Ip3Z-FoLl1Q"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Soğuk kış koşullarının etkisiyle elektrikli battaniye benzeri kişisel ısınma ürünlerine olan ilgi artış gösterdi. Bu dönemde Türkiye, dış ticaret faaliyetleri kapsamında önemli bir adım attı.\n\nGerçekleştirilen açıklamalara göre, Türkiye 9 aylık zaman dilimi içinde elektrikli battaniye ihracatı gerçekleştirdi.\n\nSöz konusu süre zarfında yapılan bu dış ticaret hamlesiyle birlikte, ülkenin ekonomisine 1,3 milyon dolarlık ihracat geliri sağlandı.\n\nYetkililer ve sektör temsilcileri, kış sezonunun getirdiği bu talep artışının ihracat rakamlarına yansıdığını belirtti.",
-      "highlights": [
-        "Soğuk kış koşullarıyla elektrikli battaniye gibi kişisel ısınma ürünleri öne çıktı.",
-        "Türkiye 9 ayda elektrikli battaniye ihracatı gerçekleştirdi.",
-        "Söz konusu ürün grubunda 1,3 milyon dolarlık ihracat yapıldı."
-      ],
-      "externalUrl": "https://www.aa.com.tr/tr/ekonomi/turkiye-elektrikli-battaniye-ihracatiyla-dis-ticaretine-sicaklik-kazandirdi/4133379",
-      "publishedAt": "2026-11-22T08:12:43.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T08:24:29.687Z"
-    },
-    {
-      "id": "https://www.aljazeera.com/sports/2026/11/22/gukesh-vs-sindarov-the-youngest-world-chess-championship-in-history?traffic_source=rss",
-      "headline": "Gukesh ile Sindarov Cenevre'de Dünya Satranç Şampiyonluğu İçin Karşılaşacak",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1543756070-dd3109556b0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8Y2hlc3MlMjBjaGFtcGlvbnNoaXB8ZW58MXwwfHx8MTc5NTMzNzA1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Mitchell Johnson",
-        "photographerUrl": "https://unsplash.com/@mitchazj",
-        "unsplashUrl": "https://unsplash.com/photos/black-and-white-chess-board-near-people-standing-inside-building-CZRNxAIYLzI"
-      },
-      "timeAgo": "33 dk önce",
-      "body": "Hindistan'dan Gukesh, unvanını korumak üzere Özbekistan'dan Sindarov ile karşı karşıya gelecek. Tarihin en genç Dünya Satranç Şampiyonası olma özelliğini taşıyan bu mücadele, Cenevre'de gerçekleştirilecek.\n\nMüsabakalar 22 Kasım tarihinde başlayacak. Şampiyona kapsamında oyuncular en fazla 14 oyun oynayacak.",
-      "highlights": [
-        "Hindistan'dan Gukesh unvanını savunacak",
-        "Özbekistan'dan Sindarov rakip olacak",
-        "Maçlar 22 Kasım'da Cenevre'de başlayacak ve en fazla 14 oyun sürecek"
-      ],
-      "externalUrl": "https://www.aljazeera.com/sports/2026/11/22/gukesh-vs-sindarov-the-youngest-world-chess-championship-in-history?traffic_source=rss",
-      "publishedAt": "2026-11-22T08:11:40.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T08:54:19.046Z"
     }
   ],
   "rejectedIds": [
