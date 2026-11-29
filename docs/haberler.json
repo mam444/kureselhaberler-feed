@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-11-28T22:45:20.962Z",
+  "generatedAt": "2026-11-29T03:21:25.558Z",
   "articles": [
+    {
+      "id": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-kasim-2026-1753048",
+      "headline": "29 Kasım 2026 AFAD ve Kandilli Rasathanesi Son Depremler Listesi",
+      "source": "NTV",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
+      "imageUrl": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV",
+        "sourceUrl": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-kasim-2026-1753048"
+      },
+      "timeAgo": "21 dk önce",
+      "body": "29 Kasım 2026 tarihinde meydana gelen son depremlere ilişkin bilgiler vatandaşlar tarafından merak ediliyor. Arama motorlarında \"Son dakika deprem mi oldu?\" ve \"Az önce deprem nerede oldu?\" soruları araştırılıyor.\n\nİstanbul, Ankara ve İzmir başta olmak üzere il il son deprem durumları ve artçı sarsıntı olup olmadığı sorgulanıyor. Vatandaşlar depremin büyüklüğünü, saatini ve şiddetini öğrenmek için arama yapmayı sürdürüyor.\n\nAfet ve Acil Durum Yönetimi Başkanlığı (AFAD) ile Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü tarafından paylaşılan canlı deprem haritası ve son depremler listesi, güncel olarak takip ediliyor.\n\nBugün hangi illerde deprem hissedildiği ve en son hangi bölgede sarsıntı yaşandığına dair detaylar, kurumların anlık verileri üzerinden inceleniyor.",
+      "highlights": [
+        "29 Kasım 2026 son dakika deprem araştırmaları",
+        "AFAD ve Kandilli Rasathanesi son depremler listesi",
+        "İstanbul, Ankara ve İzmir'de deprem sorguları"
+      ],
+      "externalUrl": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-kasim-2026-1753048",
+      "publishedAt": "2026-11-29T03:00:00.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+      "headline": "Avustralya'da İşçi Partisi Victoria eyalet seçimlerinde ağır bir yenilgiye uğradı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1757210899540-059cf206dc7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8QXVzdHJhbGlhJTIwZWxlY3Rpb258ZW58MXwwfHx8MTc5NTkyMjQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Kiros Amin",
+        "photographerUrl": "https://unsplash.com/@kirosamin",
+        "unsplashUrl": "https://unsplash.com/photos/man-wearing-a-blue-bucket-hat-with-australia-day-design-8sF2cS6JVK8"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Avustralya'da İşçi Partisi'nin kalesi konumundaki Victoria eyaletinde yapılan seçimlerde partinin ağır bir yenilgi aldığı bildirildi. Muhalefetteki Liberal-National koalisyonu, eyalet seçimlerinde önemli bir başarı elde etti.\n\nElde edilen sonuçlara göre koalisyon, 88 sandalyeden oluşan alt mecliste en az 49 sandalyenin sahibi olmayı başardı. Bu sonuçla birlikte muhalefet kanadı eyalet meclisinde çoğunluğu elde etmiş oldu.\n\nSeçim sonuçları, geleneksel olarak İşçi Partisi'nin güçlü olduğu bir bölgede gerçekleşmesi açısından dikkat çekti. Muhalefet partilerinin koalisyonu bu kalede üstünlük sağlayarak kritik bir zafer elde etti.",
+      "highlights": [
+        "Muhalefetteki Liberal-National koalisyonu kazandı",
+        "88 üyeli alt mecliste en az 49 sandalye kazanıldı",
+        "Seçim Labor kalesinde gerçekleştirildi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+      "publishedAt": "2026-11-29T01:53:50.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.haberturk.com/spor/inter-genoa-mac-sonucu-iste-inter-genoa-maci-ozeti-ve-golleri-italya-serie-a-3930924",
       "headline": "Inter ilk yarıda fişi çekti!",
@@ -46,7 +94,8 @@
       "publishedAt": "2026-11-28T22:31:17.000Z",
       "category": "Dünya",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-29T03:21:15.134Z"
     },
     {
       "id": "https://www.yenisafak.com/video/gundem/kayseride-ogretmenlerin-dikkati-faciayi-onledi-bogazina-yemek-kacan-ogrenciyi-kurtardilar-4877309",
@@ -59,7 +108,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/kayseride-ogretmenlerin-dikkati-faciayi-onledi-bogazina-yemek-kacan-ogrenciyi-kurtardilar-4877309"
       },
-      "videoEmbedAttemptedAt": "2026-11-28T20:14:20.608Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "timeAgo": "5 dk önce",
       "body": "Kayseri'nin Melikgazi ilçesinde bulunan Özkar Özel Eğitim Uygulama Merkezi'nde boğazına yemek kaçan öğrenci, öğretmenlerinin dikkati sayesinde büyük bir tehlike atlattı. Olay, Erenköy Mahallesi'ndeki okulda meydana geldi. Öğle yemeğinin ardından sınıfına giden öğrencinin boğazına yemek kaçtı. Bir anda duraksayan öğrenci nefes almakta güçlük çekmeye başladı.Öğrencinin nefes almakta zorlandığını fark eden Özel Eğitim Öğretmeni Elif Burcu Korkmaz ile Beden Eğitimi Öğretmeni Ercan Erbaş, hızla harekete geçti. İki öğretmen, öğrenciye Heimlich manevrası uygulayarak solunum yolundaki tıkanıklığın giderilmesini sağladı.Öğretmenlerinin zamanında müdahalesinin ardından öğrenci yeniden rahat nefes almaya başladı. Öğretmenlerin öğrenciyi fark ettiği…",
       "highlights": [],
@@ -1401,7 +1450,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/batum-havalimaninda-turk-taraftarlara-yeni-provokasyon-israilli-aile-bayrak-acip-tahrik-etti-4877483"
       },
-      "videoEmbedAttemptedAt": "2026-11-28T20:04:16.235Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "timeAgo": "1 dk önce",
       "body": "UEFA Avrupa Ligi 5. hafta maçında İsrail temsilcisi Hapoel Beer Sheva ile Gürcistan'ın Batum kentinde karşılaşan ve sahadan 2-1 galip ayrılan Beşiktaş'ı destekleyen siyah-beyazlı taraftarlar, dönüş yolculuğu sırasında Batum Havalimanı'nda provokasyonla karşılaştı.\n\nTürkiye'ye dönmek için havalimanı terminalinde bekleyen Türk vatandaşlarına yönelen İsrailli bir aile, İsrail bayrağı açıp Hapoel Beer Sheva atkısı sallayarak tahrik edici hareketlerde bulundu. Bu durum terminalde tansiyonun yükselmesine ve gerginliğe yol açtı.\n\nOlayların büyümesini engellemek isteyen havalimanı polisleri müdahale ederek provokasyonu gerçekleştiren İsrailli iki kişiyi gruptan uzaklaştırdı ve ayrı bir bölmeye aldı.\n\nÖte yandan, Batum'daki karşılaşma sırasında da stadyum tribünlerinde olaylar çıkmıştı. Beşiktaşlı taraftarların tribünde Filistin bayrağı ve pankartlar açması üzerine Gürcistan polisi biber gazı ve copla müdahale etmiş, bu durum arbedeye neden olmuştu. Yaşananların ardından İstanbul Sabiha Gökçen Havalimanı'na inen Beşiktaş kafilesi, HEAŞ ekipleri tarafından apronda su takı ile karşılanmıştı.",
       "highlights": [
@@ -3310,7 +3359,7 @@
         "photographerUrl": "https://unsplash.com/@javotrueba",
         "unsplashUrl": "https://unsplash.com/photos/woman-carrying-white-and-green-textbook-iQPr1XkF5F0"
       },
-      "videoEmbedAttemptedAt": "2026-11-28T19:34:19.967Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "timeAgo": "2 sa önce",
       "body": "Rishikesh Kumar, IIT'ye girmeyi başarmıştı ancak aylar sonra şüpheli bir intihar sonucu hayatını kaybetti. Bu trajik olay, öğrencilere sağlanan destek mekanizmaları hakkındaki soru işaretlerini yeniden alevlendirdi. Yaşanan ölüm, Hindistan'daki bu prestijli kurumlarda eğitim gören öğrencilerin karşılaştığı zorlukları ve destek sistemlerindeki boşlukları gündeme getirdi. Konuyla ilgili endişeler ve tartışmalar devam ediyor.",
       "highlights": [
@@ -3509,18 +3558,18 @@
         "sourceUrl": "https://www.cnnturk.com/magazin/kiyametten-sonra-filminin-konusu-nedir-kiyametten-sonra-filminin-oyunculari-kimler-3447342"
       },
       "timeAgo": "5 dk önce",
-      "body": "Televizyon ekranlarında izleyicilerle buluşan Kıyametten Sonra filminin konusu ve oyuncu kadrosu merak ediliyor. Yapımın yönetmenliğini Frédéric Jardin üstlenirken, senaryosu Matt Alexander tarafından kaleme alındı. Film, bir ailenin okyanus ortasındaki dramatik hayatta kalma mücadelesini ekranlara taşıyor.\n\nHikayeye göre Julia ve kocası, oğullarının doğum gününü kutlamak amacıyla tekneleriyle denize açılıyor. Fakat bu sırada çıkan şiddetli fırtına teknelerini neredeyse alabora ediyor. Fırtınanın dinmesinin ardından aile, okyanusların çekildiği ve dünyanın büyük bir değişime uğradığı ıssız bir arazide kalıyor. Denizlerin kaybolmasıyla beraber okyanusun derinliklerinden aç ve tehlikeli yaratıklar ortaya çıkıyor.\n\nJulia, ailesini ve çocuklarını bu tehlikeli dünyada güvende tutabilmek için hem zorlu doğa şartları hem de yaratıklarla mücadele etmek durumunda kalıyor. Yapım, aile bağlarının gücünü ve hayatta kalma içgüdüsünü ele alan gerilim dolu bir macera sunuyor.\n\nKıyametten Sonra filminin oyuncu kadrosunda Émilie Dequenne (Julia), Andreas Pietschmann (Tom), Lisa Delamar (Cassie), Lucas Ebel (Ben) ile birlikte Arben Bajraktaraj ve Olivier Ho Hio Hen yer alıyor.",
+      "body": "Televizyon ekranlarında izleyiciyle buluşan Kıyametten Sonra filminin konusu ve oyuncu kadrosu merak ediliyor. Yapımın yönetmenliğini Frédéric Jardin üstlenirken, senaryosu Matt Alexander tarafından kaleme alındı. Film, bir ailenin okyanus ortasında geçen dramatik hayatta kalma mücadelesini konu alıyor.\n\nHikayeye göre Julia ve kocası, oğullarının doğum gününü kutlamak amacıyla tekneleriyle denize açılıyor. Fakat bu sırada çıkan şiddetli bir fırtına teknelerini neredeyse alabora ediyor. Fırtınanın dinmesinin ardından aile, okyanusların çekildiği ve dünyanın büyük bir değişime uğradığı ıssız bir arazide kalıyor. Suların kaybolmasıyla birlikte okyanusun derinliklerinden aç ve tehlikeli yaratıklar yüzeye çıkıyor.\n\nJulia, çocuklarını ve ailesini bu tehlikeli dünyada koruyabilmek adına hem zorlu doğa koşullarıyla hem de ortaya çıkan yaratıklarla mücadele etmek durumunda kalıyor. Yapım, aile bağlarının gücünü ve hayatta kalma içgüdüsünü ele alan gerilim dolu bir macera sunuyor.\n\nKıyametten Sonra filminin oyuncu kadrosunda Émilie Dequenne (Julia), Andreas Pietschmann (Tom), Lisa Delamar (Cassie) ve Lucas Ebel (Ben) yer alıyor. Filmde ayrıca Arben Bajraktaraj ile Olivier Ho Hio Hen de rol alıyor.",
       "highlights": [
-        "Filmin yönetmenliğini Frédéric Jardin üstlenirken, senaryosunu Matt Alexander yazmıştır.",
-        "Hikaye, bir ailenin fırtına sonrası okyanusların çekildiği ıssız bir arazideki hayatta kalma mücadelesini anlatır.",
-        "Oyuncu kadrosunda Émilie Dequenne, Andreas Pietschmann, Lisa Delamar, Lucas Ebel, Arben Bajraktaraj ve Olivier Ho Hio Hen bulunmaktadır."
+        "Film bir ailenin okyanus ortasında geçen dramatik hayatta kalma hikayesini anlatıyor",
+        "Yönetmen koltuğunda Frédéric Jardin otururken senaryoyu Matt Alexander kaleme alıyor",
+        "Oyuncu kadrosunda Émilie Dequenne, Andreas Pietschmann, Lisa Delamar, Lucas Ebel, Arben Bajraktaraj ve Olivier Ho Hio Hen yer alıyor"
       ],
       "externalUrl": "https://www.cnnturk.com/magazin/kiyametten-sonra-filminin-konusu-nedir-kiyametten-sonra-filminin-oyunculari-kimler-3447342",
       "publishedAt": "2026-11-27T18:59:45.000Z",
       "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T00:41:26.466Z"
+      "sourceTextAttemptedAt": "2026-11-29T03:21:15.134Z"
     },
     {
       "id": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
@@ -3656,7 +3705,7 @@
         "sourceName": "CNN Türk",
         "sourceUrl": "https://www.cnnturk.com/video/finans-haberler/sermaye-piyasasi-kanunu-degisiyor-calisma-tamamlandi-iste-detaylar-3498954"
       },
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "timeAgo": "şimdi",
       "body": "Fon piyasasında meydana gelen sorunların ardından sermaye piyasasını güçlendirmek amacıyla önemli bir adım atılıyor. Konuya ilişkin Sermaye Piyasası Kanunu'nda yapılması öngörülen değişikliklere dair çalışmaların tamamlandığı bildirildi. Hazırlanan yeni düzenlemenin yakın bir zamanda Meclis Başkanlığına sunulması bekleniyor.",
       "highlights": [
@@ -3806,7 +3855,7 @@
         "photographerUrl": "https://unsplash.com/@sammannfilms",
         "unsplashUrl": "https://unsplash.com/photos/people-in-a-white-boat-during-daytime-41eo5e8jW08"
       },
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "timeAgo": "10 dk önce",
       "body": "İspanya Askeri Acil Durum Birimi, El Hierro adasına karaya çıkarılan göçmenleri tedavi etmek amacıyla bölgeye gönderildi. Kanarya Adaları'na yüzlerce göçmenin ulaşmasının ardından yetkililer harekete geçti. Göçmenlerin ada kıyılarına getirilmesiyle birlikte sağlık müdahaleleri ve yardım çalışmaları başlatıldı. İspanyol ekipler, sahile ulaşan kişilerin sağlık durumlarıyla ilgilenmek üzere sahada görev yapıyor.",
       "highlights": [
@@ -5444,7 +5493,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T08:54:21.101Z",
       "imageSearchAttemptedAt": "2026-11-26T16:14:22.334Z",
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -5818,7 +5867,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T10:04:15.903Z",
       "imageSearchAttemptedAt": "2026-11-25T17:24:30.478Z",
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
     },
     {
       "id": "https://www.aljazeera.com/sports/liveblog/2026/11/25/sporting-lisbon-vs-manchester-united-live-uefa-champions-league?traffic_source=rss",
@@ -6165,7 +6214,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T13:55:47.025Z",
       "imageSearchAttemptedAt": "2026-11-27T07:29:26.140Z",
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "videoCoverAttemptedAt": "2026-11-27T07:29:26.140Z"
     },
     {
@@ -7011,7 +7060,7 @@
       "isBreaking": false,
       "lang": "en",
       "sourceTextAttemptedAt": "2026-11-25T09:38:35.637Z",
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
     },
     {
       "id": "https://www.cnnturk.com/dunya/kolombiyada-silahli-saldiri-25-kisi-rehin-alindi-3497702",
@@ -7400,7 +7449,7 @@
       "isBreaking": false,
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-11-25T17:24:30.478Z",
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z",
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -7483,7 +7532,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en",
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
     },
     {
       "id": "https://www.france24.com/en/senegal-reinstated-as-afcon-2025-winners",
@@ -7589,7 +7638,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en",
-      "videoEmbedAttemptedAt": "2026-11-28T19:04:23.003Z"
+      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
     },
     {
       "id": "https://www.france24.com/en/asia-pacific/20261124-un-condemns-iran-flogging-singer-parastoo-ahmadi",
@@ -14105,81 +14154,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T06:24:29.014Z"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-22-kasim-2026-1751970",
-      "headline": "22 Kasım 2026 Son Depremler ve AFAD Son Dakika Deprem Listesi",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1736117704452-46670dd0c81f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8ZWFydGhxdWFrZSUyMG1hcHxlbnwxfDB8fHwxNzk1MzE3MDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Etienne Girardet",
-        "photographerUrl": "https://unsplash.com/@etiennegirardet",
-        "unsplashUrl": "https://unsplash.com/photos/a-map-of-the-area-of-a-mountain-PtpRmtsh6A0"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "22 Kasım 2026 tarihinde meydana gelen sarsıntılara ilişkin son dakika deprem haberleri arama motorlarında araştırılıyor.\n\nVatandaşlar tarafından \"Son dakika deprem mi oldu?\", \"Az önce deprem nerede oldu?\" ve \"Artçı deprem mi oldu?\" gibi soruların yanıtları merak ediliyor.\n\nİstanbul, Ankara, İzmir başta olmak üzere il il son depremler, depremin büyüklüğü ve zamanı Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü ile AFAD verileri üzerinden takip ediliyor.\n\nTürkiye canlı deprem haritası üzerinden anlık sarsıntılar ve hangi illerde deprem hissedildiği bilgisine ulaşılabiliyor. Deprem haberleriyle ilgili tüm detaylar ve son liste güncel olarak izleniyor.",
-      "highlights": [
-        "22 Kasım 2026 tarihinde son depremler araştırılıyor.",
-        "AFAD ve Kandilli Rasathanesi son deprem listesi takip ediliyor.",
-        "İstanbul, Ankara ve İzmir'de deprem olup olmadığı merak ediliyor."
-      ],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-22-kasim-2026-1751970",
-      "publishedAt": "2026-11-22T03:00:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T05:44:21.055Z"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/11/22/displaced-palestinians-protest-as-israeli-air-strikes-continue-in-gaza?traffic_source=rss",
-      "headline": "Yerinden Edilen Filistinliler Gazze'deki İsrail Hava Saldırılarına Karşı Protesto Düzenledi",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1702024284454-630967911461?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8R2F6YSUyMHByb3Rlc3R8ZW58MXwwfHx8MTc5NTMxNzA0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Emad El Byed",
-        "photographerUrl": "https://unsplash.com/@emad_el_bayed",
-        "unsplashUrl": "https://unsplash.com/photos/a-large-pile-of-rubble-sitting-on-top-of-a-street-Ar-scICdYMs"
-      },
-      "timeAgo": "56 dk önce",
-      "body": "Yerinden edilen Filistinliler, Gazze'de süregiden İsrail hava saldırılarına karşı protesto gösterileri düzenledi. Bölgedeki hareketlilik devam ederken, bir Gazze belediye başkanı açıklamalarda bulundu. Belediye başkanının aktardığına göre, İsrail güçleri konut binalarını yıkmayı sürdürüyor. Bu yıkımların, kademeli bir yerdirme politikasının bir parçası olarak gerçekleştirildiği ifade edildi. Sahadaki gerginlik ve hava saldırıları devam ederken, bölge halkı yaşadıkları duruma karşı tepkilerini dile getirdi. Olaylara ve politikalara ilişkin gelişmeler kaynak metin sınırlılıkları çerçevesinde takip ediliyor.",
-      "highlights": [
-        "Yerinden edilen Filistinliler protesto düzenledi",
-        "İsrail konut binalarını yıkmaya devam ediyor",
-        "Yıkımlar kademeli yerdirme politikasının parçası"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/11/22/displaced-palestinians-protest-as-israeli-air-strikes-continue-in-gaza?traffic_source=rss",
-      "publishedAt": "2026-11-22T02:14:18.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T05:44:21.055Z"
-    },
-    {
-      "id": "https://www.cnnturk.com/dunya/abdde-secimin-kazanani-demokratlarin-yol-haritasi-belli-oldu-trumpa-iki-cephede-baski-3496334",
-      "headline": "ABD'de seçimin kazananı Demokratların yol haritası belli oldu: Trump'a iki cephede baskı!",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1612278920639-cfbae3835fee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8QUJEJTI3ZGUlMjBzZSVDMyVBN2ltaW4lMjBrYXphbmFuJUM0JUIxJTIwRGVtb2tyYXRsYXIlQzQlQjFuJTIweW9sJTIwaGFyaXRhcyVDNCVCMSUyMGJlbGxpJTIwb2xkdSUzQSUyMFRydW1wJTI3YSUyMGlraSUyMGNlcGhlZGUlMjBiYXNrJUM0JUIxJTIxfGVufDF8MHx8fDE3OTUzMDI3MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "History in HD",
-        "photographerUrl": "https://unsplash.com/@historyhd",
-        "unsplashUrl": "https://unsplash.com/photos/2-men-in-black-suit-sitting-on-red-chair-05QvOWAzN3I"
-      },
-      "timeAgo": "şimdi",
-      "body": "ABD'de ara seçimlerin ardından Temsilciler Meclisi'nin kontrolünü devralmaya hazırlanan Demokratlar, yeni dönemde izleyecekleri politikalara ilişkin açıklamalarda bulundu. Demokratların Meclis Başkanlığı adayı Hakeem Jeffries, ocak ayında göreve başlamalarının ardından İran'la devam eden savaşı sona erdirmek için kararlı adımlar atacaklarını bildirdi. The New York Times gazetesine konuşan Jeffries, ABD Başkanı Donald Trump'ın İran politikasını eleştirerek bu maliyetli ve keyfi savaşa son vermenin Amerikan halkına ekonomik rahatlama sağlayacak en acil adım olduğunu belirtti. Jeffries, savaşın sona erdirilmesi amacıyla bütçe yasaları üzerinden kullanılabilecek yetkilerin değerlendirildiğini ifade etti.\n\nDemokrat lider, röportajında Gazze Şeridi'ndeki insani krize de değindi. Bağımsız bir Filistin devletinin kurulmasını desteklediğini belirten Jeffries, Gazze'deki sivil kayıp ve yıkımların kabul edilemez, sürdürülemez ve Amerikan değerlerine aykırırı olduğunu söyledi. Bölgeye insani yardımların artırılması çağrısında bulunan Jeffries, tıbbi malzeme, barınma ve temiz su gibi temel ihtiyaçların karşılanmasının önemine işaret etti.\n\nJeffries ayrıca işgal altındaki Batı Şeria'da yaşanan yerleşimci şiddetine karşı yasal düzenlemelerin de gündemlerinde olduğunu açıkladı. Bu kapsamda \"Batı Şeria'da Yerleşimci Şiddetinden Korunma ve Şiddetin Önlenmesi Yasası\"nın yeni Kongrenin ilk 100 günü içerisinde ilerletilmesini istediğini belirtti.\n\nResmi olmayan sonuçlara göre Demokratlar Temsilciler Meclisi'nde 257 sandalyeye ulaştı. Demokratların Hakeem Jeffries'i Meclis Başkanlığına seçmesi durumunda, Jeffries bu göreve gelen ilk siyahi siyasetçi olarak ABD tarihinde bir ilke imza atacak.",
-      "highlights": [
-        "Demokratların Meclis Başkanlığı adayı Hakeem Jeffries, İran ile savaşı sona erdirmek için ocak ayında harekete geçeceklerini açıkladı.",
-        "Jeffries, Gazze'deki sivil kayıpların kabul edilemez olduğunu belirterek insani yardımların artırılmasını istedi.",
-        "Batı Şeria'daki yerleşimci şiddetine karşı yasal düzenlemelerin yeni Kongrenin ilk 100 günü içinde gündeme getirileceği bildirildi."
-      ],
-      "externalUrl": "https://www.cnnturk.com/dunya/abdde-secimin-kazanani-demokratlarin-yol-haritasi-belli-oldu-trumpa-iki-cephede-baski-3496334",
-      "publishedAt": "2026-11-21T23:15:48.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T07:04:23.317Z"
     }
   ],
   "rejectedIds": [
