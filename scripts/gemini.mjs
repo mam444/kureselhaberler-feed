@@ -10,6 +10,7 @@ const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MO
 const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
 const AGNES_MODEL = 'agnes-2.0-flash';
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
+const MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION = 550;
 
 const SYSTEM_PROMPT = `Sen Küresel Haberler için kaynak metne sadık bir haber editörüsün. Sana bir haberin
 başlığı ve RSS kaynağının sağladığı metin veya tarama kuralları izin verdiğinde yayıncının yapılandırılmış
@@ -264,6 +265,30 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
       console.warn(`[agnes] uzun sürüm denemesi başarısız; en uzun geçerli taslak korunuyor: ${error.message}`);
     }
   }
+
+  // A source close to or above the requested article length can support one
+  // final careful pass when Gemini's first expansion is still too condensed.
+  // Do not spend another call on short briefs or pad them with speculation.
+  if (bestWordCount < 600 && sourceWordCount >= MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION) {
+    const finalPayload = {
+      ...payload,
+      contents: [{
+        role: 'user',
+        parts: [{ text: `${userContent}\n\nÖnceki en ayrıntılı taslak ${bestWordCount} kelime oldu. Kaynak metin ${sourceWordCount} kelime. Kaynaktaki farklı ve somut bilgileri atlamadan, tekrar etmeden, 7-10 paragraflı yaklaşık 600 kelimelik bir haber oluştur. Yalnızca kaynakta açıkça bulunan bilgileri kullan; bu uzunluk kaynaktan çıkarılamıyorsa daha kısa kal.` }],
+      }],
+    };
+    try {
+      const finalResult = await requestArticle(finalPayload);
+      const finalWordCount = finalResult.article.body.split(/\s+/u).filter(Boolean).length;
+      if (finalWordCount > bestWordCount) {
+        best = finalResult.article;
+        bestWordCount = finalWordCount;
+      }
+    } catch (error) {
+      console.warn(`[gemini] son ayrıntılandırma başarısız; geçerli en uzun taslak korunuyor: ${error.message}`);
+    }
+  }
+
   if (bestWordCount > firstWordCount) {
     console.log(`[haber] Uzun sürüm ${firstWordCount} kelimeden ${bestWordCount} kelimeye genişletildi.`);
   }
