@@ -10,9 +10,9 @@ bir çalıştırır.
 1. `.github/workflows/generate-feed.yml` her 10 dakikada bir (ve manuel olarak da) tetiklenir. Mobil uygulama açıkken akışı 5 dakikada bir koşullu istekle kontrol eder; veri değişmediyse tam JSON'u yeniden indirmez.
 2. `scripts/generate-feed.mjs`:
    - `scripts/sources.mjs`'teki RSS kaynaklarını çeker,
-   - önceki `docs/haberler.json`'da olmayan en fazla 2 yeni haberi, RSS veya tarama kuralları izin verdiğinde yapılandırılmış yayıncı metnini kullanarak Gemini ile, hata olursa Groq yedeğiyle yeniden yazar; kaynak yeterince ayrıntılıysa 600–800 kelimelik, 7–10 paragraflı haber hedefler. Kısa kaynaklarda bilgi uydurmamak için metin daha kısa kalabilir,
-   - saatte en fazla 12 yeni haber yayınlar; Gemini başarısız olursa yapılandırılmış Groq yedeği denenir, iki sağlayıcı da kullanılamadığında doğrulanmış RSS özetiyle akış sürer,
-   - Gemini veya Groq ile hazırlanan haberler için Unsplash'tan konuya uygun bir fotoğraf bulur; RSS yedeğinde yayıncı görselini yeniden dağıtmaz,
+   - önceki `docs/haberler.json`'da olmayan en fazla 2 yeni haberi, RSS veya tarama kuralları izin verdiğinde yapılandırılmış yayıncı metnini kullanarak Gemini ile yeniden yazar; kısa taslaklarda ve Gemini erişilemediğinde Agnes yedeğini kullanır. Kaynak yeterince ayrıntılıysa 600–800 kelimelik haber hedefler; bilgi uydurmamak için kaynak kısa olduğunda metin de daha kısa kalabilir,
+   - saatte en fazla 12 yeni haber yayınlar; iki sağlayıcı da kullanılamadığında doğrulanmış RSS özetiyle akış sürer,
+   - Gemini veya Agnes ile hazırlanan haberler için Unsplash'tan konuya uygun bir fotoğraf bulur; RSS yedeğinde yayıncı görselini yeniden dağıtmaz,
    - sonucu eskisiyle birleştirip `docs/haberler.json`'a yazar (en fazla 600 haber tutulur),
    - gerçekten yeni haber varsa Android'e FCM üzerinden, web/iOS'a OneSignal üzerinden push gönderir.
 3. Değişiklik varsa Action, `docs/haberler.json`'u commit'leyip push eder.
@@ -25,7 +25,7 @@ bir çalıştırır.
 2. `Settings → Pages` içinde kaynak olarak `main` dalı / `/docs` klasörünü seçin.
 3. `Settings → Secrets and variables → Actions` içine şu secret'ları ekleyin:
    - `GEMINI_API_KEY` — https://aistudio.google.com/apikey (birincil üretici)
-   - `GROQ_API_KEY` — Groq Console anahtarı (Gemini yedeği; ücretlendirme ve kotalar Groq hesabının planına bağlıdır)
+   - `AGNES_API_KEY` — Agnes Console anahtarı (yedek sağlayıcı; plan ve kullanım limitleri Agnes hesabına bağlıdır)
    - `UNSPLASH_ACCESS_KEY` — https://unsplash.com/oauth/applications ("New Application" → Access Key)
    - `ONESIGNAL_APP_ID`, `ONESIGNAL_REST_API_KEY` — https://onesignal.com (web/iOS push için; Settings → Keys & IDs)
 4. Android push için kalıcı Firebase hizmet hesabı JSON anahtarı kullanmayın. Workflow, Google Cloud Workload Identity Federation ile kısa ömürlü erişim belirteci alır ve yalnızca `firebase.messaging` kapsamını ister. Google Cloud tarafındaki OIDC sağlayıcısı ve `kuresel-feed-fcm-sender@kuresel-haberler.iam.gserviceaccount.com` hizmet hesabı yetkisi önceden ayarlanmış olmalıdır; GitHub workflow'u `mam444/kureselhaberler-feed` deposunun `main` dalında çalışır.

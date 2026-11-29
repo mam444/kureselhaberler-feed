@@ -7,8 +7,8 @@
 // project's active values in Google AI Studio: https://ai.dev/rate-limit.
 const MODEL = 'gemini-3.5-flash-lite';
 const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
-const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
-const GROQ_MODEL = 'openai/gpt-oss-120b';
+const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
+const AGNES_MODEL = 'agnes-2.0-flash';
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 
 const SYSTEM_PROMPT = `Sen Küresel Haberler için kaynak metne sadık bir haber editörüsün. Sana bir haberin
@@ -117,7 +117,7 @@ async function generateContent(payload, apiKey, retries) {
   }
 }
 
-async function generateGroqContent(payload, apiKey) {
+async function generateAgnesContent(payload, apiKey) {
   const systemText = payload.systemInstruction?.parts?.map((part) => part.text ?? '').join('\n').trim();
   const messages = [
     ...(systemText ? [{ role: 'system', content: systemText }] : []),
@@ -126,23 +126,22 @@ async function generateGroqContent(payload, apiKey) {
       content: (item.parts ?? []).map((part) => part.text ?? '').join('\n'),
     })),
   ];
-  const response = await fetch(GROQ_URL, {
+  const response = await fetch(AGNES_URL, {
     method: 'POST',
     headers: {
       Authorization: `Bearer ${apiKey}`,
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      model: GROQ_MODEL,
+      model: AGNES_MODEL,
       messages,
-      response_format: { type: 'json_object' },
-      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 3000,
+      max_tokens: payload.generationConfig?.maxOutputTokens ?? 3000,
     }),
     signal: AbortSignal.timeout(90_000),
   });
   if (!response.ok) {
     const details = (await response.text()).slice(0, 500);
-    throw new Error(`Groq API ${response.status}: ${details}`);
+    throw new Error(`Agnes API ${response.status}: ${details}`);
   }
   return response;
 }
@@ -167,12 +166,12 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     },
   };
 
-  const groqApiKey = process.env.GROQ_API_KEY;
+  const agnesApiKey = process.env.AGNES_API_KEY;
   const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
-    const raw = provider === 'Groq'
-      ? String(data?.choices?.[0]?.message?.content ?? '').trim()
-      : data?.candidates?.[0]?.content?.parts?.map((part) => part.text ?? '').join('').trim();
+    const raw = provider === 'Gemini'
+      ? data?.candidates?.[0]?.content?.parts?.map((part) => part.text ?? '').join('').trim()
+      : String(data?.choices?.[0]?.message?.content ?? '').trim();
     if (!raw) throw new Error(`${provider} yanıtı boş döndü`);
 
     const parsed = JSON.parse(raw);
@@ -201,20 +200,20 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         geminiError = error;
-        if (!groqApiKey) throw error;
-        console.warn(`[groq] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
+        if (!agnesApiKey) throw error;
+        console.warn(`[agnes] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
       }
     }
-    if (!groqApiKey) throw geminiError ?? new Error('Gemini veya Groq API anahtarı tanımlı değil');
+    if (!agnesApiKey) throw geminiError ?? new Error('Gemini veya Agnes API anahtarı tanımlı değil');
     try {
       return {
-        article: await parseResponse(await generateGroqContent(requestPayload, groqApiKey), 'Groq'),
-        provider: 'Groq',
+        article: await parseResponse(await generateAgnesContent(requestPayload, agnesApiKey), 'Agnes'),
+        provider: 'Agnes',
       };
-    } catch (groqError) {
-      console.warn(`[groq] yedek üretim başarısız: ${groqError.message}`);
+    } catch (agnesError) {
+      console.warn(`[agnes] yedek üretim başarısız: ${agnesError.message}`);
       if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
-      throw groqError;
+      throw agnesError;
     }
   };
 
@@ -250,19 +249,19 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   }
 
   // A short Gemini response can be content-safe but still too condensed.
-  // Let the configured secondary provider attempt the same source-bounded
-  // expansion once, while retaining the longest valid draft.
-  if (bestWordCount < 600 && groqApiKey && firstResult.provider !== 'Groq' && fullerProvider !== 'Groq') {
+  // Let Agnes attempt one source-bounded expansion, while retaining the longest draft.
+  if (bestWordCount < 600 && agnesApiKey
+      && firstResult.provider !== 'Agnes' && fullerProvider !== 'Agnes') {
     try {
-      const groqDraft = await parseResponse(await generateGroqContent(fullerPayload, groqApiKey), 'Groq');
-      const groqWordCount = groqDraft.body.split(/\s+/u).filter(Boolean).length;
-      if (groqWordCount > bestWordCount) {
-        console.log(`[groq] Uzun haber taslağı ${bestWordCount} kelimeden ${groqWordCount} kelimeye genişletildi.`);
-        best = groqDraft;
-        bestWordCount = groqWordCount;
+      const agnesDraft = await parseResponse(await generateAgnesContent(fullerPayload, agnesApiKey), 'Agnes');
+      const agnesWordCount = agnesDraft.body.split(/\s+/u).filter(Boolean).length;
+      if (agnesWordCount > bestWordCount) {
+        console.log(`[agnes] Uzun haber taslağı ${bestWordCount} kelimeden ${agnesWordCount} kelimeye genişletildi.`);
+        best = agnesDraft;
+        bestWordCount = agnesWordCount;
       }
     } catch (error) {
-      console.warn(`[groq] uzun sürüm denemesi başarısız; en uzun geçerli taslak korunuyor: ${error.message}`);
+      console.warn(`[agnes] uzun sürüm denemesi başarısız; en uzun geçerli taslak korunuyor: ${error.message}`);
     }
   }
   if (bestWordCount > firstWordCount) {
