@@ -60,6 +60,7 @@ function normalizeHeadline(headline) {
 }
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+const GROQ_API_KEY = process.env.GROQ_API_KEY;
 const UNSPLASH_ACCESS_KEY = process.env.UNSPLASH_ACCESS_KEY;
 const ONESIGNAL_APP_ID = process.env.ONESIGNAL_APP_ID;
 const ONESIGNAL_REST_API_KEY = process.env.ONESIGNAL_REST_API_KEY;
@@ -322,8 +323,8 @@ async function createRssFallback(raw) {
 }
 
 async function main() {
-  if (!GEMINI_API_KEY) {
-    console.log('[main] GEMINI_API_KEY tanımlı değil — uygun RSS haberleri kısa kaynak özetiyle yayınlanacak.');
+  if (!GEMINI_API_KEY && !GROQ_API_KEY) {
+    console.log('[main] Gemini/Groq API anahtarı tanımlı değil — uygun RSS haberleri kısa kaynak özetiyle yayınlanacak.');
   }
 
   console.log(`[main] ${ALL_SOURCES.length} kaynak taranıyor...`);
@@ -442,7 +443,7 @@ async function main() {
   // isteklerle takılmamak için.
   const rewritten = [];
   const permanentlyRejected = [];
-  let dailyGeminiQuotaExceeded = !GEMINI_API_KEY;
+  let dailyGeminiQuotaExceeded = !GEMINI_API_KEY && !GROQ_API_KEY;
   let geminiRewriteCount = 0;
   for (const raw of brandNewRaw) {
     const videoSource = await enrichWithPublisherVideo(raw);

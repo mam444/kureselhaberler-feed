@@ -7,6 +7,8 @@
 // project's active values in Google AI Studio: https://ai.dev/rate-limit.
 const MODEL = 'gemini-3.5-flash-lite';
 const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
+const GROQ_MODEL = 'openai/gpt-oss-120b';
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 
 const SYSTEM_PROMPT = `Sen Küresel Haberler için kaynak metne sadık bir haber editörüsün. Sana bir haberin
@@ -115,6 +117,36 @@ async function generateContent(payload, apiKey, retries) {
   }
 }
 
+async function generateGroqContent(payload, apiKey) {
+  const systemText = payload.systemInstruction?.parts?.map((part) => part.text ?? '').join('\n').trim();
+  const messages = [
+    ...(systemText ? [{ role: 'system', content: systemText }] : []),
+    ...(payload.contents ?? []).map((item) => ({
+      role: item.role === 'model' ? 'assistant' : item.role,
+      content: (item.parts ?? []).map((part) => part.text ?? '').join('\n'),
+    })),
+  ];
+  const response = await fetch(GROQ_URL, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      model: GROQ_MODEL,
+      messages,
+      response_format: { type: 'json_object' },
+      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 3000,
+    }),
+    signal: AbortSignal.timeout(90_000),
+  });
+  if (!response.ok) {
+    const details = (await response.text()).slice(0, 500);
+    throw new Error(`Groq API ${response.status}: ${details}`);
+  }
+  return response;
+}
+
 export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 5) {
   const userContent = [
     `Başlık: ${headline}`,
@@ -135,17 +167,17 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     },
   };
 
-  const parseResponse = async (res) => {
+  const groqApiKey = process.env.GROQ_API_KEY;
+  const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
-    const raw = data?.candidates?.[0]?.content?.parts
-      ?.map((part) => part.text ?? '')
-      .join('')
-      .trim();
-    if (!raw) throw new Error('Gemini yanıtı boş döndü');
+    const raw = provider === 'Groq'
+      ? String(data?.choices?.[0]?.message?.content ?? '').trim()
+      : data?.candidates?.[0]?.content?.parts?.map((part) => part.text ?? '').join('').trim();
+    if (!raw) throw new Error(`${provider} yanıtı boş döndü`);
 
     const parsed = JSON.parse(raw);
     if (!parsed.headline || !parsed.body) {
-      throw new Error('Gemini yanıtı beklenen alanları içermiyor');
+      throw new Error(`${provider} yanıtı beklenen alanları içermiyor`);
     }
     return {
       headline: String(parsed.headline).trim(),
@@ -159,7 +191,28 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     };
   };
 
-  const first = await parseResponse(await generateContent(payload, apiKey, retries));
+  const requestArticle = async (requestPayload) => {
+    let geminiError = null;
+    if (apiKey) {
+      try {
+        return await parseResponse(await generateContent(requestPayload, apiKey, retries));
+      } catch (error) {
+        geminiError = error;
+        if (!groqApiKey) throw error;
+        console.warn(`[groq] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
+      }
+    }
+    if (!groqApiKey) throw geminiError ?? new Error('Gemini veya Groq API anahtarı tanımlı değil');
+    try {
+      return await parseResponse(await generateGroqContent(requestPayload, groqApiKey), 'Groq');
+    } catch (groqError) {
+      console.warn(`[groq] yedek üretim başarısız: ${groqError.message}`);
+      if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
+      throw groqError;
+    }
+  };
+
+  const first = await requestArticle(payload);
   const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
   const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
   if (sourceWordCount < MIN_SOURCE_WORDS_FOR_LONG_FORM || firstWordCount >= 600) return first;
@@ -168,13 +221,13 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   // source material. Keep the first verified rewrite if a retry fails or
   // yields a shorter result; never pad short source feeds with invented facts.
   try {
-    const fuller = await parseResponse(await generateContent({
+    const fuller = await requestArticle({
       ...payload,
       contents: [{
         role: 'user',
         parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan 600-800 kelimelik, özgün ve 7-10 paragraflı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
       }],
-    }, apiKey, retries));
+    });
     const fullerWordCount = fuller.body.split(/\s+/u).filter(Boolean).length;
     if (fullerWordCount > firstWordCount) {
       console.log(`[gemini] Uzun haber taslağı ${firstWordCount} kelimeden ${fullerWordCount} kelimeye genişletildi.`);
