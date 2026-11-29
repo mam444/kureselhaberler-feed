@@ -1,6 +1,53 @@
 {
-  "generatedAt": "2026-11-29T11:04:38.236Z",
+  "generatedAt": "2026-11-29T11:14:30.144Z",
   "articles": [
+    {
+      "id": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
+      "headline": "Rusya'nın Ukrayna'ya Düzenlediği Saldırılarda En Az 3 Kişi Yaşamını Yitirdi",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1760129957232-ce8265ad5112?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8VWtyYWluZSUyMFJ1c3NpYSUyMGNvbmZsaWN0fGVufDF8MHx8fDE3OTU5NTA4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Eugene Chystiakov",
+        "photographerUrl": "https://unsplash.com/@eugenechystiakov",
+        "unsplashUrl": "https://unsplash.com/photos/a-tall-apartment-building-with-many-windows-B3lrJG2rU00"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Ukrayna genelinde yetkililerin Pazar günü yaptığı açıklamalara göre, Rus saldırıları sonucunda en az üç kişi hayatını kaybederken bir düzineden fazla insan da yaralandı. Bu saldırılarla eş zamanlı olarak Moskova yönetimi, arka arkaya ikinci gecede de Ukrayna'ya ait 1'den fazla dronu düşürdüğünü bildirdi. Yaklaşık beş yıl önce Moskova'nın komşusuna yönelik tam kapsamlı işgaliyle başlayan savaşı sona erdirmek amacıyla ABD arabuluculuğunda yürütülen görüşmelere rağmen, iki ülke son aylarda hava saldırılarını tırmandırmış durumda.\n\nOdesa bölgesinde yerel yetkililerin verdiği bilgilere göre, gerçekleşen bir saldırı 14 katlı bir apartmanın dördüncü ve beşinci katlarında yangın çıkmasına yol açtı ve çevredeki araçlara zarar verdi. Bu olay sırasında bir kişi yaşamını yitirirken üç kişi de yaralandı. Bölgenin diğer kesimlerinde ise Ukrayna Devlet Acil Servisi'nin aktardığına göre bir çiftlik zarar gördü ve oyuncak ile ev aletlerinin bulunduğu depolarda büyük bir yangın çıktı; bu olayda da iki kişi yaralandı.\n\nZaporizhzhia kentinde ise bölgesel vali Ivan Fedorov, kentin merkezine isabet eden güdümlü hava bombalarının ardından kurtarma ekiplerinin enkaz altından 14 yaşında bir kız çocuğunu sağ olarak çıkardığını duyurdu. Düzenlenen bu saldırıda çocuğun annesi hayatını kaybederken iki kişi de yaralandı. Vali Fedorov, saldırının evleri yıktığını ve diğer binalarda hasara yol açtığını belirtti.\n\nOrta Ukrayna'daki Poltava bölgesinde bulunan Kremenchuk kentinde ise Cumartesi günü geç saatlerde bir Rus dronu bir apartmanın avotlusuna isabet etti. Bölgesel vali Vitalii Dyakivnych, bu olay sonucunda bir kişinin hayatını kaybettiğini ve altı kişinin yaralandığını bildirdi.\n\nUkrayna hava kuvvetleri, Rusya'nın gece boyunca Ukrayna'ya 140 dron fırlattığını açıkladı. Pazar günü yayımlanan ön verilere göre, bu araçların 101'i düşürüldü veya etkisiz hale getirildi. Öte yandan Rusya Savunma Bakanlığı Pazar günü yaptığı açıklamada, hava savunma sistemlerinin gece boyunca 19 Rus bölgesi ile Rus kontrolü altındaki Kırım üzerinde 1.017 Ukrayna dronunu engellediğini bildirdi. Bakanlık, toplamda kaç dron fırlatıldığı veya kaçının hedefine ulaştığı konusunda bilgi vermedi.\n\nRusya'nın sınır bölgesi Belgorod'daki yerel yetkililer, Ukrayna'ya ait bir dron saldırısı sonucunda beş kişinin yaralandığını Pazar günü duyurdu. Bu saldırılar, bakanlığın savaşın başlangıcından bu yana bildirilen en yüksek sayı kampındakilerden biri olarak cumartesi gecesi sabaha karşı 1.246 Ukrayna dronunun düşürüldüğünü açıklamasından bir gün sonra gerçekleşti.",
+      "highlights": [
+        "Rus saldırıları Ukrayna genelinde en az 3 kişinin ölümüne yol açtı.",
+        "Moskova, peş peşe iki gece 1.000'den fazla Ukrayna dronunun düşürüldüğünü açıkladı.",
+        "Zaporizhzhia'da güdümlü bomba saldırısında bir anne hayatını kaybetti, 14 yaşındaki kızı enkazdan sağ çıkarıldı."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
+      "publishedAt": "2026-11-29T11:06:21.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/akademik-personel-ve-lisansustu-egitimi-giris-sinavi-yapildi/4142010",
+      "headline": "2026-ALES/3 Sınavı Tamamlandı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/29/thumbs_b_c_15e006874127851b475c7fe584aa19aa.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/akademik-personel-ve-lisansustu-egitimi-giris-sinavi-yapildi/4142010"
+      },
+      "timeAgo": "9 dk önce",
+      "body": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı (2026-ALES/3) gerçekleştirildi. Sınavın tamamlanmasının ardından adayların gözü sonuç tarihine çevrildi. ÖSYM tarafından paylaşılan bilgilere göre, söz konusu sınavın sonuçları 17 Aralık tarihinde adayların erişimine açılacak ve duyurulacak.",
+      "highlights": [
+        "2026 Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavı (2026-ALES/3) ÖSYM tarafından yapıldı.",
+        "Sınav sonuçları 17 Aralık tarihinde duyurulacak."
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/akademik-personel-ve-lisansustu-egitimi-giris-sinavi-yapildi/4142010",
+      "publishedAt": "2026-11-29T11:05:32.000Z",
+      "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://abcnews.com/International/wireStory/frances-election-rules-bar-big-spenders-musk-derail-138510727",
       "headline": "Fransa'nın Seçim Finansmanı Kuralları Elon Musk Gibi Milyarderleri Engelliyor",
@@ -14107,56 +14154,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T11:24:24.099Z"
-    },
-    {
-      "id": "https://www.yenisafak.com/gundem/yds-gerceklestirildi-sinav-sonuclari-10-aralikta-duyurulacak-4875422",
-      "headline": "YDS gerçekleştirildi: Sınav sonuçları 10 Aralık'ta duyurulacak",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://images.unsplash.com/photo-1762951506321-84720460a8d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8WURTJTIwZ2VyJUMzJUE3ZWtsZSVDNSU5RnRpcmlsZGklM0ElMjBTJUM0JUIxbmF2JTIwc29udSVDMyVBN2xhciVDNCVCMSUyMDEwJTIwQXJhbCVDNCVCMWslMjd0YSUyMGR1eXVydWxhY2FrfGVufDF8MHx8fDE3OTUzNDYwNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Onur Can Elma",
-        "photographerUrl": "https://unsplash.com/@onurcanelma",
-        "unsplashUrl": "https://unsplash.com/photos/man-standing-outside-a-ferry-terminal-building-entrance-tgR5QZ3sHAA"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığınca Yabancı Dil Bilgisi Seviye Tespit Sınavı (2026-YDS/2) yapıldı. Sınavın sonuçları 10 Aralık'ta duyurulacak.",
-      "highlights": [
-        "2026-YDS/2 sınavı Türkiye, Lefkoşa ve Bişkek'te toplam 89 merkezde yapıldı.",
-        "Sınav 137 bin 331 adayın katılımıyla 5 dilde ve 80 sorudan oluştu.",
-        "Sınav sonuçları 10 Aralık'ta açıklanacak."
-      ],
-      "externalUrl": "https://www.yenisafak.com/gundem/yds-gerceklestirildi-sinav-sonuclari-10-aralikta-duyurulacak-4875422",
-      "publishedAt": "2026-11-22T11:12:10.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T11:20:28.900Z"
-    },
-    {
-      "id": "https://www.aljazeera.com/sports/2026/11/22/lionel-messi-inter-miami-yellow-red-card-mls-playoffs?traffic_source=rss",
-      "headline": "Messi rakibinin yüzüne top fırlattı, Inter Miami mağlubiyetinde kırmızı kart görmekten kurtuldu",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1671016233693-53162078ca1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8TGlvbmVsJTIwTWVzc2l8ZW58MXwwfHx8MTc5NTM0NjY2OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "磊 周",
-        "photographerUrl": "https://unsplash.com/@dwlly",
-        "unsplashUrl": "https://unsplash.com/photos/messi-jersey-with-blue-white-stripes-39PRqQsMUcw"
-      },
-      "timeAgo": "17 dk önce",
-      "body": "MLS Kupası play-off karşılaşmasında Inter Miami, Columbus'a karşı sahadan 3-0'lık mağlubiyetle ayrıldı. Mücadelenin içinde tartışma yaratan bir taç atışı yaşandı. Inter Miami forması giyen Lionel Messi, rakibinin yüzüne topu fırlatmasına rağmen hakem tarafından kırmızı kartla cezalandırılmadı. Yıldız futbolcu bu pozisyonda kart görmekten kaçındı. Karşılaşma sonucunda Miami ekibi rakibine mağlup olarak sahadan ayrıldı.",
-      "highlights": [
-        "Inter Miami, Columbus karşısında 3-0 mağlup oldu",
-        "Lionel Messi tartışmalı taç atışında rakibinin yüzüne top fırlattı",
-        "Messi pozisyonda kırmızı kart görmekten kurtuldu"
-      ],
-      "externalUrl": "https://www.aljazeera.com/sports/2026/11/22/lionel-messi-inter-miami-yellow-red-card-mls-playoffs?traffic_source=rss",
-      "publishedAt": "2026-11-22T11:07:30.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T11:34:18.648Z"
     }
   ],
   "rejectedIds": [
@@ -14402,6 +14399,7 @@
     "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
     "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
     "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss"
   ]
 }
