@@ -1,5 +1,6 @@
-// KureselHaberler Flutter uygulamasındaki lib/services/news_service.dart ile
-// aynı kaynak listesi — kaynak paritesini korumak için burada tekrar tanımlanır.
+// Public publisher feeds used to build docs/haberler.json. The website and
+// Android app consume this shared generated feed rather than fetching RSS
+// endpoints independently.
 
 export const TURKISH_SOURCES = [
   { url: 'https://www.aa.com.tr/tr/rss/default?cat=guncel', name: 'Anadolu Ajansı', domain: 'aa.com.tr', defaultCategory: 'Gündem' },
@@ -33,6 +34,18 @@ export const TURKISH_SOURCES = [
   { url: 'https://feeds.bbci.co.uk/turkce/rss.xml', name: 'BBC Türkçe', domain: 'bbc.com', defaultCategory: 'Dünya' },
   { url: 'https://rss.dw.com/xml/rss-tur-all', name: 'DW Türkçe', domain: 'dw.com', defaultCategory: 'Dünya' },
   { url: 'https://tr.euronews.com/rss', name: 'Euronews', domain: 'euronews.com', defaultCategory: 'Dünya' },
+  // Additional active publisher feeds, smoke-checked against the RSS parser.
+  { url: 'https://www.diken.com.tr/feed/', name: 'Diken', domain: 'diken.com.tr', defaultCategory: 'Gündem' },
+  { url: 'https://medyascope.tv/feed/', name: 'Medyascope', domain: 'medyascope.tv', defaultCategory: 'Gündem' },
+  { url: 'https://www.ntvspor.net/rss/anasayfa', name: 'NTV Spor', domain: 'ntvspor.net', defaultCategory: 'Spor' },
+  { url: 'https://www.fotomac.com.tr/rss/anasayfa.xml', name: 'Fotomaç', domain: 'fotomac.com.tr', defaultCategory: 'Spor' },
+  { url: 'https://webrazzi.com/feed', name: 'Webrazzi', domain: 'webrazzi.com', defaultCategory: 'Teknoloji' },
+  { url: 'https://shiftdelete.net/feed', name: 'ShiftDelete', domain: 'shiftdelete.net', defaultCategory: 'Teknoloji' },
+  { url: 'https://www.donanimhaber.com/rss/tum/', name: 'DonanımHaber', domain: 'donanimhaber.com', defaultCategory: 'Teknoloji' },
+  { url: 'https://www.webtekno.com/rss.xml', name: 'Webtekno', domain: 'webtekno.com', defaultCategory: 'Teknoloji' },
+  { url: 'https://www.technopat.net/feed/', name: 'Technopat', domain: 'technopat.net', defaultCategory: 'Teknoloji' },
+  { url: 'https://www.bloomberght.com/rss', name: 'Bloomberg HT', domain: 'bloomberght.com', defaultCategory: 'Ekonomi' },
+  { url: 'https://www.ekonomidunya.com/rss', name: 'Ekonomi Dünya', domain: 'ekonomidunya.com', defaultCategory: 'Ekonomi' },
 ].map((s) => ({ ...s, lang: 'tr' }));
 
 export const INTERNATIONAL_SOURCES = [
