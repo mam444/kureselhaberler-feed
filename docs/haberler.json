@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-11-29T09:04:30.633Z",
+  "generatedAt": "2026-11-29T09:24:40.514Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/video/hava-durumu/cnn-turk-hava-durumu/hava-durumu-29-11-2026-3499235",
+      "headline": "Hava Durumu (29-11-2026)",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0bc5ee4e094da32235d24f.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/video/hava-durumu/cnn-turk-hava-durumu/hava-durumu-29-11-2026-3499235"
+      },
+      "videoEmbedUrl": "https://www.cnnturk.com/video/embed/?vid=3499235",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:32.535Z",
+      "timeAgo": "şimdi",
+      "body": "Türkiye genelinde 29 Kasım 2026 tarihinde etkili olan hava durumu koşulları, CNN Türk kaynaklı verilere göre bölgelere göre değişiklik göstermektedir. Marmara Bölgesi'nde sağanak yağışlar etkisini sürdürürken, gündüz saatlerinde ölçülen hava sıcaklıkları İstanbul'da 10 derece, Edirne'de 4 derece, Bursa ve Kocaeli'de ise 12 derece seviyelerinde kaydedilmiştir. Meteorolojik beklentilere göre, bölgede pazartesi günü sıcaklıkların 3 ila 4 derece daha azalması öngörülmektedir.\n\nEge Bölgesi genelinde ise parçalı bulutlu bir gökyüzü hâkimiyetini sürdürmektedir. Bu bölgedeki yerleşim yerlerinde gündüz sıcaklıkları İzmir ve Denizli'de 17 derece, Muğla'da 18 derece ve Afyonkarahisar'da 12 derece olarak ölçülmüştür. Parçalı bulutlu hava koşullarının gün boyunca Ege genelinde etkisini sürdürdüğü bildirilmiştir.\n\nAkdeniz Bölgesi'nde ise sağanak yağışlı bir hava etkili olmaktadır. Bölgedeki illerden Antalya'da gündüz sıcaklığı 24 dereceyi bulurken, Adana'da 18 derece ve Kahramanmaraş'ta 13 derece olarak kayıtlara geçmiştir. Yapılan tahminlere göre, Akdeniz genelindeki bu sağanak yağışların pazartesi günü itibarıyla etkisini yitirmesi beklenmektedir.\n\nİç Anadolu Bölgesi'nde genel olarak parçalı bulutlu hava görülmekle birlikte, yer yer doğu kesimlerde yağışların da etkili olduğu belirtilmiştir. Gündüz sıcaklıkları Ankara'da 10 derece, Eskişehir'de 9 derece ve Kayseri'de 12 derece civarındadır. Pazartesi günü için İç Anadolu genelinde sıcaklıklarda 4 ile 10 derece arasında değişen belirgin bir düşüş yaşanacağı tahmin edilmektedir.\n\nKaradeniz Bölgesi genelinde ise yağışlı bir hava tipi etkisini göstermektedir. Bölge genelindeki illerden Bolu'da gündüz sıcaklığı 8 derece, Samsun'da 12 derece ve Trabzon'da 15 derece olarak ölçülmüştür. Yağışlı havanın Karadeniz genelinde sürdüğü aktarılmıştır.\n\nDoğu Anadolu Bölgesi'nde de yağışlar görülmekte olup, özellikle kuzey kesimlerde bu yağışların karla karışık yağmura dönmesi beklenmektedir. Bölgede günün en yüksek sıcaklıkları Kars ve Malatya'da 9 derece, Elazığ ve Hakkari'de ise 12 derece olarak kaydedilmiştir.\n\nGüneydoğu Anadolu Bölgesi'nde sağanak yağışlı bir hava etkisini sürdürmektedir. Bölge genelinde gündüz sıcaklıklarının 10 ile 15 derece arasında değiştiği bildirilmiştir. Türkiye genelindeki bu hava durumu verileri, 29 Kasım 2026 tarihinde CNN Türk tarafından paylaşılmıştır.",
+      "highlights": [
+        "Marmara Bölgesi'nde sağanak yağışlar etkili oluyor.",
+        "Akdeniz Bölgesi'nde sağanak yağışların pazartesi günü etkisini yitirmesi bekleniyor.",
+        "Doğu Anadolu'da yağışların kuzey kesimlerde karla karışık yağmura dönmesi bekleniyor."
+      ],
+      "externalUrl": "https://www.cnnturk.com/video/hava-durumu/cnn-turk-hava-durumu/hava-durumu-29-11-2026-3499235",
+      "publishedAt": "2026-11-29T09:29:23.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "headline": "İsrail'in liderlik rakipleri seçim çıkmazını aşmak için görüşmelere başladı",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "9 dk önce",
+      "body": "İsrail'in geçici Başbakanı Binyamin Netanyahu ile muhalefet lideri Gadi Eisenkot, geçen ay gerçekleştirilen seçimlerin ardından ortaya çıkan siyasi çıkmazı ortadan kaldırmak amacıyla görüşmeler yürütüyor. Ekim ayında yapılan seçimlerde Netanyahu'nun bloğu 53 sandalye elde ederken, Eisenkot'un dört partiden oluşan bloğu 48 sandalye kazandı. Bu sonuçlar, her iki tarafın da 120 sandalyeli Knesset'te çoğunluğu sağlamaktan uzak kalmasına yol açtı.\n\nCumartesi günü Binyamin Netanyahu, başbakanlık makamının sırayla değiştirilmesini içeren bir ulusal birlik hükümeti kurulması teklifinde bulundu. Netanyahu, Gadi Eisenkot'un ilk olarak başbakanlık görevini üstlenmesini kabul edeceğini açıkladı. Gadi Eisenkot'un bir yönetim oluşturması için önünde, 6 Aralık tarihinde sona erecek olan bir haftalık bir süre bulunuyor.\n\nNetanyahu, cumartesi günü X platformunda yaptığı paylaşımda, bir lider olarak taşıdığı sorumluluğun kendisini her şeyi bir kenara bırakmaya mecbur kıldığını ifade etti. Bu kapsamda en büyük parti ilkesini de bir tarafa bırakacağını belirten Netanyahu, dönem başında Eisenkot'un ilk başbakan olarak görev yapmasını kabul edeceğini, kendisinin ise bu sürecin başlangıcında alternatif başbakan olarak görev alacağını kaydetti.\n\nEski genelkurmay başkanı olan Gadi Eisenkot, Netanyahu'nun bu çağrısına karşılık vererek onu samimi ve hızlandırılmış müzakerelere davet etti. Bu gelişme, Eisenkot'un cuma günü Netanyahu'nun sağcı Likud partisinin yeni seçimlerin önünü açmak amacıyla koalisyon görüşmelerini kasıtlı olarak yavaşlattığını yönündeki suçlamalarının ardından yaşandı.\n\nİsrail Cumhurbaşkanı Isaac Herzog, 27 Ekim'deki seçimlerin ardından geçen hafta içerisinde tüm siyasi partilerle istişarelerde bulunduğunu belirtti. Herzog, hükümeti kurma görevini 28 gün içerisinde tamamlaması için Gadi Eisenkot'a verdi. Eisenkot, Netanyahu'yu iktidardan uzaklaştıracak bir koalisyon kurmaya çalışırken, ihtiyaç duyduğu çoğunluğa ulaşma yolunda bazı ilerlemeler kaydetti ve iki partiyle koalisyon anlaşmaları imzaladı.\n\nBuna karşın, Arap partileriyle çalışma konusundaki muhalefet veultra-ortodoks partilerle bir anlaşmaya varılmasındaki zorluklar, Eisenkot'un çabalarını şimdiye kadar sekteye uğrattı. Seçimlerde, Arap seçmenlerin katılımındaki artışın ardından Birleşik Arap Listesi ve Ortak Liste adındaki iki Arap ittifakı toplamda benzeri görülmemiş bir şekilde 19 sandalye kazandı. Bu durum, Arap partilerinin iktidara kimin geleceği konusunda belirleyici bir etkiye sahip olabileceği anlamına geliyor; ancak Yahudi partilerinin neredeyse tamamı, seçimler öncesinde hükümet kurmak için bu partilerle çalışmayacaklarına dair taahhütte bulunmuştu.\n\nNetanyahu cumartesi günkü açıklamasında, birlik hükümeti teklifinde bulunmasının gerekçesini varoluşsal tehlikenin büyüklüğü ve bu tehlikeyle başa çıkma kapasitesine sahip olmayan bir hükümetin kurulma ihtimali olarak açıkladı. Bu açıklamaya yanıt veren Eisenkot, Likud partisinin gerçek bir birliğe hazır olması durumunda, önümüzdeki 24 saat içinde niyetlerinin ciddiyetini değerlendirmeye hazır olduğunu belirtti.\n\nMerkez siyaset çizgisindeki Yashar partisinin lideri olan Eisenkot, müzakerelerin geçen pazar günü Netanyahu'ya iletilen ve şu ana kadar herhangi bir yanıt alınamadığı ifade edilen detaylı bir teklif üzerinden yürütüleceğini dile getirdi.",
+      "highlights": [
+        "Netanyahu ve Eisenkot, ekim ayındaki seçimin ardından yaşanan çıkmazı aşmak için görüşüyor.",
+        "Netanyahu, başbakanlığın ilk sırada Eisenkot tarafından yürütüleceği bir ulusal birlik hükümeti teklif etti.",
+        "Eisenkot'un hükümeti kurmak için 6 Aralık'a kadar süresi bulunuyor."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T09:15:55.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.trthaber.com/haber/ekonomi/emlak-vergisi-odemesinde-son-gun-yarin-964786.html",
       "headline": "Emlak vergisi ödemesinde son gün yarın",
@@ -1044,7 +1094,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/kayseride-ogretmenlerin-dikkati-faciayi-onledi-bogazina-yemek-kacan-ogrenciyi-kurtardilar-4877309"
       },
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "timeAgo": "5 dk önce",
       "body": "Kayseri'nin Melikgazi ilçesinde bulunan Özkar Özel Eğitim Uygulama Merkezi'nde boğazına yemek kaçan öğrenci, öğretmenlerinin dikkati sayesinde büyük bir tehlike atlattı. Olay, Erenköy Mahallesi'ndeki okulda meydana geldi. Öğle yemeğinin ardından sınıfına giden öğrencinin boğazına yemek kaçtı. Bir anda duraksayan öğrenci nefes almakta güçlük çekmeye başladı.Öğrencinin nefes almakta zorlandığını fark eden Özel Eğitim Öğretmeni Elif Burcu Korkmaz ile Beden Eğitimi Öğretmeni Ercan Erbaş, hızla harekete geçti. İki öğretmen, öğrenciye Heimlich manevrası uygulayarak solunum yolundaki tıkanıklığın giderilmesini sağladı.Öğretmenlerinin zamanında müdahalesinin ardından öğrenci yeniden rahat nefes almaya başladı. Öğretmenlerin öğrenciyi fark ettiği…",
       "highlights": [],
@@ -2386,7 +2436,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/batum-havalimaninda-turk-taraftarlara-yeni-provokasyon-israilli-aile-bayrak-acip-tahrik-etti-4877483"
       },
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "timeAgo": "1 dk önce",
       "body": "UEFA Avrupa Ligi 5. hafta maçında İsrail temsilcisi Hapoel Beer Sheva ile Gürcistan'ın Batum kentinde karşılaşan ve sahadan 2-1 galip ayrılan Beşiktaş'ı destekleyen siyah-beyazlı taraftarlar, dönüş yolculuğu sırasında Batum Havalimanı'nda provokasyonla karşılaştı.\n\nTürkiye'ye dönmek için havalimanı terminalinde bekleyen Türk vatandaşlarına yönelen İsrailli bir aile, İsrail bayrağı açıp Hapoel Beer Sheva atkısı sallayarak tahrik edici hareketlerde bulundu. Bu durum terminalde tansiyonun yükselmesine ve gerginliğe yol açtı.\n\nOlayların büyümesini engellemek isteyen havalimanı polisleri müdahale ederek provokasyonu gerçekleştiren İsrailli iki kişiyi gruptan uzaklaştırdı ve ayrı bir bölmeye aldı.\n\nÖte yandan, Batum'daki karşılaşma sırasında da stadyum tribünlerinde olaylar çıkmıştı. Beşiktaşlı taraftarların tribünde Filistin bayrağı ve pankartlar açması üzerine Gürcistan polisi biber gazı ve copla müdahale etmiş, bu durum arbedeye neden olmuştu. Yaşananların ardından İstanbul Sabiha Gökçen Havalimanı'na inen Beşiktaş kafilesi, HEAŞ ekipleri tarafından apronda su takı ile karşılanmıştı.",
       "highlights": [
@@ -4295,7 +4345,7 @@
         "photographerUrl": "https://unsplash.com/@javotrueba",
         "unsplashUrl": "https://unsplash.com/photos/woman-carrying-white-and-green-textbook-iQPr1XkF5F0"
       },
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "timeAgo": "2 sa önce",
       "body": "Rishikesh Kumar, IIT'ye girmeyi başarmıştı ancak aylar sonra şüpheli bir intihar sonucu hayatını kaybetti. Bu trajik olay, öğrencilere sağlanan destek mekanizmaları hakkındaki soru işaretlerini yeniden alevlendirdi. Yaşanan ölüm, Hindistan'daki bu prestijli kurumlarda eğitim gören öğrencilerin karşılaştığı zorlukları ve destek sistemlerindeki boşlukları gündeme getirdi. Konuyla ilgili endişeler ve tartışmalar devam ediyor.",
       "highlights": [
@@ -4641,7 +4691,7 @@
         "sourceName": "CNN Türk",
         "sourceUrl": "https://www.cnnturk.com/video/finans-haberler/sermaye-piyasasi-kanunu-degisiyor-calisma-tamamlandi-iste-detaylar-3498954"
       },
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "timeAgo": "şimdi",
       "body": "Fon piyasasında meydana gelen sorunların ardından sermaye piyasasını güçlendirmek amacıyla önemli bir adım atılıyor. Konuya ilişkin Sermaye Piyasası Kanunu'nda yapılması öngörülen değişikliklere dair çalışmaların tamamlandığı bildirildi. Hazırlanan yeni düzenlemenin yakın bir zamanda Meclis Başkanlığına sunulması bekleniyor.",
       "highlights": [
@@ -4791,7 +4841,7 @@
         "photographerUrl": "https://unsplash.com/@sammannfilms",
         "unsplashUrl": "https://unsplash.com/photos/people-in-a-white-boat-during-daytime-41eo5e8jW08"
       },
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "timeAgo": "10 dk önce",
       "body": "İspanya Askeri Acil Durum Birimi, El Hierro adasına karaya çıkarılan göçmenleri tedavi etmek amacıyla bölgeye gönderildi. Kanarya Adaları'na yüzlerce göçmenin ulaşmasının ardından yetkililer harekete geçti. Göçmenlerin ada kıyılarına getirilmesiyle birlikte sağlık müdahaleleri ve yardım çalışmaları başlatıldı. İspanyol ekipler, sahile ulaşan kişilerin sağlık durumlarıyla ilgilenmek üzere sahada görev yapıyor.",
       "highlights": [
@@ -6429,7 +6479,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T08:54:21.101Z",
       "imageSearchAttemptedAt": "2026-11-26T16:14:22.334Z",
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -6803,7 +6853,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T10:04:15.903Z",
       "imageSearchAttemptedAt": "2026-11-25T17:24:30.478Z",
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z"
     },
     {
       "id": "https://www.aljazeera.com/sports/liveblog/2026/11/25/sporting-lisbon-vs-manchester-united-live-uefa-champions-league?traffic_source=rss",
@@ -7150,7 +7200,7 @@
       "lang": "en",
       "sourceTextAttemptedAt": "2026-11-28T13:55:47.025Z",
       "imageSearchAttemptedAt": "2026-11-27T07:29:26.140Z",
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "videoCoverAttemptedAt": "2026-11-27T07:29:26.140Z"
     },
     {
@@ -7996,7 +8046,7 @@
       "isBreaking": false,
       "lang": "en",
       "sourceTextAttemptedAt": "2026-11-25T09:38:35.637Z",
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z"
     },
     {
       "id": "https://www.cnnturk.com/dunya/kolombiyada-silahli-saldiri-25-kisi-rehin-alindi-3497702",
@@ -8385,7 +8435,7 @@
       "isBreaking": false,
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-11-25T17:24:30.478Z",
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z",
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -8468,7 +8518,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en",
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z"
     },
     {
       "id": "https://www.france24.com/en/senegal-reinstated-as-afcon-2025-winners",
@@ -8574,7 +8624,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en",
-      "videoEmbedAttemptedAt": "2026-11-29T03:21:15.134Z"
+      "videoEmbedAttemptedAt": "2026-11-29T09:24:25.843Z"
     },
     {
       "id": "https://www.france24.com/en/asia-pacific/20261124-un-condemns-iran-flogging-singer-parastoo-ahmadi",
@@ -14053,127 +14103,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T11:14:16.944Z"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/galeri-goc-etmesi-bekleniyordu-tezgaha-geri-geldi-25-yillik-balikciyim-boyle-bir-durum-gormedim-1752044",
-      "headline": "Göç etmesi bekleniyordu, tezgaha geri geldi: 25 yıllık balıkçıyım böyle bir durum görmedim",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1507991426709-5bbee2c6a189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8ZmlzaCUyMG1hcmtldHxlbnwxfDB8fHwxNzk1MzM5NDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Duangphorn Wiriya",
-        "photographerUrl": "https://unsplash.com/@ph_an_tom",
-        "unsplashUrl": "https://unsplash.com/photos/edible-fish-on-crate-lot-vJzsb8W2lhQ"
-      },
-      "timeAgo": "1 dk önce",
-      "body": "Karadeniz'de palamut sezonunun bittiği düşünülürken balıkçıların ağlarına yeniden takılmaya başlayan palamutlar tezgahlarda bolluk yaşanmasına yol açtı. Normal şartlarda bu dönemde göç etmesi beklenen palamudun boğazdan geri dönerek yeniden Karadeniz'e yönelmesi balıkçıları şaşırtti. Trabzon'daki balıkçı esnafı Ahmet Çoğalmış, palamut bolluğunun halen devam ettiğini belirterek bu durumun 15-20 gün daha sürebileceğini ifade etti. Çoğalmış, normalde balığın boğazdan çıkıp okyanusa girmesi gerektiğini ancak bu yıl palamudun boğazdan geri döndüğünü söyledi.\n\nPalamut bolluğunun diğer balık çeşitlerini de etkilediğini belirten Çoğalmış, yaklaşık 1 kilogram ağırlığındaki palamutların tanesinin 100-125 TL arasında satıldığını kaydetti. Hamsinin kilogram fiyatının 400 TL'ye ulaştığına dikkat çeken Çoğalmış, palamudun ekonomik olması dolayısıyla vatandaşlarca tercih edilmeyi sürdürdüğünü aktardı.\n\nBir diğer balıkçı esnafı Emin Avcı ise 25 yıllık meslek hayatı boyunca böyle bir duruma ve bolluğa hiç rastlamadığını dile getirdi. Avcı, palamudun çoktan göç etmesi gerektiğini belirterek avlanmanın hala sürdüğünü vurguladı.\n\nVatandaşların palamuda gösterdiği ilginin sezonun ilk dönemine kıyasla azaldığını ifade eden Avcı, insanların palamudu yediğini, tuzladığını ve dondurucuya attığını belirtti. Palamut avının bitecek gibi görünmediğini ve uzun süre devam edeceğini düşündüğünü ekledi.\n\nTezgahlarda palamut 100-125 TL arasında satılırken, diğer bazı balık çeşitlerinin kilogram fiyatları ise istavrit için 150 TL, hamsi için 400 TL, mezgit, çinekop ve barbun için ise 600 TL olarak belirlendi.",
-      "highlights": [
-        "Palamut normalde göç etmesi gerekirken boğazdan geri dönerek Karadeniz'e yöneldi ve tezgahlarda yeniden bolluk yaşandı.",
-        "Yaklaşık 1 kilogram ağırlığındaki palamudun tanesi 100-125 TL arasında satılıyor.",
-        "Hamsinin kilogram fiyatı 400 TL'yi bulurken, istavrit 150 TL, mezgit, çinekop ve barbun ise 600 TL'den alıcı buluyor."
-      ],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/galeri-goc-etmesi-bekleniyordu-tezgaha-geri-geldi-25-yillik-balikciyim-boyle-bir-durum-gormedim-1752044",
-      "publishedAt": "2026-11-22T09:23:01.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no?at_medium=RSS&at_campaign=rss",
-      "headline": "Güney Kore Eğitim Bakanı kopya skandalı nedeniyle istifa etti",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://images.unsplash.com/photo-1578648693974-9438ebc063bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8U291dGglMjBLb3JlYSUyMGV4YW18ZW58MXwwfHx8MTc5NTM0MDY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Skyler W",
-        "photographerUrl": "https://unsplash.com/@skylerw",
-        "unsplashUrl": "https://unsplash.com/photos/statue-of-sejong-the-great-in-south-korea-KMJbSDVWNZY"
-      },
-      "timeAgo": "24 dk önce",
-      "body": "Güney Kore Eğitim Bakanı Choi Kyo-jin, ülkeyi sarsan sınavda kopya skandalının ardından istifa etti. Choi, perşembe günü yapılan Suneung adlı yıllık üniversite giriş sınavında yapay zeka destekli kopyayı önlemeyi amaçlayan son dakika önlemlerinin neden olduğu karışıklığın tüm sorumluluğunu üstlendiğini belirtti. Güney Kore'nin Yonhap haber ajansının aktardığına göre Choi pazar günü yaptığı açıklamada, sorumlu bakan olarak hazırlıksız yakalandıkları eleştirisinden kaçamayacağına inandığını, sınavın sona ermesiyle birlikte derin bir sorumluluk hissederek istifasını sunduğunu ifade etti. Güney Kore Devlet Başkanı Lee Jae Myung, Choi'nin istifasını kabul etti.\n\nBir hafta önce, ulusal vergi muhasebesi sınavında birinci olan kişinin mini kamera, cep telefonu ve yapay zeka araçları kullandığını itiraf etmesi yetkilileri harekete geçirmişti. Yaklaşık 500 bin öğrencinin katıldığı bu yılki Suneung sınavında yetkililer, yetkisiz akıllı cihazlar bulunduran 111 aday tespit edildiğini açıkladı. Nisan ayındaki vergi muhasebesi sınavında 160 sorudan sadece birini yanlış yapan Han Won-seok'un gizli cihazlarla kopya çektiğini itiraf etmesi tartışmaları alevlendirmişti. 34 yaşındaki Han, test sorularını mikro kamera ile çekip yapay zekaya gönderdiğini ve yanıtları akıllı telefonundan kontrol ettiğini açıklamıştı.\n\nSınava günler kala yaşanan bu itiraf üzerine yetkililer acil önlemler devreye soktu. Sınav günü ülke genelindeki cep telefonlarına acil durum uyarıları gönderildi. Perşembe günü yerel saatle 08:00 ile 15:00 arasında üç uyarı gönderildi; bu uyarılar sessiz modda olan veya veri dolaşımı kullanan turistlerin telefonları dahil olmak üzere ülke genelindeki telefonların çalmasına neden oldu. Güney Kore'nin kopya çekenleri yakalamak için ulusal afet uyarı sistemini ilk kez kullandığı belirtildi. Ayrıca adayların gömlek ve ceket düğmelerini kapatmaları istendi ve gözlük denetimleri yapıldı.\n\nSınav sistemi üzerinde reform çağrısında bulunan Devlet Başkanı Lee Jae Myung'un istifayı kabul etmesinin ardından, dokuz saate kadar süren ve milyonlarca Güney Korelinin kariyerinde büyük rol oynayan Suneung sınavı sürecindeki tartışmalar ve alınan tedbirler ülke gündemindeki yerini koruyor.",
-      "highlights": [
-        "Güney Kore Eğitim Bakanı Choi Kyo-jin sınavda kopya skandalı nedeniyle istifa etti.",
-        "Devlet Başkanı Lee Jae Myung bakanın istifasını kabul etti.",
-        "Bu yılki Suneung sınavında yetkisiz akıllı cihazlar taşıyan 111 aday tespit edildi."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-22T09:20:45.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.theguardian.com/politics/live/2026/nov/22/andy-burnham-brexit-theresa-may-michael-gove-latest-news-updates",
-      "headline": "Theresa May'den Andy Burnham'a Brexit Açıklaması: 'İlerlemeli'",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1605807357143-edd7bbfb1067?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8VUslMjBwb2xpdGljc3xlbnwxfDB8fHwxNzk1MzM4ODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Maxim Hopman",
-        "photographerUrl": "https://unsplash.com/@nampoh",
-        "unsplashUrl": "https://unsplash.com/photos/us-a-flag-under-white-clouds-VweMmg8XMfw"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "Birleşik Krallık siyasetinde pazar günkü tartışmaların odak noktasında, Cuma günü AB ile ticaret, seyahat, emisyonlar ve gençler için vizeler konularında yapılan büyük anlaşmalar yer alıyor. Andy Burnham, bu anlaşmaların yıllar önce kırılan köprülerin yeniden inşa edilmesi yönünde ilk adımlar olduğunu belirtti. Bloka yeniden katılmaya destek veren Burnham, tüm seçeneklerin masada olduğunu ancak İngiliz halkını ikna etmek ve 27 ülkeden oluşan bloğun oybirliğini sağlamak için uzun bir yol bulunduğunu vurguladı.\n\nEleştirmenler ise bu çabanın ne kadar zorlu olabileceği konusunda uyarılarda bulundu. 2019 yılında hükümeti Brexit yüzünden düşen eski Başbakan Theresa May, BBC'ye yaptığı açıklamada boşanmanın bittiğini ve Burnham'ın ilerlemesi gerektiğini ifade etti. Bu röportajın Laura Kuenssberg'in programında yayınlanacağı belirtildi.\n\nDiğer yandan Sky ekranlarında, Brexit yanlısı Michael Gove'un Reform Partisi ve Muhafazakâr Parti muhaliflerinin yanı sıra Avrupa İlişkileri Bakanı'nı konuk ettiği bildirildi. Siyaset blogunda bu yorumların özetleneceği aktarıldı.",
-      "highlights": [
-        "Cuma günü AB ile ticaret, seyahat, emisyonlar ve vizeler konusunda büyük anlaşmalar yapıldı.",
-        "Eski Başbakan Theresa May, Brexit boşanmasının bittiğini belirterek Andy Burnham'ın ilerlemesi gerektiğini söyledi."
-      ],
-      "externalUrl": "https://www.theguardian.com/politics/live/2026/nov/22/andy-burnham-brexit-theresa-may-michael-gove-latest-news-updates",
-      "publishedAt": "2026-11-22T09:09:22.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T09:24:18.213Z"
-    },
-    {
-      "id": "https://www.haberturk.com/gundem/hamile-kadini-doner-bicagiyla-yaraladi-korkunc-ifade-3929180",
-      "headline": "Hamile kadını döner bıçağıyla yaralayan Murat U.'nun ifadesi ortaya çıktı",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1729979405758-fe8a3b1c3e6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8cG9saWNlJTIwa25pZmUlMjBjcmltZXxlbnwxfDB8fHwxNzk1MzM4ODc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Erik Mclean",
-        "photographerUrl": "https://unsplash.com/@introspectivedsgn",
-        "unsplashUrl": "https://unsplash.com/photos/a-knife-sticking-out-of-the-side-of-a-building-3gPsldN7_mQ"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "Bursa'nın Gemlik ilçesinde bir telefon mağazasında çalışan 4 aylık hamile Berna A.'yı döner bıçağıyla yaralayan Murat U.'nun savcılıktaki ifadesi ortaya çıktı. Olay, 22 Ekim'de Hamidiye Mahallesi İstiklal Caddesi'ndeki bir telefon mağazasında meydana geldi. \n\nİddiaya göre, mağazada çalışan Berna A., yanında bıçakla iş yerine gelen Murat U.'nun saldırısına uğradı. Başından ve vücudunun çeşitli yerlerinden yaralanan Berna A., iş yerinden birinin müdahalesinin ardından yakınlardaki bir banka şubesine sığınarak yardım istedi. İhbar üzerine bölgeye polis ekipleri sevk edildi. Yaralanan Berna A. ile karnındaki bebeğinin durumunun iyi olduğu ve taburcu edildiği öğrenildi. Olayın ardından kaçan şüpheli Murat U. ise polis ekiplerince yakalanarak tutuklandı.\n\nŞüpheli Murat U. ifadesinde, 21 Ekim'de fatura ödemek için gittiği mağazada kendisine bonus parası bulunduğunun söylendiğini öne sürdü. İmzalatılan evrak karşılığında cep telefonu almadığını iddia eden Murat U., akşam saatlerinde telefonuna gelen mesajlardan adına 2 cep telefonu satışı yapılıp toplam 70 bin lira kredi kullandırıldığını öğrendiğini belirtti.\n\nİşlemi iptal ettirmek amacıyla 22 Ekim'de mağazaya gittiğini anlatan Murat U., yanında korkutmak amacıyla döner ve ekmek bıçağı götürdüğünü söyledi. Berna A.'ya vurduğu anları hatırlamadığını savunan Murat U., psikolojik ilaçlar kullandığını ve kendisini kaybettiğini öne sürdü. Murat U. ifadesinde, \"Kan gördüğüm zaman beni çekiyor. Daha çok görmek istiyorum. Halüsinasyon görüyorum\" dedi.",
-      "highlights": [
-        "Bursa'da telefon mağazası çalışanı 4 aylık hamile Berna A., döner bıçağıyla yaralandı.",
-        "Şüpheli Murat U., adına 70 bin lira krediyle cep telefonu satıldığı iddiasıyla işlem iptali için iş yerine gittiğini söyledi.",
-        "Tutuklanan Murat U.'nun ifadesinde kan gördüğünde kendini kaybettiğini ve halüsinasyon gördüğünü belirttiği öğrenildi."
-      ],
-      "externalUrl": "https://www.haberturk.com/gundem/hamile-kadini-doner-bicagiyla-yaraladi-korkunc-ifade-3929180",
-      "publishedAt": "2026-11-22T09:09:08.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/11/22/trumps-exit-strategy-may-depend-on-quietly-lifting-iran?traffic_source=rss",
-      "headline": "Trump'ın çıkış stratejisi İran ablukasının kaldırılmasına bağlı olabilir",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1569285645462-a3f9c6332d56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8RG9uYWxkJTIwVHJ1bXB8ZW58MXwwfHx8MTc5NTE5MjUyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Darren Halstead",
-        "photographerUrl": "https://unsplash.com/@darren1303",
-        "unsplashUrl": "https://unsplash.com/photos/man-wearing-donald-trump-mask-standing-in-front-of-white-house-B_vXFdzvw3g"
-      },
-      "timeAgo": "18 dk önce",
-      "body": "Amerika Birleşik Devletleri Başkanı Donald Trump'ın, ülkenin içinde bulunduğu savaşı sona erdirmek istemesi durumunda İran'a yönelik deniz ablukasını hafifletmek zorunda kalacağı belirtildi.\n\nBir analist tarafından yapılan değerlendirmeye göre, bu adım Washington yönetimi için olası bir çıkış stratejisinin merkezinde yer alabilir.\n\nSöz konusu ablukanın sessizce kaldırılmasının, çatışmaların seyrini değiştirebilecek kritik bir hamle olabileceği ifade ediliyor. Ancak sürecin nasıl işleyeceği ve stratejinin hayata geçirilip geçirilmeyeceği konusunda başka bir detay paylaşılmadı.",
-      "highlights": [
-        "Analiste göre Trump savaşı bitirmek için İran ablukasını hafifletmek zorunda kalabilir",
-        "Ablukanın kaldırılması olası bir çıkış stratejisine bağlı olabilir"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/22/trumps-exit-strategy-may-depend-on-quietly-lifting-iran?traffic_source=rss",
-      "publishedAt": "2026-11-22T09:06:27.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T09:44:24.455Z",
-      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     }
   ],
   "rejectedIds": [
