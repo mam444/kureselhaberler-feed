@@ -114,11 +114,12 @@ async function generateContent(payload, apiKey, retries) {
   }
 }
 
-export async function rewriteArticle({ headline, body, category }, apiKey, retries = 5) {
+export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 5) {
   const userContent = [
     `Başlık: ${headline}`,
     body ? `Kaynakta doğrulanabilen haber metni: ${body}` : null,
     category ? `Kategori (referans amaçlı, değiştirme): ${category}` : null,
+    editorialNote ? `Ek editoryal yönerge: ${editorialNote}` : null,
   ]
     .filter(Boolean)
     .join('\n');

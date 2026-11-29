@@ -195,13 +195,37 @@ async function rewriteAndIllustrate(raw) {
       return { article: null, permanentlyRejected: true };
     }
 
-    const rewritten = await rewriteArticle(
+    let rewritten = await rewriteArticle(
       { headline: raw.headline, body: sourceSummary, category: raw.category },
       GEMINI_API_KEY,
     );
     const sourceText = `${raw.headline} ${raw.body ?? ''}`;
     const rewrittenText = `${rewritten.headline} ${rewritten.body}`;
-    const similarity = jaccardSimilarity(sourceText, rewrittenText);
+    let similarity = jaccardSimilarity(sourceText, rewrittenText);
+    if (similarity > MAX_ALLOWED_SIMILARITY) {
+      // A conservative token-overlap guard can flag a sound long-form rewrite
+      // because names, figures and topic terms must remain. Make one fresh
+      // pass with explicit paraphrasing guidance before falling back to a
+      // short RSS excerpt; the source-similarity guard still decides what ships.
+      try {
+        const paraphrase = await rewriteArticle({
+          headline: raw.headline,
+          body: sourceSummary,
+          category: raw.category,
+          editorialNote: 'Önceki taslak kaynakla fazla benzeşti. Aynı olguları, kişi adlarını ve sayıları koru; cümle kuruluşlarını ve anlatım sırasını özgün biçimde değiştir. Kaynak cümlelerinden uzun kelime dizilerini kopyalama. Kaynak yeterliyse 450-650 kelime ve 6-9 paragraf hedefle; yeni bilgi veya dolgu ekleme.',
+        }, GEMINI_API_KEY);
+        const paraphraseSimilarity = jaccardSimilarity(
+          sourceText,
+          `${paraphrase.headline} ${paraphrase.body}`,
+        );
+        if (paraphraseSimilarity < similarity) {
+          rewritten = paraphrase;
+          similarity = paraphraseSimilarity;
+        }
+      } catch (error) {
+        console.warn(`[gemini] benzerlik düzeltmesi başarısız; ilk taslak değerlendirilecek: ${error.message}`);
+      }
+    }
     if (similarity > MAX_ALLOWED_SIMILARITY) {
       console.warn(
         `[guard] "${raw.headline}" kaynağa çok benziyor (${similarity.toFixed(2)}), bu turda yayınlanmıyor.`,
