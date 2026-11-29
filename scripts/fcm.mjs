@@ -1,3 +1,5 @@
+import { notificationBodyExcerpt } from './notification-text.mjs';
+
 const TOPIC = 'kuresel_haberler';
 const CATEGORY_TOPICS = new Map([
   ['Gündem', 'gundem'],
@@ -34,7 +36,7 @@ export async function sendAndroidPush(article, accessToken, projectId, topic = T
         // resolves to its original publisher and source link in the reader.
         source: 'Küresel Haberler',
         headline: String(article.headline || ''),
-        body: String(article.body || ''),
+        body: notificationBodyExcerpt(article.body),
         originalSource: String(article.source || ''),
         category: String(article.category || ''),
         publishedAt: String(article.publishedAt || ''),

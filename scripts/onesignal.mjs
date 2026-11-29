@@ -1,3 +1,5 @@
+import { notificationBodyExcerpt } from './notification-text.mjs';
+
 const NOTIFICATIONS_URL = 'https://onesignal.com/api/v1/notifications';
 
 /** Yeni yayınlanan bir haber için tüm abonelere tek bir push bildirimi gönderir. */
@@ -43,7 +45,7 @@ export async function sendNewArticleNotification(article, { appId, restApiKey, i
       chrome_web_image: article.imageUrl ?? undefined,
       data: {
         articleId: article.id,
-        body: article.body ?? '',
+        body: notificationBodyExcerpt(article.body),
         externalUrl: article.externalUrl ?? '',
         originalSource: article.source ?? '',
         category: article.category ?? '',

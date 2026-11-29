@@ -195,7 +195,10 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     let geminiError = null;
     if (apiKey) {
       try {
-        return await parseResponse(await generateContent(requestPayload, apiKey, retries));
+        return {
+          article: await parseResponse(await generateContent(requestPayload, apiKey, retries)),
+          provider: 'Gemini',
+        };
       } catch (error) {
         geminiError = error;
         if (!groqApiKey) throw error;
@@ -204,7 +207,10 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     }
     if (!groqApiKey) throw geminiError ?? new Error('Gemini veya Groq API anahtarı tanımlı değil');
     try {
-      return await parseResponse(await generateGroqContent(requestPayload, groqApiKey), 'Groq');
+      return {
+        article: await parseResponse(await generateGroqContent(requestPayload, groqApiKey), 'Groq'),
+        provider: 'Groq',
+      };
     } catch (groqError) {
       console.warn(`[groq] yedek üretim başarısız: ${groqError.message}`);
       if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
@@ -212,7 +218,8 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     }
   };
 
-  const first = await requestArticle(payload);
+  const firstResult = await requestArticle(payload);
+  const first = firstResult.article;
   const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
   const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
   if (sourceWordCount < MIN_SOURCE_WORDS_FOR_LONG_FORM || firstWordCount >= 600) return first;
@@ -220,23 +227,48 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   // Ask for one fuller pass only when the publisher supplied substantial
   // source material. Keep the first verified rewrite if a retry fails or
   // yields a shorter result; never pad short source feeds with invented facts.
-  try {
-    const fuller = await requestArticle({
+  const fullerPayload = {
       ...payload,
       contents: [{
         role: 'user',
         parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan 600-800 kelimelik, özgün ve 7-10 paragraflı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
       }],
-    });
-    const fullerWordCount = fuller.body.split(/\s+/u).filter(Boolean).length;
-    if (fullerWordCount > firstWordCount) {
-      console.log(`[gemini] Uzun haber taslağı ${firstWordCount} kelimeden ${fullerWordCount} kelimeye genişletildi.`);
-      return fuller;
+  };
+  let best = first;
+  let bestWordCount = firstWordCount;
+  let fullerProvider = null;
+  try {
+    const fullerResult = await requestArticle(fullerPayload);
+    fullerProvider = fullerResult.provider;
+    const fullerWordCount = fullerResult.article.body.split(/\s+/u).filter(Boolean).length;
+    if (fullerWordCount > bestWordCount) {
+      best = fullerResult.article;
+      bestWordCount = fullerWordCount;
     }
   } catch (error) {
     console.warn(`[gemini] uzun sürüm yeniden üretilemedi; ilk taslak korunuyor: ${error.message}`);
   }
-  return first;
+
+  // A short Gemini response can be content-safe but still too condensed.
+  // Let the configured secondary provider attempt the same source-bounded
+  // expansion once, while retaining the longest valid draft.
+  if (bestWordCount < 600 && groqApiKey && firstResult.provider !== 'Groq' && fullerProvider !== 'Groq') {
+    try {
+      const groqDraft = await parseResponse(await generateGroqContent(fullerPayload, groqApiKey), 'Groq');
+      const groqWordCount = groqDraft.body.split(/\s+/u).filter(Boolean).length;
+      if (groqWordCount > bestWordCount) {
+        console.log(`[groq] Uzun haber taslağı ${bestWordCount} kelimeden ${groqWordCount} kelimeye genişletildi.`);
+        best = groqDraft;
+        bestWordCount = groqWordCount;
+      }
+    } catch (error) {
+      console.warn(`[groq] uzun sürüm denemesi başarısız; en uzun geçerli taslak korunuyor: ${error.message}`);
+    }
+  }
+  if (bestWordCount > firstWordCount) {
+    console.log(`[haber] Uzun sürüm ${firstWordCount} kelimeden ${bestWordCount} kelimeye genişletildi.`);
+  }
+  return best;
 }
 
 const HIGHLIGHTS_PROMPT = `Sana zaten yayınlanmış bir haberin tam metni verilecek. Bu metnin en
