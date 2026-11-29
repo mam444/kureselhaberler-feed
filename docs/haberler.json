@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-29T06:04:34.936Z",
+  "generatedAt": "2026-11-29T06:14:28.682Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-kadem-ekibiyle-bulustu-2-onemli-basari-ayni-sofrada-kutlandi-7710193",
+      "headline": "Cumhurbaşkanı Erdoğan, KADEM ekibiyle buluştu! 2 önemli başarı aynı sofrada kutlandı",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b0bc15e545758672f57a4c1.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-kadem-ekibiyle-bulustu-2-onemli-basari-ayni-sofrada-kutlandi-7710193"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Cumhurbaşkanı Recep Tayyip Erdoğan, KADEM yönetim kurulu üyeleri ve çalışanlarıyla bir araya geldi. Buluşmada KADEM'in çalışmaları hakkında bilgi alan Erdoğan, katılımcılara hitap ederek yönetim kurulu üyeleri ve vakıf çalışanlarıyla hatıra fotoğrafı çektirdi.\n\nVakfın sosyal medya hesabından yapılan açıklamada, 7. Uluslararası Kadın ve Adalet Zirvesi ile EFQM mükemmellik ödülünün sevincinin KADEM ailesiyle paylaşıldığı belirtildi. Kutlamaya katılan Cumhurbaşkanı Erdoğan'a ve buluşmayı organize eden Mütevelli Heyet Başkanı Sümeyye Erdoğan Bayraktar'a teşekkür edildi.\n\nPaylaşımda, bu başarıda emeği geçen yol arkadaşlarına, gönüllülere ve KADEM ekibine teşekkür edilerek çalışmalara inançla devam edileceği vurgulandı.\n\nKADEM Yönetim Kurulu Başkanı Canan Sarı da sosyal medya hesabından yaptığı paylaşımda, 2026 Türkiye Mükemmellik Ödülleri Töreni'nde alınan EFQM 6 Yıldız Belgesi ve 7. Uluslararası Kadın ve Adalet Zirvesi'nin ardından Cumhurbaşkanı Erdoğan'ın ekiple bir araya geldiğini belirtti ve süreçte çalışan tüm ekiplere teşekkür etti.",
+      "highlights": [
+        "Cumhurbaşkanı Erdoğan, KADEM yöneticileri ve çalışanlarıyla buluştu",
+        "7. Uluslararası Kadın ve Adalet Zirvesi ile EFQM mükemmellik ödülü kutlandı",
+        "KADEM Yönetim Kurulu Başkanı Canan Sarı süreçte çalışan ekiplere teşekkür etti"
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-kadem-ekibiyle-bulustu-2-onemli-basari-ayni-sofrada-kutlandi-7710193",
+      "publishedAt": "2026-11-29T06:12:13.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.haberturk.com/bilgi/foto/ales-sonuc-tarihi-belli-oldu-2026-ales-3-sinav-sonuclari-ne-zaman-aciklanacak-3930933",
       "headline": "2026 ALES/3 sonuç tarihi açıklandı",
@@ -15,15 +39,16 @@
       "timeAgo": "14 dk önce",
       "body": "Akademik kariyer hedefleyen adayların katıldığı 2026 ALES/3 sınavının sonuç tarihi belli oldu. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından yayımlanan 2026 sınav takvimine göre, 29 Kasım 2026 tarihinde gerçekleştirilen sınavın sonuçları 17 Aralık 2026 Perşembe günü duyurulacak.\n\nAdaylar, sınav sonuçlarının ilan edilmesinin ardından ÖSYM'nin resmi internet sitesi üzerinden puanlarını öğrenebilecek. Sonuç sorgulama işlemi, T.C. kimlik numarası ve aday şifresi kullanılarak ÖSYM Sonuç Açıklama Sistemi üzerinden gerçekleştirilecek.\n\nÖSYM'nin takvimine göre açıklanacak olan ALES sonuçları, ilan edildiği tarihten itibaren 5 yıl boyunca geçerliliğini koruyacak. Adaylar bu puanları, lisansüstü eğitim başvuruları ile akademik kadro alım süreçlerinde kullanabilecek.",
       "highlights": [
-        "2026 ALES/3 sonuçları 17 Aralık 2026 Perşembe günü açıklanacak.",
-        "Sonuçlar ÖSYM'nin internet sitesinden T.C. kimlik numarası ve şifre ile sorgulanabilecek.",
-        "ALES puanları açıklandığı tarihten itibaren 5 yıl süreyle geçerli olacak."
+        "2026 ALES/3 sonuçları 17 Aralık 2026 tarihinde açıklanacak.",
+        "Adaylar sonuçları ÖSYM'nin resmi internet sitesinden T.C. kimlik numarası ve şifresiyle sorgulayabilecek.",
+        "ALES sonuçları açıklandığı tarihten itibaren 5 yıl süreyle geçerli olacak."
       ],
       "externalUrl": "https://www.haberturk.com/bilgi/foto/ales-sonuc-tarihi-belli-oldu-2026-ales-3-sinav-sonuclari-ne-zaman-aciklanacak-3930933",
       "publishedAt": "2026-11-29T05:50:40.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-29T06:14:20.754Z"
     },
     {
       "id": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-1753062",
@@ -72,7 +97,8 @@
       "publishedAt": "2026-11-29T05:44:12.000Z",
       "category": "Ekonomi",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-29T06:14:20.754Z"
     },
     {
       "id": "https://www.yenisafak.com/gundem/marmara-ve-egede-ido-gestas-ve-marmara-adalar-seferleri-iptal-edildi-4877590",
@@ -242,6 +268,30 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-29T06:04:30.219Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "headline": "İsrail'de Seçim Çıkmazını Aşmak İçin Kritik Görüşme",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "İsrail'in geçici Başbakanı Benjamin Netanyahu ile muhalefet lideri Gadi Eisenkot, geçen ayki seçimin ardından oluşan siyasi çıkmazı çözmek amacıyla Pazar günü sabah saatlerinde kritik bir görüşme gerçekleştirecek. Netanyahu Cumartesi günü yaptığı açıklamada, dönüşümlü bir ulusal birlik hükümeti kapsamında Eisenkot'un önce başbakan olmasını kabul edeceğini belirtti. Ekim ayında yapılan seçimlerde Eisenkot'un merkezci Yashar partisi ve diğer üç Yahudi muhalefet partisi 48 sandalye kazanırken, Netanyahu'nun bloğu 53 sandalye elde etti; her iki taraf da 120 sandalyeli Knesset'te çoğunluğa ulaşamadı.\n\nEisenkot'un bir hükümet kurması için 6 Aralık'ta sona erecek bir haftalık süresi bulunuyor. Netanyahu sosyal medya paylaşımında, lider olarak sorumluluğunun en büyük parti ilkesi dahil her şeyi bir kenara bırakmayı zorunlu kıldığını ifade ederek ilk başta \"alternatif başbakan\" olarak görev yapacağını kaydetti. Eski bir ordu komutanı olan Eisenkot ise Netanyahu'yu \"samimi ve hızlandırılmış müzakerelere\" davet ederek bu çağrıya hızla yanıt verdi. Bu gelişme, Eisenkot'un Cuma günü Netanyahu'nun sağcı Likud partisini koalisyon görüşmelerini oyalamakla suçlamasının ardından geldi.\n\nİsrail Cumhurbaşkanı Isaac Herzog, seçim sonrasında tüm partilerle istişarelerde bulunduğunu ve ardından Eisenkot'a hükümet kurması için 28 gün verdiğini belirtti. Seçimlerde Arap seçmenlerin katılımındaki artışla birlikte Birleşik Arap Listesi ve Ortak Liste eşi benzeri görülmemiş bir şekilde toplam 19 sandalye kazandı. Ilımlı İslamcı Raam partisinin lideri Mansour Abbas ise Cumartesi günü Kanal 12'ye verdiği röportajda Hamas'ı bir \"terör grubu\" olarak tanıdıklarını ima eden açıklamalarda bulundu.\n\nEisenkot, Yisrael Beiteinu ve The Democrats partileriyle koalisyon anlaşmaları yaparak ihtiyaç duyduğu çoğunluğa ulaşma yönünde bazı ilerlemeler kaydetti. Bloktaki dördüncü üye olan ve eski Başbakan Naftali Bennett liderliğindeki Beyachad partisi de Eisenkot'un ilk sırada yer alacağı Likud'un dahil olduğu bir birlik hükümetinden yana olduğunu ifade etti. Eisenkot, Likud'un gerçek bir birlikten yana olması durumunda niyetlerin ciddiyetini değerlendirmeye hazır olduğunu belirtti. İsrail'de hiçbir siyasi parti bugüne kadar tek başına çoğunluğu elde edemezken, 2019-2022 yılları arasında beş ayrı seçim yapılmıştı.",
+      "highlights": [
+        "Benjamin Netanyahu ve muhalefet lideri Gadi Eisenkot Pazar günü kritik görüşmeler için bir araya gelecek.",
+        "Netanyahu, dönüşümlü ulusal birlik hükümetinde Eisenkot'un önce başbakan olmasını kabul edeceğini belirtti.",
+        "Eisenkot'un hükümet kurmak için 6 Aralık'a kadar süresi bulunuyor."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T04:12:53.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-kasim-2026-1753048",
@@ -14177,55 +14227,6 @@
       "isBreaking": false,
       "lang": "en",
       "sourceTextAttemptedAt": "2026-11-22T06:44:19.960Z"
-    },
-    {
-      "id": "https://www.dw.com/en/dozens-missing-as-deadly-fire-hits-indonesian-candy-factory/a-80012342?maca=en-rss-en-world-4025-xml-mrss",
-      "headline": "Endonezya'daki Şeker Fabrikasında Çıkan Yangında Onlarca Kişi Kayıp",
-      "source": "DW English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
-      "imageUrl": "https://images.unsplash.com/photo-1658869318107-ad5d9084b212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8Y2FuZHklMjBmYWN0b3J5JTIwZmlyZXxlbnwxfDB8fHwxNzk1MzI4NjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Javier Bailey",
-        "photographerUrl": "https://unsplash.com/@havtheodd",
-        "unsplashUrl": "https://unsplash.com/photos/a-firetruck-on-fire-54mfp4G1Hb4"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "Endonezya'da bir şekerleme fabrikasında meydana gelen ölümcül yangının ardından arama kurtarma çalışmaları sürüyor. Yetkililer, Cumartesi öğleden sonra başlayan yangın sonucunda en az üç kişinin hayatını kaybettiğini ve 36 işçinin kayıp olduğunu bildirdi. Olay, başkent Cakarta'nın yaklaşık 50 kilometre batısında, Banten eyaletinin Serang bölgesinde bulunan Fonusa Agung Mulia fabrikasında gerçekleşti.\n\nYetkililer, yangında yaralanan dört kişinin hastaneye ve sağlık merkezine kaldırıldığını, 11 kişinin ise sağ olarak kurtarıldığını açıkladı. Banten Valisi Andra Soni, gece saatlerinde gazetecilere yaptığı açıklamada, yangın çıktığı sırada fabrikada 60 kişinin bulunduğunun tahmin edildiğini aktardı. Kurtarma ekipleri, hayatta kalanları bulmak için fabrikada çalışmalarını sürdürüyor.\n\nDrone görüntüleri, yangının üç katlı binanın büyük bölümlerini tahrip ettiğini ve bazı yerlerde çatının çöktüğünü gösterdi. Hayatta kalan kurtulanlar, yangının üçüncü kattaki bir soğutma ünitesinde başladığını ifade etti. Fabrikada, süte dayalı şeker ve atıştırmalık ürünleriyle tanınan Milkita markasının üretildiği belirtildi.\n\nEndonezya'da son yıllarda yaşanan ölümcül sanayi yangınları, ülkedeki iş güvenliği standartlarının sorgulanmasına yol açıyor. Geçtiğimiz Aralık ayında Cakarta'da yedi katlı bir binada çıkan yangında en az 22 kişi yaşamını yitirmişti. Ayrıca 2023 yılında ülkenin doğusundaki nikel işleme tesisinde meydana gelen patlamada en az 13 kişi hayatını kaybetmişti.",
-      "highlights": [
-        "Endonezya'daki şeker fabrikasında çıkan yangında en az üç kişi hayatını kaybetti.",
-        "Arama kurtarma ekipleri kayıp 36 işçiyi arıyor.",
-        "Yetkililer dört yaralının hastaneye kaldırıldığını ve 11 kişinin kurtarıldığını bildirdi."
-      ],
-      "externalUrl": "https://www.dw.com/en/dozens-missing-as-deadly-fire-hits-indonesian-candy-factory/a-80012342?maca=en-rss-en-world-4025-xml-mrss",
-      "publishedAt": "2026-11-22T06:14:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T06:34:26.907Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw8dvg5pgm0eo?at_medium=RSS&at_campaign=rss",
-      "headline": "Endonezya'daki Fabrika Yangınında Onlarca Kişi Kayıp",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://images.unsplash.com/photo-1736472073980-094e333ef417?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8ZmFjdG9yeSUyMGZpcmV8ZW58MXwwfHx8MTc5NTMyOTg2NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Jessica Christian",
-        "photographerUrl": "https://unsplash.com/@lovesquish",
-        "unsplashUrl": "https://unsplash.com/photos/a-city-with-a-lot-of-smoke-coming-out-of-it-iX1UVhJi1Jw"
-      },
-      "timeAgo": "39 dk önce",
-      "body": "Endonezya'nın batı Cava bölgesinde bir şekerleme fabrikasında çıkan yangın sonucunda en az üç kişi hayatını kaybetti, 36 kişi ise hâlâ kayıp durumda. Cumartesi günü meydana gelen olayın ardından itfaiye ekipleri pazar günü de alevlerle mücadele ederken, kurtarma ekipleri işçilerin mahsur kaldığı düşünülen hasarlı binada arama çalışmaları yürütüyor. Endonezya Ulusal Arama ve Kurtarma Ajansı, pazar günü yaptığı açıklamada 15 kurtulanın tespit edildiğini, dört kişinin ise yaralı olarak hastaneye ve yerel bir kliniğe kaldırıldığını bildirdi.\n\nBanten eyaletinin Serang ilçesinde, Cakarta'nın yaklaşık 50 kilometre batısında yer alan fabrikadaki yangının çıkış nedeni henüz yetkililer tarafından belirlenemedi. Banten Valisi Andra Soni basına yaptığı açıklamada, yangın çıktığı sırada fabrikada yaklaşık 60 kişinin bulunduğunun tahmin edildiğini belirtti. Olay yerine ilişkin fotoğraf ve görüntülerde, gece saatlerinde devasa fabrikanın alevlere teslim olduğu, itfaiyenin yangınla mücadele ettiği ve pazar sabahı ilk yardım ekiplerinin enkazdan en az bir ceset çıkardığı görüldü.\n\nKurtarma ajansı, ortak arama kurtarma ekibindeki tüm üyelerin sahada görev yapan personelin güvenliğini ön planda tutarak kayıp kurbanları bulmak için büyük çaba harcadığını açıkladı. AFP'nin aktardığı yerel yayınlara göre, kayıp işçilerin yakınları gelişmelerden haberdar olmak üzere fabrika önünde toplandı. İtfaiye yetkilisi Tubugas Machfudz, Kompas TV'ye yaptığı açıklamada, ekiplerin yerel saatle 16.30'da (09.30 GMT) binaya çağrıldığını ancak binanın zaten alevler içinde kaldığını ifade etti.\n\nMachfudz, olay yerine vardıklarında geniş bir alanın halihazırda yanmakta olduğunu, bu nedenle şirketin koruma sisteminin düzgün çalışıp çalışmadığını belirleyemediklerini söyledi. Arama ve kurtarma yetkililerine göre fabrika PT Fonusa Agung Mulia'ya ait bulunuyor. Şirket, LinkedIn üzerindeki tanımında Endonezya'nın en büyük yiyecek ve içecek şirketlerinden biri olan UNIFAM'ın bir yan kuruluşu olduğunu belirtiyor.",
-      "highlights": [
-        "Endonezya'da bir şekerleme fabrikasında çıkan yangında en az üç kişi öldü, 36 kişi kayıp.",
-        "Kurtarma ekipleri pazar günü kayıp kişileri ararken 15 kişinin sağ olarak bulunduğunu açıkladı.",
-        "Yetkililer yangının çıkış nedeninin henüz belirlenemediğini bildirdi."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cw8dvg5pgm0eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-22T06:05:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
