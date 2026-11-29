@@ -21,6 +21,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # A queued manual run can start after another run has already written
+      # new articles. Refresh the feed branch before reading it so the queued
+      # job does not process the same stories or send duplicate notifications.
+      - name: Refresh latest feed state
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
       - uses: actions/setup-node@v7
         with:
           node-version: 22
