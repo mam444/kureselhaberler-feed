@@ -22,13 +22,14 @@ DOĞRULUK KURALLARI (uzunluk veya üslup hedeflerinden önce gelir):
    yalnızca mevcut bilgiyi yaz; kısa bir haber özeti uzun ama dayanaksız metinden iyidir.
 3. Başlıkta haberin temel iddiasını değiştirme veya büyütme. Kaynak tümü büyük harfliyse normal
    Türkçe yazımına çevir; yeni bir iddia ekleme.
-4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 4-7 paragrafta yaklaşık
-   280-420 kelime olarak yaz; ideal uzunluk yaklaşık 350 kelimedir. Haberin temel gelişmesini,
-   kaynakta verilen nedenleri, tarafların açıklamalarını, sayıları, tarihleri ve etkileri ayrı
-   paragraflarda anlaşılır biçimde aktar. RSS veya izin verilen yapılandırılmış haber metni bu
-   kadar ayrıntı içermiyorsa yalnızca mevcut bilgiyi kullanıp daha kısa yaz; uzunluk uğruna tekrar,
-   tahmin, geçmiş bilgi, varsayımsal bağlam veya genel dolgu ekleme. Kaynak cümlelerini kopyalamadan
-   özgün ifadelerle özetle ve iddiaları kime ait olduğunu koru.
+4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 6-9 paragrafta yaklaşık
+   450-650 kelime olarak yaz; yeterli kaynak metni varsa hedef yaklaşık 550 kelimedir. Haberin
+   temel gelişmesini, kaynakta verilen nedenleri, zaman çizelgesini, tarafların açıklamalarını,
+   sayıları, etkileri ve doğrulanmış arka planı ayrı paragraflarda anlaşılır biçimde aktar. Her
+   paragraf farklı ve kaynakta desteklenen bir ayrıntı taşısın. RSS veya izin verilen yapılandırılmış
+   haber metni bu kadar ayrıntı içermiyorsa yalnızca mevcut bilgiyi kullanıp daha kısa yaz; uzunluk
+   uğruna tekrar, tahmin, geçmiş bilgi, varsayımsal bağlam veya genel dolgu ekleme. Kaynak
+   cümlelerini kopyalamadan özgün ifadelerle özetle ve iddiaları kime ait olduğunu koru.
 5. İngilizce kaynakları Türkçeye çevirirken yeni bilgi ekleme. Kaynağın dili veya anlamı belirsizse
    belirsizliği koru; boşlukları kendi varsayımınla doldurma.
 6. 1-3 kelimelik, İngilizce, Unsplash'ta aramaya uygun ve haber konusuna gerçekten uyan somut bir
@@ -122,37 +123,61 @@ export async function rewriteArticle({ headline, body, category }, apiKey, retri
     .filter(Boolean)
     .join('\n');
 
-  const res = await generateContent({
+  const payload = {
     systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
     contents: [{ role: 'user', parts: [{ text: userContent }] }],
     generationConfig: {
       temperature: 0.2,
-      maxOutputTokens: 1800,
+      maxOutputTokens: 3000,
       responseMimeType: 'application/json',
     },
-  }, apiKey, retries);
-
-  const data = await res.json();
-  const raw = data?.candidates?.[0]?.content?.parts
-    ?.map((part) => part.text ?? '')
-    .join('')
-    .trim();
-  if (!raw) throw new Error('Gemini yanıtı boş döndü');
-
-  const parsed = JSON.parse(raw);
-  if (!parsed.headline || !parsed.body) {
-    throw new Error('Gemini yanıtı beklenen alanları içermiyor');
-  }
-  return {
-    headline: String(parsed.headline).trim(),
-    body: String(parsed.body).trim(),
-    imageKeyword: parsed.imageKeyword && String(parsed.imageKeyword).trim().toLowerCase() !== 'null'
-      ? String(parsed.imageKeyword).trim()
-      : null,
-    highlights: Array.isArray(parsed.highlights)
-      ? parsed.highlights.map((h) => String(h).trim()).filter(Boolean).slice(0, 3)
-      : [],
   };
+
+  const parseResponse = async (res) => {
+    const data = await res.json();
+    const raw = data?.candidates?.[0]?.content?.parts
+      ?.map((part) => part.text ?? '')
+      .join('')
+      .trim();
+    if (!raw) throw new Error('Gemini yanıtı boş döndü');
+
+    const parsed = JSON.parse(raw);
+    if (!parsed.headline || !parsed.body) {
+      throw new Error('Gemini yanıtı beklenen alanları içermiyor');
+    }
+    return {
+      headline: String(parsed.headline).trim(),
+      body: String(parsed.body).trim(),
+      imageKeyword: parsed.imageKeyword && String(parsed.imageKeyword).trim().toLowerCase() !== 'null'
+        ? String(parsed.imageKeyword).trim()
+        : null,
+      highlights: Array.isArray(parsed.highlights)
+        ? parsed.highlights.map((h) => String(h).trim()).filter(Boolean).slice(0, 3)
+        : [],
+    };
+  };
+
+  const first = await parseResponse(await generateContent(payload, apiKey, retries));
+  const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
+  const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
+  if (sourceWordCount < 180 || firstWordCount >= 450) return first;
+
+  // Ask for one fuller pass only when the publisher supplied substantial
+  // source material. Keep the first verified rewrite if a retry fails or
+  // yields a shorter result; never pad short source feeds with invented facts.
+  try {
+    const fuller = await parseResponse(await generateContent({
+      ...payload,
+      contents: [{
+        role: 'user',
+        parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan 450-650 kelimelik, özgün ve 6-9 paragraflı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
+      }],
+    }, apiKey, retries));
+    if (fuller.body.split(/\s+/u).filter(Boolean).length > firstWordCount) return fuller;
+  } catch (error) {
+    console.warn(`[gemini] uzun sürüm yeniden üretilemedi; ilk taslak korunuyor: ${error.message}`);
+  }
+  return first;
 }
 
 const HIGHLIGHTS_PROMPT = `Sana zaten yayınlanmış bir haberin tam metni verilecek. Bu metnin en
