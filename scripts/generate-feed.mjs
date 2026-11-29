@@ -21,7 +21,6 @@ const FEED_PATH = path.resolve('docs/haberler.json');
 const MAX_NEW_PER_RUN = 2;
 const MAX_NEW_PER_HOUR = 12;
 const MAX_GEMINI_REWRITES_PER_RUN = 2;
-const MAX_OLD_STORY_REWRITES_PER_RUN = 2;
 const MAX_TOTAL_ARTICLES = 600;
 // Keep a useful recent archive for browsing older stories, but never let a
 // stale RSS backlog (or a publisher's ancient archive item) masquerade as
@@ -41,7 +40,6 @@ const RSS_FALLBACK_MAX_CHARS = 750;
 const MAX_IMAGE_BACKFILLS_PER_RUN = 2;
 const MAX_PUBLISHER_RSS_COVER_BACKFILLS_PER_RUN = 12;
 const MAX_PUBLISHER_VIDEO_EMBED_CHECKS_PER_RUN = 12;
-const ENRICHMENT_RETRY_MS = 24 * 60 * 60 * 1000;
 const IMAGE_RETRY_MS = 6 * 60 * 60 * 1000;
 const VIDEO_EMBED_RETRY_MS = 6 * 60 * 60 * 1000;
 
@@ -212,7 +210,7 @@ async function rewriteAndIllustrate(raw) {
           headline: raw.headline,
           body: sourceSummary,
           category: raw.category,
-          editorialNote: 'Önceki taslak kaynakla fazla benzeşti. Aynı olguları, kişi adlarını ve sayıları koru; cümle kuruluşlarını ve anlatım sırasını özgün biçimde değiştir. Kaynak cümlelerinden uzun kelime dizilerini kopyalama. Kaynak yeterliyse 450-650 kelime ve 6-9 paragraf hedefle; yeni bilgi veya dolgu ekleme.',
+          editorialNote: 'Önceki taslak kaynakla fazla benzeşti. Aynı olguları, kişi adlarını ve sayıları koru; cümle kuruluşlarını ve anlatım sırasını özgün biçimde değiştir. Kaynak cümlelerinden uzun kelime dizilerini kopyalama. Kaynak yeterliyse 600-800 kelime ve 7-10 paragraf hedefle; yeni bilgi veya dolgu ekleme.',
         }, GEMINI_API_KEY);
         const paraphraseSimilarity = jaccardSimilarity(
           sourceText,
@@ -479,9 +477,8 @@ async function main() {
     }
   }
 
-  // Enrich older short stories only when a publisher's current RSS item has
-  // materially more source text. This runs slowly to stay inside Gemini
-  // limits, does not send notifications, and never pads a short source.
+  // Existing story text is preserved. Older stories can still receive
+  // credited image/video metadata through the dedicated backfill paths below.
   const oldStoryUpgrades = [];
   const rssById = new Map(fetched.filter((article) => article.id).map((article) => [article.id, article]));
   const publisherCoverUpgrades = previous
@@ -529,78 +526,6 @@ async function main() {
     if (assets?.embedUrl) console.log(`[video] "${article.headline.slice(0, 60)}" için yayıncının resmî oynatıcı bağlantısı eklendi.`);
     if (cover) console.log(`[video] "${article.headline.slice(0, 60)}" için yayıncı kapak görseli eklendi.`);
   }
-  if (GEMINI_API_KEY) {
-    const wordCount = (value) => String(value ?? '').trim().split(/\s+/).filter(Boolean).length;
-    const oldCandidates = previous
-      .filter((article) => !publisherCoverUpgrades.some((item) => item.article.id === article.id)
-        && !publisherVideoUpgrades.some((item) => item.id === article.id))
-      .map((article) => ({ article, rss: rssById.get(article.id) }))
-      .map(({ article, rss }) => {
-        const lastTextSearch = Date.parse(article.sourceTextAttemptedAt ?? '');
-        const needsLongerCopy = wordCount(article.body) < 180
-          && (!Number.isFinite(lastTextSearch) || now - lastTextSearch >= ENRICHMENT_RETRY_MS);
-        const lastImageSearch = Date.parse(article.imageSearchAttemptedAt ?? '');
-        const needsImageKeyword = Boolean(UNSPLASH_ACCESS_KEY)
-          && !article.imageUrl
-          && (!Number.isFinite(lastImageSearch) || now - lastImageSearch >= IMAGE_RETRY_MS)
-          && wordCount(article.body) >= 60;
-        return { article, rss, needsLongerCopy, needsImageKeyword };
-      })
-      .filter(({ needsLongerCopy, needsImageKeyword }) => needsLongerCopy || needsImageKeyword)
-      .slice(0, MAX_OLD_STORY_REWRITES_PER_RUN);
-
-    for (const { article, rss, needsLongerCopy, needsImageKeyword } of oldCandidates) {
-      try {
-        let sourceBody = String(rss?.body ?? article.body ?? '').trim();
-        let usedPublisherPage = false;
-        const rssHasMore = sourceBody.length > String(article.body ?? '').length + 450;
-        if (needsLongerCopy && !rssHasMore && article.externalUrl) {
-          const publisherBody = await fetchPublisherArticleBody(article.externalUrl);
-          if (publisherBody && publisherBody.length > sourceBody.length + 450) {
-            sourceBody = publisherBody;
-            usedPublisherPage = true;
-          }
-        }
-        sourceBody = sourceBody.slice(0, MAX_SOURCE_SUMMARY_CHARS);
-        const hasMoreSourceText = sourceBody.length > String(article.body ?? '').length + 450;
-        if (!hasMoreSourceText && !needsImageKeyword) {
-          oldStoryUpgrades.push({ ...article, sourceTextAttemptedAt: new Date(now).toISOString() });
-          continue;
-        }
-        const upgraded = await rewriteArticle(
-          { headline: rss?.headline ?? article.headline, body: sourceBody, category: article.category ?? rss?.category },
-          GEMINI_API_KEY,
-        );
-        const sourceText = `${rss?.headline ?? article.headline} ${sourceBody}`;
-        const rewrittenText = `${upgraded.headline} ${upgraded.body}`;
-        const canExpandBody = hasMoreSourceText
-          && wordCount(upgraded.body) >= 150
-          && wordCount(upgraded.body) > wordCount(article.body)
-          && jaccardSimilarity(sourceText, rewrittenText) <= MAX_ALLOWED_SIMILARITY;
-        const photo = needsImageKeyword && upgraded.imageKeyword
-          ? await findPhoto([upgraded.imageKeyword, categoryStockImageTerm(article.category)], UNSPLASH_ACCESS_KEY)
-          : null;
-        if (canExpandBody || photo?.imageUrl || needsLongerCopy || needsImageKeyword) {
-          oldStoryUpgrades.push({
-            ...article,
-            ...(canExpandBody ? { headline: upgraded.headline, body: upgraded.body } : {}),
-            highlights: upgraded.highlights?.length ? upgraded.highlights : article.highlights,
-            ...(photo?.imageUrl ? { imageUrl: photo.imageUrl, imageCredit: photo.imageCredit } : {}),
-            ...(needsImageKeyword ? { imageSearchAttemptedAt: new Date(now).toISOString() } : {}),
-            ...(needsLongerCopy ? { sourceTextAttemptedAt: new Date(now).toISOString() } : {}),
-          });
-          if (canExpandBody) {
-            const origin = usedPublisherPage ? 'izin verilen yayıncı metninden' : 'ayrıntılı RSS metninden';
-            console.log(`[backfill] "${article.headline.slice(0, 60)}" ${origin} genişletildi.`);
-          }
-          if (photo?.imageUrl) console.log(`[backfill] "${article.headline.slice(0, 60)}" için Unsplash görseli bulundu.`);
-        }
-      } catch (err) {
-        console.warn(`[backfill] "${article.headline.slice(0, 60)}" genişletilemedi: ${err.message}`);
-      }
-    }
-  }
-
   const merged = [...rewritten, ...oldStoryUpgrades, ...previous]
     .map((article) => {
       // Historical Gemini translations were incorrectly tagged with their

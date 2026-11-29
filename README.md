@@ -10,7 +10,7 @@ bir çalıştırır.
 1. `.github/workflows/generate-feed.yml` her 10 dakikada bir (ve manuel olarak da) tetiklenir. Mobil uygulama açıkken akışı 5 dakikada bir koşullu istekle kontrol eder; veri değişmediyse tam JSON'u yeniden indirmez.
 2. `scripts/generate-feed.mjs`:
    - `scripts/sources.mjs`'teki RSS kaynaklarını çeker,
-   - önceki `docs/haberler.json`'da olmayan en fazla 2 yeni haberi, RSS veya tarama kuralları izin verdiğinde yapılandırılmış yayıncı metnini kullanarak Gemini ile yeniden yazar; zengin kaynak uygunsa 180–280 kelimelik çok paragraflı özet hedefler,
+   - önceki `docs/haberler.json`'da olmayan en fazla 2 yeni haberi, RSS veya tarama kuralları izin verdiğinde yapılandırılmış yayıncı metnini kullanarak Gemini ile yeniden yazar; kaynak yeterince ayrıntılıysa 600–800 kelimelik, 7–10 paragraflı haber hedefler. Kısa kaynaklarda bilgi uydurmamak için metin daha kısa kalabilir,
    - saatte en fazla 12 yeni haber yayınlar; Gemini günlük kotası dolduğunda kaynağın doğrulanmış başlığı ve en fazla 420 karakterlik RSS özetini yayınlar; haber akışı tamamen durmaz,
    - Gemini ile hazırlanan her haber için Unsplash'tan konuya uygun bir fotoğraf bulur; RSS yedeğinde yayıncı görselini yeniden dağıtmaz,
    - sonucu eskisiyle birleştirip `docs/haberler.json`'a yazar (en fazla 600 haber tutulur),

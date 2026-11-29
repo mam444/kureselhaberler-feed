@@ -22,8 +22,8 @@ DOĞRULUK KURALLARI (uzunluk veya üslup hedeflerinden önce gelir):
    yalnızca mevcut bilgiyi yaz; kısa bir haber özeti uzun ama dayanaksız metinden iyidir.
 3. Başlıkta haberin temel iddiasını değiştirme veya büyütme. Kaynak tümü büyük harfliyse normal
    Türkçe yazımına çevir; yeni bir iddia ekleme.
-4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 6-9 paragrafta yaklaşık
-   450-650 kelime olarak yaz; yeterli kaynak metni varsa hedef yaklaşık 550 kelimedir. Haberin
+4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 7-10 paragrafta yaklaşık
+   600-800 kelime olarak yaz; yeterli kaynak metni varsa hedef yaklaşık 700 kelimedir. Haberin
    temel gelişmesini, kaynakta verilen nedenleri, zaman çizelgesini, tarafların açıklamalarını,
    sayıları, etkileri ve doğrulanmış arka planı ayrı paragraflarda anlaşılır biçimde aktar. Her
    paragraf farklı ve kaynakta desteklenen bir ayrıntı taşısın. RSS veya izin verilen yapılandırılmış
@@ -161,7 +161,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const first = await parseResponse(await generateContent(payload, apiKey, retries));
   const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
   const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
-  if (sourceWordCount < 180 || firstWordCount >= 450) return first;
+  if (sourceWordCount < 220 || firstWordCount >= 600) return first;
 
   // Ask for one fuller pass only when the publisher supplied substantial
   // source material. Keep the first verified rewrite if a retry fails or
@@ -171,7 +171,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
       ...payload,
       contents: [{
         role: 'user',
-        parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan 450-650 kelimelik, özgün ve 6-9 paragraflı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
+        parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan 600-800 kelimelik, özgün ve 7-10 paragraflı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
       }],
     }, apiKey, retries));
     if (fuller.body.split(/\s+/u).filter(Boolean).length > firstWordCount) return fuller;
