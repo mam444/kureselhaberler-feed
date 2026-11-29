@@ -8,11 +8,16 @@ function wordSet(text) {
   );
 }
 
+function wordSequence(text) {
+  return String(text ?? '')
+    .toLocaleLowerCase('tr-TR')
+    .normalize('NFKC')
+    .match(/[\p{L}\p{N}]+/gu) ?? [];
+}
+
 /**
- * Jaccard benzerliği (0-1). Groq'un metni yeterince yeniden yazmadığı,
- * neredeyse kaynağın kelime kelime aynısını döndürdüğü durumları yakalamak
- * için kullanılır — "verbatim kopyalama" hukuki riskine karşı teknik bir
- * son savunma hattı.
+ * Jaccard benzerliği (0-1). Haber metinlerindeki ortak konu sözcüklerini
+ * ölçer; tek başına verbatim kopya kararı vermek için kullanılmamalıdır.
  */
 export function jaccardSimilarity(a, b) {
   const setA = wordSet(a);
@@ -25,4 +30,31 @@ export function jaccardSimilarity(a, b) {
   }
   const union = setA.size + setB.size - intersection;
   return union === 0 ? 0 : intersection / union;
+}
+
+/**
+ * Fraction of the source's exact eight-word phrases that also appear in a
+ * rewrite. Shared names and topic vocabulary are normal in news; long exact
+ * phrases are a much stronger signal that the source was copied verbatim.
+ */
+export function sourcePhraseOverlap(source, rewrite, phraseLength = 8) {
+  const sourceWords = wordSequence(source);
+  const rewriteWords = wordSequence(rewrite);
+  if (sourceWords.length < phraseLength || rewriteWords.length < phraseLength) return 0;
+
+  const sourcePhrases = new Set();
+  for (let i = 0; i <= sourceWords.length - phraseLength; i += 1) {
+    sourcePhrases.add(sourceWords.slice(i, i + phraseLength).join(' '));
+  }
+
+  let shared = 0;
+  const checked = new Set();
+  for (let i = 0; i <= rewriteWords.length - phraseLength; i += 1) {
+    const phrase = rewriteWords.slice(i, i + phraseLength).join(' ');
+    if (sourcePhrases.has(phrase) && !checked.has(phrase)) {
+      checked.add(phrase);
+      shared += 1;
+    }
+  }
+  return sourcePhrases.size === 0 ? 0 : shared / sourcePhrases.size;
 }

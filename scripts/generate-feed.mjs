@@ -6,7 +6,7 @@ import { rewriteArticle } from './gemini.mjs';
 import { findPhoto } from './unsplash.mjs';
 import { sendNewArticleNotification } from './onesignal.mjs';
 import { fcmTopicForCategory, sendAndroidPush } from './fcm.mjs';
-import { jaccardSimilarity } from './similarity.mjs';
+import { jaccardSimilarity, sourcePhraseOverlap } from './similarity.mjs';
 import { decodeHtmlEntities } from './html-text.mjs';
 import { classifyArticleCategory, isBreakingArticle } from './category.mjs';
 import {
@@ -30,9 +30,12 @@ const MAX_REJECTED_IDS = 2_000;
 const MAX_SOURCE_SUMMARY_CHARS = 8000;
 // Headlines alone do not contain enough evidence for a reliable article.
 const MIN_SOURCE_SUMMARY_CHARS = 100;
-// Gemini çıktısı kaynağa bu eşiğin üzerinde benzerse "yeterince yeniden
-// yazılmadı" kabul edilip yayınlanmaz (bir sonraki çalıştırmada tekrar denenir).
+// Yüksek kelime benzerliği, uzun ortak ifadelerle birlikteyse yeniden yazım
+// denemesi başlatılır; yayın kararı iki sinyali birlikte değerlendirir.
 const MAX_ALLOWED_SIMILARITY = 0.56;
+// A high topical-word overlap is expected in faithful reporting. Reject only
+// when that overlap also contains substantial exact source phrasing.
+const MAX_COPIED_PHRASE_RATIO = 0.12;
 const MAX_FUTURE_SKEW_MS = 5 * 60_000;
 const RSS_FALLBACK_MAX_CHARS = 750;
 // The workflow runs every ten minutes. Two backfills per run give missing
@@ -201,7 +204,8 @@ async function rewriteAndIllustrate(raw) {
     const sourceText = `${raw.headline} ${raw.body ?? ''}`;
     const rewrittenText = `${rewritten.headline} ${rewritten.body}`;
     let similarity = jaccardSimilarity(sourceText, rewrittenText);
-    if (similarity > MAX_ALLOWED_SIMILARITY) {
+    let copiedPhraseRatio = sourcePhraseOverlap(sourceText, rewrittenText);
+    if (similarity > MAX_ALLOWED_SIMILARITY && copiedPhraseRatio > MAX_COPIED_PHRASE_RATIO) {
       // A conservative token-overlap guard can flag a sound long-form rewrite
       // because names, figures and topic terms must remain. Make one fresh
       // pass with explicit paraphrasing guidance before falling back to a
@@ -217,17 +221,23 @@ async function rewriteAndIllustrate(raw) {
           sourceText,
           `${paraphrase.headline} ${paraphrase.body}`,
         );
-        if (paraphraseSimilarity < similarity) {
+        const paraphraseCopiedPhraseRatio = sourcePhraseOverlap(
+          sourceText,
+          `${paraphrase.headline} ${paraphrase.body}`,
+        );
+        if (paraphraseCopiedPhraseRatio < copiedPhraseRatio
+            || (paraphraseCopiedPhraseRatio === copiedPhraseRatio && paraphraseSimilarity < similarity)) {
           rewritten = paraphrase;
           similarity = paraphraseSimilarity;
+          copiedPhraseRatio = paraphraseCopiedPhraseRatio;
         }
       } catch (error) {
         console.warn(`[gemini] benzerlik düzeltmesi başarısız; ilk taslak değerlendirilecek: ${error.message}`);
       }
     }
-    if (similarity > MAX_ALLOWED_SIMILARITY) {
+    if (similarity > MAX_ALLOWED_SIMILARITY && copiedPhraseRatio > MAX_COPIED_PHRASE_RATIO) {
       console.warn(
-        `[guard] "${raw.headline}" kaynağa çok benziyor (${similarity.toFixed(2)}), bu turda yayınlanmıyor.`,
+        `[guard] "${raw.headline}" kaynak cümlelerini fazla koruyor (kelime benzerliği ${similarity.toFixed(2)}, ortak ifade oranı ${copiedPhraseRatio.toFixed(2)}); bu turda yayınlanmıyor.`,
       );
       return { article: null, permanentlyRejected: true };
     }
