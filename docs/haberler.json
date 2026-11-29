@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-11-29T07:44:26.594Z",
+  "generatedAt": "2026-11-29T07:54:23.263Z",
   "articles": [
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-duzenledigi-iha-saldirilarinda-biri-cocuk-2-filistinli-hayatini-kaybetti/4141824",
+      "headline": "İsrail ordusunun Gazze'ye düzenlediği İHA saldırılarında biri çocuk 2 Filistinli hayatını kaybetti",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/29/thumbs_b_c_415b6fe0930b2002b8e8b9a527610846.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-duzenledigi-iha-saldirilarinda-biri-cocuk-2-filistinli-hayatini-kaybetti/4141824"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "İsrail ordusunun Gazze Şeridi'ne yönelik olarak insansız hava araçlarıyla (İHA) düzenlediği saldırılar sonucunda can kayıpları ve yaralanmalar yaşandı. Gelen son bilgilere göre, gerçekleştirilen bu saldırılarda biri çocuk olmak üzere toplam 2 Filistinli yaşamını yitirdi.\n\nSaldırıların ardından bölgede çok sayıda kişinin de yaralandığı bildirildi. Olayla ilgili olarak yetkililer tarafından aktarılan resmi ve doğrulanabilir bilgiler bu kadarıyla sınırlı kalırken, bölgedeki gelişmeler yakından takip ediliyor.",
+      "highlights": [
+        "İsrail ordusunun İHA saldırılarında biri çocuk 2 kişi hayatını kaybetti",
+        "Saldırılarda çok sayıda kişi yaralandı"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-duzenledigi-iha-saldirilarinda-biri-cocuk-2-filistinli-hayatini-kaybetti/4141824",
+      "publishedAt": "2026-11-29T07:47:20.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.aa.com.tr/tr/gundem/emine-erdogandan-filistin-halkiyla-uluslararasi-dayanisma-gunu-mesaji/4141821",
       "headline": "Emine Erdoğan'dan Filistin Halkıyla Uluslararası Dayanışma Günü mesajı",
@@ -45,6 +68,30 @@
       "externalUrl": "https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-en-skorer-oyuncu-oldugu-macta-76ersi-yendi/4141802",
       "publishedAt": "2026-11-29T07:20:38.000Z",
       "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+      "headline": "Alaves, Real Madrid'i 2-1 yendi ve Jude Bellingham kırmızı kart gördü",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBtYXRjaHxlbnwxfDB8fHwxNzk1ODY4MDYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Vienna Reyes",
+        "photographerUrl": "https://unsplash.com/@viennachanges",
+        "unsplashUrl": "https://unsplash.com/photos/soccer-field-qCrKTET_09o"
+      },
+      "timeAgo": "41 dk önce",
+      "body": "Real Madrid, La Liga'da Alaves'e karşı oynadığı maçtan 2-1'lik mağlubiyetle ayrıldı. Karşılaşma sırasında Real Madrid forması giyen Jude Bellingham kırmızı kartla cezalandırıldı. Bu sonucun ardından Real Madrid, lig puan durumunda 33 puana geriledi ve üçüncü sıraya düştü. Madrid ekibi, Atletico Madrid'in bir puan gerisinde yer aldı. La Liga lideri Barcelona ise Real Madrid'in üç puan önünde bulunuyor. Maçın ardından puan tablosundaki bu değişiklikler kesinleşti. Real Madrid, La Liga'daki zirve yarışında yara aldı. Ligdeki sıralamalar maç sonucuna göre şekillendi.",
+      "highlights": [
+        "Real Madrid, Alaves'e 2-1 yenildi",
+        "Jude Bellingham kırmızı kart gördü",
+        "Real Madrid 33 puanla üçüncü sıraya geriledi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+      "publishedAt": "2026-11-29T07:13:27.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -14208,56 +14255,6 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T09:04:26.727Z",
       "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/kepez-belediyesine-rusvet-operasyonu-10-kisi-gozaltina-alindi-1752023",
-      "headline": "Kepez Belediyesi'ne rüşvet operasyonu: 10 kişi gözaltına alındı",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1526666361175-e3595627c376?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8cG9saWNlJTIwb3BlcmF0aW9ufGVufDF8MHx8fDE3OTUzMzQwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "King's Church International",
-        "photographerUrl": "https://unsplash.com/@kingschurchinternational",
-        "unsplashUrl": "https://unsplash.com/photos/police-standing-on-road-3mjspmQDM_M"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "Antalya'da Kepez Belediyesi'ne yönelik bir rüşvet ve irtikap operasyonu gerçekleştirildi. Düzenlenen operasyon kapsamında toplam 10 şüpheli gözaltına alındı. \n\nSöz konusu operasyon, CHP'li belediyelere yönelik rüşvet ve yolsuzluk iddialarıyla yürütülen soruşturmalar çerçevesinde yapıldı. \n\nYetkililer tarafından olayla ilgili ayrıntıların ilerleyen saatlerde geleceği bildirildi.",
-      "highlights": [
-        "Kepez Belediyesi'ne rüşvet ve irtikap operasyonu düzenlendi",
-        "Operasyonda 10 şüpheli gözaltına alındı",
-        "Şüphelilerin işlemleri sürüyor"
-      ],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/kepez-belediyesine-rusvet-operasyonu-10-kisi-gozaltina-alindi-1752023",
-      "publishedAt": "2026-11-22T07:52:04.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T08:05:05.547Z"
-    },
-    {
-      "id": "https://www.aljazeera.com/sports/2026/11/22/max-verstappen-las-vegas-grand-prix-f1-norris-piastri-russell-antonelli?traffic_source=rss",
-      "headline": "Max Verstappen, Las Vegas Grand Prix'sini Dördüncü Yılda Üçüncü Kez Kazandı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1577334928618-2ff2bf09e827?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8RjElMjBMYXMlMjBWZWdhc3xlbnwxfDB8fHwxNzk1MzM0NzA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Sung Shin",
-        "photographerUrl": "https://unsplash.com/@ironstagram",
-        "unsplashUrl": "https://unsplash.com/photos/las-vegas-nevada-billboard-under-white-and-blue-sky-sNLdpqkr2YE"
-      },
-      "timeAgo": "17 dk önce",
-      "body": "Red Bull pilotu Max Verstappen, Antonelli ve Russell'ı geride bırakarak Formula 1 Las Vegas Grand Prix'sinde birinciliğe ulaştı.\n\nVerstappen, bu galibiyetle birlikte son dört yılda Las Vegas'taki yarışta üçüncü kez zafer elde etmiş oldu.\n\nOldukça çekişmeli geçen mücadele boyunca toplamda 35 liderlik değişimi yaşandı.\n\nRed Bull pilotu, yarışın galibiyetine ulaşabilmek için tüm gücünü ortaya koyarak rakipleriyle mücadele etti.",
-      "highlights": [
-        "Verstappen Antonelli ve Russell'ı geride bıraktı",
-        "Yarışta 35 liderlik değişimi yaşandı",
-        "Verstappen son dört yılda üçüncü kez kazandı"
-      ],
-      "externalUrl": "https://www.aljazeera.com/sports/2026/11/22/max-verstappen-las-vegas-grand-prix-f1-norris-piastri-russell-antonelli?traffic_source=rss",
-      "publishedAt": "2026-11-22T07:48:28.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T08:14:30.673Z"
     }
   ],
   "rejectedIds": [
