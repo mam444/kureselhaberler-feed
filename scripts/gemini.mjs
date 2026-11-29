@@ -6,7 +6,8 @@
 // publisher RSS summary when the API reports a daily quota limit. Check the
 // project's active values in Google AI Studio: https://ai.dev/rate-limit.
 const MODEL = 'gemini-3.5-flash-lite';
-const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+const FALLBACK_MODEL = 'gemini-3.6-flash';
+const geminiUrl = (model) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
 const AGNES_MODEL = 'agnes-2.0-flash';
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
@@ -81,11 +82,11 @@ function retryDelayMs(response, errorText, attempt) {
   return Math.min(1500 * (2 ** attempt), 12_000) + Math.floor(Math.random() * 500);
 }
 
-async function generateContent(payload, apiKey, retries) {
+async function generateContentWithModel(payload, apiKey, retries, model) {
   for (let attempt = 0; ; attempt += 1) {
     let response;
     try {
-      response = await fetch(GEMINI_URL, {
+      response = await fetch(geminiUrl(model), {
         method: 'POST',
         headers: {
           'x-goog-api-key': apiKey.replace(/^Bearer\s+/i, ''),
@@ -106,6 +107,7 @@ async function generateContent(payload, apiKey, retries) {
     const errorText = await response.text();
     if (!RETRYABLE_STATUS.has(response.status) || attempt >= retries || isDailyQuotaExhausted(errorText)) {
       const error = new Error(`Gemini API ${response.status}: ${errorText}`);
+      error.status = response.status;
       if (response.status === 429 && isDailyQuotaExhausted(errorText)) {
         error.code = 'GEMINI_DAILY_QUOTA_EXCEEDED';
       }
@@ -115,6 +117,18 @@ async function generateContent(payload, apiKey, retries) {
     const waitMs = retryDelayMs(response, errorText, attempt);
     console.warn(`[gemini] API ${response.status}; ${waitMs}ms sonra yeniden denenecek (${retries - attempt} deneme kaldı).`);
     await sleep(waitMs);
+  }
+}
+
+async function generateContent(payload, apiKey, retries) {
+  try {
+    return await generateContentWithModel(payload, apiKey, retries, MODEL);
+  } catch (error) {
+    // A 503 means temporary model capacity pressure, not a bad API key. Try a
+    // second currently supported Gemini model with the same existing key.
+    if (![500, 502, 503, 504].includes(error.status)) throw error;
+    console.warn(`[gemini] ${MODEL} geçici olarak kullanılamıyor; ${FALLBACK_MODEL} yedek modeli deneniyor.`);
+    return generateContentWithModel(payload, apiKey, Math.min(retries, 2), FALLBACK_MODEL);
   }
 }
 
