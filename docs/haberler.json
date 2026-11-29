@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:30:57.262Z",
+  "generatedAt": "2026-11-29T05:34:36.133Z",
   "articles": [
     {
       "id": "https://www.yenisafak.com/galeri/gundem/39-il-ve-istanbul-icin-sari-kodlu-uyari-hissedilen-sicaklik-0-dereceye-dusecek-4877589",
@@ -26,6 +26,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.milliyet.com.tr/dunya/irakta-petrol-isleri-karistirdi-7710167",
+      "headline": "Irak’ta petrol işleri karıştırdı",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b0b5877545758672f57a485.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/dunya/irakta-petrol-isleri-karistirdi-7710167"
+      },
+      "timeAgo": "15 dk önce",
+      "body": "Irak Petrol Bakanlığına bağlı Kuzey Petrol Şirketine yönelik petrol kaçakçılığı ve yolsuzluk iddialarıyla başlatılan soruşturma, Bağdat ile Irak Kürt Bölgesel Yönetimi (IKBY) arasında gerilime yol açtı. Bağdat’ın IKBY denetimindeki Suriye ve İran’a bakan iki sınır kapısını kapatması, kararın diğer stratejik noktalara da uygulanabileceği beklentisini doğurdu. Yaşanan gelişmelerin ardından hafta başından bu yana taraflar karşılıklı askeri sevkiyat ve yol tedbirlerini artırdı.\n\nBarzani ve Talabani’ye bağlı peşmerge güçleri ana yollara barikatlar kurarak petrol sahalarının çevresinde askeri yığınak yaparken, peşmergenin “gerekirse çatışırız” mesajı vermesi dikkat çekti. Irak ordusu ise ülkenin kuzeyine ağır silahlar sevk etti. Barzani yönetimi, merkezi hükümetin petrol kaçakçılığını önlemekten ziyade bölgeyi zayıflatmayı amaçladığını öne sürdü. Batılı ülkelerin desteğini alan Bağdat hükümeti ise geri adım sinyali vermezken, taraflar 1 Aralık Salı günü Bağdat’ta ulusal diyalog toplantısında bir araya gelecek.\n\nToplantı öncesinde KDP ve KYB Süleymaniye’de ortak bir toplantı gerçekleştirerek oturuma ortak tutumla katılma kararı aldı. Öte yandan Irak, 12 yıldır kapalı olan eski Irak-Türkiye petrol boru hattını yeniden faaliyete geçirmek için çalışmalara başladı. Irak Başbakanı Ali ez-Zeydi ile Fransa Cumhurbaşkanı Emmanuel Macron telefon görüşmesi gerçekleştirirken, İran liderinin danışmanı Muhammed Muhbir de Irak yönetimine uyarı mesajı gönderdi.",
+      "highlights": [
+        "Kuzey Petrol Şirketine yönelik yolsuzluk soruşturması Bağdat ile IKBY arasında gerilim yarattı.",
+        "Peşmerge güçleri petrol sahaları çevresinde yığınak yaparken gerekirse çatışırız mesajı verdi.",
+        "Taraflar 1 Aralık'ta Bağdat'ta ulusal diyalog toplantısında bir araya gelecek."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/dunya/irakta-petrol-isleri-karistirdi-7710167",
+      "publishedAt": "2026-11-29T05:19:22.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
       "headline": "İspanya, aşırı sağın yarım asır sonra ilk kez hükümette yer alabileceği seçimler için sandık başında",
       "source": "Al Jazeera",
@@ -45,6 +69,31 @@
       ],
       "externalUrl": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
       "publishedAt": "2026-11-29T04:50:30.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-29T05:34:26.497Z"
+    },
+    {
+      "id": "https://news.sky.com/story/newborn-baby-who-lost-mum-to-ebola-survives-disease-13617858",
+      "headline": "Ebola Virüsünü Yenen Yenidoğan Bebek Taburcu Edildi",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7419308.png?20261129045740",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/newborn-baby-who-lost-mum-to-ebola-survives-disease-13617858"
+      },
+      "timeAgo": "46 dk önce",
+      "body": "Annesini Ebola virüsü nedeniyle kaybeden ve kendisi de doğar doğmaz bu hastalıkgla teşhis edilen bir yenidoğan bebek, virüsü yenerek hayatta kalmayı başardı. Yaşanan bu tıbbi gelişmenin ardından sağlık çalışanları, bebeğin ailesini bulabilmek için çalışma başlattı. Bebeğin tedavi süreci ve hayatta kalması sevinç yaratırken, yetkililer şimdi küçük çocuğun yakınlarına ulaşmaya çalışıyor. Konuyla ilgili arama ve takip çalışmaları sağlık ekipleri tarafından sürdürülüyor.",
+      "highlights": [
+        "Ebola teşhisi konulan yenidoğan bebek virüsü yendi",
+        "Bebeğin annesi Ebola nedeniyle hayatını kaybetti",
+        "Sağlık çalışanları bebeğin ailesini bulmaya çalışıyor"
+      ],
+      "externalUrl": "https://news.sky.com/story/newborn-baby-who-lost-mum-to-ebola-survives-disease-13617858",
+      "publishedAt": "2026-11-29T04:48:00.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -4109,15 +4158,15 @@
       "body": "İstanbul Cumhuriyet Başsavcılığı Kaçakçılık, Narkotik ve Ekonomik Suçlar Soruşturma Bürosunca yürütülen soruşturmalar çerçevesinde, aralarında Özcan Deniz ve Deniz Çakır'ın da yer aldığı 24 şüpheli gözaltına alınmıştı. Adli Tıp Kurumu'nda test veren şüphelilerden 16'sının test sonucu açıklandı.\n\nYapılan incelemeler neticesinde Deniz Sözen, Ufuk Gündoğdu ve Mehmet Cam Karcı'nın uyuşturucu testinin pozitif çıktığı belirlendi. Deniz Çakır, Muammer Kapucuoğlu, Pınar Bent, İbrahim Yılmaz, Cem Güler, İlknur Şahin, Işıl Işık Demet, Burcu Özberk, Özden Cerrahoğlu, Özcan Deniz, Ceylan Kaya ve Burhan Karaca'nın test sonuçlarının ise negatif olduğu tespit edildi. Öte yandan Cansu Taşkın'dan alınan örneklerde 'Kodein' maddesine rastlandı.\n\nSoruşturma kapsamında adliyeye sevk edilen şüphelilerden Ceylan Kaya \"suçtan kaynaklanan mal varlığı değerlerini aklama\" suçundan tutuklandı. Deniz Sözen, Murat Ceylan, Deniz Çakır Baykal, İbrahim Yılmaz, Özcan Deniz, Burcu Özberk, Murat Başoğlu, Ufuk Gündoğdu ve Onur Yüksel hakkında ise yurt dışı çıkış yasağı şeklinde adli kontrol tedbiri uygulandı.\n\nDevam eden süreçte Cansu Taşkın, Saghar Shojaei ve Muammer Kapucuoğlu tutuklama talebiyle hakimliğe sevk edildi. Şüphelilerden Seher Grothe Sevdişan serbest bırakılırken, İlknur Şahin'in gözaltı süresi uzatıldı. Soruşturmanın tüm yönleriyle sürdüğü bildirildi.",
       "highlights": [
         "Deniz Sözen, Ufuk Gündoğdu ve Mehmet Cam Karcı'nın uyuşturucu testi pozitif çıktı.",
-        "Muammer Kapucuoğlu, Cansu Taşkın ve Saghar Shojaei tutuklandı.",
-        "Cansu Taşkın'dan alınan örneklerde 'Kodein' maddesi tespit edildi."
+        "Deniz Çakır, Özcan Deniz ve Burcu Özberk'in de aralarında bulunduğu 12 kişinin testi negatif çıktı.",
+        "Muammer Kapucuoğlu, Cansu Taşkın ve Saghar Shojaei tutuklandı."
       ],
       "externalUrl": "https://www.milliyet.com.tr/gundem/unlulere-uyusturucu-sorusturmasinda-testi-pozitif-cikan-isimler-belli-oldu-7709480",
       "publishedAt": "2026-11-27T17:12:32.000Z",
       "category": "Gündem",
       "isBreaking": true,
       "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-27T17:34:52.791Z"
+      "sourceTextAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.france24.com/en/environment/20261127-france-dealing-with-water-insecurity-%E2%80%93-new-study-shows-global-problem",
@@ -11171,7 +11220,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T16:14:23.506Z",
       "imageSearchAttemptedAt": "2026-11-24T18:54:22.801Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:44:19.536Z",
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -11483,7 +11532,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T15:04:44.273Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:44:19.536Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.france24.com/en/tv-shows/focus/20261123-dhaka-bursting-at-the-seams-bangladeshi-capital-faces-public-health-housing-crisis",
@@ -11800,7 +11849,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T14:06:20.268Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:44:19.536Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.cnnturk.com/turkiye/budonun-12-seferi-iptal-edildi-3496671",
@@ -11901,7 +11950,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T23:49:34.402Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:44:19.536Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.cnnturk.com/video/turkiye/yeni-partide-myk-carsamba-gunu-belirlenecek-3496638",
@@ -12054,7 +12103,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T18:34:20.820Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:44:19.536Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.rfi.fr/en/france/20261122-french-right-backs-macron-s-plan-to-put-public-spending-limits-in-constitution",
@@ -12154,7 +12203,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T18:14:19.834Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:44:19.536Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.cnnturk.com/spor/futbol/live-konyaspor-2-4-besiktas-mac-ozeti-kartal-zorlandi-ama-3-puani-aldi-3496449",
@@ -12569,7 +12618,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T11:44:29.119Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:54:17.035Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.ntv.com.tr/turkiye/kepez-belediyesine-rusvet-operasyonu-20-kisi-gozaltina-alindi-1752023",
@@ -13287,7 +13336,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T09:44:24.455Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:54:17.035Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.yenisafak.com/galeri/gundem/evinden-binlercesi-cikti-balya-balya-paralari-kolilerde-saklamis-4875395",
@@ -13606,7 +13655,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T09:04:26.727Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:54:17.035Z"
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z"
     },
     {
       "id": "https://www.ntv.com.tr/turkiye/kepez-belediyesine-rusvet-operasyonu-10-kisi-gozaltina-alindi-1752023",
@@ -13956,7 +14005,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T06:34:26.907Z",
       "imageSearchAttemptedAt": "2026-11-24T20:54:19.081Z",
-      "videoEmbedAttemptedAt": "2026-11-28T18:54:17.035Z",
+      "videoEmbedAttemptedAt": "2026-11-29T05:34:26.497Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
