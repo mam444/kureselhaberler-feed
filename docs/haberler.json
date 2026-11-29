@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-11-29T05:44:30.805Z",
+  "generatedAt": "2026-11-29T05:54:22.331Z",
   "articles": [
+    {
+      "id": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-1753062",
+      "headline": "Cumhurbaşkanı Erdoğan, KADEM ekibiyle bir araya geldi",
+      "source": "NTV",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
+      "imageUrl": "https://images.ntv.com.tr/images/Erdo%C4%9FanKADEM-447989.png",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV",
+        "sourceUrl": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-1753062"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kadın ve Demokrasi Vakfı (KADEM) ekibiyle bir araya geldi. Cumhurbaşkanı Erdoğan, KADEM yöneticileri ve çalışanlarının katıldığı buluşmada yönetim kurulu üyeleriyle sohbet etti ve vakfın çalışmaları hakkında bilgi aldı. Katılımcılara hitap eden Erdoğan, yönetim kurulu üyeleri ve vakfın çalışanlarıyla hatıra fotoğrafı çektirdi.\n\nVakfın sosyal medya hesabından yapılan paylaşımda, 7. Uluslararası Kadın ve Adalet Zirvesi ile EFQM mükemmellik ödülünün sevincinin KADEM ailesiyle bir araya gelinerek yaşandığı belirtildi. Paylaşımda, Cumhurbaşkanı Recep Tayyip Erdoğan'a ve buluşmayı organize eden Mütevelli Heyet Başkanı Sümeyye Erdoğan Bayraktar'a teşekkür edildi.\n\nAçıklamada, bu gururda emeği geçen herkese teşekkür edilerek, yol arkadaşlarına, gönüllülere ve KADEM ekibine şükran duyulduğu ifade edildi. Ayrıca KADEM Yönetim Kurulu Başkanı Canan Sarı da sosyal medya hesabından bir paylaşım yaparak EFQM 6 Yıldız Belgesi ve 7. Uluslararası Kadın ve Adalet Zirvesi'nin ardından Cumhurbaşkanı Erdoğan'ın KADEM ekibiyle buluştuğunu aktardı.",
+      "highlights": [
+        "Cumhurbaşkanı Recep Tayyip Erdoğan, KADEM yöneticileri ve çalışanlarıyla bir araya geldi.",
+        "Buluşmada 7. Uluslararası Kadın ve Adalet Zirvesi ile EFQM mükemmellik ödülünün sevinci paylaşıldı.",
+        "KADEM Yönetim Kurulu Başkanı Canan Sarı sosyal medya hesabından paylaşımda bulundu."
+      ],
+      "externalUrl": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-1753062",
+      "publishedAt": "2026-11-29T05:50:09.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.yenisafak.com/gundem/marmara-ve-egede-ido-gestas-ve-marmara-adalar-seferleri-iptal-edildi-4877590",
       "headline": "Marmara ve Ege'de İDO, Gestaş ve Marmara Adalar seferleri iptal edildi",
@@ -19,7 +43,8 @@
       "publishedAt": "2026-11-29T05:39:23.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-29T05:54:18.840Z"
     },
     {
       "id": "https://www.yenisafak.com/galeri/gundem/39-il-ve-istanbul-icin-sari-kodlu-uyari-hissedilen-sicaklik-0-dereceye-dusecek-4877589",
@@ -139,6 +164,31 @@
       ],
       "externalUrl": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
       "publishedAt": "2026-11-29T04:40:10.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr",
+      "sourceTextAttemptedAt": "2026-11-29T05:54:18.840Z"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+      "headline": "Çin'den Tayvan'daki seçim sonuçlarının ardından 'yeniden birleşme' vurgusu",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1735695398684-6f140de286be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8VGFpd2FuJTIwZmxhZ3N8ZW58MXwwfHx8MTc5NTkzMTY2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Winston Chen",
+        "photographerUrl": "https://unsplash.com/@winstonchen",
+        "unsplashUrl": "https://unsplash.com/photos/a-crowd-of-people-holding-up-red-and-blue-flags-kzfZOQ7L7pQ"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "Çin, Tayvan'daki iktidar partisinin seçimlerde elde ettiği kazançların ardından 'yeniden birleşme' konusundaki ısrarını sürdürdü.\n\nTayvan tarafı ise Pekin yönetimine yanıt vererek, seçim sonuçlarına karşı pragmatik bir yaklaşım benimsenmesi çağrısında bulundu.\n\nTayvan, Pekin'e diyalog kurulması yönünde çağrı yaptı.",
+      "highlights": [
+        "Çin yeniden birleşme konusunda ısrar etti",
+        "Tayvan Pekin'e pragmatik yaklaşım çağrısı yaptı",
+        "Tayvan diyalog kurulmasını istedi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+      "publishedAt": "2026-11-29T04:14:06.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -14199,55 +14249,6 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T06:24:29.014Z",
       "imageSearchAttemptedAt": "2026-11-27T18:24:17.287Z"
-    },
-    {
-      "id": "https://www.yenisafak.com/galeri/gundem/kadikoyde-aci-olay-is-bulmak-icin-istanbula-gelen-gencin-cesedi-bulundu-4875350",
-      "headline": "Kadıköy'de acı olay: İş bulmak için İstanbul'a gelen gencin cesedi bulundu",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://images.unsplash.com/photo-1788775163711-68af2703640d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8S2FkJUM0JUIxayVDMyVCNnklMjBwaWVyJTIwc2VhfGVufDF8MHx8fDE3OTUzMjY4Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Georgii Eletskikh",
-        "photographerUrl": "https://unsplash.com/@elegeo",
-        "unsplashUrl": "https://unsplash.com/photos/moda-iskelesi-ferry-terminal-in-istanbul-dVK5C5zUs9s"
-      },
-      "timeAgo": "4 dk önce",
-      "body": "İstanbul'un Kadıköy ilçesinde sabah saatlerinde üzücü bir olay yaşandı. Kadıköy İskelesi’nde denizde bir kişinin hareketsiz yattığını gören vatandaşlar durumu yetkililere bildirdi. İhbar üzerine olay yerine gelen ekipler, sudan çıkardıkları kişinin yaşamını yitirdiğini tespit etti.\n\nEkiplerin yaptığı incelemeler sonucunda hayatını kaybeden kişinin 20 yaşındaki Cenk Kula olduğu belirlendi. Kula'nın yakınları, İstanbul Numune Hastanesi morguna giderek cenazeyi teşhis etti.\n\nYaklaşık 4 ay önce iş bulmak amacıyla İstanbul'a geldiği belirtilen Cenk Kula'nın cenazesi, ölüm nedeninin netlik kazanması için Adli Tıp Kurumu morguna kaldırıldı.\n\nAdli Tıp Kurumu'ndaki işlemlerinin ardından Cenk Kula'nın cenazesinin pazar günü Bursa’nın Karacabey ilçesinde toprağa verileceği öğrenildi. Olayla ilgili süreç devam ediyor.",
-      "highlights": [
-        "Kadıköy İskelesi'nde denizde cesedi bulunan kişinin 20 yaşındaki Cenk Kula olduğu belirlendi.",
-        "Yaklaşık 4 ay önce iş bulmak için İstanbul'a gelen Kula'nın cenazesi Adli Tıp Kurumu'na gönderildi.",
-        "Cenazenin pazar günü Bursa'nın Karacabey ilçesinde toprağa verileceği öğrenildi."
-      ],
-      "externalUrl": "https://www.yenisafak.com/galeri/gundem/kadikoyde-aci-olay-is-bulmak-icin-istanbula-gelen-gencin-cesedi-bulundu-4875350",
-      "publishedAt": "2026-11-22T05:50:36.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T06:04:27.213Z"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/ukraine-fight-winter-begins-broken-window-138354669",
-      "headline": "Ukrayna'da Kış Kapıda, Kırık Pencerelerle Mücadele Başladı",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1760129957276-248197c00497?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8YnJva2VuJTIwd2luZG93JTIwdWtyYWluZXxlbnwxfDB8fHwxNzk1MzI2ODY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Eugene Chystiakov",
-        "photographerUrl": "https://unsplash.com/@eugenechystiakov",
-        "unsplashUrl": "https://unsplash.com/photos/damaged-apartment-building-with-burnt-windows-and-sections-EWVLd721n5E"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "Ukrayna'da kış soğukları yaklaşırken, Rus saldırılarının evleri harabeye çevirmesi ve aileleri soğuğa maruz bırakması nedeniyle Kyiv ve diğer Ukrayna şehirlerinde pencere montaj elemanı açığı büyüyor. Kyiv'deki bir apartmanın önünde patlayan füzenin ardından haftalarca küçük evinde cam kırıkları bulan Oleksandra Horban, 2 yaşındaki oğlunun cam parçalarıyla kaplı oyuncaklarını atmak zorunda kaldı. Çoğu kırık pencere geçici olarak sunta veya brandalarla kapatıldı ve Horban'ın dairesindeki yeni pencerelerin maliyeti ülkenin ortalama maaşının üç katından fazla olan yaklaşık 1.700 doları buluyor.\n\nRus füze ve drone saldırıları binalara zarar vermeye devam ederken, Ukrayna ciddi bir yedek pencere ve kalifiye montaj elemanı sıkıntısıyla karşı karşıya bulunuyor. Ukrayna Şeffaf Yapı Üreticileri Derneği İcra Direktörü Mykhailo Orlenko, işletmelerin aralarında pek çok montajcının da bulunduğu çalışanlarını askerlik hizmetinden muaf tutamadığını belirterek pazarın bu uzmanların büyük bir kısmını kaybettiğini ifade etti. Fabrikalar pencereleri yaklaşık 10 iş gününde üretebilirken, müşterilerin bir ekibin müsait olmasını beklemesi nedeniyle montajlar gecikebiliyor ve yüksek talep montaj ücretlerinin en az iki katına çıkmasına neden oluyor.\n\nAskeri saldırılar ve elektrik kesintileri gibi zorluklarla çalışan 42 yıllık montajcı Oleksandr ve ekibi, asansörler çalışmadığı için ağır malzemeleri merdivenlerden elle taşıyarak çalışmalarını sürdürüyor. Sektör, bu açığı kapatmak için eğitim yatırımları yaparken, Kyiv'deki meslek yüksekokulu Mart ayında Avrupa Birliği tarafından finanse edilen bir tesis açtı ve 26 lise öğrencisi pencere, kapı ve cephe montajcısı olmak için üç yıllık bir eğitime başladı. Eğitmen Volodymyr Tserbii, öğrencilerin yeniden inşa için gerekli bir mesleğe adım atmalarını sağlayan bu eğitimle ülkeyi yeniden kurmalarına yardımcı olmalarını umuyor.\n\nDevlet planlamacılara göre Ukrayna'daki hasarlı evlerin, okulların, yolların ve enerji santrallerinin onarılması en az on yıl sürecek. Yeni pencereler için bekleyen Horban'ın evinde gaz bulunmuyor, mutfak çatısı akıtıyor ve patlama 2 yaşındaki oğlu Viacheslav'ı korkutarak savaş seslerini kelime dağarcığının bir parçası haline getirdi. Horban, mevcut durumu \"Bu bir hayat değil, hayatta kalma\" sözleriyle özetledi.",
-      "highlights": [
-        "Ukrayna'da Rus saldırıları nedeniyle pencereleri kırılan evler için ciddi bir montaj elemanı ve yedek pencere açığı yaşanıyor.",
-        "Sektördeki açığı kapatmak için Kyiv'de AB destekli bir mesleki eğitim programı başlatıldı.",
-        "Dünya Bankası verilerine göre, savaş nedeniyle 3 milyon konut yıkıldı veya ağır hasar gördü."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/ukraine-fight-winter-begins-broken-window-138354669",
-      "publishedAt": "2026-11-22T05:46:25.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
