@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-11-29T07:04:36.816Z",
+  "generatedAt": "2026-11-29T07:14:34.242Z",
   "articles": [
+    {
+      "id": "https://www.trthaber.com/haber/ekonomi/yumurtada-ihracat-469-milyon-dolarlik-gelir-sagladi-964773.html",
+      "headline": "Yumurtada ihracat 469 milyon dolarlık gelir sağladı",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1572000/yumurta-aa-1573327.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/ekonomi/yumurtada-ihracat-469-milyon-dolarlik-gelir-sagladi-964773.html"
+      },
+      "timeAgo": "13 dk önce",
+      "body": "Ticaret Bakan Yardımcısı Mahmut Gürcan, Türkiye'nin yumurta ihracatına ilişkin güncel verileri kamuoyuyla paylaştı. Yapılan açıklamaya göre, Türkiye'nin yumurta ihracatı 1 Ocak ile 14 Kasım tarihleri arasındaki dönemde 469 milyon dolarlık büyüklüğe ulaştı. \n\nBakan Yardımcısı Gürcan, elde edilen bu gelirle birlikte Türk yumurtasının uluslararası pazardaki erişim ağının genişliğine dikkat çekti. Gerçekleştirilen sevkiyatların belirli coğrafi bölgeleri kapsadığı ifade edildi. \n\nBu kapsamda Türkiye'den Kuzey Afrika ülkelerine yumurta ihracatı yapıldığı aktarıldı. İhracat rotasında yer alan diğer bölgeler arasında Orta Doğu da bulunuyor. \n\nSöz konusu dönemdeki dış ticaret faaliyetleri yalnızca bu bölgelerle sınırlı kalmadı. Türkiye, ABD pazarına da yumurta ihracatı gerçekleştirdi. \n\nUluslararası ticaretin yöneldiği bir diğer önemli destinasyon ise Avrupa Birliği ülkeleri oldu. Ürünler, AB üyesi ülkelere de ihraç edildi. \n\nAçıklanan rakamlar ve pazar çeşitliliği, sektörün yılın ilk on bir buçuk aylık dönemindeki ihracat performansını ortaya koydu. İhracat verileri ve pazar dağılımı 29 Kasım 2026 tarihinde kayıtlara geçti.",
+      "highlights": [
+        "Ticaret Bakan Yardımcısı Mahmut Gürcan 1 Ocak-14 Kasım döneminde yumurta ihracatının 469 milyon dolara ulaştığını açıkladı.",
+        "İhracat yapılan pazarlar arasında Kuzey Afrika, Orta Doğu, ABD ve Avrupa Birliği ülkeleri yer alıyor."
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/ekonomi/yumurtada-ihracat-469-milyon-dolarlik-gelir-sagladi-964773.html",
+      "publishedAt": "2026-11-29T07:02:00.000Z",
+      "category": "Ekonomi",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/dunya/ulkede-grip-vakalari-artarken-onlemler-basladi-2-hastanede-maske-zorunlulugu-7710209",
       "headline": "Ülkede grip vakaları artarken önlemler başladı: 2 hastanede maske zorunluluğu!",
@@ -45,7 +68,7 @@
       ],
       "externalUrl": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
       "publishedAt": "2026-11-29T06:55:54.000Z",
-      "category": "Dünya",
+      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -69,7 +92,7 @@
       ],
       "externalUrl": "https://www.yenisafak.com/hayat/prof-dr-tevfik-ozlunun-sesi-yapay-zekayla-taklit-edildi-4877611",
       "publishedAt": "2026-11-29T06:51:29.000Z",
-      "category": "Teknoloji",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -162,7 +185,7 @@
       ],
       "externalUrl": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
       "publishedAt": "2026-11-29T06:14:36.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-29T06:44:33.132Z"
@@ -405,7 +428,7 @@
       ],
       "externalUrl": "https://news.sky.com/story/newborn-baby-who-lost-mum-to-ebola-survives-disease-13617858",
       "publishedAt": "2026-11-29T04:48:00.000Z",
-      "category": "Dünya",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-29T05:44:25.538Z"
@@ -508,6 +531,30 @@
       "isBreaking": true,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-29T05:30:39.121Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "headline": "Google, Belçika'daki Yapay Zeka Veri Merkezinin İnşaatını Durdurdu",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "5 sa önce",
+      "body": "Google, Belçika makamlarının \"yasadışı inşaat\" olarak nitelendirdiği yapay zeka veri merkezi çalışmalarına ara verdiğini duyurdu. BBC News'ten Victoria Bourne'ün haberine göre, ABD'li teknoloji devi Farciennes'teki projede yürütülen çalışmaların \"ek rehberlik beklentisiyle\" durdurulduğunu açıkladı. Wallonia hükümet sözcüsü Nicolas Yernaux, şirketin gerekli planlama iznine sahip olmadığını ve bunun \"büyük bir suç\" teşkil ettiğini belirtti.\n\nKonuya ilişkin açıklama yapan Google, Belçika'da 15 yıldan uzun süredir faaliyet gösterdiklerini ve yerel yasalara uyum sağlamaya kararlı olduklarını ifade etti. Yapay zeka patlamasının merkezinde yer alan bu tür veri merkezlerinin tükettikleri yüksek enerji miktarı nedeniyle kamuoyunda giderek artan bir tepkiyle karşılaştığı bildiriliyor.\n\nSöz konusu proje, Google'ın planlama izninin şartlarını değiştirmek için başvuruda bulunmasından bu yana aylardır hukuki anlaşmazlıklar ve dava süreçleriyle karşı karşıya bulunuyor. Yerel medya kaynaklarına göre şirket, planlanan soğutma sistemini hava soğutmadan, yakınlardaki Sambre Nehri'nden su çekecek bir yönteme dönüştürmeyi talep etti.\n\nBölgesel yetkililerin bu başvuruyu reddetmesine rağmen sahadaki çalışmaların devam etmesi, yöre halkının ve çevre gruplarının endişelerini artırdı. Greenpeace Belçika'dan Joeri Thijs, Google'ın izinsiz inşaata devam etmesinin çevreye, yerel sakinlere ve hukuka saygısızlık olduğunu vurguladı.\n\nThijs, iklim krizinin sonuçlarının artmaya devam edeceğini belirterek, bu bağlamda enerji tüketen veri merkezi inşaatlarının göz ardı edilemeyeceğini sözlerine ekledi. Yaşanan bu gelişmelerin ardından davanın görülmesi için yeni yılda bir mahkeme duruşmasının planlandığı aktarıldı.\n\nOperasyonel ve operasyon öncesi tesisleri takip eden Data Center Map verilerine göre, dünya genelinde yaklaşık 13.500 veri merkezi bulunurken bunların 54'ü Belçika'da yer alıyor. ABD ise 5.200'den fazla veri merkezi ile bu alanda ilk sırada yer alan ülke konumunda.\n\nVeri merkezlerinin sayısındaki artış, ABD'deki ara seçimler sırasında da önemli bir tartışma konusu haline gelmiş; üç eyalette veri merkezleri için daha sıkı düzenlemeler talep eden Demokrat senatörler ve valiler seçilmişti. Google'ın Belçika'daki projesine dair belirsizlikler ve hukuki süreç önümüzdeki dönemde devam edecek.",
+      "highlights": [
+        "Google, Belçika'daki yapay zeka veri merkezi inşaatını durdurdu.",
+        "Yetkililer şirketin doğru planlama iznine sahip olmadığını belirtti.",
+        "Greenpeace ve çevre grupları projeye tepki gösterdi."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T02:28:05.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
@@ -776,7 +823,7 @@
       ],
       "externalUrl": "https://abcnews.com/International/wireStory/rivers-overflow-peru-ecuador-powerful-el-nio-drenches-138502483",
       "publishedAt": "2026-11-28T19:36:00.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -1122,7 +1169,7 @@
       ],
       "externalUrl": "https://www.milliyet.com.tr/dunya/arnavutlukta-sokaklar-karisti-baskent-tiran-savas-alannina-dondu-7709985",
       "publishedAt": "2026-11-28T18:01:56.000Z",
-      "category": "Dünya",
+      "category": "Eğitim",
       "isBreaking": true,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T18:14:24.516Z"
@@ -1419,7 +1466,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-28T16:53:20.000Z",
-      "category": "Yaşam",
+      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -1617,7 +1664,7 @@
       ],
       "externalUrl": "https://abcnews.com/International/wireStory/argentina-loses-bid-halt-oil-drilling-off-nearby-138495184",
       "publishedAt": "2026-11-28T15:47:45.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -1945,7 +1992,7 @@
       ],
       "externalUrl": "https://www.yenisafak.com/video/gundem/batum-havalimaninda-turk-taraftarlara-yeni-provokasyon-israilli-aile-bayrak-acip-tahrik-etti-4877483",
       "publishedAt": "2026-11-28T13:54:55.000Z",
-      "category": "Türkiye",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T14:05:53.888Z"
@@ -2069,7 +2116,7 @@
       ],
       "externalUrl": "https://www.ntv.com.tr/turkiye/galeri-tel-orgulerden-atlayip-sahaya-girmisti-cesme-belediye-baskani-lal-denizli-hakkinda-islem-baslatildi-1753011",
       "publishedAt": "2026-11-28T13:22:00.000Z",
-      "category": "Türkiye",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T13:34:16.802Z"
@@ -2756,7 +2803,7 @@
       ],
       "externalUrl": "https://www.rfi.fr/en/international/20261128-israeli-strike-killed-two-staff-outside-gaza-clinic-medical-charity-msf-says",
       "publishedAt": "2026-11-28T10:44:24.000Z",
-      "category": "Dünya",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3094,7 +3141,7 @@
       ],
       "externalUrl": "https://www.rfi.fr/en/podcasts/international-report/20261128-turkey-pushes-for-black-sea-shipping-deal-as-un-warns-global-food-crisis-looms",
       "publishedAt": "2026-11-28T09:19:50.000Z",
-      "category": "Türkiye",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3118,7 +3165,7 @@
       ],
       "externalUrl": "https://www.milliyet.com.tr/gundem/ilk-kez-2021de-manisada-fark-edildi-komur-yataklarinin-arasinda-sakli-7709808",
       "publishedAt": "2026-11-28T09:12:22.000Z",
-      "category": "Türkiye",
+      "category": "Bilim",
       "isBreaking": true,
       "lang": "tr"
     },
@@ -3192,7 +3239,7 @@
       ],
       "externalUrl": "https://www.yenisafak.com/hayat/yapay-zeka-doktor-taklidi-ozkaya-suc-duyurusunda-bulundu-4877390",
       "publishedAt": "2026-11-28T08:52:28.000Z",
-      "category": "Teknoloji",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T09:04:24.145Z"
@@ -3389,7 +3436,7 @@
       ],
       "externalUrl": "https://www.milliyet.com.tr/gundem/kucukcekmecedeki-kundaklamada-olu-sayisi-3e-yukseldi-siginak-11-odali-apart-otele-donusturulmus-7709779",
       "publishedAt": "2026-11-28T08:03:38.000Z",
-      "category": "Yaşam",
+      "category": "Sağlık",
       "isBreaking": true,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T08:14:17.415Z"
@@ -3484,7 +3531,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-28T07:31:14.000Z",
-      "category": "Dünya",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3828,7 +3875,7 @@
       ],
       "externalUrl": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
       "publishedAt": "2026-11-28T06:04:56.000Z",
-      "category": "Dünya",
+      "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T07:14:17.071Z"
@@ -4476,7 +4523,7 @@
       ],
       "externalUrl": "https://www.france24.com/en/tv-shows/arts24/20261127-paris-paloma-tackles-greek-mythology-generative-ai-in-her-second-album-the-fatal-flaw",
       "publishedAt": "2026-11-27T17:25:27.000Z",
-      "category": "Teknoloji",
+      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T18:04:20.067Z"
@@ -4622,7 +4669,7 @@
       ],
       "externalUrl": "https://www.rfi.fr/en/international/20261127-housing-and-migration-shape-spanish-election-as-far-right-eyes-power-vox-sanchez",
       "publishedAt": "2026-11-27T17:00:23.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -5629,7 +5676,7 @@
       ],
       "externalUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-ile-bakanlar-gurlek-ve-simsekten-fon-meselesine-iliskin-aciklama-7708728",
       "publishedAt": "2026-11-26T16:20:40.000Z",
-      "category": "Gündem",
+      "category": "Ekonomi",
       "isBreaking": true,
       "lang": "tr"
     },
@@ -5678,7 +5725,7 @@
       ],
       "externalUrl": "https://www.bbc.com/turkce/articles/cqrmg478l99yo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T16:02:06.000Z",
-      "category": "Dünya",
+      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -5876,7 +5923,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T09:59:14.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -6147,7 +6194,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:48:09.000Z",
-      "category": "Teknoloji",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-25T18:34:22.029Z"
@@ -6222,7 +6269,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:30:16.000Z",
-      "category": "Dünya",
+      "category": "Bilim",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-25T17:54:17.588Z"
@@ -8507,7 +8554,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cmglrz462nn6o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-24T19:10:31.000Z",
-      "category": "Dünya",
+      "category": "Yaşam",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T20:04:17.668Z"
@@ -9148,7 +9195,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-24T16:37:04.000Z",
-      "category": "Dünya",
+      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -9641,7 +9688,7 @@
       ],
       "externalUrl": "https://www.ntv.com.tr/otomobil/eski-chp-genel-baskani-hikmet-cetin-hayatini-kaybetti-1752414",
       "publishedAt": "2026-11-24T15:02:45.000Z",
-      "category": "Gündem",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T15:14:31.434Z"
@@ -10246,7 +10293,7 @@
       ],
       "externalUrl": "https://www.yenisafak.com/gundem/tekirdagda-kan-donduran-olay-4-cocuk-annesi-gelinini-oldurdu-4876059",
       "publishedAt": "2026-11-24T11:22:33.000Z",
-      "category": "Türkiye",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T11:34:38.794Z"
@@ -10323,7 +10370,7 @@
       ],
       "externalUrl": "https://www.yenisafak.com/gundem/sanliurfada-kahreden-olay-nefes-borusuna-elma-kacan-4-yasindaki-cocuk-hayatini-kaybetti-4876053",
       "publishedAt": "2026-11-24T11:14:09.000Z",
-      "category": "Türkiye",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T11:24:28.893Z"
@@ -10400,7 +10447,7 @@
       ],
       "externalUrl": "https://www.dw.com/en/how-the-ai-trade-could-trap-even-cautious-investors/a-80016412?maca=en-rss-en-world-4025-xml-mrss",
       "publishedAt": "2026-11-24T10:59:00.000Z",
-      "category": "Teknoloji",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -10548,7 +10595,7 @@
       ],
       "externalUrl": "https://www.cnnturk.com/turkiye/son-dakika-haberi-kabine-toplantisi-sona-erdi-3497106",
       "publishedAt": "2026-11-23T19:55:50.000Z",
-      "category": "Türkiye",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T11:12:54.359Z"
@@ -10951,7 +10998,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cq1j6585l5g6o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-23T18:04:20.000Z",
-      "category": "Dünya",
+      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -11359,7 +11406,7 @@
       ],
       "externalUrl": "https://tr.euronews.com/2026/11/23/komagene-kralliginin-kutsal-tuzagi-adiyamandaki-2-bin-yillik-tunelin-sirri-cozuluyor",
       "publishedAt": "2026-11-23T16:52:37.000Z",
-      "category": "Türkiye",
+      "category": "Bilim",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T17:04:23.316Z",
@@ -11460,7 +11507,7 @@
       ],
       "externalUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogandan-fon-sorusturmasi-aciklamasi-yakindan-takip-ediyoruz-7706433",
       "publishedAt": "2026-11-23T16:30:00.000Z",
-      "category": "Gündem",
+      "category": "Ekonomi",
       "isBreaking": true,
       "lang": "tr"
     },
@@ -11649,7 +11696,7 @@
       ],
       "externalUrl": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-sureci-sabirla-ilerletiyoruz-1752249",
       "publishedAt": "2026-11-23T15:48:37.000Z",
-      "category": "Türkiye",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T16:04:27.613Z"
@@ -11703,7 +11750,7 @@
       ],
       "externalUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogandan-kabine-toplantisinin-ardindan-onemli-aciklamalar-7706433",
       "publishedAt": "2026-11-23T15:43:04.000Z",
-      "category": "Gündem",
+      "category": "Ekonomi",
       "isBreaking": true,
       "lang": "tr"
     },
@@ -11752,7 +11799,7 @@
       ],
       "externalUrl": "https://www.milliyet.com.tr/gundem/kuzey-marmara-otoyolunda-feci-kaza-kamyonun-carptigi-otomobil-hurdaya-dondu-3-yarali-7706436",
       "publishedAt": "2026-11-23T15:33:38.000Z",
-      "category": "Gündem",
+      "category": "Sağlık",
       "isBreaking": true,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T15:44:52.926Z"
@@ -11965,7 +12012,7 @@
       ],
       "externalUrl": "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates",
       "publishedAt": "2026-11-23T14:38:52.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T15:04:44.273Z"
@@ -12035,7 +12082,7 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/cv1j65xjjk65o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-23T14:26:33.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T14:34:25.548Z"
@@ -12535,7 +12582,7 @@
       ],
       "externalUrl": "https://www.cnnturk.com/dunya/hirvatistani-ayaga-kaldiran-goruntuler-binlerce-kisi-beyaz-yastiklarla-meydanlara-indi-3496599",
       "publishedAt": "2026-11-22T18:08:31.000Z",
-      "category": "Dünya",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -12733,7 +12780,7 @@
       ],
       "externalUrl": "https://www.haberturk.com/bilgi/her-gun-kullaniyoruz-ama-kimse-bilmiyor-telefon-klavyesinin-isinizi-hizlandiracak-7-gizli-ozelligi-3928783",
       "publishedAt": "2026-11-22T12:36:39.000Z",
-      "category": "Gündem",
+      "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -13546,7 +13593,7 @@
       ],
       "externalUrl": "https://tr.euronews.com/video/2026/11/22/portekizde-isciler-yagmur-altinda-butce-oncesi-daha-uygun-yasam-kosullari-icin-yurudu",
       "publishedAt": "2026-11-22T09:42:31.000Z",
-      "category": "Yaşam",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T09:54:26.266Z",
@@ -13892,7 +13939,7 @@
       ],
       "externalUrl": "https://www.rfi.fr/en/environment/20261122-nepal-first-climate-loss-and-damage-payout-falls-far-short-of-needs",
       "publishedAt": "2026-11-22T08:20:47.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -14014,7 +14061,7 @@
       ],
       "externalUrl": "https://www.theguardian.com/news/2026/nov/22/bank-of-england-directors-illegally-profited-enslavement-cuba",
       "publishedAt": "2026-11-22T08:00:22.000Z",
-      "category": "Dünya",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -14165,81 +14212,6 @@
       "isBreaking": true,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-22T07:34:29.041Z"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/dunya/hindistanda-feci-kaza-kamerada-saniye-saniye-kaydetti-can-kaybi-bildirildi-7705439",
-      "headline": "Hindistan'da feci kaza kamerada: Saniye saniye kaydetti, can kaybı bildirildi!",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1661188279623-d9fc9dda3b6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8dHJhZmZpYyUyMGFjY2lkZW50JTIwSW5kaWF8ZW58MXwwfHx8MTc5NTMzMTY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Carolina Avinceta",
-        "photographerUrl": "https://unsplash.com/@theroamfree",
-        "unsplashUrl": "https://unsplash.com/photos/a-group-of-vehicles-are-parked-in-a-parking-lot-f1csk2-sJPs"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "India Today'in haberine göre Hindistan'ın Andhra Pradesh eyaletinin Kakinada ilçesindeki bir otoyolda cumartesi sabahı ölümcül bir trafik kazası meydana geldi. Servis şeridinden çıkıp otoyolu geçmeye çalışan yaşlı bir motosiklet sürücüsüne çarpmamak isteyen mavi bir SUV sürücüsü ani bir manevra yaptı. Güvenlik kameralarına yansıyan olayda, aşırı hızla ilerleyen SUV ters şeride geçerek karşı yönden gelen beyaz bir SUV ile kafa kafaya çarpıştı.\n\nYaşanan bu çarpışma zincirleme bir reaksiyona neden oldu ve kazaya başka bir motosiklet sürücüsü de karıştı. Şiddetli çarpışmanın etkisiyle bu sürücü havaya birkaç metre savruldu. Sosyal medyada hızla yayılan güvenlik kamerası görüntülerinde, yaşlı adamın otoyoldan karşıya geçmeye çalışması, sonrasındaki şiddetli çarpışma ve kazaya sebep olan motosiklet sürücüsünün olay yerinden kaçma anı saniye saniye kaydedildi.\n\nKazada iki kişi hayatını kaybederken üç kişi de ağır yaralandı. Yaralılar tedavi edilmek üzere çevredeki bir hastaneye kaldırıldı. Yetkililer, hayatını kaybedenlerin ve yaralananların kimliklerinin henüz belirlenemediğini bildirdi. Olayla ilgili soruşturma sürerken daha fazla ayrıntı bekleniyor.",
-      "highlights": [
-        "Andhra Pradesh'ın Kakinada ilçesindeki otoyolda kaza meydana geldi.",
-        "Motosikletliye çarpmamak isteyen SUV karşı şeride geçerek kafa kafaya çarpıştı.",
-        "Kazada iki kişi hayatını kaybetti, üç kişi de ağır yaralandı."
-      ],
-      "externalUrl": "https://www.milliyet.com.tr/dunya/hindistanda-feci-kaza-kamerada-saniye-saniye-kaydetti-can-kaybi-bildirildi-7705439",
-      "publishedAt": "2026-11-22T07:12:32.000Z",
-      "category": "Dünya",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T07:24:25.058Z"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/nov/22/fire-confectionary-factory-indonesia-jakarta",
-      "headline": "Endonezya'daki Şekerleme Fabrikasında Çıkan Yangında Üç Kişi Yaşamını Yitirdi, Onlarca Kişi Kayıp",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1519071711965-f84a1482a05e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8ZmFjdG9yeSUyMGZpcmUlMjBpbmRvbmVzaWF8ZW58MXwwfHx8MTc5NTMzMjg3MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Marc Szeglat",
-        "photographerUrl": "https://unsplash.com/@marcszeglat",
-        "unsplashUrl": "https://unsplash.com/photos/aerial-photo-of-wild-fire-BsAzhHIIwxg"
-      },
-      "timeAgo": "23 dk önce",
-      "body": "Endonezya'nın başkenti Cakarta yakınlarındaki bir şekerleme fabrikasında çıkan yangın sonucunda en az üç kişinin hayatını kaybettiği ve onlarca kişinin kayıp olduğu bildirildi. Yetkililer, olayda 36 kişinin kayıp durumunu koruduğunu ve arama kurtarma çalışmalarının sürdüğünü aktardı.\n\nBanten eyaletinin Cikande bölgesinde, başkente yaklaşık 50 kilometre mesafede bulunan Fonusa Agung Mulia fabrikasında cumartesi öğleden sonra yangın çıktı. Arama kurtarma yetkilisi Rizky Dwianto, ekiplerin sahada güvenliği ön planda tutarak kurbanları bulmak için azami çaba gösterdiğini belirtti. Olayda dört kişinin yaralanarak hastaneye ve sağlık merkezine kaldırıldığı ifade edildi.\n\nİtfaiye yetkilisi Tubagus Machfudz, cumartesi günü saat 16.30 sularında ihbar aldıklarını ve olay yerine vardıklarında binanın büyük ölçüde alevler içinde kaldığını kaydetti. Banten Eyaleti Valisi Andra Soni, yangın çıktığı sırada fabrikada yaklaşık 60 kişinin bulunduğunu açıkladı. Yerel afet ajansı, olayın nedeninin henüz araştırıldığını duyurdu.\n\nKurtarma ekiplerinin paylaştığı görüntülerde, binanın bazı bölümlerinin çöktüğü ve çatının hasar gördüğü görüldü. Kayıp yakınları ise sevdiklerinden haber almak için fabrika girişinde toplandı. Endonezya'da geçmişte de benzer ölümcül yangın olaylarının yaşandığı biliniyor.",
-      "highlights": [
-        "Endonezya'da şekerleme fabrikasında çıkan yangında üç kişi öldü, 36 kişi kayıp.",
-        "Olayda dört kişi yaralanarak hastaneye kaldırıldı.",
-        "Yangın sırasında fabrikada yaklaşık 60 kişinin bulunduğu tahmin ediliyor."
-      ],
-      "externalUrl": "https://www.theguardian.com/world/2026/nov/22/fire-confectionary-factory-indonesia-jakarta",
-      "publishedAt": "2026-11-22T07:11:17.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T07:44:18.895Z"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/izmirde-3-6-buyuklugunde-deprem-3496367",
-      "headline": "İzmir'de 3,6 büyüklüğünde deprem",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1663608173526-30c5c596d656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8SXptaXIlMjBlYXJ0aHF1YWtlfGVufDF8MHx8fDE3OTUzMzEwNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Krisztian Nemes",
-        "photographerUrl": "https://unsplash.com/@nemes_k",
-        "unsplashUrl": "https://unsplash.com/photos/a-city-next-to-a-body-of-water-M47fKurkPA0"
-      },
-      "timeAgo": "şimdi",
-      "body": "İzmir'de 3,6 büyüklüğünde bir deprem meydana geldiği bildirildi. Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) tarafından yapılan açıklamalara göre, sarsıntı 22 Kasım 2026 tarihinde kaydedildi.\n\nAFAD'ın resmi sosyal medya hesabı üzerinden paylaşılan bilgilere göre deprem saat 03:14:16'da gerçekleşti. Sarsıntının merkez üssünün İzmir'in Menemen ilçesi olduğu açıklandı.\n\nYetkililer tarafından paylaşılan verilere göre depremin derinliği 13.51 kilometre olarak ölçüldü. Depremle ilgili resmi kurumlarca aktarılan ayrıntılar bu bilgilerle sınırlı kaldı.",
-      "highlights": [
-        "İzmir'de 3,6 büyüklüğünde deprem meydana geldi.",
-        "Depremin merkez üssü Menemen olarak açıklandı.",
-        "Sarsıntının derinliği 13,51 kilometre olarak ölçüldü."
-      ],
-      "externalUrl": "https://www.cnnturk.com/turkiye/izmirde-3-6-buyuklugunde-deprem-3496367",
-      "publishedAt": "2026-11-22T07:08:09.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-22T07:14:20.426Z"
     }
   ],
   "rejectedIds": [
