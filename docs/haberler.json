@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-11-30T16:14:53.178Z",
+  "generatedAt": "2026-11-30T16:24:59.681Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/uydular-icin-yeni-nesil-gunes-hucresi-gelistirildi--213557",
+      "headline": "Uzayda Kullanılacak Güneş Panelleri İçin Yeni Nesil Güneş Hücresi Geliştirildi",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213557/1200x675uydular-icin-yeni-nesil-gunes-hucresi-gelistirildi.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/uydular-icin-yeni-nesil-gunes-hucresi-gelistirildi--213557"
+      },
+      "timeAgo": "3 dk önce",
+      "body": "Güneş enerjisi, uyduların yörüngede ihtiyaç duyduğu elektriği sağlamak adına başvurulan en temel kaynaklar arasında yer almaktadır. Uzay ortamında görev yapan güneş panellerinin verimliliğini artırmak ise Dünya üzerinde kullanılan sistemlerden çok daha farklı zorlukları beraberinde getirmektedir. Güneş ışığının uyduya ulaşma açısı, yörüngedeki sıcaklık değişimleri ve zorlu uzay koşulları, güneş hücrelerinin üretebildiği elektrik miktarını doğrudan etkileyen faktörler olarak öne çıkmaktadır. Bu doğrultuda araştırmacılar, geleneksel silikon güneş hücrelerinin verimlilik kapasitesini daha ileri seviyelere taşımak amacıyla perovskit gibi yeni nesil malzemeleri de bünyesinde barındıran tandem hücreler üzerinde çalışmalar yürütmektedir.\n\nKonuya ilişkin dikkat çeken yenilikçi adımlardan biri kısa süre önce Güney Kore'den gelmiştir. Güney Kore sınırları içinde yer alan Yonsei Üniversitesi'nin öncülük ettiği araştırmada, uydularda değerlendirilecek perovskit-silikon tandem güneş hücrelerinin farklı yörünge şartlarına göre nasıl optimize edilebileceği ayrıntılı biçimde ortaya konulmuştur. Yürütülen bu çalışmada araştırmacılar, özellikle bromür oranı yüksek olan perovskit malzemelerin hem daha fazla akım üretebildiğini hem de hücre kalınlığında meydana gelen değişimlere karşı çok daha fazla tolerans gösterdiğini tespit etmişlerdir.\n\nPerovskit-silikon tandem güneş hücreleri temel olarak iki farklı güneş hücresini üst üste konumlandırarak güneş ışığından azami düzeyde enerji elde etmeyi hedeflemektedir. Bu özel tasarımda üst katmanda yer alan perovskit hücre, ışığın belirli dalga boylarını soğururken arta kalan kısmın alt katmandaki silikon hücreye geçmesine olanak tanımaktadır. Böylece yalnızca silikon hücrelerin tek başına kullanımına kıyasla çok daha geniş bir ışık spektrumundan faydalanılması mümkün olmaktadır. Ancak iki farklı hücrenin uyum içinde çalışabilmesi için ürettikleri elektrik akımlarının birbiriyle dengeli olması büyük önem taşımaktadır.\n\nÖzellikle iki terminalli yani 2T olarak adlandırılan tandem hücrelerde, her iki alt hücre birbirine seri şekilde bağlandığından, daha az akım üreten hücre bütün sistemin akım çıkışını sınırlandırmaktadır. Bu durum göz önüne alındığında, perovskit katmanın kalınlığı ile ışığı soğurma kabiliyetleri toplam sistem verimliliğini belirleyen kritik unsurlar olarak karşımıza çıkmaktadır. Yonsei Üniversitesi liderliğindeki uzman ekip, bahsi geçen bu zorluğun üstesinden gelebilmek amacıyla güneş ışığının geliş açısını, hücre sıcaklığını ve uydunun yörünge özelliklerini tek bir çatı altında toplayan simülasyon programı tasarlamıştır.\n\nCOMSOL Multiphysics yazılımından yararlanılarak hazırlanan özel model, perovskit üst hücre tarafından soğurulan ve silikon alt hücreye aktarılan toplam ışık miktarını hassasiyetle hesaplamaktadır. Bu sayede, belirli bir uydu ve yörünge kombinasyonu için iki hücrenin ürettiği akımı eşitleyecek en ideal perovskit katman kalınlığı kolaylıkla tespit edilebilmektedir. Araştırma sürecinde yalnızca doğrudan gelen güneş ışığı hesaba katılmamış, aynı zamanda uyduların yörüngede maruz kaldığı ısıl koşullar da detaylıca değerlendirmeye alınmıştır.\n\nGerçekleştirilen hesaplamalara doğrudan Güneş'ten gelen ışınımın yanı sıra Dünya'dan yansıyan güneş ışığı ile gezegenin yaydığı kızılötesi ışınım da dahil edilmiştir. Bununla birlikte, güneş panelinin uzay boşluğuna doğru gerçekleştirdiği ısı kaybı miktarı da simülasyona eklenmiştir. Ayrıca araştırmacılar, uyduların Güneş'i tek bir eksen üzerinden takip ettiği çalışma düzenini baz alarak analizlerini derinleştirmişlerdir.\n\nGeliştirilen modelin doğruluğunu kanıtlamak ve farklı malzemelerin sergilediği performansları kıyaslamak amacıyla toplam dört farklı perovskit bileşimi incelenmiştir. Bu bileşimler arasında metilamonyum kurşun iyodür, formamidinyum kurşun iyodür ve farklı oranlarda bromür barındıran iki ayrı formamidinyum-sezyum karışık halojenürlü perovskit yer almıştır. Araştırmanın devam eden aşamasında ise bu model, farklı yörüngelerde konumlanan üç ayrı uydu üzerinde test edilmiştir.\n\nTest edilen uydular arasında alçak Dünya yörüngesinde bulunan Starlink-33674, kutup bölgelerine yakın bir yörüngede seyreden Iridium-181 ve orta Dünya yörüngesindeki Galileo-31 uyduları bulunmuştur. Araştırmacılar her bir uydu senaryosu için dört farklı perovskit bileşimini tek tek değerlendirmişlerdir. Elde edilen bulgular, yüzde 24 oranında bromür içeren ve 1,67 eV bant aralığına sahip perovskit bileşiminin incelenen üç uydunun tamamında en yüksek performansı verdiğini açıkça göstermiştir.\n\nSöz konusu bileşim Starlink-33674 için 20,22 mA/cm², Iridium-181 için 15,13 mA/cm² ve Galileo-31 uydusu için ise 16,34 mA/cm² ortalama kısa devre akım yoğunluğuna ulaşmayı başarmıştır. Yüzde 17 oranında bromür içeren ve 1,63 eV bant aralığına sahip diğer karışık halojenürlü perovskit ise her üç uydu senaryosunda da bu verilerin yüzde 1'den daha az gerisinde kalmıştır. Yüksek bromür oranına sahip bileşimlerin sağladığı en önemli avantajlardan biri, hücre kalınlığındaki olası değişimlere karşı daha dirençli olmalarıdır.\n\nÖrnek vermek gerekirse, yüzde 24 oranında bromür barındıran perovskit, en yüksek ortalama akım yoğunluğunun en az yüzde 98'lik kısmını 1.000 nanometreden daha geniş bir kalınlık aralığında koruyabilmiştir. Buna karşılık, MAPbI₃ bileşiminde bu tolerans aralığı yalnızca 90 nanometre civarında sınırlı kalmıştır. Çalışma kapsamında ayrıca silikon hücre yüzeyinde tercih edilen piramit biçimli dokulandırmanın ışık geçirgenliği üzerindeki katkıları da ele alınmıştır. Tüm bu veriler, perovskit-silikon tandem güneş hücrelerinin sadece malzeme niteliklerine göre değil, uydunun yörüngesine ve sıcaklık şartlarına göre de tasarlanması gerekliliğini gözler önüne sermektedir.",
+      "highlights": [
+        "Yonsei Üniversitesi öncülüğündeki araştırmada uydular için perovskit-silikon tandem güneş hücreleri optimize edildi.",
+        "Yüzde 24 bromür içeren ve 1,67 eV bant aralığına sahip perovskit bileşimi test edilen üç uyduda da en yüksek performansı gösterdi.",
+        "Yüksek bromür oranına sahip bileşimlerin hücre kalınlığındaki değişimlere karşı daha yüksek tolerans sağladığı tespit edildi."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/uydular-icin-yeni-nesil-gunes-hucresi-gelistirildi--213557",
+      "publishedAt": "2026-11-30T16:22:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.rfi.fr/en/france/20261130-sarkozy-vows-to-fight-on-after-appeal-court-upholds-criminal-conspiracy-verdict",
+      "headline": "Eski Fransa Cumhurbaşkanı Sarkozy, Suç Örgütü Kararının Onanmasının Ardından Mücadeleye Devam Edeceğini Açıkladı",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/88844242-eccf-11f1-9595-7f8fe5b7a3f8/w:1024/p:16x9/2026-11-30T145945Z-1571747106-RC2EYOAUI686-RTRMADP-3-FRANCE-POLITICS-SARKOZY-TRIAL.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/france/20261130-sarkozy-vows-to-fight-on-after-appeal-court-upholds-criminal-conspiracy-verdict"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Eski Fransa Cumhurbaşkanı Nicolas Sarkozy, Paris İstinaf Mahkemesi'nin suç örgütü kurma suçundan verilen beş yıllık hapis cezasını onamasının ardından yeni bir hukuki mücadeleye hazırlanmaya başladı. Pazartesi günü açıklanan bu karar, Sarkozy'nin 2007 yılındaki başkanlık kampanyası için Libya'dan fon toplama çabaları çerçevesinde verilen mahkumiyet kararının bir üst mahkeme tarafından incelenmesini tetikledi. 30 Kasım 2026 tarihinde yayımlanan gelişmelere göre, 71 yaşındaki eski lider, istinaf mahkemesinin kararının ardından hukuki yollardan hakkını aramaya devam edeceğini belirtti.\n\nSarkozy'nin avukatı Christophe Ingrain, istinaf mahkemesi kararının ardından yaptığı açıklamada, Yargıtay nezdinde temyize gideceklerini açıkça ifade etti. Avukat Ingrain, Nicolas Sarkozy'nin ve kendilerinin mücadelesinin devam edeceğini vurgulayarak, müvekkilinin herhangi bir delil veya somut kanıt olmaksızın suçlu bulunduğunu savundu. Fransa'nın en yüksek mahkemesi konumundaki Cour de Cassation, yalnızca hukuki noktaları inceliyor ve hakimler delilleri yeniden değerlendirmiyor. Ancak bu tür bir temyiz başvurusunun yapılması, Yargıtay dosyayı değerlendirdiği süre zarfında Sarkozy'nin hapse girmesini önleyebiliyor.\n\nParis İstinaf Mahkemesi'nin başkanı Olivier Géron'un pazartesi öğleden sonra heyetin kararını okumasıyla birlikte eski cumhurbaşkanı için yeniden hapis ihtimali belirdi. Sarkozy, Eylül 2025'teki mahkumiyet kararının bozulması için yaptığı başvurunun reddedilmesiyle karşı karşıya kaldı. 2007 ile 2012 yılları arasında Fransa'yı yöneten Sarkozy, yöneltilen suçlamaları reddederek Libya ile olan uygunsuz ilişkilerden ötürü yardımcıları Brice Hortefeux ve Claude Guéant ile Fransa-Lübnan aracı Ziad Takieddine'i suçlamıştı.\n\nDuruşmaya sağlık sorunları nedeniyle katılmayan 81 yaşındaki Claude Guéant ve 68 yaşındaki Brice Hortefeux de suç örgütü kurma suçundan mahkum edildi. Guéant beş yıl hapis cezasına çarptırılırken, Hortefeux'ye elektronik kelepçe ile çekilmek üzere iki yıl hapis cezası verildi. Öte yandan, Nicolas Sarkozy ve iki eski bakanı, Libya devletine müştereken 5 milyon euro ödemeye mahkum edildi.\n\nDönemin kampanya saymanı ve eski bakan Eric Woerth ise yasadışı kampanya finansmanı suçlamasıyla altı ay ertelenmiş hapis cezası aldı. Hakim Olivier Géron, Nicolas Sarkozy'nin 2007 cumhurbaşkanlığı seçim sonuçlarını çarpıştırma riskini aldığını ve ulusal bağımsızlığa zarar verdiğini belirterek, Beşinci Cumhuriyet tarihinde bu benzersiz olayların aşırı ciddiyetinin hapis cezasını gerektirdiğini ifade etti. Mahkeme heyeti ayrıca Sarkozy'nin medeni, sivil ve aile haklarını beş yıl süreyle derhal yürürlüğe girecek şekilde askıya aldı.\n\nAlınan bu hak mahrumiyeti kararı, Sarkozy'nin kamu görevlerinde bulunamayacağı ve 2007 seçimleriyle ilgili tartışmaların gölgesinde 2027 cumhurbaşkanlığı seçimlerinde oy kullanmaktan men edilebileceği anlamına geliyor. Buna karşılık mahkeme, Sarkozy'yi yolsuzluk suçlamasından beraat ettirdi. Mahkeme gerekçesinde, Libya lideri Muammer Kaddafi'nin Fransa'ya resmi ziyareti gibi Libya'ya sağlanması kararlaştırılan faydaların cumhurbaşkanlığı dokunulmazlığı kapsamına girdiğine hükmetti.\n\nNicolas Sarkozy, Eylül 2025'teki mahkumiyetinin ardından hapse giren ilk eski Fransa cumhurbaşkanı unvanını almıştı. Pazartesi günü görülen istinaf duruşmasını beklemek üzere serbest bırakılmadan önce güney Paris'teki La Santé cezaevinde 20 gün geçirmişti. Eylül 2025'teki o mahkumiyet, başarılı seçim kampanyasının Kaddafi döneminde Libya'dan milyonlarca nakit para aldığı iddialarına ilişkin yıllar süren yasal mücadelelerin bir zirvesi olmuştu.\n\nSavcılar, orijinal ilk derece mahkemesindeki yargıçlardan Sarkozy için yedi yıl hapis cezası, 300.000 euro para cezası ve beş yıl siyasetten men cezası talep etmişti. Bu arada, bu davadan bağımsız bir başka olayda, ay başında Nicolas Sarkozy ve eşi Carla Bruni'nin çalınan malları kabul etmek, tanık tahrifatı ve suç örgütü kurma suçlamalarıyla yargılanmalarına karar verildi. Sarkozy bu suçlamaları da reddetti.",
+      "highlights": [
+        "Eski Fransa Cumhurbaşkanı Nicolas Sarkozy'nin beş yıllık hapis cezası istinaf mahkemesince onandı.",
+        "Sarkozy'nin avukatları kararı Fransa'nın en yüksek mahkemesi olan Cour de Cassation'a taşıyacaklarını açıkladı.",
+        "Mahkeme Sarkozy'yi suç örgütü kurmaktan mahkum ederken yolsuzluk suçlamasından beraat ettirdi."
+      ],
+      "externalUrl": "https://www.rfi.fr/en/france/20261130-sarkozy-vows-to-fight-on-after-appeal-court-upholds-criminal-conspiracy-verdict",
+      "publishedAt": "2026-11-30T16:13:39.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/cafer-mahiroglu-sorusturmasi-6-kisiye-tutuklama-3-kisiye-adli-kontrol-talebi-7710762",
       "headline": "Cafer Mahiroğlu soruşturması! 6 kişiye tutuklama, 3 kişiye adli kontrol talebi",
@@ -168,6 +216,32 @@
       "externalUrl": "https://www.france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
       "publishedAt": "2026-11-30T15:46:18.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+      "headline": "Estonya Rusya sınırını kapatmaya hazırlanırken son yayalar geçiş yapıyor",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/9981774a-eccf-11f1-866c-f9cf020caef6/w:1024/p:16x9/EN-20261130-152753-153131-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/1D60D5C8-4977-4CE3-AD18-735012004640",
+      "videoEmbedAttemptedAt": "2026-11-30T16:24:55.770Z",
+      "timeAgo": "41 dk önce",
+      "body": "Estonya, Moskova yönetiminin organize ettiği iddia edilen bir sabotaj girişiminin ardından Rusya ile olan sınırını kapatmaya hazırlanıyor. Bu kapsamda yetkililer, sınır tamamen kapatılmadan önce son kişilerin Rusya tarafına geçiş yapmasına Pazartesi günü izin veriyor. NATO ve Avrupa Birliği üyesi olan Estonya, Kremlin'in Ukrayna'yı işgaline karşı çıkan en sert eleştirmenlerden biri konumunda bulunuyor.\n\nÜlke yönetimi, Moskova'yı Ukrayna'nın Avrupalı müttefiklerine karşı hibrit bir savaş yürütmekle sıklıkla suçluyor. Sınırın kapatılmasına gerekçe olarak gösterilen Moskova kaynaklı sabotaj girişimi iddiası, Estonya'nın aldığı bu sert önlemlerin temel gerekçesini oluşturuyor. Sınırın kapanma hazırlıkları çerçevesinde Narva sınır kapısında hareketlilik yaşanırken, son yayalar da geçiş işlemlerini tamamlamaya çalışıyor.\n\nFrance 24 muhabiri Elena Volochine, Estonya'nın Narva sınır kapısından konuya ilişkin son gelişmeleri aktarıyor. Sınır geçişinin kapatılması kararı, iki ülke arasındaki gerilimin tırmandığı bir döneme denk geliyor. Estonya'nın NATO ve AB üyeliği, ülkenin Rusya politikalarında merkezi bir rol oynamaya devam ediyor.\n\nKaynak metinde sunulan sınırlı bilgiler doğrultusunda, sınır kapısındaki geçişlerin son durumu ve Estonya'nın iddiaları haberin temel çerçevesini oluşturmaktadır. Moskova'nın hibrit savaş yürüttüğü suçlamaları ve sabotaj iddiası, ülkenin sınır kapatma kararındaki resmi tutumunu yansıtmaktadır. Sınırda yaşanan son geçişler, bu stratejik ve diplomatik kararın sahadaki ilk somut yansıması olarak kayıtlara geçmektedir.",
+      "highlights": [
+        "Estonya Rusya sınırını kapatmaya hazırlanıyor",
+        "Son yayaların Pazartesi günü geçişine izin veriliyor",
+        "Estonya Moskova'yı sabotaj girişimiyle suçluyor"
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+      "publishedAt": "2026-11-30T15:44:01.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -14548,55 +14622,6 @@
       "category": "Ekonomi",
       "isBreaking": true,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.yenisafak.com/galeri/gundem/miras-icin-babasinin-olumunu-planladi-cinayeti-600-saatlik-goruntu-cozdu-4875791",
-      "headline": "Miras için babasının ölümünü planladı: Cinayeti 600 saatlik görüntü çözdü",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://images.unsplash.com/photo-1639343668600-7cd838db8dad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8cG9saWNlJTIwaW52ZXN0aWdhdGlvbiUyMGNyaW1lJTIwc2NlbmV8ZW58MXwwfHx8MTc5NTQ1MTE2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Richard Bell",
-        "photographerUrl": "https://unsplash.com/@maplerockdesign",
-        "unsplashUrl": "https://unsplash.com/photos/a-close-up-of-a-blue-and-white-police-tape-on-a-tree-KHOvyi9k-AM"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "İzmir'in Urla ilçesinde iş insanı Bekir Kayabaşı 10 Kasım'da evinde ölü bulundu. Yakınlarının ihbarı üzerine adrese giden sağlık ekipleri, vücudunda bıçak ve kurşun izleri bulunan 72 yaşındaki Kayabaşı'nın hayatını kaybettiğini belirledi. Otopsi işlemlerinin ardından Kayabaşı, Urla Kabristanlığı'nda toprağa verildi.\n\nCinayeti aydınlatmak için Asayiş Şube, İstihbarat Şube, Olay Yeri İnceleme Şube ve Urla İlçe Emniyet Müdürlüğü ekipleri çalışma başlattı. Ekipler, İzmir, İstanbul ve Elazığ'da yaklaşık 120 Plaka Tanıma Sistemi noktası, 30 Kent Güvenlik Yönetim Sistemi kamerası ve 45 ayrı noktadan elde edilen toplam 600 saatlik güvenlik kamerasını inceleyip analiz etti.\n\nElde edilen bulgular sonucunda, cinayetin Kayabaşı'nın kızı P.K. tarafından miras nedeniyle planlandığı belirlendi. P.K.'nin, babasının özel şoförü olan ve aynı zamanda erkek arkadaşı olan S.A. ile birlikte hareket ettiği tespit edildi. S.A.'nın, cinayet için P.K.'nin önceden tanıdığı bir şüpheliyle anlaştığı saptandı.\n\nPolis ekiplerinin 16 Kasım'da düzenlediği operasyonda P.K., S.A., H.H.S. ve M.V.A. gözaltına alındı. Adliyeye sevk edilen 4 şüpheli tutuklandı. Öte yandan şüpheli S.A.'nın yakalanmamak için telefonunu kırıp denize attığı anlar güvenlik kamerasına yansıdı; deniz polisinin çalışmasıyla telefon sudan çıkarıldı. Olayla ilgili soruşturma devam ediyor.",
-      "highlights": [
-        "İş insanı Bekir Kayabaşı 10 Kasım'da Urla'daki evinde ölü bulundu.",
-        "Cinayetin, Kayabaşı'nın kızı P.K. tarafından miras nedeniyle planlandığı belirlendi.",
-        "Operasyonda gözaltına alınan aralarında maktulün kızı P.K.'nin de bulunduğu 4 şüpheli tutuklandı."
-      ],
-      "externalUrl": "https://www.yenisafak.com/galeri/gundem/miras-icin-babasinin-olumunu-planladi-cinayeti-600-saatlik-goruntu-cozdu-4875791",
-      "publishedAt": "2026-11-23T16:21:12.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.theguardian.com/technology/2026/nov/23/trump-jensen-huang-nvidia-reinstated",
-      "headline": "Trump, Nvidia yönetimini Jensen Huang'ı yeniden göreve getirmeye ikna ettiğini söyledi",
-      "source": "The Guardian",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=theguardian.com",
-      "imageUrl": "https://images.unsplash.com/photo-1727176763565-1d983341bb95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8TnZpZGlhJTIwSmVuc2VuJTIwSHVhbmd8ZW58MXwwfHx8MTc5NTQ1MTY2OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Đào Hiếu",
-        "photographerUrl": "https://unsplash.com/@hieu101193",
-        "unsplashUrl": "https://unsplash.com/photos/a-close-up-of-a-fan-on-a-computer-3UAiwOgoSnE"
-      },
-      "timeAgo": "15 dk önce",
-      "body": "ABD Başkanı Donald Trump, pazartesi günü yaptığı açıklamada, Nvidia yönetim kuruluyla doğrudan ve dolaylı olarak görüştüğünü ve şirketin CEO'su Jensen Huang'ın yeniden göreve getirilmesi konusunda onları ikna ettiğini belirtti. Trump, CNBC'ye verdiği telefon mülakatında bu konuyu çok önemsediğini ve şirketin durumunu gördükten sonra bu hissinin daha da güçlendiğini ifade etti. \n\nHuang, ABD istihbaratının Çinli bir casus olduğuna inandığı bir kadınla yaşadığı evlilik dışı ilişki iddialarının ardından bu ayın başında Nvidia'dan istifa etmişti. Çip üreticisinin Huang'ın yeniden göreve getirildiğini pazartesi günü duyurmasının ardından şirket hisseleri yüzde 33 oranında artış gösterdi.\n\nBaşkan Trump, yönetim kurulunun ulusal güvenlik riskleri konusunda güvence istediğini ve yönetimin ellerindeki bilgiler doğrultusunda bu güvenceyi verdiğini söyledi. Trump, Huang'ı kaybetmenin çok daha büyük bir tehdit oluşturacağını ve yönetim kurulunun yeniden göreve iade kararında son derece sorumlu hareket ettiğini dile getirdi.\n\nAyrıca Trump, Nvidia yönetim kurulunun duyurusundan önce, pazar gecesi yakın bir kişisel ilişkiye sahip olduğu Huang ile görüştüğünü belirtti. Şirketin doğru şeyi yapma cesaretini gösterdiği için çok mutlu olduğunu sözlerine ekledi.",
-      "highlights": [
-        "Trump, Nvidia yönetim kurulunu Jensen Huang'ı yeniden göreve getirmek için ikna ettiğini söyledi.",
-        "Jensen Huang'ın yeniden göreve iadesinin ardından Nvidia hisseleri yüzde 33 yükseldi.",
-        "Trump, yönetim kuruluna ulusal güvenlik riskleri konusunda güvence verdiklerini belirtti."
-      ],
-      "externalUrl": "https://www.theguardian.com/technology/2026/nov/23/trump-jensen-huang-nvidia-reinstated",
-      "publishedAt": "2026-11-23T16:19:22.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-23T16:44:16.319Z"
     }
   ],
   "rejectedIds": [
