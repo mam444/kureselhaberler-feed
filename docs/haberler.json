@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-11-30T16:44:58.213Z",
+  "generatedAt": "2026-11-30T16:54:45.131Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/1-2kg-defter-gibi-hep-tasi-asus-vivobook-s14--213525",
+      "headline": "1.2 kg ağırlığındaki Asus Vivobook S14 incelemesi",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213525/1200x6751-2kg-defter-gibi-hep-tasi-asus-vivobook-s14.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/1-2kg-defter-gibi-hep-tasi-asus-vivobook-s14--213525"
+      },
+      "timeAgo": "1 dk önce",
+      "body": "Asus Vivobook S14 modeli, taşınabilirliği önceliklendiren ve adaptör taşımak istemeyen kullanıcılar için tercih edilebilir bir çözüm olarak öne çıkıyor. Cihaz, 1.2 kilogramlık hafifliği ve 14 inçlik ekran boyutuyla dikkat çekiyor.\n\nAlüminyum gövdeye sahip olan dizüstü bilgisayar, hafif yapısıyla defter gibi her yere taşınabilecek bir form sunuyor.\n\nModelin detaylı incelemesi ve özellikleri hazırlanan videoda yer alırken, güncel fiyat bilgisine ve satın alma işlemlerine Teknosa üzerinden ulaşrılabileceği belirtiliyor.",
+      "highlights": [
+        "1.2 kg ağırlık ve 14 inç ekran",
+        "Alüminyum gövde tasarımı",
+        "Teknosa üzerinden satışta"
+      ],
+      "externalUrl": "https://www.donanimhaber.com/1-2kg-defter-gibi-hep-tasi-asus-vivobook-s14--213525",
+      "publishedAt": "2026-11-30T16:53:16.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
+      "headline": "Paris İstinaf Mahkemesi Sarkozy'yi beş yıl hapis cezasına çarptırdı",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/ec24443e-ecdc-11f1-a6b2-7f8fe5b7a3f8/w:1024/p:16x9/minisarko.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/WBMZ607521-F24-EN-20261130",
+      "videoEmbedAttemptedAt": "2026-11-30T16:54:35.354Z",
+      "timeAgo": "5 dk önce",
+      "body": "Paris İstinaf Mahkemesi, pazartesi günü eski Fransa cumhurbaşkanı Nicolas Sarkozy hakkında kararını açıkladı. Mahkeme, Sarkozy'yi beş yıl hapis cezasına mahkum etti. Kararla birlikte eski cumhurbaşkanının cezasını derhal çekmeye başlaymayacağı bildirildi.\n\nSöz konusu karar, mahkemenin Nicolas Sarkozy'nin mahkumiyetini onamasıyla netleşti. Mahkemenin onayladığı bu mahkumiyet kararı suç komplosu suçlamasına dayanıyor. \n\nSöz konusu suç komplosu suçlamasının, Libya'dan seçim kampanyası fonu toplama girişimleriyle bağlantılı olduğu belirtildi. \n\nFransa 24 ve AFP kaynaklı haberde, davanın detaylarına ilişkin başka bir ek ayrıntı yer almadı. \n\nYargı sürecine ve mahkemenin gerekçelerine dair kaynak metinde sunulan bilgiler bu çerçevede sınırlı kaldı.\n\nEski cumhurbaşkanının avukatlarının veya savunma tarafının karara karşı atacağı olası adımlar kaynak metinde yer almamaktadır.\n\nSöz konusu hukuki süreç ve temyiz aşamalarıyla ilgili ek açıklamalar haber metninde bulunmamaktadır.\n\nKararın ardından siyasi çevrelerden veya kamuoyundan gelen tepkiler kaynak metinde paylaşılmamıştır.",
+      "highlights": [
+        "Paris İstinaf Mahkemesi Nicolas Sarkozy'yi beş yıl hapse mahkum etti",
+        "Eski cumhurbaşkanı cezasını derhal çekmeye başlaymayacak",
+        "Mahkumiyet kararı Libya'dan kampanya fonu toplama girişimleriyle ilgili suç komplosuna dayanıyor"
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
+      "publishedAt": "2026-11-30T16:49:28.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
       "headline": "Haiti: 'Bukele, güvenlik güçlerine operasyon başlatma ivmesi kazandırdı'",
@@ -70,6 +120,29 @@
       "externalUrl": "https://abcnews.com/International/wireStory/vietnam-jails-author-publishers-book-ho-chi-minh-138536092",
       "publishedAt": "2026-11-30T16:29:46.000Z",
       "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+      "headline": "Pakistan askerlerinin Yemen'deki Suudi Arabistan çatışmasına çekilip çekilmeyeceği tartışılıyor",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1571795184552-5f1df723de54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8bWlsaXRhcnklMjBzb2xkaWVyc3xlbnwxfDB8fHwxNzk2MDU3Njg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Diego González",
+        "photographerUrl": "https://unsplash.com/@gonzalezgonzalezdiego",
+        "unsplashUrl": "https://unsplash.com/photos/soldiers-in-truck-nJI8WAqpn7Y"
+      },
+      "timeAgo": "31 dk önce",
+      "body": "Pakistan hükümeti, ülkenin askerlerinin Suudi Arabistan topraklarını savunacağını resmi olarak açıkladı. Yapılan bu açıklama, ülkenin silahlı kuvvetlerinin bölgedeki rolüne ve görev kapsamına dair belirsizliklerin ve soru işaretlerinin varlığını koruduğu bir dönemde geldi. Suudi Arabistan'ın Yemen'de yürüttüğü askeri operasyonlar ve çatışmalar, Pakistan birliklerinin bu denklemin neresinde yer alacağı konusunda çeşitli tartışmaları beraberinde getirdi. İslamabad yönetimi toprak savunması vurgusu yaparken, operasyonel sınırların ve yetki alanının tam olarak ne olacağı sorusu henüz netlik kazanmadı. Askeri sevkiyatın veya olası bir fiili müdahalenin boyutları kamuoyunda ve uzmanlar arasında tartışılmaya devam ediyor. Taraflar arasındaki resmi temaslar ve askeri iş birliği çerçevesi sürerken, Pakistan birliklerinin Yemen sınırındaki veya Suudi Arabistan içindeki olası konuşlanma biçimi merak konusu olmayı sürdürüyor. Güvenlik analistleri ve gözlemciler, hükümetin yapacağı ilave açıklamaların ve atacağı adımların bu belirsizliği ortadan kaldırmasını bekliyor. Şimdilik elde bulunan resmi veriler ve açıklamalar, askeri taahhüdün Suudi topraklarının savunulmasıyla sınırlı olduğu yönündeki ifadelerle kısıtlı kalıyor.",
+      "highlights": [
+        "Pakistan askerlerinin Suudi Arabistan topraklarını savunacağı duyuruldu.",
+        "Askerlerin rolü ve görev mandası hakkında soru işaretleri sürüyor."
+      ],
+      "externalUrl": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+      "publishedAt": "2026-11-30T16:23:48.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -14641,32 +14714,6 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-23T17:14:28.980Z",
       "imageSearchAttemptedAt": "2026-11-28T12:44:24.720Z"
-    },
-    {
-      "id": "https://tr.euronews.com/2026/11/23/komagene-kralliginin-kutsal-tuzagi-adiyamandaki-2-bin-yillik-tunelin-sirri-cozuluyor",
-      "headline": "Adıyaman'daki 2 bin yıllık tünelin sırrı çözülüyor",
-      "source": "Euronews",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": "https://images.unsplash.com/photo-1710070213761-acefc882bba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk1ODAxNDY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Tim  Dennert",
-        "photographerUrl": "https://unsplash.com/@tim_denn",
-        "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Adıyaman'daki Arsameia Antik Kenti'nde yer alan 158 metre uzunluğundaki basamaklı tünelin yalnızca su temini için kullanılmadığı öne sürüldü. Hollanda'daki Leiden Üniversitesi'nden arkeolog Lennart Wouter Kruijer'in araştırması, kayaların içine oyulmuş gizemli yapının işlevine dair yeni bir bakış açısı sunuyor. Journal of Roman Archaeology dergisinde yayımlanan çalışmaya göre, tünelin karanlığı, dar geçitleri, dik basamakları ve sonundaki yeraltı suyu, antik dönemde kutsal alanı ziyaret edenlerin yaşadığı dini deneyimin bir parçası olabilir.\n\nNemrut Dağı yakınlarında yer alan Arsameia, Kommagene Krallığı'nın önemli dini merkezleri arasında bulunuyordu. Kral I. Mithridates Kallinikos'un mezar ve kutsal alanı olan bölge, oğlu I. Antiochos döneminde kraliyet kültünün merkezine dönüştü. Ziyaretçiler anıtsal bir güzergahı takip ederek Kral I. Mithridates'in mezar odasına ve ardından girişinde \"Büyük Kült Yazıtı\" bulunan 158 metrelik tünele ulaşıyordu. Kruijer, bu yapıların ziyaretçileri belirli bir rota boyunca aşamalı olarak yönlendirdiğini belirtiyor.\n\nTünelin derinliklerine inildikçe ışığın azaldığı, sıcaklığın düştüğü ve düzensiz basamakların insanları öne eğilmeye zorladığı ifade ediliyor. Araştırmacı, bu fiziksel koşulların ziyaretçilerde kaygı yarattığını ve yapının insan hareketlerini yönlendiren bir tür \"tuzak\" işlevi gördüğünü savunuyor. Ayrıca tünel girişindeki Herakles kabartmasının da etkisiyle yapının ölüm ve ölümden sonraki yaşamla sembolik bağlar taşıyabileceği değerlendiriliyor, ancak yeraltı dünyasıyla ilgili kesin bir ritüel kanıtlanmış değil.\n\nTünel, 158,1 metrelik inişin ardından herhangi bir çıkışa açılmadan, yuvarlak oyuklar ve su seviyesi değişen yeraltı suyuyla sona eriyor. Bu durum su temini görüşünü desteklese de Kruijer, suyun yalnızca pratik bir kaynak olmadığını, Kral Antiochos'un yazıtında bölge sularının ilahi niteliklerle ilişkilendirildiğini vurguluyor. Araştırma ayrıca Anadolu'daki benzer basamaklı tünellerin tamamının askeri amaçlı olmadığını, bazı yapıların dini bağlamda değerlendirilmesi gerektiğini ortaya koyuyor.",
-      "highlights": [
-        "Arsameia Antik Kenti'ndeki 158 metrelik tünelin sadece su temini için kullanılmadığı öne sürüldü.",
-        "Araştırma, tünelin fiziksel koşullarının ziyaretçilerde dini deneyim ve kaygı yarattığını savunuyor.",
-        "Tünelin sonunda yeraltı suyu ve yuvarlak oyuklar bulunuyor."
-      ],
-      "externalUrl": "https://tr.euronews.com/2026/11/23/komagene-kralliginin-kutsal-tuzagi-adiyamandaki-2-bin-yillik-tunelin-sirri-cozuluyor",
-      "publishedAt": "2026-11-23T16:52:37.000Z",
-      "category": "Bilim",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-23T17:04:23.316Z",
-      "imageSearchAttemptedAt": "2026-11-27T17:54:24.092Z"
     }
   ],
   "rejectedIds": [
