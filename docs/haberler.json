@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-01T10:04:40.064Z",
+  "generatedAt": "2026-12-01T10:14:58.818Z",
   "articles": [
+    {
+      "id": "https://www.ekonomidunya.com/schneider-electricten-aws-destekli-otomasyon-cozumu/115771",
+      "headline": "Schneider Electric'ten AWS destekli otomasyon çözümü",
+      "source": "Ekonomi Dünya",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ekonomidunya.com",
+      "imageUrl": "https://www.ekonomidunya.com/images/generals/default.jpg?v=2933",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Ekonomi Dünya",
+        "sourceUrl": "https://www.ekonomidunya.com/schneider-electricten-aws-destekli-otomasyon-cozumu/115771"
+      },
+      "timeAgo": "3 dk önce",
+      "body": "Enerji teknolojisi alanında faaliyet gösteren Schneider Electric, üreticilerin endüstriyel zekayı birbirinden bağımsız pilot çalışmalardan günlük operasyonel süreçlere taşımasını kolaylaştırmak amacıyla Amazon Web Services (AWS) altyapısından faydalanan yeni Open Software-Defined Automation çözümünü duyurdu. Şirket tarafından paylaşılan bilgilere göre, Smart Production Solutions 2026 fuarında görücüye çıkan bu açık ve yazılım tanımlı sistem, AWS'nin bulut bilişim, uç bilişim, güvenlik ve yapay zeka kabiliyetleriyle uyumlu bir şekilde çalışarak devreye alma aşamalarını basitleştiriyor, ölçeklenme hızını artırıyor ve operasyonel verileri doğrudan endüstriyel eylemlere dönüştürüyor.\n\nBulut tabanlı bilgi işlem gücünü fabrika sahasındaki gerçek zamanlı denetim mekanizmalarıyla buluşturan bu yeni mimari yaklaşım, üreticilerin zamana duyarlı iş yüklerinin yerel denetimini muhafaza etmesine olanak tanırken, yapay zeka ile veri analitiği uygulamalarının daha çabuk devreye sokulmasına katkı sunuyor. Böylece endüstriyel zeka unsurları; makineler, üretim hatları ve komple tesisler genelinde çok daha rahat bir şekilde yaygınlaştırılabiliyor. Geliştirilen bu sistem, endüstriyel otomasyon yazılımları ile AWS altyapı hizmetleri arasında köprü görevi gören ağ geçitlerine, protokol dönüştürücülerine ve özel entegrasyon araçlarına duyulan gereksinimi minimum seviyeye indiriyor.\n\nSistemler arasındaki veri akışının daha sade bir yapıya kavuşması sayesinde işletmeler mimari tasarımlarını sadeleştirebiliyor, verinin barındırdığı operasyonel bağlamı koruyabiliyor ve endüstriyel zeka kullanım senaryolarını hayata geçirme süreçlerini hızlandırabiliyor. Schneider Electric portföyünde yer alan EcoStruxure Automation Expert platformu üzerinden sunulan açık ve yazılım tanımlı otomasyon çözümü, kontrol yazılımlarını donanım bileşenlerinden bağımsız hale getirme özelliğini taşıyor. Mühendislik ekipleri, birbirleriyle uyumlu bilgi işlem altyapılarında çalışabilen otomasyon yazılımları tasarlayıp, her bir makine veya tesis için temel kontrol mantığını sıfırdan kurma zorunluluğu olmaksızın bunları yeniden kullanabiliyor.\n\nAWS altyapısı ise söz konusu yazılım uygulamalarına temel teşkil eden bulut, uç bilişim, güvenlik ve yapay zeka kabiliyetlerini kullanıcılara sunuyor. Küresel ölçekte daha hızlı neticeler elde etmeyi hedefleyen bu yapı sayesinde, üretim sahasında yerel bazda çalışan gelişmiş EcoStruxure Automation Expert fonksiyon blokları aracılığıyla Amazon Bedrock ve Amazon SageMaker platformlarıyla geliştirilen yapay zeka yetenekleri aktif olarak devreye alınabiliyor. Cihaz yazılımlarının tasarlanması, işletmeye alınması ve yönetilmesi amacıyla kullanılan açık kaynaklı bir uç bilişim çalışma ortamı ile bulut servisi konumundaki AWS IoT Greengrass, müşterilerin bu uygulamaları çok sayıda makine, fabrika ve tesiste koşturabilmesine zemin hazırlıyor.\n\nOrtaya konulan yeni çözüm; kolay entegrasyon imkanı, azaltılmış veri transferi ihtiyacı ve küresel alanda daha hızlı neticeler alma hedefini ön plana çıkarıyor. Schneider Electric'in sunduğu bu teknoloji, endüstriyel zekayı doğrudan saha operasyonlarına entegre ederken, AWS servisleri mühendislerin bu zekayı daha da ileriye taşımasına ve tüm operasyonel ağa yaymasına imkan tanıyor. Bu iki farklı teknolojinin eş zamanlı kullanımı, işletmelerin üretim sahasındaki anlık içgörüleri somut aksiyonlara çevirmesini ve başarılı örnekleri tüm kurumsal çapta ölçeklemesini mümkün kılıyor.\n\nKonuya ilişkin değerlendirmelerini paylaşan Schneider Electric Endüstriyel Otomasyon İcra Başkan Yardımcısı Gwenaelle Huet, günümüz piyasasında müşterilerin yüksek performanslı makinelere ve aynı zamanda düşünen operasyonlara duyduğu ihtiyaca dikkat çekti. Huet, açık ve yazılım tanımlı otomasyon çözümlerini AWS'nin sunduğu bulut, uç bilişim, güvenlik ve yapay zeka yetenekleriyle harmanlayarak üreticilerin içgörüleri doğrudan aksiyona dönüştürmelerine katkı sağladıklarını ifade etti. Bu iş birliği sayesinde müşterilerin devreye alma süreçlerini sadeleştirdiğini, kritik iş yüklerini sahada tutabildiğini ve endüstriyel zekayı makineler ile tesisler genelinde ölçekleyebildiğini vurguladı.\n\nAWS Otomotiv ve Üretimden Sorumlu Genel Müdürü Özgür Tohumcu ise pek çok üreticinin yapay zekanın tek bir üretim hattı dahilinde neler başarabileceğini halihazırda kanıtladığını belirtti. Tohumcu, güncel aşamadaki temel zorluğun bu başarıyı her bir üretim hattına ve her fabrikaya yayabilmek olduğunu dile getirdi. Schneider Electric ile gerçekleştirilen ortak çalışmanın, özel entegrasyon katmanlarının sayısını azaltarak yapay zeka tabanlı içgörüleri endüstriyel operasyonlara çok daha yakın bir konuma getirdiğini belirten Tohumcu, bu durumun üreticilerin pilot uygulama aşamasından seri üretime ve operasyonel kullanıma geçişini hızlandırabileceğini sözlerine ekledi. İki şirketin güçlerini birleştirmesiyle birlikte endüstriyel otomasyon pazarında yeni bir dönemin kapılarının aralandığı vurgulanıyor.",
+      "highlights": [
+        "Schneider Electric, Open Software-Defined Automation çözümünü tanıttı.",
+        "Çözüm, AWS'nin bulut, uç bilişim, güvenlik ve yapay zeka yetenekleriyle entegre çalışıyor.",
+        "EcoStruxure Automation Expert üzerinden sunulan sistem kontrol yazılımını donanımdan bağımsız kılıyor."
+      ],
+      "externalUrl": "https://www.ekonomidunya.com/schneider-electricten-aws-destekli-otomasyon-cozumu/115771",
+      "publishedAt": "2026-12-01T10:11:21.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
+      "headline": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/8aa3f94a-ed66-11f1-b30a-1991d4929b54/w:1024/p:16x9/AP26335252497404.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Advertising Israeli settlers vandalise, set fire to churches in occupied West Bank Israeli settlers vandalised and set fire to churches and a priest's vehicle during nighttime attacks on the occupied West Bank villages of Taybeh and Aboud Tuesday, the army and religious authorities said. Israeli prime ministerial hopeful Gadi Eisenkot also condemned the attacks as \"acts of terror\", saying they tarnished Israel's image. Add France 24 to your favorites on Google to see France 24 content appear first in your search results. Issued on: 01/12/2026 - 11:07 3 min Reading time Share By: FRANCE 24 A Palestinian man stands beside Hebrew graffiti reading \"religious war\" and depicting a Star of David outside the partially burned St. George Greek…",
+      "highlights": [],
+      "externalUrl": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
+      "publishedAt": "2026-12-01T10:07:02.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
     {
       "id": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
       "headline": "Birleşmiş Milletler insan hakları ofisi Salı günü yaptığı açıklamada, İsrail'in Lübnan'daki savaş sürecinde savaş suçları ve insanlığa karşı suçlar işlediğine dair makul…",
@@ -44,6 +88,30 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/end-pedro-snchezs-tenure-spain-thrilled-trump-europes-138554969",
+      "headline": "İspanya'da Pedro Sánchez'in Döneminin Sona Ermesi Trump ve Avrupa'nın Aşırı Sağını Heyecanlandırdı",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1653157930619-c5e3ffa50ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2MTIwMDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "George Nifakos",
+        "photographerUrl": "https://unsplash.com/@gnifakos",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
+      },
+      "timeAgo": "21 dk önce",
+      "body": "İspanya'da Pazar günü yapılan seçimlerde muhafazakârlar ve aşırı sağcı partilerin zafer kazanarak Başbakan Pedro Sánchez'in ilerici hükümetini iktidardan düşürmesi, Avrupa Birliği'nin dördüncü büyük ekonomisinde politika önceliklerinde büyük bir değişimin zeminini hazırladı. Yaklaşık on yıldır İspanyol sosyalist lider uluslararası alanda ilerici davasının öncüsü ve ABD Başkanı Donald Trump'ın önde gelen eleştirmenlerinden biri olarak öne çıkıyordu. Sánchez seçim sonrasında Pazartesi günü parti liderliğinden istifa etti.\n\nKurulacak hükümetin izleyeceği politikalar konusunda yanıtlar kadar sorular da bulunuyor; çünkü muhtemel Başbakan Alberto Núñez Feijóo seçim kampanyasını somut politikalar önermekten ziyade daha çok Sánchez'e saldırarak yürüttü. Merkez sağdaki Halk Partisi'nin (PP) göçmen karşıtı aşırı sağcı Vox partisinin desteğiyle hüküm sürmesi gerekecek ve bu nedenle iki partinin koalisyon bakanlıklarını nasıl paylaşacağı büyük önem taşıyor.\n\nBuna rağmen iki partinin bazı konularda ortak zemin bulacağına dair işaretler şimdiden görülüyor. Madrid'deki bir PP-Vox ittifakı, İspanya'nın diğer Avrupa ülkeleri sınırlarını sıkılaştırırken Sánchez'in savunduğu göç yanlısı duruştan vazgeçeceği anlamına geliyor. Vox lideri Santiago Abascal göçmenleri Trump tarzı sınır dışı etme vaatleriyle kampanya yürütürken, Feijóo da refakatçisi olmayan reşit olmayan göçmen çocukları gönderme taahhütleri dahil olmak üzere göç konusunda daha sert bir tutuma yöneldi.\n\nPP, Kuzey Afrika'daki Ceuta ve Melilla şehirlerindeki sınır polis varlığını artırma sözü veriyor. Parti, her yıl binlerce insanın teknelerle ulaştığı Kanarya Adaları yakınlarındaki sularda daha fazla devriye konuşlandıracağını belirtiyor. PP ayrıca Sánchez'in bu yılın başlarında bir milyon kişi için onayladığı yetkisiz göçmenlere yönelik toplu af uygulamalarını yasaklamayı hedefliyor.\n\nSánchez ile Trump arasında göç dışındaki konularda da çatışmalar yaşandı. İspanya'nın gayri safi yurt içi hasılasının yüzde 5'ini savunmaya harcama talebini reddeden tek NATO üyesi olması Trump'ın tepkisini çekmişti. Pazar günü Trump, Sánchez'in yenilgisini kutlayarak onun berbat bir iş çıkardığını söyledi. Feijóo ise Sánchez'i Trump'a meydan okuduğu için eleştirmiş ve geçen yıl seçilmesi halinde yüzde 5'lik hedefe ulaşacağını söylemişti, ancak bu taahhüt partinin 64 sayfalık seçim manifestosunda yer almıyor.\n\nİkili arasındaki bir diğer sürtüşme kaynağı da Mart ayında İspanya'nın İran savaşındaki ABD uçaklarına hava sahasını kapatmasıyla yaşandı. Sánchez ABD-İsrail saldırısını yanlış yönlendirilmiş ve ahlaki açıdan yanlış olarak nitelendirirken, Feijóo bu hamlenin ülkenin ulusal güvenliğini tehlikeye attığını savundu.\n\nİspanya'nın ayrıca, 2023'teki Hamas liderliğindeki saldırının ardından Gazze'deki askeri kampanyası nedeniyle Başbakan Binyamin Netanyahu'yu eleştiren Sánchez döneminin ardından İsrail ile ilişkilerde yakınlaşması bekleniyor. İsrail Dışişleri Bakanı Gideon Saar zafer nedeniyle Feijóo ve Abascal'ı tebrik ederek ilişkileri yeniden kurmak için birlikte çalışabileceklerine inandığını belirtti.\n\nGenel olarak Feijóo'nun uluslararası alanda çok daha ihtiyatlı bir profil izlemesi bekleniyor. Ancak bu zafer Avrupa Halk Partisi'ne daha fazla güç kazandırırken, Polonya'dan Fransa'ya kadar pek çok AB ülkesindeki sağa kayış eğilimiyle uyumluluk gösteriyor. Vox'un hükümete girmesi, İspanya'da diktatör Francisco Franco'nun ölümünden bu yana aşırı sağın ilk kez iktidara dönmesi anlamına gelecek ve Marine Le Pen ile Almanya İçin Alternatif gibi Avrupa'daki diğer aşırı sağcı güçleri cesaretlendiriyor gibi görünüyor.",
+      "highlights": [
+        "İspanya'da muhafazakâr ve aşırı sağcı partiler seçim zaferi kazandı.",
+        "Pedro Sánchez'in ilerici hükümeti iktidardan düştü.",
+        "Seçim zaferi ABD'de Trump ve Avrupa'nın aşırı sağı tarafından sevinçle karşılandı."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/end-pedro-snchezs-tenure-spain-thrilled-trump-europes-138554969",
+      "publishedAt": "2026-12-01T09:54:27.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://abcnews.com/International/wireStory/russia-fires-drones-ukraine-zelenskyy-warns-ballistic-missile-138557086",
@@ -12258,7 +12326,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en",
-      "videoEmbedAttemptedAt": "2026-11-30T14:05:02.367Z"
+      "videoEmbedAttemptedAt": "2026-12-01T10:14:20.232Z"
     },
     {
       "id": "https://www.france24.com/en/asia-pacific/20261124-un-condemns-iran-flogging-singer-parastoo-ahmadi",
@@ -12408,7 +12476,7 @@
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T20:34:26.073Z",
       "imageSearchAttemptedAt": "2026-11-26T17:54:36.907Z",
-      "videoEmbedAttemptedAt": "2026-11-30T14:05:02.367Z",
+      "videoEmbedAttemptedAt": "2026-12-01T10:14:20.232Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
@@ -12938,7 +13006,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T18:14:22.342Z",
-      "videoEmbedAttemptedAt": "2026-11-30T14:05:02.367Z"
+      "videoEmbedAttemptedAt": "2026-12-01T10:14:20.232Z"
     },
     {
       "id": "https://www.cnnturk.com/video/dunya/abdden-dev-sanayi-hamlesi-pentagon-iha-uretimi-icin-otomotiv-devleriyle-masada-3497553",
@@ -13034,7 +13102,7 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr",
-      "videoEmbedAttemptedAt": "2026-11-30T14:14:26.561Z"
+      "videoEmbedAttemptedAt": "2026-12-01T10:14:20.232Z"
     },
     {
       "id": "https://www.cnnturk.com/video/dunya/ingiliz-basinindan-antalyaya-ovgu-the-telegraph-subatta-gidin-ve-kazak-giymeyin-3497633",
@@ -13236,7 +13304,7 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T16:54:29.299Z",
-      "videoEmbedAttemptedAt": "2026-11-30T14:14:26.561Z"
+      "videoEmbedAttemptedAt": "2026-12-01T10:14:20.232Z"
     },
     {
       "id": "https://www.haberturk.com/spor/galatasaray-aston-villa-maci-canli-anlatim-gs-aston-villa-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-3929634",
@@ -13412,7 +13480,7 @@
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-11-24T16:34:31.310Z",
       "sourceTextAttemptedAt": "2026-11-24T16:34:31.310Z",
-      "videoEmbedAttemptedAt": "2026-11-30T14:14:26.561Z"
+      "videoEmbedAttemptedAt": "2026-12-01T10:14:20.232Z"
     },
     {
       "id": "https://www.yenisafak.com/video/gundem/vicdansizligin-boylesi-samsunda-engelli-badem-saticisina-saldiri-kamerada-4876164",
@@ -13434,7 +13502,7 @@
       "isBreaking": false,
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-11-25T15:04:21.763Z",
-      "videoEmbedAttemptedAt": "2026-11-30T14:14:26.561Z",
+      "videoEmbedAttemptedAt": "2026-12-01T10:14:20.232Z",
       "videoCoverAttemptedAt": "2026-11-26T16:44:34.103Z"
     },
     {
