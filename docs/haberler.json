@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:24:31.990Z",
+  "generatedAt": "2026-12-01T16:34:56.910Z",
   "articles": [
     {
       "id": "https://www.milliyet.com.tr/gundem/calisanlara-irkci-ve-hakaret-icerikli-ifadeler-kullanan-isveren-adli-kontrolle-serbest-birakildi-7712089",
@@ -19,6 +19,56 @@
       "publishedAt": "2026-12-01T16:20:40.000Z",
       "category": "Gündem",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261201-sistine-chapel-cleaning-sheds-light-on-michelangelo-s-technique",
+      "headline": "Sistine Kapısı'ndaki Temizlik Çalışması Michelangelo'nun Resim Tekniğine Işık Tutuyor",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/29e78ae0-eda2-11f1-ba80-f9cf020caef6/w:1024/p:16x9/EN-20261201-162342-162518-CS-01.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261201-sistine-chapel-cleaning-sheds-light-on-michelangelo-s-technique"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/9BE7F81C-C7A1-4551-837D-F6C4FC7DE6F6",
+      "videoEmbedAttemptedAt": "2026-12-01T16:34:37.492Z",
+      "timeAgo": "16 dk önce",
+      "body": "Sistine Kapısı'nda gerçekleştirilen son temizlik çalışmaları, sanat dünyasında heyecan yaratan yeni keşifleri beraberinde getirdi. Yapılan bu çalışmalar sonucunda, Michelangelo'nun monumental freski olan ve cennet ile cehennem vizyonunu yansıtan eserinde yer alan heykelsi ve etli cesetleri oluştururken kullandığı, daha önceden doğrulanmamış bir resim tekniği gün yüzüne çıkarıldı.\n\nSöz konusu eser olan ve sanatçının en bilinen başyapıtlarından biri kabul edilen \"The Last Judgement\" (Son Yargı) üzerinde yürütülen temizlik işlemleri, ünlü sanatçının çalışma yöntemlerine dair yeni ipuçları sağladı. Kapının tavanında ve duvarlarında gerçekleştirilen bu bakım ve temizlik faaliyetleri, uzmanların sanatçının fırça darbelerini ve katman oluşturma tekniklerini daha yakından incelemesine olanak tanıdı.\n\nElde edilen bulgular, Michelangelo'nun insan figürlerini ve özellikle ceset tasvirlerini resmederken izlediği metodolojinin anlaşılmasına katkı sundu. Uzmanlar, ortaya çıkarılan bu boyama tekniğinin, figürlere kazandırılan hacim ve gerçekçilik hissinin ardındaki sırrı aydınlattığını belirtiyor.\n\nAncak kaynak metinde belirtildiği üzere, sunulan içeriklerin görüntülenmesi ve video oynatıcının yüklenmesi sırasında bazı teknik engeller yaşanabilmektedir. Tarayıcı eklentilerinin reklam takibi ve kitle ölçümünü engellemesi durumunda, kullanıcıların bu içeriğe tam olarak erişebilmesi için gerekli ayarları yapması veya ilgili eklentileri devre dışı bırakması gerekebilir.\n\nFransa merkezli yayın kuruluşu France 24 tarafından 01/12/2026 tarihinde saat 17:19'da yayımlanan bu haber, aynı zamanda kurumun yirmi yıllık yayın geçmişine de değinmektedir. Yayıncı, Hindistan ve Güney Asya'daki Z Kuşağı protestolarını takip etmek gibi geçmişteki önemli habercilik faaliyetlerini de okuyucularına hatırlatmaktadır.\n\nBununla birlikte, aynı yayın akışı içinde dünya gündemini meşgul eden farklı gelişmelere de yer verilmiştir. Bunlar arasında Lübnan'daki durum, Kuzey Kore lideri Kim'in Çin ziyareti, Fransa'daki başkanlık adaylarının Ukrayna yardımına yaklaşımı ve ABD Kongresi'ndeki gelişmeler gibi çeşitli uluslararası başlıklar bulunmaktadır.\n\nTüm bu farklı yayın içerikleri ve haber başlıkları arasında, Sistine Kapısı'ndaki temizlik ve Michelangelo'nun tekniğine dair keşif, sanat tarihi açısından öne çıkan temel kültürel gelişme olarak kayıtlara geçmiştir. Eser üzerinde yapılan incelemelerin ilerleyen süreçte sanat tarihçilerine yeni araştırmalar için zemin hazırlaması beklenmektedir.",
+      "highlights": [
+        "Sistine Kapısı'ndaki 'Son Yargı' freskinde temizlik yapıldı.",
+        "Temizlik çalışması Michelangelo'nun yeni bir resim tekniğini ortaya çıkardı.",
+        "Keşfedilen teknik heykelsi ve etli ceset tasvirlerinin oluşturulmasında kullanıldı."
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261201-sistine-chapel-cleaning-sheds-light-on-michelangelo-s-technique",
+      "publishedAt": "2026-12-01T16:19:08.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti--213624",
+      "headline": "Apple, OpenAI'ın 481 ticari sırrını ele geçirdiğini iddia etti",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213624/1200x675apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti--213624"
+      },
+      "timeAgo": "16 dk önce",
+      "body": "Apple ile OpenAI arasında süregelen hukuki mücadele, yeni ve daha büyük iddialarla derinleşiyor. Apple, mahkemeye sunduğu güncel dilekçesinde, yapay zeka alanının önde gelen isimlerinden OpenAI'ın eski çalışanları aracılığıyla en az 481 ticari sırrı ele geçirdiğini öne sürdü. Bu gelişme, iki teknoloji devi arasındaki rekabetin mahkeme salonlarında nasıl sertleştiğini gözler önüne seriyor.\n\nŞirketin mahkemeye sunduğu belgelerde en çok dikkat çeken iddialardan biri, OpenAI'ın donanım biriminin başına geçen eski Apple yöneticisi Tang Tan üzerinde yoğunlaşıyor. Apple, Tan'ın şirketten ayrılmadan hemen önce kendisine tahsis edilen MacBook üzerinden on binlerce gizli dosyayı kişisel bilgisayarına aktardığını iddia ediyor. İddialara göre, bu süreçte şirket e-posta hesabı da taşındı.\n\nApple'ın dilekçesinde, eski yöneticisinin bu dosya aktarımlarını gizlemek için belgelerdeki gizlilik ibarelerini değiştirmeye veya görünmez hale getirmeye çalıştığı da savunuluyor. Şirket, elde edilen mevcut bulguların buz dağının yalnızca görünen kısmı olduğunu, deliller incelendikçe yeni ihlallerin ortaya çıkabileceğini vurguluyor.\n\nKişisel bilgisayara aktarıldığı öne sürülen binlerce gizli belgenin içeriği de Apple tarafından detaylandırıldı. Bu belgeler arasında Apple'ın gelecekte piyasaya sürmeyi planladığı ürünlere ilişkin konsept çizimleri ve sunumlar yer alıyor. Ayrıca farklı ürün nesillerine ait bileşen ve malzeme bazında maliyet hesaplamaları ile fiyatlandırma stratejileri de bu dosyalar arasında bulunuyor.\n\nGizli belgeler listesinde yalnızca ürün ve maliyet stratejileri yer almıyor. Apple, şirketin gelecek planlarına dair belgelerin yanı sıra, çalışanların maaşları ve performans değerlendirmelerine ilişkin hassas bilgilerin de aktarıldığını belirtiyor. Apple, bu bilgilerin şirketin ürün geliştirme süreçleri ve ticari stratejileri bakımından kritik öneme sahip olduğunu savunuyor.\n\nİki şirket arasındaki hukuki gerilim tek taraflı ilerlemiyor; daha önce OpenAI da Apple'a karşı dava açmıştı. ChatGPT'nin geliştiricisi olan OpenAI, Apple'ın ticari sırlarını çalmakla suçlandığı bu süreçte, rakibinin tedarikçilere baskı ve tehdit yoluyla etki ettiğini iddia etmişti. OpenAI, Apple'ın rekabette haksız avantaj sağlamak için çeşitli yöntemlere başvurduğunu savunuyor.\n\nOpenAI ayrıca Apple'ın, çalışanların başka şirketlere geçişini zorlaştıran şirket içi politikalar uyguladığını öne sürüyor. Şirketin iddialarına göre Apple, kendisinden ayrılmak isteyen çalışanları cezalandırıyor ve kariyer değişikliklerini engellemeye çalışıyor. Apple'ın son dilekçesine yanıt veren OpenAI, önceki karşı davasındaki iddialarını yineleyerek Apple'ın çalışanları bünyesinde tutmak için bir tuzak oluşturduğunu savundu.\n\nBu anlaşmazlığın arka planında iki şirketin doğrudan rakip haline gelmesi yatıyor. Taraflar geçmişte ChatGPT'nin iPhone, iPad ve Mac yazılımlarına entegre edilmesi konusunda iş birliği yapmıştı. Ancak OpenAI'ın kendi donanım ürünlerini geliştirmek üzere harekete geçmesi ilişkilerin seyrini değiştirdi.\n\nOpenAI, bu alandaki stratejisini güçlendirmek amacıyla Apple'ın efsanevi eski tasarımcısı Jony Ive'ın kurduğu tasarım stüdyosunu satın almıştı. Şirketin kendi yapay zeka donanımlarını geliştirmeye yönelmesi, Apple ile arasındaki rekabeti tırmandırdı ve mevcut hukuki çatışmanın temelini oluşturdu. İki taraf arasındaki iddialar ve savunmalar yargı sürecinde incelenmeye devam ediyor.",
+      "highlights": [
+        "Apple, OpenAI'ın en az 481 ticari sırrı ele geçirdiğini iddia etti.",
+        "Eski yönetici Tang Tan'ın gizli dosyaları kişisel bilgisayarına aktardığı öne sürüldü.",
+        "OpenAI, Apple'ın haksız rekabet uyguladığını savunarak iddiaları reddetti."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti--213624",
+      "publishedAt": "2026-12-01T16:19:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -1090,6 +1140,30 @@
       ],
       "externalUrl": "https://abcnews.com/International/wireStory/cape-town-imposes-water-restrictions-el-nio-looms-138562192",
       "publishedAt": "2026-12-01T13:56:49.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "headline": "Ford, Almanya'daki Otomobil Üretimini Sonlandırıyor",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "Ford, Almanya'nın Köln kentindeki amiral gemisi fabrikasında otomobil üretimini durdurma planlarını açıkladı. Şirket, tesisin karlı hale getirilmesinin bir yolunu göremediğini belirtti. Bu karar, Ford'un Almanya'daki bir asrı aşkın otomobil üretimi geçmişini sona erdiriyor.\n\nAlmanya'daki Köln fabrikası, İkinci Dünya Savaşı'ndan önce Ren Nehri kıyısında kuruldu. Şirketin kurucusu Henry Ford, fabrikanın ilk temel taşını 1930 yılında attı. Tesis açılışından bu yana Capri, Granada ve Fiesta gibi klasik modellerin üretimini gerçekleştirdi ve günümüzde elektrikli araç üretimi yapıyordu.\n\nAlınan bu karar, fabrikada çalışan yaklaşık 2.300 kişinin işini etkileyecek. Üretimin Haziran 2028'de durdurulması bekleniyor, ancak fabrika bu tarihten sonra da parça üretimine devam edecek. Şirketin Avrupa'daki operasyonlarının merkez üssü olan tesis, on yıllardır bu rolü sürdürüyordu.\n\nKöln fabrikasında büyük bir dönüşüm, bir zamanlar oldukça popüler olan Ford Fiesta modelinin 2023 yılında üretimden kaldırılmasıyla tetiklendi. Ford, tesisi elektrikli araç üretimi yapabilen son teknoloji bir merkeze dönüştürmek için 1,5 milyar sterlin harcama yaptı. O dönemde şirket, yılda 250.000 adede kadar elektrikli araç üretme kapasitesine sahip olan bu fabrika için büyük hedefler besliyordu.\n\nAncak şirketin Avrupa birimindeki kalıcı zararların tetiklediği \"kapsamlı bir çalışma\", fabrikanın karlı bir duruma getirilemeyeceği sonucuna vardı. Ford tarafından yapılan açıklamada, yüksek işçilik, enerji ve malzeme maliyetlerinin yanı sıra yasal düzenleme gerekliliklerini karşılama maliyetlerinin Almanya'yı araç üretimi açısından oldukça pahalı bir yer haline getirdiği ifade edildi.\n\nAvrupa'daki otomobil üreticileri, önemli ölçüde daha düşük maliyetlerle faaliyet gösteren ve devlet desteği alan Çinli üreticilerin artan rekabetiyle de karşı karşıya bulunuyor. Son iki yılda BYD ve Chery gibi Çinli markalar Avrupa pazarında hızla genişleyerek pazar payı kazanırken, köklü üreticiler zorluklarla mücadele ediyor.\n\nAlmanya'da bu baskılar son derece şiddetli hissediliyor. Volkswagen, Almanya'daki ilk fabrika kapanışını gerçekleştirerek 2025'in sonlarında Dresden'deki üretimini sonlandırmıştı. Ayrıca başka dört fabrikanın daha geleceği belirsizliğini koruyor.\n\nBütün bu gelişmelere rağmen Ford, ana fabrikanın yakınında bulunan Köln'deki Merkenich tesisinde mühendislik, parça, satış ve pazarlama alanlarında güçlü bir varlık sürdürmek istediğini açıkladı. Şirket, Fiesta adını alması beklenen küçük bir elektrikli otomobil de dahil olmak üzere, Avrupa pazarına yönelik yeni bir araç yelpazesi üretme planlarını ilerletmeye devam ediyor.",
+      "highlights": [
+        "Ford, Köln'deki fabrikasında otomobil üretimini durduracağını açıkladı.",
+        "Karar, Almanya'daki bir asrı aşkın otomobil üretimini sona erdiriyor ve 2,300 çalışanı etkiliyor.",
+        "Üretimin Haziran 2028'de durdurulması planlanıyor."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-01T13:54:09.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -15922,81 +15996,6 @@
       "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/france/20261124-france-ex-president-nicolas-sarkozy-wife-carla-stand-trial-over-alleged-witness-tampering",
-      "headline": "Fransa'nın eski cumhurbaşkanı Nicolas Sarkozy ve eşi Carla Bruni tanık yönlendirme iddiasıyla yargılanacak",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://images.unsplash.com/photo-1758225709244-532b6f7a765b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8Tmljb2xhcyUyMFNhcmtvenl8ZW58MXwwfHx8MTc5NTU0MTY3MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "DJ Tears PLK",
-        "photographerUrl": "https://unsplash.com/@djtearsplk",
-        "unsplashUrl": "https://unsplash.com/photos/man-in-sunglasses-adjusts-them-against-blue-background-gaB2hGpOI5o"
-      },
-      "timeAgo": "1 sa önce",
-      "body": "Fransa'nın eski cumhurbaşkanı Nicolas Sarkozy ile eşi, şarkıcı Carla Bruni-Sarkozy ve bir paparazi yöneticisi, 2007 seçim kampanyasının finansmanına ilişkin tanık yönlendirme iddiaları nedeniyle önümüzdeki yıl hakim karşısına çıkacak. Davaya yakın bir kaynağın aktardığı bilgilere göre, çift \"dolandırıcılık kastıyla suç ortaklığı\" ve tanık yönlendirmeden yararlanma suçlamalarıyla yargılanacak.\n\nYeni suçlamalar, Sarkozy'nin Libya'nın devrik lideri Muammer Kaddafi'den yasadışı kampanya finansmanı sağladığı iddiasıyla ilgili dava sürecindeki eylemleriyle bağlantılı bulunuyor. Sarkozy, bu iddialarla ilgili olarak geçen yıl hapis cezası almış, ardından temyiz süreci beklenerek 20 günün ardından serbest bırakılmıştı. Davanın temel suççularından biri olan Fransa-Lübnan kökenli iş insanı Ziad Takieddine, geçen yıl Lübnan'da hayatını kaybetmişti. Takieddine, 2016 yılında Kaddafi'den Sarkozy'ye nakit para aktarıldığını iddia etmiş, ancak Kasım 2020'de bu ifadesini geri çekmişti.\n\nBu durum, Sarkozy ve eşinin, tanığın ifadesini değiştirmesi için paparazi yöneticisi Mimi Marchand'ın yardımını aldığı yönündeki suçlamalara yol açtı. İkili bu iddiaları reddederken, Bruni'nin operasyon için gizli bir telefon hattı talep ettiği şüpheleri bulunuyor. Sanıklar, suçlu bulunmaları halinde en fazla 10 yıl hapis cezası ve 150.000 euro para cezası ile karşı karşıya kalabilir. Sanıkların avukatları AFP'nin yorum talebine hemen yanıt vermedi. Sarkozy'nin daha önce başka davalardan kesinleşmiş iki mahkûmiyeti bulunuyor.",
-      "highlights": [
-        "Eski Fransa Cumhurbaşkanı Nicolas Sarkozy ve eşi Carla Bruni, tanık yönlendirme iddialarıyla yargılanacak.",
-        "Yargılama sürecinin önümüzdeki yıl Kasım ayında yapılması planlanıyor.",
-        "Sanıklar \"dolandırıcılık kastıyla suç ortaklığı\" ve tanık yönlendirmeden yararlanma suçlamalarıyla karşı karşıya."
-      ],
-      "externalUrl": "https://www.france24.com/en/france/20261124-france-ex-president-nicolas-sarkozy-wife-carla-stand-trial-over-alleged-witness-tampering",
-      "publishedAt": "2026-11-24T16:33:12.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-24T17:54:19.910Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwy7r5z8gg65o?at_medium=RSS&at_campaign=rss",
-      "headline": "DR Kongo'da askeri uçak kayıp: Asiler uçağı vurduğunu iddia ediyor",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://images.unsplash.com/photo-1725653389835-e99554496ac6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8RFIlMjBDb25nbyUyMHNheXMlMjBtaWxpdGFyeSUyMGFpcmNyYWZ0JTIwbWlzc2luZyUyMGFzJTIwcmViZWxzJTIwY2xhaW0lMjB0byUyMHNob290JTIwZG93biUyMHBsYW5lfGVufDF8MHx8fDE3OTU1MzgxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Bornil Amin",
-        "photographerUrl": "https://unsplash.com/@bornil",
-        "unsplashUrl": "https://unsplash.com/photos/a-small-airplane-is-taking-off-from-a-runway-DOMQcYyr-OE"
-      },
-      "timeAgo": "4 dk önce",
-      "body": "Demokratik Kongo Cumhuriyeti ordusu, ülkenin doğusunda asilerin bir savaş uçağını vurduğunu açıklamasının ardından kayıp bir uçak için arama çalışmalarının yürütüldüğünü bildirdi. Ordu, küçük bir Cessna 208 kargo uçağıyla olan temasın pazar günü \"olumsuz hava koşulları\" nedeniyle kesildiğini aktardı. Açıklamada, uçağın ve mürettebatının akıbetinin belirsizliğini koruduğu ifade edildi.\n\nAynı gün Ulusun Yeniden Kuruluşu Cephesi (FRN) adlı asi grubu, Güney Kivu eyaletindeki Minembwe kasabasını bombalamak üzere görev yapan aynı tipte bir uçağı vurduğunu öne sürdü. Asiler, düşürülen uçağın hassas güdümlü bombalar ve füzeler taşıyabilecek şekilde \"hafif taarruz uçağına dönüştürülmüş\" bir Cessna 208 olduğunu ve enkazının Minembwe'ye 10 kilometre mesafede bulunduğunu iddia etti. Uçakta, aralarında sağ olarak ele geçirildiği söylenen bir Güney Afrikalı pilot ile bir Uganda vatandaşının da bulunduğu dört kişinin olduğu bildirildi.\n\nBBC, asilerin bu iddiasını ve Kongo ordusunun kayıp bildirdiği uçak ile asilerin vurduğunu söylediği uçağın aynı olup olmadığını bağımsız olarak doğrulayamadı. Uganda ordusu pazartesi günü olayla herhangi bir bağlantısı olmadığını reddetti. Ordu komutanı Muhoozi Kainerugaba'ya atfedilen ve X platformunda paylaşılan açıklamada, Minembwe'de vurulan uçakla UPDF'nin bir ilgisi bulunmadığı belirtildi.\n\nÖte yandan, FRN ile ordu arasındaki çatışmalar son günlerde şiddetlendi. Asiler hükümeti yoğun nüfuslu bölgeleri hedef almakla suçlarken, yardım kuruluşları ve Dünya Sağlık Örgütü, şiddet olaylarının sağlık hizmetlerini ve Ebola salgınına müdahaleyi aksattığını duyurdu. Doğu Kongo, onlarca yıldır çatışmalarla sarsılmaya devam ediyor.",
-      "highlights": [
-        "Demokratik Kongo Cumhuriyeti ordusu, pazar günü olumsuz hava koşulları nedeniyle Cessna 208 tipi kargo uçağıyla iletişim kesildiğini açıkladı.",
-        "FRN asileri, Güney Kivu'daki Minembwe yakınlarında bir uçağı vurduklarını ve uçakta dördü kişi bulunduğunu iddia etti.",
-        "Uganda ordusu olayla bağlantısı olmadığını reddetti."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cwy7r5z8gg65o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-24T16:31:26.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-24T16:44:28.215Z"
-    },
-    {
-      "id": "https://www.haberturk.com/dunya/eski-fransa-cumhurbaskani-sarkozy-iki-ayri-suctan-yargilanacak-3929833",
-      "headline": "Sarkozy iki ayrı suçtan yargılanacak",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1743000332522-c0cd8b66b8d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8U2Fya296eSUyMGlraSUyMGF5ciVDNCVCMSUyMHN1JUMzJUE3dGFuJTIweWFyZyVDNCVCMWxhbmFjYWt8ZW58MXwwfHx8MTc5NTUzODIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Mahmut Yıldız",
-        "photographerUrl": "https://unsplash.com/@iammahmutyildiz",
-        "unsplashUrl": "https://unsplash.com/photos/a-protestor-holds-a-sign-in-turkish-mqBBKn_RjKw"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Eski Fransa Cumhurbaşkanı Nicolas Sarkozy ve eşi Carla Bruni-Sarkozy'nin \"suç işlemek amacıyla örgüt kurmak\" ve \"tanığı manipüle etme\" suçlarından 2027'de yargılanacakları bildirildi",
-      "highlights": [
-        "Eski Fransa Cumhurbaşkanı Nicolas Sarkozy ve eşi Carla Bruni-Sarkozy 2027'de yargılanacak.",
-        "Yargılama \"suç işlemek amacıyla örgüt kurmak\" ve \"tanığı manipüle etme\" suçlarını kapsıyor.",
-        "Soruşturma, Libya davasındaki kilit tanığın ifadesini değiştirmesiyle ilgili yürütülüyor."
-      ],
-      "externalUrl": "https://www.haberturk.com/dunya/eski-fransa-cumhurbaskani-sarkozy-iki-ayri-suctan-yargilanacak-3929833",
-      "publishedAt": "2026-11-24T16:29:41.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-24T17:04:28.885Z"
     }
   ],
   "rejectedIds": [
