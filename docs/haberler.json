@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-01T15:34:35.713Z",
+  "generatedAt": "2026-12-01T15:44:39.319Z",
   "articles": [
+    {
+      "id": "https://www.trthaber.com/haber/gundem/emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu-965073.html",
+      "headline": "Emine Erdoğan, Şeyha Fatima bint Mubarak ile bir araya geldi",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/emine-erdoganaa-2507856.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/gundem/emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu-965073.html"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Emine Erdoğan, Birleşik Arap Emirlikleri (BAE) Devlet Başkanı Muhammed bin Zayid Al Nahyan'ın annesi Şeyha Fatima bint Mubarak ile görüştü. Görüşmenin gerçekleştiği tarih ve saat 01/12/2026 18:37 olarak kaydedildi. Bu buluşma, TRT Haber kaynaklarında yer alan bilgilere göre gerçekleşti. Görüşmeye dair başka bir ayrıntı veya ek açıklama kaynak metinde paylaşılmadı. İki isim arasındaki bu bir araya gelme haberi, resmi ajanslar tarafından duyuruldu. Kaynakta sunulan bilgiler bu çerçevede sınırlı kaldı.",
+      "highlights": [
+        "Emine Erdoğan, BAE Devlet Başkanı'nın annesi Şeyha Fatima bint Mubarak ile görüştü",
+        "Görüşme 01/12/2026 tarihinde gerçekleşti"
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/gundem/emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu-965073.html",
+      "publishedAt": "2026-12-01T15:37:00.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.yenisafak.com/gundem/kacak-botoks-operasyonu-43-gozalti-4878613",
       "headline": "Diyarbakır’da tefecilik operasyonu: 4 tutuklama",
@@ -22,6 +45,55 @@
       "externalUrl": "https://www.yenisafak.com/gundem/kacak-botoks-operasyonu-43-gozalti-4878613",
       "publishedAt": "2026-12-01T15:31:28.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
+      "headline": "Katar, ABD ile İran Arasındaki Görüşmeleri Yeniden Canlandırmaya Çalıştığını Açıkladı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1647252262017-582a7dbb73d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8UWF0YXIlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NjEzOTg3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Visit Qatar",
+        "photographerUrl": "https://unsplash.com/@visitqatar",
+        "unsplashUrl": "https://unsplash.com/photos/a-group-of-tall-buildings-sitting-next-to-a-body-of-water-ggB-yB154qM"
+      },
+      "videoEmbedAttemptedAt": "2026-12-01T15:44:28.307Z",
+      "timeAgo": "17 dk önce",
+      "body": "Katar Dışişleri Bakanlığı, Amerika Birleşik Devletleri ile İran arasındaki müzakere sürecini yeniden canlandırmak amacıyla çaba sarf ettiğini duyurdu. Yapılan açıklamada, ülkenin bu diplomatik temasları yeniden başlatmak için aktif bir çalışma yürüttüğü bilgisi paylaşıldı. Katar'ın arabuluculuk veya kolaylaştırgıçlık rolüne dair kaynak metinde başka bir detay yer almadı. Açıklama, iki ülke arasındaki geçmiş veya gelecekteki olası temasların tarihine ya da gündem maddelerine değinmedi. Sürecin hangi aşamada olduğuna ve tarafların bu girişime nasıl yanıt verdiğine dair kaynakta herhangi bir bilgi bulunmuyor. Katar'ın dış politika hamlesi olarak aktarılan bu girişim hakkındaki mevcut veriler yalnızca bakanlığın beyanıyla sınırlı kaldı. Haberde, görüşmelerin yeniden canlandırılması çabalarının somut sonuçları veya ne zaman sonuçlanacağına dair bir öngörü paylaşılmadı. Kaynak metnin darlığı nedeniyle süreçle ilgili başka bir ayrıntı aktarılamadı.",
+      "highlights": [
+        "Katar Dışişleri Bakanlığı, ABD ile İran görüşmelerini canlandırmaya çalışıyor."
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
+      "publishedAt": "2026-12-01T15:27:17.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261201-french-presidential-candidates-divided-over-aid-to-ukraine",
+      "headline": "Fransız Cumhurbaşkanı Adayları Ukrayna'ya Yardım Konusunda Bölündü",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/5bc56f28-ed98-11f1-8c90-f9cf020caef6/w:1024/p:16x9/EN-20261201-151039-151225-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261201-french-presidential-candidates-divided-over-aid-to-ukraine"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/D964AE58-1919-4BA6-8913-C2EDDD6BF3AC",
+      "videoEmbedAttemptedAt": "2026-12-01T15:44:33.671Z",
+      "timeAgo": "20 dk önce",
+      "body": "Fransa'da yaklaşan cumhurbaşkanlığı seçimi öncesinde siyasi yelpazenin farklı kesimlerinden adaylar Ukrayna konusundaki duruşlarını ve politikalarını netleştirmeye başladı. Ülke genelinde seçim atmosferi hareketlenirken, özellikle dış politika ve uluslararası yardımlar konusunda adaylar arasında belirgin görüş ayrılıkları yaşandığı görülüyor. Seçim yarışının en önemli gündem maddelerinden biri haline gelen Ukrayna'ya destek meselesi, siyasi aktörlerin dış politika vizyonlarını şekillendiren temel unsurlar arasında yer alıyor.\n\nKaynak metinde aktarılan bilgilere göre, aşırı sağcı siyasetçi Marine Le Pen Ukrayna'ya yönelik mali yardımların tamamen sonlandırılması gerektiğini savunan isimlerin başında geliyor. Le Pen, bu konudaki net tutumuyla dikkat çekerken, mali yardımların kesilmesini içeren yaklaşımını kamuoyuyla paylaşıyor. \n\nBuna karşılık, siyasi yelpazenin sol kesiminde yer alan adaylar ise Ukrayna'nın yanında durmaya devam edeceklerini ifade ediyorlar. Sol kanattaki bu adaylar, Kiev yönetimini destekleme konusunda hemfikir olmakla birlikte, bu desteğin hangi yöntemlerle ve nasıl sağlanacağına dair farklı planlar üzerinde duruyorlar. Her bir sol aday, kendi stratejik ve ekonomik programları doğrultusunda Ukrayna'ya yönelik destek mekanizmalarını şekillendirmeyi hedefliyor.\n\nFransa 24 tarafından paylaşılan ve 01/12/2026 tarihinde yayımlanan haberde, cumhurbaşkanlığı seçimleri yaklaşırken adayların dış politika sınavından geçtiği vurgulanıyor. Adayların Ukrayna politikalarındaki bu net çizgiler, seçmenlerin sandık başında yapacağı tercihler açısından da kritik bir rol oynamaya aday görünüyor.\n\nÜlkedeki siyasi hareketlilik sadece Ukrayna yardımlarıyla sınırlı kalmazken, merkez sağ adayların da seçim öncesinde bir ön seçim konusunda anlaşmaya varamadığı bilgisi haber akışında yer alıyor. Bu durum, sağ ve merkez siyasetin kendi içindeki denklemlerini de etkiliyor.\n\nUluslararası gelişmelerin ve dış politika tartışmalarının yakından takip edildiği bu süreçte, adayların tutumları kamuoyunda geniş yankı uyandırıyor. Fransa'nın gelecekteki liderinin Ukrayna krizine nasıl yaklaşacağı, hem iç siyaset hem de dış ilişkiler açısından merakla bekleniyor.\n\nSeçim kampanyalarının hız kazandığı bu dönemde, adayların açıklamaları ve parti programları önümüzdeki günlerde yaşanacak tartışmaların da seyrini belirleyecek. Siyasi aktörlerin Ukrayna yardımları konusundaki netleşen pozisyonları, seçmenlerin karar sürecinde belirleyici başlıklar arasında bulunmayı sürdürüyor.",
+      "highlights": [
+        "Marine Le Pen Ukrayna'ya mali yardımların tamamen durdurulmasını savundu.",
+        "Sol kanattaki adaylar Ukrayna'yı desteklemeye devam edeceklerini ancak planlarının farklı olduğunu belirtti.",
+        "Yaklaşan Fransa cumhurbaşkanlığı seçimi öncesinde adaylar dış politika pozisyonlarını belirliyor."
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261201-french-presidential-candidates-divided-over-aid-to-ukraine",
+      "publishedAt": "2026-12-01T15:24:40.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -15775,48 +15847,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-24T16:04:25.059Z"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-7-konutu-yikarak-42-filistinliyi-yerinden-etti-/4136105",
-      "headline": "İsrail ordusu, işgal altındaki Batı Şeria'da 7 konutu yıkarak 42 Filistinliyi yerinden etti",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1604893080692-2a656f2a8875?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8bmV3cyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk1NzEzMjk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Manny Becerra",
-        "photographerUrl": "https://unsplash.com/@mannyb",
-        "unsplashUrl": "https://unsplash.com/photos/black-and-silver-bicycle-in-front-of-the-man-in-black-shirt-pQ8j__a4He4"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "İsrail ordusu, işgal altındaki Batı Şeria'nın güneyinde konut olarak kullanılan baraka ve mağaralardan oluşan 7 yapıyı yıkarak 42 Filistinliyi yerinden etti.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-7-konutu-yikarak-42-filistinliyi-yerinden-etti-/4136105",
-      "publishedAt": "2026-11-24T15:41:17.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-24T15:57:52.852Z",
-      "imageSearchAttemptedAt": "2026-11-26T18:54:28.171Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
-      "headline": "Israeli air strike kills Hamas internal security chief in Gaza",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://images.unsplash.com/photo-1702024284245-c22c329a10ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8SXNyYWVsaSUyMGFpciUyMHN0cmlrZSUyMGtpbGxzJTIwSGFtYXMlMjBpbnRlcm5hbCUyMHNlY3VyaXR5JTIwY2hpZWYlMjBpbiUyMEdhemF8ZW58MXwwfHx8MTc5NTUzNTE3MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Emad El Byed",
-        "photographerUrl": "https://unsplash.com/@emad_el_bayed",
-        "unsplashUrl": "https://unsplash.com/photos/a-car-driving-down-a-dirt-road-next-to-tall-buildings-FG_AIoyhwZc"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "Naeem Abu Nahel, who had been in the post for two months, is among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
-      "highlights": [],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-24T15:35:53.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
     }
   ],
   "rejectedIds": [
