@@ -1,6 +1,53 @@
 {
-  "generatedAt": "2026-12-01T12:24:27.257Z",
+  "generatedAt": "2026-12-01T12:34:50.288Z",
   "articles": [
+    {
+      "id": "https://abcnews.com/International/wireStory/boat-carrying-migrants-capsizes-off-mauritania-50-dead-138559397",
+      "headline": "Moritanya Açıklarında Göçmen Teknesi Alabora Oldu: En Az 50 Ölü",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1617208771491-63face4dbc1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8bWlncmFudCUyMGJvYXQlMjBzZWF8ZW58MXwwfHx8MTc5NjEyODQ3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Jametlene Reskp",
+        "photographerUrl": "https://unsplash.com/@reskp",
+        "unsplashUrl": "https://unsplash.com/photos/people-on-boat-on-sea-during-daytime-QmnAIqDxUOs"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Moritanya açıklarında düzensiz göçmenleri taşıyan bir teknenin alabora olması sonucunda, ilk belirlemelere göre Senegal'den en az 50 kişinin hayatını kaybettiği bildirildi. Yetkililer, felaketin Salı günü meydana geldiğini ve kazada yaşamını yitirenlerin tamamının Senegal vatandaşı olduğunu aktardı. Olay, son dönemde Afrika'dan Avrupa'ya doğru yapılan tehlikeli deniz yolculuklarının ve yaşanan trajedilerin boyutunu bir kez daha gözler önüne serdi.\n\nSenegal'in Dakar bölgesindeki balıkçı kasabası Bargny'nin belediye başkanı Djibril Faye, yaptığı açıklamada batan teknenin bu kasabadan hareket ettiğini belirtti. Belediye Başkanı Faye, İspanya'ya gitmek üzere yola çıkan teknenin daha sonra Moritanya açıklarında karaya oturduğunu ifade etti. Söz konusu teknede yaklaşık 300 kişinin bulunduğunu kaydeden Faye, yetkililerin bölgedeki çalışmalarını sürdürdüğünü bildirdi.\n\nBelediye Başkanı Djibril Faye, kazanın ardından başlatılan kurtarma ve nakil çalışmalarına ilişkin The Associated Press'e konuştu. Faye, \"Hayatta kalanları ve kurbanların naaşlarını taşımak için organize oluyoruz\" diyerek bölgedeki yetkili makamların yürüttüğü faaliyetleri özetledi. Kurtarılan kişilerin ve hayatını kaybedenlerin durumuna ilişkin detaylı lojistik süreçlerin koordine edildiği aktarıldı.\n\nSenegal'den yaşanan düzensiz göç hareketlerinin son aylarda büyük bir artış gösterdiği belirtiliyor. Ülkenin karşı karşıya olduğu ekonomik kriz, yüksek genç işsizliği oranları ve azalan balıkçılık stokları gibi temel sorunlar, başta gençler olmak üzere pek çok insanı Avrupa'da daha iyi fırsatlar aramaya itiyor. Bu zorlu koşullar, göçmenlerin hayatlarını tehlikeye atan bu tür riskli deniz yolculuklarına yönelmesine neden oluyor.\n\nGeçtiğimiz ay da benzer bir facia yaşanmış ve Senegal'in kuzeyindeki Saint-Louis'den İspanya kıyılarına gitmek üzere hareket eden bir teknenin batması sonucunda en az 39 kişi hayatını kaybetmişti. Arka arkaya yaşanan bu ölümcül deniz kazaları, göç yollarındaki tehlikelerin ve kaçakçılık faaliyetlerinin ne denli büyük bir can kaybına yol açtığını açıkça ortaya koyuyor.\n\nYaşanan faciaların ardından Senegal Devlet Başkanı Bassirou Diomaye Faye'nin göçmen kaçakçılığına karşı sert önlemler alınacağını duyurduğu ifade edildi. Devlet Başkanı Faye, bu tehlikeli yolculukları organize eden kaçakçılara karşı kapsamlı bir mücadele başlatma tehdidinde bulunarak benzer trajedilerin önlenmesini hedeflediklerini belirtti.",
+      "highlights": [
+        "Moritanya açıklarında göçmen teknesinin alabora olması sonucu en az 50 Senegalli hayatını kaybetti.",
+        "Batan teknenin yaklaşık 300 yolcu taşıdığı ve İspanya'ya gitmek üzere Bargny'den hareket ettiği bildirildi.",
+        "Senegal'deki ekonomik kriz, işsizlik ve azalan balıkçılık stokları düzensiz göç dalgasını tetikliyor."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/boat-carrying-migrants-capsizes-off-mauritania-50-dead-138559397",
+      "publishedAt": "2026-12-01T12:28:50.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/kultur/sanatci-jale-yavuzun-sessiz-hikayeler-ii-sergisi-acildi/4144064",
+      "headline": "Sanatçı Jale Yavuz'un \"Sessiz Hikayeler II\" Sergisi Ziyarete Açıldı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/01/thumbs_b_c_91a85ee9867b81229035832a622531c1.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/kultur/sanatci-jale-yavuzun-sessiz-hikayeler-ii-sergisi-acildi/4144064"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Sanatçı Jale Yavuz'un tezhip ve minyatür sanatını bir araya getiren \"Sessiz Hikayeler II\" adlı kişisel sergisi Ankara'da sanatseverlerle buluştu. Geleneksel Türk sanatlarının seçkin örneklerini barındıran sergi, sanatçının bu alandaki son dönem çalışmalarını gözler önüne seriyor. Sergide yer alan eserlerin tamamı Jale Yavuz'un titiz işçiliğiyle hazırlanan tezhip ve minyatür çalışmalarından oluşuyor. \"Sessiz Hikayeler II\" başlığını taşıyan bu özel koleksiyon, geleneksel motifleri ve hikayeleri sanatçının özgün üslubuyla yeniden yorumluyor. Ankara'da sanat çevrelerinin ilgisini çeken serginin açılışıyla birlikte, eserler izleyicilerin beğenisine sunuldu.",
+      "highlights": [
+        "Sanatçı Jale Yavuz'un \"Sessiz Hikayeler II\" sergisi açıldı",
+        "Sergi tezhip ve minyatür eserlerden oluşuyor"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/kultur/sanatci-jale-yavuzun-sessiz-hikayeler-ii-sergisi-acildi/4144064",
+      "publishedAt": "2026-12-01T12:27:23.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.diken.com.tr/meteoroloji-saat-verdi-istanbulda-kuvvetli-ve-karla-karisik-yagis-bekleniyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=meteoroloji-saat-verdi-istanbulda-kuvvetli-ve-karla-karisik-yagis-bekleniyor",
       "headline": "Meteoroloji saat verdi: İstanbul'da kuvvetli ve karla karışık yağış bekleniyor",
@@ -72,6 +119,30 @@
       "externalUrl": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-01T12:13:15.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "headline": "Senato Demokratları çoğunluk liderini seçmek için toplanıyor, Yüksek Mahkeme silah yasalarını ele alıyor",
+      "source": "NPR",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
+      "imageUrl": "https://images.unsplash.com/photo-1688417486337-b089fa4ee670?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8VVMlMjBTZW5hdGUlMjBidWlsZGluZ3xlbnwxfDB8fHwxNzk2MTI4NDg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Tim Mossholder",
+        "photographerUrl": "https://unsplash.com/@timmossholder",
+        "unsplashUrl": "https://unsplash.com/photos/the-capitol-building-in-washington-d-c-is-shown-luOHcHUkirA"
+      },
+      "timeAgo": "22 dk önce",
+      "body": "Senato Demokratları, yeni liderlerini seçmek üzere bugün kapalı kapılar ardında bir araya gelecek. Maryland Senatörü Chris Van Hollen, mevcut Azınlık Lideri New York Senatörü Chuck Schumer'e bu üst düzey pozisyon için meydan okuyor. Demokratların önemli ara seçim zaferinin ardından Van Hollen, seçmenlerin değişime ihtiyaç duyduğunu savunarak, geleneksel olarak Cumhuriyetçi eğilimli bölgelerde yankı uyandıran popülist gündemi yönlendirebileceğine inanıyor. Schumer'in liderliğinde Senato Demokratları ara seçimlerde dokuz koltuk kazanmış durumda ve Schumer, geçim sıkıntısı ile hesap verebilirliği öncelik haline getireceğine söz verdi. 76 yaşındaki Schumer veya 67 yaşındaki Van Hollen'ın kazanabilmek için gelen Demokrat kurultay çoğunluğunun oyu olan 28 oyu alması gerekiyor.\n\nNPR'ın aktardığı bilgilere göre, Chuck Schumer'in bir düzineden fazla halk desteği bulunurken, Chris Van Hollen'ın arkasında yaklaşık yedi destekçi yer alıyor. Birçok senatör tercihlerini gizli tutmayı tercih ederken, bu tutum gizli oylamanın ardından değişebilir. İlerlemeciler uzun süredir Schumer'in azınlıkta olduğu dönemlerde bile daha agresif bir duruş serpişini talep ediyordu. Demokratların yaklaşan başkanlık ön seçim süreci öncesinde güçlü bir ulusal figüre sahip olmadığını belirten uzmanlar, bugünkü liderlik seçimlerinin partinin yönelimi açısından kilit bir gösterge işlevi gördüğünü ifade ediyor.\n\nNVIDIA CEO'su Jensen Huang, bu hafta Kongre'ye ulusal bir güvenlik riski oluşturmadığını kanıtlamak zorunda kalacak. Huang, ABD'li yetkililerin Çinli bir casusluk teşkilatıyla temas kurmuş olabileceğine inandığı bir kadınla yaşadığını kabul ettiği ilişki nedeniyle sorularla karşı karşıya bulunuyor. Temsilciler Meclisi Dış İlişkiler ve Çin Seçilmiş Komiteleri'nin liderleri bugün kapalı oturumda bir mülakat gerçekleştirecek. NVIDIA'nın baş hukuk sorumlusu Tim Teter Çarşamba günü komiteler önünde ifade verirken, Jensen Huang Perşembe günü Senato Bankacılık Komitesi'nin huzuruna çıkacak.\n\nNVIDIA'nın vizyonunda kritik bir rol oynayan Jensen Huang, bugüne kadar herhangi bir halefiyet planı oluşturmadı. Kısa süreli istifasının hisse senedi fiyatlarında çöküşe yol açması, kendisini vazgeçilmez bir konuma getirdi. Kongre'nin yaklaşacak duruşmalarda kendisine zor sorular yöneltmesi muhtemel görünürken, Huang'ın şirketin hayatta kalabilmesi için bu süreci ustalıkla yönetmesi gerekiyor. Çip ihracatı kontrollerini eleştiren bir isim olarak Huang, kendi duruşunu savunmak ve NVIDIA'nın Çin ile Güneydoğu Asya'ya yaptığı satışlar ile gelişmiş çiplerin Çin'e kaçırılmasına dair soruları yanıtlamak durumunda.\n\nFederal Havacılık İdaresi (FAA) başkanı, geçen ay ABD havacılık sistemini felç eden ülke çapındaki kalkış durdurma kararından bu yana ilk kez bugün Kongre'de ifade verecek. Ulaştırma Bakanı Sean Duffy'nin ise telekomünikasyon sorunlarının yaşanmadığı yoğun Şükran Günü seyahat hafta sonunun ardından yarın ifade vermesi planlanıyor. Milletvekillerinin, tek bir hafta sonunda 18 binden fazla uçuşun iptal edilmesine yol açan bu kalkış durdurma olayıyla ilgili çok sayıda soru yöneltmesi bekleniyor.\n\nFAA, yaşanan olayın bakır kabloların fiber optik kablolarla değiştirilmesini içeren bir yüklenici router güncellemesinden kaynaklandığını açıklamıştı. FAA Yöneticisi Bryan Bedford'un, yaşlanan hava trafik kontrol sistemini güncellemek için Kongre'den ek finansman talep etmesi bekleniyor. Ayrıca milletvekillerinin, Ordu'nun Ronald Reagan Washington Ulusal Havalimanı yakınlarında helikopter uçuşlarını yeniden başlatma talebini ele alması da muhtemel görünüyor. Söz konusu uçuşlar, 2025'in başlarında bir Ordu helikopteri ile bir American Airlines jeti arasında gerçekleşen ve havadakilerden 67 kişinin ölümüne yol açan eğitim çarpışmasının ardından durdurulmuştu.\n\nAmerika Birleşik Devletleri Yüksek Mahkemesi, eyaletlerin yarı otomatik silahları düzenleme yetkisine ilişkin iddiaları bu hafta görüşmeye başlayacak. Kongre 1994 yılında bu saldırı silahlarını yasaklamış, ancak silah meraklılarının güçlü muhalefeti nedeniyle yasak on yıl sonra geçerliliğini yitirmişti. Günümüzde dolaşımda en az 16 milyon bu tür silah bulunuyor. Buna karşılık, özellikle büyük şehir nüfusuna sahip bazı eyaletler kendi yasaklarını yürürlüğe koydu ve alt mahkemeler bu yasakların çoğunu onayladı.\n\nÖte yandan yapay zeka şirketi Anthropic, önemli bir şifreleme teknolojisine saldırı düzenlemek için varsayımsal bir yol keşfettiğini duyurdu. Şirketin bulduğu bu olası yöntem, teknoloji dünyasında ve güvenlik uzmanları arasında dikkat çekerken, yapay zekanın potansiyel riskleri konusundaki tartışmaları da yeniden alevlendirdi. Gelişmeler yakından takip edilirken, şirketler olası güvenlik açıklarına karşı önlem almanın yollarını değerlendiriyor.",
+      "highlights": [
+        "Senato Demokratları yeni liderlerini seçmek için gizli oylamayla toplanıyor.",
+        "NVIDIA CEO'su Jensen Huang, Kongre'de gizli oturumda ifade verecek.",
+        "Yüksek Mahkeme, eyaletlerin yarı otomatik silahlara yönelik haklarını değerlendiriyor."
+      ],
+      "externalUrl": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "publishedAt": "2026-12-01T12:12:59.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
