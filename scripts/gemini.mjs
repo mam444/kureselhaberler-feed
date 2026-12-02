@@ -82,6 +82,23 @@ function retryDelayMs(response, errorText, attempt) {
   return Math.min(1500 * (2 ** attempt), 12_000) + Math.floor(Math.random() * 500);
 }
 
+export function removeRepeatedParagraphs(body) {
+  const seen = new Set();
+  return String(body)
+    .replace(/\r\n?/g, '\n')
+    .split(/\n\s*\n+/u)
+    .map((paragraph) => paragraph.trim())
+    .filter((paragraph) => {
+      const key = paragraph.toLocaleLowerCase('tr-TR')
+        .replace(/[^\p{L}\p{N}]+/gu, ' ')
+        .trim();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    })
+    .join('\n\n');
+}
+
 async function generateContentWithModel(payload, apiKey, retries, model) {
   for (let attempt = 0; ; attempt += 1) {
     let response;
@@ -195,7 +212,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     }
     return {
       headline: String(parsed.headline).trim(),
-      body: String(parsed.body).trim(),
+      body: removeRepeatedParagraphs(parsed.body),
       imageKeyword: parsed.imageKeyword && String(parsed.imageKeyword).trim().toLowerCase() !== 'null'
         ? String(parsed.imageKeyword).trim()
         : null,
