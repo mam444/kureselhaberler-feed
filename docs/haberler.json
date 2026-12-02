@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-02T16:34:48.566Z",
+  "generatedAt": "2026-12-02T16:44:42.921Z",
   "articles": [
+    {
+      "id": "https://www.yenisafak.com/hayat/aroya-kruvaziyer-gemisi-bodrum-limanina-demirledi-4879137",
+      "headline": "Bodrum’a denizden turist akını: Dev gemi yüzlerce turisti getirdi",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/02/79903fcc-smp68rb4glon12v0rtsjh.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/hayat/aroya-kruvaziyer-gemisi-bodrum-limanina-demirledi-4879137"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Malta bayraklı 'Aroya' adlı kruvaziyer gemisi, Mısır'ın İskenderiye Limanı'ndan hareket ederek Bodrum Limanı'na demir attı. Mısır'ın İskenderiye Limanı'ndan yola çıkan büyük dev gemi, saat 15.00 sıralarında Bodrum Limanı'na ulaştı.\n\n335 metre uzunluğundaki devasa kruvaziyer gemisinde çok sayıda yolcu ve mürettebat yer alıyor. Gemide bulunan toplam insan sayısı ve dağılımı kaynak verilerine göre netleşti.\n\nYetkililerden edinilen bilgilere göre, Malta bayraklı 'Aroya' kruvaziyerinde büyük kısmı Mısır uyruklu olmak üzere 1133 yolcu bulunuyor. Yolcuların yanı sıra gemide 920 mürettebat da görev yapıyor.\n\nİskenderiye Limanı'ndan hareket eden dev geminin Bodrum'daki demirleme sürecinin ardından rotası belli oldu. Gemi, akşam saat 23.00'te Aydın'ın Kuşadası ilçesindeki limana doğru hareket edecek.\n\nBodrum Limanı'na varışın ve gerekli gümrük işlemlerinin tamamlanmasının ardından yolcular gemiden iniş yaptı. Turistler ilçe merkezinde gezinti yaparak vakit geçirdi.\n\nGemiden inen yüzlerce turistin ilçe merkezindeki hareketliliği dikkat çekti. Yolcuların alışveriş merkezleri ile çarşıları gezdiği görüldü.",
+      "highlights": [
+        "Malta bayraklı 'Aroya' kruvaziyeri Mısır'ın İskenderiye Limanı'ndan Bodrum'a geldi.",
+        "Gemide 1133 yolcu ve 920 mürettebat bulunduğu açıklandı.",
+        "Kruvaziyer akşam saat 23.00'te Aydın'ın Kuşadası ilçesine hareket edecek."
+      ],
+      "externalUrl": "https://www.yenisafak.com/hayat/aroya-kruvaziyer-gemisi-bodrum-limanina-demirledi-4879137",
+      "publishedAt": "2026-12-02T16:39:18.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
       "headline": "Rusya'dan Kiev'in Merkezine Ölümcül İnsansız Hava Aracı Saldırısı",
@@ -71,6 +95,32 @@
       "publishedAt": "2026-12-02T16:19:45.000Z",
       "category": "Gündem",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
+      "headline": "El Salvador: 500'den Fazla Sanığın Yargılandığı Toplu Dava Başladı",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/4494be90-ee69-11f1-92f7-1991d4929b54/w:1024/p:16x9/El-salvador-mass-trial-00-00-01-16-Still002.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/WBMZ608234-F24-EN-20261202",
+      "videoEmbedAttemptedAt": "2026-12-02T16:44:28.651Z",
+      "timeAgo": "25 dk önce",
+      "body": "El Salvador'da, güçlü Barrio 18 çetesinin 500'den fazla lideri olduğu iddia edilen kişilerin toplu yargılaması Salı günü itibarıyla başladı. Sanıklar, toplu olarak yaklaşık 15 bin suç işlemekle suçlanıyor. Bu dava, ülkenin içinde bulunduğu süreçte bu yıl gerçekleştirilen ikinci büyük toplu yargılama olma özelliğini taşıyor. Başlayan süreç, çetelere yönelik devam eden operasyonlar ve geniş kapsamlı baskı ortamında hayata geçirildi. Yaşanan bu durum insan hakları örgütlerinin tepkisini ve endişesini çekerken, ülkede 2022 yılından bu yana yaklaşık 93 bin kişinin cezaevine konulduğu bildirildi.",
+      "highlights": [
+        "Barrio 18 çetesinin 500'den fazla lideri olduğu iddia edilen sanıkların davası başladı",
+        "Sanıklar toplu olarak yaklaşık 15 bin suçla itham ediliyor",
+        "Ülkede çetelere yönelik operasyonlar kapsamında 2022'den bu yana yaklaşık 93 bin kişi hapsedildi"
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members",
+      "publishedAt": "2026-12-02T16:19:35.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -192,6 +242,29 @@
       "externalUrl": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
       "publishedAt": "2026-12-02T16:08:12.000Z",
       "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
+      "headline": "Yemen’deki güneyci ayrılıkçılar, Husilerin kazançlarının ardından yeniden yükseliş fırsatı görüyor",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1791748213263-8e3901dd640d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8WWVtZW4lMjBmbGFnfGVufDF8MHx8fDE3OTYyMjk4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "MUHAMMAD NABEEL",
+        "photographerUrl": "https://unsplash.com/@nobleart",
+        "unsplashUrl": "https://unsplash.com/photos/flag-of-yemen-waving-in-sky-toPYJrPcK1M"
+      },
+      "timeAgo": "47 dk önce",
+      "body": "Yemen'deki ayrılıkçı Güney Geçiş Konseyi, hükümetin Husiler karşısında yaşadığı kayıpları değerlendirmek için bir fırsat görüyor.\n\nGüney Geçiş Konseyi, bu durumu kendi lehine çevirebileceği bir dönüm noktası olarak değerlendiriyor.\n\nHükümet güçlerinin kayıpları, ayrılıkçılar tarafından bölgede yeni bir hareket alanı olarak algılanıyor.\n\nHusilerin ilerleyişi ve hükümetin zayıflaması, güneydeki ayrılıkçı unsurların stratejilerini gözden geçirmesine neden oldu.\n\nYaşanan gelişmelerin ardından taraflar arasındaki dengelerin nasıl şekilleneceği belirsizliğini koruyor.",
+      "highlights": [
+        "Yemen'deki ayrılıkçı Güney Geçiş Konseyi, hükümet kayıplarından yararlanma fırsatı görüyor.",
+        "Hükümetin Husilere karşı kayıp vermesi ayrılıkçılara alan açıyor."
+      ],
+      "externalUrl": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
+      "publishedAt": "2026-12-02T15:58:11.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -15364,80 +15437,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T10:14:17.575Z"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261125-free-land-and-thriving-businesses-french-village-defies-rural-decline",
-      "headline": "Fransız köyü, neredeyse ücretsiz arsa teklifiyle kırsaldaki nüfus düşüşüne meydan okuyor",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://images.unsplash.com/photo-1560706834-afe1ba5d6737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8RnJlbmNoJTIwdmlsbGFnZXxlbnwxfDB8fHwxNzk1NjI1MDkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "V2F",
-        "photographerUrl": "https://unsplash.com/@iv2fi",
-        "unsplashUrl": "https://unsplash.com/photos/white-concrete-building-axD--Oq9uus"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Fransa'nın başkenti Paris'te belediye başkanları yıllık kongreleri için bir araya gelirken, hem kentsel hem de kırsal alanlardaki yaşam standartları ile kamu hizmetlerindeki düşüş gündemin üst sıralarında yer alıyor. Özellikle kırsal kesimdeki belediye başkanları, topluluklarındaki azalan nüfustan endişe duyuyor. \n\nAncak bu trende meydan okuyan küçük bir Fransız kasabası dikkat çekiyor. Cantal bölgesinde yer alan Parlan adlı kasaba, neredeyse ücretsiz arsa teklifleri sayesinde nüfusunu iki katına çıkardı ve yerel hizmetlerini geliştirdi. \n\nFransa 24 tarafından yayımlanan videonun yapımcılığını Emerald Maxwell üstlendi. Konu, kırsal bölgelerdeki nüfus azalması ve bu soruna karşı üretilen yerel çözümler kapsamında ele alınıyor.",
-      "highlights": [
-        "Cantal bölgesindeki Parlan kasabası nüfusunu iki katına çıkardı.",
-        "Neredeyse ücretsiz arsa teklifi yerel hizmetlerin gelişmesini sağladı.",
-        "Kırsal nüfus düşüşü Paris'teki belediye başkanları kongresinde ele alındı."
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261125-free-land-and-thriving-businesses-french-village-defies-rural-decline",
-      "publishedAt": "2026-11-25T16:37:37.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T10:54:20.872Z",
-      "videoEmbedUrl": "https://embed.france24.com/en/video/912EEE91-1E25-4733-8230-3121671F7FD5",
-      "videoEmbedAttemptedAt": "2026-11-26T16:44:34.103Z"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/11/25/kragujevac-school-shooting-what-we-know-so-far?traffic_source=rss",
-      "headline": "Why are school shootings continuing to shake the Balkans?",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1627856905289-241d258ab2fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk1NzEwODc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Xavier Li",
-        "photographerUrl": "https://unsplash.com/@xlnyc",
-        "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
-      },
-      "timeAgo": "28 dk önce",
-      "body": "A shooting in Serbia has renewed concerns over firearm access, online warning signs and failures to prevent violence.",
-      "highlights": [],
-      "externalUrl": "https://www.aljazeera.com/news/2026/11/25/kragujevac-school-shooting-what-we-know-so-far?traffic_source=rss",
-      "publishedAt": "2026-11-25T16:36:57.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en",
-      "sourceTextAttemptedAt": "2026-11-28T11:04:18.723Z",
-      "imageSearchAttemptedAt": "2026-11-26T23:58:02.819Z"
-    },
-    {
-      "id": "https://www.yenisafak.com/gundem/ak-parti-sozcusu-celikten-husilerin-saldirisina-kinama-sivil-alanlari-hedef-alan-bu-saldirganlik-derhal-son-bulmalidir-4876529",
-      "headline": "AK Parti Sözcüsü Çelik'ten Husilerin saldırısına kınama",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://images.unsplash.com/photo-1663900108404-a05e8bf82cda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8Uml5YWRoJTIwc2t5bGluZXxlbnwxfDB8fHwxNzk1NjI1MTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "سيف الظاهر",
-        "photographerUrl": "https://unsplash.com/@saifaldhaher",
-        "unsplashUrl": "https://unsplash.com/photos/a-city-at-night-vAkHAP27QMk"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "AK Parti Sözcüsü Ömer Çelik, Suudi Arabistan’ın başkenti Riyad’da bulunan Kral Abdullah Finans Merkezi’ne gerçekleştirilen saldırıyı şiddetle kınadı. \n\nSözcü Çelik, sivil alanları hedef alan bu tür saldırganlıkların derhal son bulması gerektiğini vurguladı.\n\nAçıklamada ayrıca saldırıda yaralanan kişiler için acil şifalar dileğinde bulunuldu.",
-      "highlights": [
-        "AK Parti Sözcüsü Ömer Çelik, Husilerin Riyad'daki Kral Abdullah Finans Merkezi'ne düzenlediği saldırıyı kınadı.",
-        "Çelik, saldırıda yaralananlara acil şifalar diledi.",
-        "Sivil alanları hedef alan saldırganlığın derhal son bulması gerektiği belirtildi."
-      ],
-      "externalUrl": "https://www.yenisafak.com/gundem/ak-parti-sozcusu-celikten-husilerin-saldirisina-kinama-sivil-alanlari-hedef-alan-bu-saldirganlik-derhal-son-bulmalidir-4876529",
-      "publishedAt": "2026-11-25T16:35:04.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T11:04:18.723Z"
     }
   ],
   "rejectedIds": [
