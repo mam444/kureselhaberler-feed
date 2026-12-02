@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-02T16:24:46.008Z",
+  "generatedAt": "2026-12-02T16:34:48.566Z",
   "articles": [
+    {
+      "id": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+      "headline": "Rusya'dan Kiev'in Merkezine Ölümcül İnsansız Hava Aracı Saldırısı",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/fe601782-ee6b-11f1-9cdd-f3f429403790/w:1024/p:16x9/2026-12-02T154241Z-907112715-RC2RZOAUCYL7-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Rusya, Çarşamba günü Ukrayna'nın başkenti Kiev'e ve banliyölerine yönelik insansız hava araçlarıyla ölümcül bir saldırı gerçekleştirdi. Çarşamba günü düzenlenen bu saldırılar sonucunda Ukrayna'nın başkentinin merkezinde yer alan simge yapı niteliğindeki opera binasının yakınında yangın çıktı. Aynı zamanda saldırılar esnasında Alman büyükelçilik binası da zarar gördü.\n\nUkrayna Devlet Başkanı Volodimir Zelenskiy, saldırılarda en az sekiz kişinin hayatını kaybettiğini açıkladı. Zelenskiy, sosyal medya üzerinden yaptığı açıklamada, Rus güçlerinin bütün gün boyunca 'Shahed' tipi insansız hava araçlarıyla Kiev'i ve bölgeyi terörize ettiğini belirtti.\n\nSaldırıların hedef noktalarından biri olan kentin tarihi merkezi, Ukrayna Ulusal Operası'nın yakınları oldu. Alman büyükelçiliğinin de saldırılarda hasar gördüğünü bildiren Zelenskiy, hasarın boyutuna ilişkin herhangi bir ayrıntı paylaşmadı.\n\nSaldırılar sırasında kent merkezinde bulunan AFP muhabirleri, ulusal opera binasının önünde çok sayıda aracın yandığını ve şehir merkezinin üzerinde siyah dumanların yükseldiğini gördü. Olay yerindeki gelişmeler yakından takip edildi.\n\nKiev'den canlı yayın yapan FRANCE 24 muhabiri Gulliver Cragg, yayına girmeden hemen önce çok şiddetli bir patlama sesi duyulduğunu ve bu patlamanın sonradan imha edilen bir başka insansız hava aracından kaynaklandığını aktararak insanların aşırı derecede korktuğunu ifade etti.\n\nMoskova'nın 2022 yılında başlattığı askeri harekattan bu yana Rus saldırılarında çok sayıda diplomatik mülk hafif hasar gördü. Bu olaydan bir gün önce gerçekleşen bir başka Rus füze saldırısı ise İngiltere büyükelçisinin ikametgahını da zarara uğratmıştı.\n\nDevlet Başkanı Volodimir Zelenskiy tarafından yapılan açıklamada, an itibarıyla sekiz kişinin öldüğünün kesinleştiği yinelendi. Rusya'nın başkente yönelik bu son drone saldırıları, bölgedeki güvenlik tehditlerinin ve diplomatik temsilciliklere yönelik risklerin devam ettiğini gösterdi.",
+      "highlights": [
+        "Rusya'nın Kiev'e düzenlediği drone saldırısında en az sekiz kişi hayatını kaybetti.",
+        "Saldırılarda Alman büyükelçiliği de zarar gördü ve opera binası yakınında yangın çıktı.",
+        "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rusya'nın 'Shahed' dronelarla kenti terörize ettiğini belirtti."
+      ],
+      "externalUrl": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+      "publishedAt": "2026-12-02T16:30:06.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.france24.com/en/asia-pacific/20261202-a-mumbai-slum-exhibit-brings-broad-lessons-to-europe-s-museums",
       "headline": "Mumbai'nin Dharavi slumundaki 'ev-atölye' modelleri Avrupa sergisinde",
@@ -47,6 +71,30 @@
       "publishedAt": "2026-12-02T16:19:45.000Z",
       "category": "Gündem",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/galeri/gundem/aydinda-cam-fistigi-hasadi-basladi-gunluk-yevmiye-7-bin-liraya-kadar-cikiyor-4879135",
+      "headline": "Tehlikeli çam fıstığı hasadı başladı: Metrelerce yükseklikte cambaz gibi çalışıyorlar",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/02/066c63a8-gydmu1pnnvsixppopc0bk.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/galeri/gundem/aydinda-cam-fistigi-hasadi-basladi-gunluk-yevmiye-7-bin-liraya-kadar-cikiyor-4879135"
+      },
+      "timeAgo": "18 dk önce",
+      "body": "Türkiye'nin önemli çam fıstığı üretim merkezlerinden biri olan Aydın'da yeni sezon hasadı resmen başladı. Üretimin yoğun olarak yapıldığı Koçarlı ilçesindeki Çallı mevkisinde, hasat döneminin başlangıcı vesilesiyle resmi ve üreticilerin katılımıyla bir etkinlik gerçekleştirildi. Düzenlenen programda, çam fıstığı toplama sürecinin zorlukları ve bölge ekonomisindeki yeri ele alındı.\n\nEtkinliğe katılarak incelemelerde bulunan Aydın Valisi Osman Varol, üreticilerin bu süreçte son derece fedakarca bir çalışma yürüttüğünü vurguladı. Çam fıstığının ekonomik getirisinin yüksek olduğuna dikkat çeken Vali Varol, ürünün hem toplanma aşamasının hem de işleme sürecinin son derece zahmetli olduğunu dile getirdi. Üreticiyi memnun eden bir kazanç sağladığını belirten Varol, toplama aşamasının risklerine dikkat çekti.\n\nVali Osman Varol açıklamasında, fıstık toplayıcılarının son derece zor şartlar altında görev yaptığını ifade etti. İşçilerin doğrudan ağaçların tepesine çıktığını ve zaman zaman oldukça riskli ortamlarda emek harcadıklarını belirten Varol, bu mesleğin olağanüstü bir çaba gerektirdiğini kaydetti. Çam fıstığının riskli koşullarda gerçekleşen hasadı, çalışanlardan yüksek düzeyde çeviklik ve dikkat talep ediyor.\n\nHasat sürecinde \"dökücü\" olarak adlandırılan erkek işçiler, boyu 40 metreyi bulan çam ağaçlarına tırmanıyor. Ellerindeki demir çubuklarla devasa ağaçların dalları arasına çıkan işçiler, adeta birer cambaz titizliğiyle hareket ediyor. Dallar üzerinde dengelerini sağlayarak çalışan bu işçiler, kozalakları vurarak aşağı düşürüyor.\n\nAğaçların dibine düşen kozalaklar, toprakta bekletilmeyerek hızla çuvallara dolduruluyor. Toplanan kozalaklar, daha sonra fıstıkların ayıklanması ve tüketime hazır hale getirilmesi için işleme fabrikalarına sevk ediliyor. Fabrikalarda çeşitli aşamalardan geçen ürünler, piyasaya sürülmek üzere hazırlanıyor.\n\nMetrelerce yükseklikteki dev ağaçlara tırmanarak ekmeğini kazanan işçilerden Arif Afacan, hasat esnasında sergiledikleri çalışmayı cambazlık performansına benzetti. Bu mesleğin nesilden nesile aktarıldığını belirten Afacan, işin inceliklerini atalarından öğrendiklerini söyledi. Afacan, bu işi herkesin yapamayacağını vurgulayarak, yükseklik korkusu olanların bu mesleği icra etmesinin imkansız olduğunu ifade etti.\n\nZorlu ve tehlikeli şartlarda gerçekleştirilen bu mesleğin karşılığında işçilerin elde ettiği kazançlar da dikkat çekiyor. İşçi Arif Afacan, günlük yevmiyelerin ağacın büyüklüğüne ve çalışılan alanın zorluk derecesine göre 5 bin ile 7 bin lira arasında değiştiğini belirtti. Bazı ağaçlarda yevmiyenin 7 bin lirayı bulduğunu aktaran Afacan, riskli olmasına rağmen paranın kendilerini tatmin ettiğini dile getirdi.\n\nÖte yandan Orman İşletme Müdürlüğü tarafından paylaşılan resmi verilere göre, Aydın genelinde toplam 26 bin 497 hektarlık geniş bir alanda çam fıstığı ağaçları yer alıyor. Kentteki bu ormanlık alanlarda gerçekleştirilen yıllık ortalama kozalak üretim miktarının ise 1200 ton civarında olduğu kaydedildi.",
+      "highlights": [
+        "Aydın'ın Koçarlı ilçesinde çam fıstığı hasadı başladı.",
+        "Dökücü adı verilen işçiler 40 metrelik ağaçlarda cambaz gibi çalışıyor.",
+        "Günlük yevmiyeler ağacın büyüklüğüne göre 5 ile 7 bin lira arasında değişiyor."
+      ],
+      "externalUrl": "https://www.yenisafak.com/galeri/gundem/aydinda-cam-fistigi-hasadi-basladi-gunluk-yevmiye-7-bin-liraya-kadar-cikiyor-4879135",
+      "publishedAt": "2026-12-02T16:16:57.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -15390,31 +15438,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T11:04:18.723Z"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/hsknin-mazeret-kararnamesiyle-957-hakim-ve-savcinin-gorev-yeri-degisti-1752573",
-      "headline": "HSK'nin mazeret kararnamesiyle 957 hakim ve savcının görev yeri değişti",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1627561950134-112f5d15e30f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8SFNLJTI3bmluJTIwbWF6ZXJldCUyMGthcmFybmFtZXNpeWxlJTIwOTU3JTIwaGFraW0lMjB2ZSUyMHNhdmMlQzQlQjFuJUM0JUIxbiUyMGclQzMlQjZyZXYlMjB5ZXJpJTIwZGUlQzQlOUZpJUM1JTlGdGl8ZW58MXwwfHx8MTc5NTYyNDUzOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Ankara University",
-        "photographerUrl": "https://unsplash.com/@ankarauni",
-        "unsplashUrl": "https://unsplash.com/photos/a-sign-that-is-in-front-of-a-building-UShdqy_wNYw"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "Hakimler ve Savcılar Kurulunun (HSK), mazeret kararnamesiyle 957 hakim ve Cumhuriyet savcısının görev yeri değiştirildi. HSK Birinci Dairesinin adli ve idari yargıya ilişkin mazeret kararnamesi HSK'nin internet sitesinde ilan edildi. Buna göre, adli yargıda 915, idari yargıda 42 olmak üzere toplam 957 hakim ve savcı yeni görevlere atandı. Kararnameyle, Manisa Cumhuriyet Başsavcısı Kurtca Eker İzmir Cumhuriyet…",
-      "highlights": [
-        "HSK'nin mazeret kararnamesiyle 957 hakim ve savcının görev yeri değişti",
-        "Adli yargıda 915, idari yargıda 42 hakim ve savcı yeni görevlere atandı",
-        "Çeşitli illerin Cumhuriyet başsavcılıklarında görev değişiklikleri yapıldı"
-      ],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/hsknin-mazeret-kararnamesiyle-957-hakim-ve-savcinin-gorev-yeri-degisti-1752573",
-      "publishedAt": "2026-11-25T16:32:48.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T11:44:16.315Z"
     }
   ],
   "rejectedIds": [
@@ -15688,6 +15711,7 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss",
     "https://www.milliyet.com.tr/gundem/live-son-dakika-meteorolojiden-pes-pese-uyarilar-turkiyeye-kar-alarmi-istanbul-ankara-ve-konya-beyaza-burundu-7712340",
-    "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss"
   ]
 }
