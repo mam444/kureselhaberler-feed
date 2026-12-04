@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-04T16:56:37.590Z",
+  "generatedAt": "2026-12-04T17:04:33.053Z",
   "articles": [
+    {
+      "id": "https://medyascope.tv/2026/12/04/bi-de-buradan-bak-5-diplomali-direnme-hakki-saadetin-dijital-atagi/",
+      "headline": "Bi’ de Buradan Bak (5): Diplomalı direnme hakkı ve Saadet’in dijital atağı",
+      "source": "Medyascope",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
+      "imageUrl": "https://images.unsplash.com/photo-1650436795835-41f6bd5f2db2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8ZGlwbG9tYSUyMGRpc2N1c3Npb258ZW58MXwwfHx8MTc5NjQwMzg2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Annie Spratt",
+        "photographerUrl": "https://unsplash.com/@anniespratt",
+        "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-brick-wall-sgPa4ILhhZc"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Turan Taşkın Özer, Medyascope'ta yayınlanan Bi’ de Buradan Bak programının beşinci bölümünde güncel siyasi tartışmaları ele aldı.\n\nProgramda, Ekrem İmamoğlu’nun Brüksel Özgür Üniversitesi’nden aldığı diplomanın yarattığı tartışmalar değerlendirildi.\n\nBölümün başlıkları arasında \"Diplomalı direnme hakkı\" ve \"Saadet’in dijital atağı\" konularına yer verildi.",
+      "highlights": [
+        "Turan Taşkın Özer, İmamoğlu’nun diploması hakkındaki tartışmaları değerlendirdi.",
+        "Program Medyascope ekranlarında yayınlandı."
+      ],
+      "externalUrl": "https://medyascope.tv/2026/12/04/bi-de-buradan-bak-5-diplomali-direnme-hakki-saadetin-dijital-atagi/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
       "headline": "Adidas'tan BM'ye: Mozaik Sanatı Fas ile Cezayir Arasında Neden Tartışma Yaratıyor?",
@@ -74,6 +97,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+      "headline": "NSA'dan siber güvenlik konusunda nadir uyarı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8Y3liZXIlMjBzZWN1cml0eXxlbnwxfDB8fHwxNzk2NDAzODYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Philipp Katzenberger",
+        "photographerUrl": "https://unsplash.com/@fantasyflip",
+        "unsplashUrl": "https://unsplash.com/photos/closeup-photo-of-turned-on-blue-and-white-laptop-computer-iIJrUoeRoCQ"
+      },
+      "videoEmbedAttemptedAt": "2026-12-04T17:04:18.700Z",
+      "timeAgo": "20 dk önce",
+      "body": "ABD Ulusal Güvenlik Ajansı (NSA), ulusal güvenlikle bağlantılı şirketlere şifreleme sistemlerini derhal güncellemeleri yönünde nadir görülen bir uyarıda bulundu.\n\nYetkililer tarafından yapılan bu çağrı, söz konusu kritik kuruluşların mevcut güvenlik altyapılarını gözden geçirmesini ve acil önlem almasını hedefliyor.\n\nAjansın yayınladığı uyarı metninde, özellikle şifreleme sistemlerinin güçlendirilmesi gerektiği vurgulanarak şirketlere acil eylem çağrısı yapıldı.\n\nSiber güvenlik alanında atılması istenen bu adımların, olası risklere karşı ulusal güvenlikle ilişkili ağları koruma amacı taşıdığı belirtildi.\n\nNSA'nın bu denli açık ve aceleci bir tonla uyarı yayınlamasının olağan dışı bir durum olduğuna dikkat çekiliyor.\n\nŞirketlerin şifreleme altyapılarını yükseltmek için atacağı adımların süreci ve kapsamı hakkında ise kaynak metinde başka bir detay yer almıyor.",
+      "highlights": [
+        "ABD NSA ulusal güvenlik bağlantılı şirketlere uyarıda bulundu",
+        "Şirketlerin şifreleme sistemlerini hemen güncellemeleri istendi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+      "publishedAt": "2026-12-04T16:44:09.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://abcnews.com/International/wireStory/2000-year-engineering-marvel-ancient-rome-opens-public-138667548",
       "headline": "Antik Roma'nın 2.000 yıllık mühendislik harikası büyük restorasyonun ardından ziyarete açılıyor",
       "source": "ABC News",
@@ -119,6 +166,30 @@
       "publishedAt": "2026-12-04T16:38:05.000Z",
       "category": "Yaşam",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
+      "headline": "Romanya'nın AB'deki 20 yılı: Tamamlanmamış bir Avrupa yolculuğu (Bölüm 1)",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/6ecd0cb4-ed9a-11f1-b3eb-f3f429403790/w:1024/p:16x9/02-EN.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1"
+      },
+      "timeAgo": "29 dk önce",
+      "body": "Europe Rendezvous programının bu bölümünde Armen Georgian, Avrupa Birliği ve NATO'nun hayati bir doğu kanadı üye devlet konumundaki Romanya'ya gidiyor. Ülke, Avrupa Birliği'ndeki iki on yıllık geçmişini kutlamaya hazırlanırken bu süreç ele alınıyor.\n\nHazırlıkların yürütüldüğü bu döneme paralel olarak serinin bu ilk bölümünde özellikle Romanya'nın savunma sektörüne odaklanılıyor.",
+      "highlights": [
+        "Armen Georgian Romanya'yı ziyaret ediyor",
+        "Ülke AB'deki 20 yılına hazırlanıyor",
+        "İlk bölümde savunma sektörü ele alınıyor"
+      ],
+      "externalUrl": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
+      "publishedAt": "2026-12-04T16:35:27.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -16384,30 +16455,6 @@
       ],
       "externalUrl": "https://www.cnnturk.com/ekonomi/bursadan-ankara-ve-istanbula-2-saat-15-dakika-hizli-tren-icin-geri-sayim-3498945",
       "publishedAt": "2026-11-27T17:06:18.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.rfi.fr/en/international/20261127-housing-and-migration-shape-spanish-election-as-far-right-eyes-power-vox-sanchez",
-      "headline": "Konut krizi ve göç İspanya'daki seçimlerin merkezinde, aşırı sağ iktidarı hedefliyor",
-      "source": "RFI English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
-      "imageUrl": "https://s.rfi.fr/media/display/f0cc15c2-ea5f-11f1-a6b6-1991d4929b54/w:1024/p:16x9/2026-11-26t223725z-1198758866-rc2xvoa1om2u-rtrmadp-3-spain-election-debate.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "RFI English",
-        "sourceUrl": "https://www.rfi.fr/en/international/20261127-housing-and-migration-shape-spanish-election-as-far-right-eyes-power-vox-sanchez"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "İspanya, Başbakan Pedro Sanchez'in sekiz yıllık iktidarına son verebilecek ve Avrupa Birliği'nin merkez sol hükümetlerinden birini düşürebilecek erken genel seçimler için sandık başına gidiyor. Kamuoyu yoklamaları, muhafazakar Halk Partisi'ni (PP) favori gösterirken, bu partinin iktidara gelmek için aşırı sağcı Vox partisinin desteğine ihtiyaç duyabileceği belirtiliyor. Bu durum, aşırı sağın 1975'te diktatör Francisco Franco'nun ölümünden bu yana ilk kez ulusal hükümette yer almasını sağlayabilir.\n\nYaklaşık 39 milyon seçmenin oy kullanma hakkına sahip olduğu seçimler, parlamentonun acil konut tedbirlerini reddetmesinin ardından Sanchez tarafından geçtiğimiz ay öne çağrıldı. Anketler PP'yi yüzde 31 civarında gösterirken, Sosyalistler yüzde 26 ila 30, Vox ise yüzde 18 ila 19 oranında oy potansiyeliyle üçüncü sırada yer alıyor. Projeksiyonlar, PP ve Vox'un 350 sandalyeli Temsilciler Kongresi'nde mutlak çoğunluk için gereken 176 sandalyeye ulaşabileceğini işaret ediyor.\n\nİspanya ekonomisi birçok AB ülkesinden daha hızlı büyüse ve işsizlik azalmış olsa da, uygun fiyatlı konut eksikliği siyasi tartışmaların merkezine yerleşti. Madrid'de 87 yaşındaki bir emeklinin tahliyesi ülke çapında protestolara yol açmıştı. Merkez bankası verilerine göre ülkede yaklaşık 750.000 konut açığı bulunuyor ve özellikle gençler yüksek kiralar nedeniyle zorluk yaşıyor. Hükümet konut krizine karşı kira artışlarına sınırlama getiren ve büyük yatırım fonlarının mülk alımını kısıtlayan kararnameler onayladı.\n\nEkonomik büyüme ve turizm ile göç dalgaları ülkenin nüfusunu artırırken, artan enflasyon ve yaşam maliyetleri hane halkı bütçelerini zorladı. Öte yandan göç, İspanya'nın ekonomik büyümesinde rol oynarken siyasi tartışmaların da odağında yer aldı. Hükümet belgesiz göçmenler için düzenleme programı başlattı; ancak Fas'tan Ceuta'ya geçişler ve Kanarya Adaları'ndaki yoğunluk krize yol açtı. Muhalefet göç politikalarını eleştirirken, PP sıkı sınır kontrolleri vadetti, Vox ise düzensiz göçmenlerin sınır dışı edilmesini savundu. Ayrıca Sanchez yönetimi yolsuzluk skandallarıyla da karşı karşıya kaldı.",
-      "highlights": [
-        "İspanya'da erken genel seçimler başbakan Pedro Sanchez'in iktidarını riske atıyor ve aşırı sağcı Vox hükümet ortağı olabilir.",
-        "Konut krizi ve artan kiralar seçimin ana gündem maddeleri arasında yer alıyor.",
-        "Göçmen hareketliliği ve ekonomik zorluklar siyasi tartışmaları şekillendiriyor."
-      ],
-      "externalUrl": "https://www.rfi.fr/en/international/20261127-housing-and-migration-shape-spanish-election-as-far-right-eyes-power-vox-sanchez",
-      "publishedAt": "2026-11-27T17:00:23.000Z",
       "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
