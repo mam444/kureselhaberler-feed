@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:46:00.769Z",
+  "generatedAt": "2026-12-04T17:52:45.197Z",
   "articles": [
     {
       "id": "https://www.cnnturk.com/turkiye/13-ilde-kacak-botoks-ve-estetik-urun-operasyonu-44-supheliden-3u-tutuklandi-3501935",
@@ -21,6 +21,32 @@
       ],
       "externalUrl": "https://www.cnnturk.com/turkiye/13-ilde-kacak-botoks-ve-estetik-urun-operasyonu-44-supheliden-3u-tutuklandi-3501935",
       "publishedAt": "2026-12-04T17:48:37.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/video/ekonomi/bakan-kacir-139-bin-togg-yollarda-3501888",
+      "headline": "Bakan Kacır: 139 bin Togg yollarda",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b12d0b9fb52983302555d7d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/video/ekonomi/bakan-kacir-139-bin-togg-yollarda-3501888"
+      },
+      "videoEmbedUrl": "https://www.cnnturk.com/video/embed/?vid=3501888",
+      "videoEmbedAttemptedAt": "2026-12-04T17:52:40.007Z",
+      "timeAgo": "6 dk önce",
+      "body": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Yükselen Türkiye Zirveleri'nde yaptığı konuşmada, yerli ve milli otomobil Togg ile ilgili önemli açıklamalarda bulundu.\n\nBakan Kacır, konuşmasında Togg'un ilk satışa sunulduğu dönemde çeşitli eleştirilere maruz kaldığını, ancak bugün gelinen noktada Türkiye genelinde 139 bin Togg aracın yollarda olduğunu belirtti.\n\nKacır, Togg'un yollardaki sayısına dikkat çekerek, bu başarıyla birlikte araçların üretimine yönelik geçmişte ortaya atılan iddiaların ve şüphelerin artık ortadan kalktığını ifade etti.\n\nKonuşmasında geçmişteki bazı iddialara değinen Bakan Kacır, Togg'un yaygınlaşmasının ardından bazı çevrelerin araçların Bursa Gemlik'te üretilmediğini iddia ettiğini aktardı.\n\nKacır, bu iddialara göre araçların İtalya'dan gemilerle üzerleri örtülü şekilde geceleri getirildiği ve gizlice limanlara indirilerek Gemlik'te üretilmiş gibi sunulduğunun öne sürüldüğünü belirtti.\n\nBugün ulaşılan 139 bin rakamıyla birlikte bu tür iddialara yönelik kimsenin şüphesinin kalmadığını vurgulayan Kacır, Togg'un bir elektrikli araç olarak yollara çıktığını hatırlattı.\n\nBakan Kacır, Togg projesiyle birlikte otomotiv sektöründe bir paradigma değişiminin yakalanmasının hedeflendiğini, Cumhurbaşkanı tarafından 2011 yılında bu iddia ortaya konduğunda dünyadaki köklü markaların karşısında yeni bir markaya yer olmadığını savunanların yanıldığını kaydetti.\n\nO dönemde dünyanın dört bir yanında bir elektrikli araç devriminin hazırlanmakta olduğunun fark edilmediğini belirten Kacır, Tesla'nın birkaç yıl içinde rakiplerinin toplam değerinin üzerinde bir değere ulaştığını ve dünyanın yeni bir markayla tanıştığını söyledi.\n\nÇin'de kurulan pek çok markanın da dünya piyasalarında arz-ı endam edecek noktaya geldiğini belirten Kacır, Cumhurbaşkanının o yıllardaki vizyonunun gerçeğe dönüştürülmesi durumunda Türkiye'nin Togg'la çok daha erken tanışmış olacağını sözlerine ekledi.",
+      "highlights": [
+        "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Yükselen Türkiye Zirveleri'nde konuştu.",
+        "Gelinen noktada 139 bin Togg'un yollarda olduğunu söyledi.",
+        "Togg'un ilk başlarda eleştirildiğini belirtti."
+      ],
+      "externalUrl": "https://www.cnnturk.com/video/ekonomi/bakan-kacir-139-bin-togg-yollarda-3501888",
+      "publishedAt": "2026-12-04T17:46:42.000Z",
       "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
@@ -166,6 +192,30 @@
       "externalUrl": "https://www.sabah.com.tr/gundem/2026/12/04/saglikta-turkiye-yuzyili-hamlesi-bakan-memisoglu-ulkemizde-bir-ilk-diyerek-duyurdu-18-esenlik-merkezi-acildi",
       "publishedAt": "2026-12-04T17:01:24.000Z",
       "category": "Sağlık",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "headline": "Nvidia hisseleri düştü, yapay zeka endişeleriyle ABD piyasaları geriledi",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "51 dk önce",
+      "body": "Nvidia hisselerinde yaşanan sert düşüş ve yapay zeka sektörünün geleceğine dair artan endişeler, genel ABD borsalarının değer kaybetmesine yol açtı. Sabah işlemlerinde teknoloji ağırlıklı Nasdaq Composite Endeksi %2'den fazla düşüş gösterirken, S&P 500 endeksi %1,2 oranında geriledi. Bu genel piyasa dalgalanmasında çip devi Nvidia hisseleri yaklaşık %9 oranında değer kaybetti.\n\nSektördeki yatırımcıların endişelenmesine yol açan birkaç önemli gelişme bulunuyor. Bunlar arasında, Wall Street Journal gazetesinde yer alan ve OpenAI'ın dahili bir gelir hedefini tutturamadığını öne süren rapor yer alıyor. BBC tarafından doğrulanmayan bu haber, teknoloji dünyasında yankı uyandırdı. Ayrıca Nvidia CEO'su Jensen Huang'ın perşembe günü Capitol Hill'de bir senato komitesi tarafından sorguya çekilmesi de şirketin yaşadığı gerilimler arasında gösteriliyor.\n\nNvidia hisselerini baskılayan bir diğer unsur ise çevrimiçi haber sitesi Semafor'un, çip devinin Menkul Kıymetler ve Borsa Komisyonu'na (SEC) Cuma günü yapması gereken 10-Q üç aylık finansal raporunu erteleyebileceği yönündeki iddiaları oldu. Bu rapor da yine BBC tarafından doğrulanmadı ancak piyasalardaki tedirginliği artırdı.\n\nCuma günü diğer çip üreticileri de büyük düşüşler yaşadı. AMD hisseleri %9'dan fazla düşerken, Intel hisseleri %7 oranında geriledi. Bunun yanı sıra, neocloud firmaları olarak bilinen ve büyük veri merkezleri işleten şirketler de sert düşüşler kaydetti. Coreweave ve Nebius hisseleri yaklaşık %12 oranında değer kaybetti. Bu şirketler, Anthropic, OpenAI ve Meta gibi büyük yapay zeka geliştiricilerine kiraladıkları pahalı bilgisayarların bulunduğu büyük depolar işletiyor.\n\nQuilter yatırım stratejisti Kit Rees, Demokratların geçen ayki ara seçim zaferinin ardından teknoloji sektöründe zaten bir huzursuzluk bulunduğunu belirtti. Mevcut koşullar altında sektörün sarsılmasının zor olmadığını ifade eden Rees, bunun daha geniş ABD piyasalarını da etkilediğini söyledi. Yapay zekanın geleceğinin, şirketlerin bu alana yatırdıkları devasa bütçelerden getiri sağlayıp sağlayamayacağına bağlı olduğunu vurgulayan Rees, satışların projeksiyonlardaki gibi gerçekleşmemesi halinde yatırımcıların yatırımları geri çekebileceğinden endişelendiğini kaydetti.\n\nXTB araştırma direktörü Kathleen Brooks ise OpenAI'ın gelir hedeflerine ulaşamadığına yönelik raporların yatırımcılar için kilit bir sorun teşkil ettiğini belirtti. Bu durumun, yapay zekanın potansiyeli ile mevcut negatif nakit akışı arasındaki gerilimi gözler önüne serdiğini ifade eden Brooks, yatırımcıların yapay zekanın çabuk zenginleşme planı olmadığını ve uzun vadeli bir yatırım olduğunu fark etmeye başladığını söyledi. Öte yandan Brooks, yatırımcı duyarlılığının kripto paralardaki düşüş ve beklenenden zayıf gelen ABD istihdam verileriyle de baskılandığını aktardı.\n\nKasım ayında ABD'de istihdamın beklenmedik bir şekilde 6.000 kişi azaldığını belirten analistler, bu durumun Federal Rezerv'in önümüzdeki hafta yapması beklenen faiz artırımı beklentisini değiştirmeyeceğini ifade ediyor. Faiz artışı korkuları ve yapay zeka endişelerinin birleşmesiyle yatırımcılar savunma sektörlerine yönelirken, Walmart hisseleri %2'ye yakın artış gösterdi.\n\nAsya'daki bazı hisse senedi piyasaları da günü düşüşle kapattı. Japonya'da Nikkei 225 endeksi %2,7 düşerken, Güney Kore'nin Kospi endeksi %5 oranında geriledi. Buna karşılık, teknoloji hisselerinin az olması sayesinde bu tür dalgalanmalardan daha az etkilenen FTSE 100 endeksi yükselerek ilk kez 11.000 puan sınırını aştı. AJ Bell yatırım direktörü Russ Mould, OpenAI, Anthropic ve Cloudflare'in bu hafta şifrelemenin hızlıca güncellenmesi yönündeki uyarılarının piyasaları tedirgin ettiğini ve bu durumun OpenAI'ın kaçırılan hedef raporlarıyla birleştiğini belirtti.",
+      "highlights": [
+        "Nvidia hisseleri yaklaşık %9 oranında değer kaybetti.",
+        "Nasdaq Composite Endeksi sabah işlemlerinde %2'den fazla düştü.",
+        "OpenAI'ın dahili bir gelir hedefini tutturamadığı iddia edildi."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T17:01:21.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -16450,57 +16500,6 @@
       "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spanish-rescuers-treat-migrants-as-hundreds-arrive-in-canary-islands?traffic_source=rss",
-      "headline": "İspanyol kurtarma ekipleri Kanarya Adaları'na gelen göçmenlere müdahale ediyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1608052026785-0bc249c733e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8bWlncmFudHMlMjBib2F0fGVufDF8MHx8fDE3OTU4MDIwNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Sam Mann",
-        "photographerUrl": "https://unsplash.com/@sammannfilms",
-        "unsplashUrl": "https://unsplash.com/photos/people-in-a-white-boat-during-daytime-41eo5e8jW08"
-      },
-      "videoEmbedAttemptedAt": "2026-12-04T16:04:24.958Z",
-      "timeAgo": "10 dk önce",
-      "body": "İspanya Askeri Acil Durum Birimi, El Hierro adasına karaya çıkarılan göçmenleri tedavi etmek amacıyla bölgeye gönderildi. Kanarya Adaları'na yüzlerce göçmenin ulaşmasının ardından yetkililer harekete geçti. Göçmenlerin ada kıyılarına getirilmesiyle birlikte sağlık müdahaleleri ve yardım çalışmaları başlatıldı. İspanyol ekipler, sahile ulaşan kişilerin sağlık durumlarıyla ilgilenmek üzere sahada görev yapıyor.",
-      "highlights": [
-        "İspanya Askeri Acil Durum Birimi El Hierro adasına gönderildi",
-        "Ekipler karaya çıkarılan göçmenleri tedavi ediyor",
-        "Kanarya Adaları'na yüzlerce göçmen geldi"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spanish-rescuers-treat-migrants-as-hundreds-arrive-in-canary-islands?traffic_source=rss",
-      "publishedAt": "2026-11-27T17:44:50.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T18:14:24.516Z"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-      "headline": "Ukrayna Karadeniz'de Ateşkes Teklif Etti, Putin Donanmayı Genişletiyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1578664865136-74b450f31cd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8QmxhY2slMjBTZWF8ZW58MXwwfHx8MTc5NTgwNDQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Clayton Tonna",
-        "photographerUrl": "https://unsplash.com/@claytontonna",
-        "unsplashUrl": "https://unsplash.com/photos/shallow-focus-photo-of-body-of-water-qINZ8zEYErY"
-      },
-      "timeAgo": "50 dk önce",
-      "body": "Ukrayna, Karadeniz'de ateşkes sağlanması yönündeki önerisi için Moskova'nın yanıtını bekliyor. Bu gelişme, Rusya Devlet Başkanı Vladimir Putin'in ülkenin donanmasını genişlettiği bir döneme denk geliyor.\n\nSürece ilişkin olarak Ukrayna tarafı, Moskova yönetiminin konuya nasıl yaklaşacağını görmek üzere bekleyişini sürdürüyor. Öte yandan Ukrayna lideri Volodimir Zelenskyy, ABD'nin seçilmiş başkanı Donald Trump ile Putin arasındaki ilişkiyi eleştiren açıklamalarda bulundu.\n\nKaradeniz'deki ateşkes teklifi ve Rus donanmasının büyümesine dair taraflardan gelen açıklamalar uluslararası kamuoyunun gündeminde yer almaya devam ediyor. Moskova'nın öneriye vereceği resmi yanıt henüz netlik kazanmadı.",
-      "highlights": [
-        "Ukrayna Karadeniz'de ateşkes teklifinde bulundu ve Moskova'nın yanıtını bekliyor",
-        "Putin Rusya'nın donanmasını genişletiyor",
-        "Zelenskyy Trump ile Putin arasındaki ilişkiyi eleştirdi"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-      "publishedAt": "2026-11-27T17:44:33.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T19:34:19.967Z"
     }
   ],
   "rejectedIds": [
@@ -16780,6 +16779,7 @@
     "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss"
   ]
 }
