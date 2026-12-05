@@ -54,6 +54,9 @@ jobs:
           FCM_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
           FCM_PROJECT_ID: kuresel-haberler
 
+      - name: Backfill article categories
+        run: node scripts/backfill-categories.mjs --apply
+
       - run: npm run markets
 
       - name: Commit updated feed
