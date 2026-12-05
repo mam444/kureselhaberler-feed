@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:14:36.945Z",
+  "generatedAt": "2026-12-05T17:24:46.633Z",
   "articles": [
     {
       "id": "https://www.milliyet.com.tr/gundem/motosikletle-bisiklet-carpisti-73-yasindaki-bisikletli-oldu-motosiklet-surucusu-agir-yarali-7714971",
@@ -46,6 +46,30 @@
       "externalUrl": "https://www.rfi.fr/en/environment/20261205-solar-panels-and-composting-toilets-inside-france-s-greenest-cinema",
       "publishedAt": "2026-12-05T17:04:01.000Z",
       "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti--213809",
+      "headline": "OnePlus Turbo 7 Pro performans testinde ortaya çıktı",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213809/1200x675oneplus-turbo-7-pro-performans-testinde-ortaya-cikti.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti--213809"
+      },
+      "timeAgo": "25 dk önce",
+      "body": "OnePlus'ın performans odaklı yeni akıllı telefon modeli Turbo 7 Pro, resmi tanıtım tarihi henüz açıklanmadan önce bir performans testinde görüntülendi. Şirketin 2026 yılı akıllı telefon portföyünü tamamlamaya hazırlandığı bu dönemde ortaya çıkan gelişmeler, cihazın teknik altyapısına dair önemli ipuçları sunuyor.\n\nPYP110 model numarasına sahip olduğu düşünülen cihaz, Geekbench veri tabanında boy gösterdi. Gerçekleştirilen performans testleri, akıllı telefonun Qualcomm tarafından geliştirilen yeni nesil Snapdragon 8 Gen 5 işlemcisinden güç alacağına işaret ediyor.\n\nAndroid AArch64 için hazırlanan Geekbench 7.0.0 sürümüyle yapılan testlerde OnePlus Turbo 7 Pro, tek çekirdek testinden 2.321 puan alırken, çok çekirdek performansında ise 9.103 puanlık bir sonuca ulaştı.\n\nVeri tabanında yer alan teknik detaylara göre cihazın işlemcisi sekiz çekirdekli bir CPU mimarisi barındırıyor. Bu yapı içerisindeki altı çekirdek 3,32 GHz frekansında çalışırken, diğer iki yüksek performans çekirdeği 3,80 GHz seviyesine kadar çıkabiliyor.\n\nPerformans testinde yer alan modelin donanım listesinde 12 GB RAM kapasitesi ve Android 17 işletim sistemi dikkat çekiyor. Bu yapılandırma, cihazın çoklu görev performansını ve yüksek kaynak gerektiren mobil oyunları destekleyeceğini gösteriyor. Ancak farklı RAM ve depolama seçeneklerinin olup olmayacağı lansmanda netleşecek.\n\nİşlemci ve bellek kapasitesinin yanı sıra ekran teknolojisi de öne çıkıyor. Cihazın sistem genelinde 165 Hz, desteklenen mobil oyunlarda ise 185 Hz yenileme hızı sunacağı raporlanmıştı. OnePlus Çin Başkanı Li Jie yüksek oyun yenileme hızını doğrulamıştı.\n\nEnerji yönetimi tarafında ise PYP110 model numaralı telefon, daha önce Çin'in 3C sertifikasyon veri tabanında 100 W hızlı şarj desteğiyle görülmüştü. Batarya kapasitesi ve tam şarj süresi hakkında ise henüz kesin bir bilgi bulunmuyor.\n\nOnePlus Turbo 7 serisinin Aralık ayı içerisinde tanıtılacağı bilinirken, şirketin henüz kesin bir resmi lansman tarihi paylaşmadığı ifade ediliyor. Akıllı telefonun tüm detayları yapılacak lansmanla kesinlik kazanacak.",
+      "highlights": [
+        "OnePlus Turbo 7 Pro, Geekbench testinde Snapdragon 8 Gen 5 işlemciyle görüntülendi.",
+        "Cihazın 12 GB RAM, Android 17 ve 100 watt hızlı şarj desteğiyle geleceği belirtiliyor.",
+        "Telefonun desteklenen mobil oyunlarda 185 Hz yenileme hızı sunacağı açıklandı."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti--213809",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -818,6 +842,26 @@
       "category": "Gündem",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.rfi.fr/en/culture/20261205-alive-evolving-and-electric-first-nations-film-festival-rewrites-the-script-festival-of-aboriginal-australian-cinema",
+      "headline": "‘Alive, evolving, electric’: Aboriginal Australian filmmakers rewrite the script",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/7762f734-efcb-11f1-9c3a-bb901a9e300d/w:1024/p:16x9/Ma%C5%8Butji-Cindy-Rostron-and-Denzel-Marika-image-by-Jake-Nash.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/culture/20261205-alive-evolving-and-electric-first-nations-film-festival-rewrites-the-script-festival-of-aboriginal-australian-cinema"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "Cinema ‘Alive, evolving, electric’: Aboriginal Australian filmmakers rewrite the script Paris is hosting the 11th edition of the Festival of Aboriginal Australian Cinema this weekend – a showcase of feature films and documentaries that challenge colonial stereotypes of indigenous Australians. Add RFI to your favorites on Google to see RFI content appear first in your search results. Issued on: 05/12/2026 - 15:48 5 min Reading time Actors Denzel Marika and Cindy Rostron see in the short film \"Maŋutji\", directed by Siena Mayutu Wurmarri and part of the Festival du Cinéma Aborigène Australien. © Jake Nash By: Ollia Horton Advertising Read more Over three days, three cinemas in Paris will screen an eclectic selection of feature-length and…",
+      "highlights": [],
+      "externalUrl": "https://www.rfi.fr/en/culture/20261205-alive-evolving-and-electric-first-nations-film-festival-rewrites-the-script-festival-of-aboriginal-australian-cinema",
+      "publishedAt": "2026-12-05T14:48:55.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-world-4025-xml-mrss",
@@ -2227,7 +2271,7 @@
         "photographerUrl": "https://unsplash.com/@emad_el_bayed",
         "unsplashUrl": "https://unsplash.com/photos/a-white-bus-parked-next-to-a-blue-and-white-sign-ifmg9WJakBA"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T11:24:27.288Z",
+      "videoEmbedAttemptedAt": "2026-12-05T17:24:31.397Z",
       "timeAgo": "30 dk önce",
       "body": "Gazze'de yerinden edilmiş aileler, kış şartları ve fırtınalarla mücadele ederken hayatta kalma mücadelesi veriyor. Bölgedeki aileler, güç koşullar altındaki dayanıksız çadırlarda yaşam mücadelesini sürdürüyor.\n\nYaşanan zorlu süreçte halkın temel ihtiyaçlara erişimde büyük sıkıntılar yaşadığı belirtiliyor. Kaynaklardaki bilgilere göre bölgede az miktarda gıda bulunuyor.\n\nZorla yerinden edilen sivillerin uygun barınak imkanlarından yoksun olduğu ifade ediliyor. Çadırların kış şartlarına dayanıklı olmaması, yaşanan mağduriyetleri daha da artırıyor.\n\nOlumsuz hava koşulları ve fırtınalar, çadırların su basmasına neden oluyor. Bu durum, barınma sorununu ve günlük yaşamın zorluklarını daha da derinleştiriyor.\n\nBölgedeki insani durumun ciddiyeti sürerken, ailelerin kış mevsimini güvenli ve korunaklı bir ortamda geçirme imkanından mahrum olduğu aktarılıyor.",
       "highlights": [
@@ -4339,6 +4383,29 @@
       ],
       "externalUrl": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
       "publishedAt": "2026-12-04T23:02:12.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+      "headline": "Donald Trump'tan Billie Holiday'e ölümünden sonra af",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-billie-holiday-singer_7424641.jpg?20261204222654",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107"
+      },
+      "timeAgo": "20 sa önce",
+      "body": "ABD Başkanı Donald Trump, 1947 yılında federal uyuşturucu suçlamasıyla mahkum edilen Amerikalı caz şarkıcısı Billie Holiday'e ölümünden sonra af çıkardı. Verilen bu federal uyuşturucu mahkumiyeti kararı, sanatçının geçmişteki hukuki durumunu etkileyen önemli bir gelişme olarak kayda geçti. Yapılan bu açıklama ile birlikte, şarkıcının onlarca yıl önce aldığı mahkumiyet federal düzeyde ortadan kaldırılmış oldu. Donald Trump tarafından imzalanan bu af kararı, Billie Holiday'in adli sicil geçmişine yönelik resmi bir adım niteliği taşıyor. Caz müziğinin efsanevi isimleri arasında yer alan sanatçı, 1947'deki bu federal suçlama nedeniyle hukuki bir leke ile yaşamıştı. Kaynaklarda yer alan bilgilere göre, atılan bu adım doğrudan söz konusu 1947 tarihli federal mahkumiyeti hedef alıyor. Konuyla ilgili başka bir detay veya gerekçe ise mevcut kaynak metinde yer almamaktadır.",
+      "highlights": [
+        "Donald Trump, Billie Holiday'e ölümünden sonra af çıkardı.",
+        "Af, 1947 yılındaki federal uyuşturucu mahkumiyetini kapsıyor."
+      ],
+      "externalUrl": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+      "publishedAt": "2026-12-04T20:56:00.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -18060,31 +18127,6 @@
       "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/magazin/ozan-akbaba-ile-sinem-unsal-new-yorktan-dondu-3499157",
-      "headline": "Ozan Akbaba ile Sinem Ünsal New York'tan döndü",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0ae1f36b516b82fe25a501.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/magazin/ozan-akbaba-ile-sinem-unsal-new-yorktan-dondu-3499157"
-      },
-      "timeAgo": "şimdi",
-      "body": "“Uzak Şehir” dizisinin başrol oyuncuları Ozan Akbaba ve Sinem Ünsal, New York’ta gerçekleştirilen 54. Uluslararası Emmy Ödülleri töreninde Türkiye’yi temsil etti.\n\nOrganizasyonun ardından yurda dönüş yapan ikili, önceki gün İstanbul Havalimanı’nda kameralara yansıdı.\n\nBasın mensuplarının sorularını yanıtlayan Ozan Akbaba, ödüle aday gösterilmenin kendisi için çok önemli olduğunu belirterek uluslararası bir organizasyonda yer almanın gururunu yaşadığını dile getirdi.\n\nSinem Ünsal ise Amerika seyahati sırasında kendilerine gösterilen ilgiden duyduğu memnuniyeti paylaştı. Ünsal, karşılanma biçimlerinin kendilerini son derece mutlu ettiğini ifade etti.",
-      "highlights": [
-        "Ozan Akbaba ve Sinem Ünsal İstanbul Havalimanı'nda görüntülendi",
-        "İkili 54. Uluslararası Emmy Ödülleri'nde Türkiye'yi temsil etti",
-        "Ozan Akbaba aday olmanın gurur verici olduğunu söyledi"
-      ],
-      "externalUrl": "https://www.cnnturk.com/magazin/ozan-akbaba-ile-sinem-unsal-new-yorktan-dondu-3499157",
-      "publishedAt": "2026-11-28T17:15:41.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T17:24:19.619Z"
     }
   ],
   "rejectedIds": [
