@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-05T10:44:48.607Z",
+  "generatedAt": "2026-12-05T10:54:41.787Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/teknoloji/claude-apple-watcha-geldi-3502043",
+      "headline": "Claude, Apple Watch’a geldi",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b13c3c6ae3eda199b74643a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/claude-apple-watcha-geldi-3502043"
+      },
+      "timeAgo": "şimdi",
+      "body": "Yapay zeka alanındaki gelişmeleriyle bilinen Anthropic, Claude uygulamasını Apple Watch kullanıcıları için resmen kullanıma sundu. Donanım Günlüğü kaynaklı bilgilere göre, 5 Aralık 2026 tarihinde gerçekleştirilen bu hamleyle birlikte, yapay zeka devi uzun süredir beklenen planını hayata geçirmiş oldu. Yapılan resmi açıklamalar ve paylaşılan detaylar doğrultusunda, söz konusu uygulama Apple Watch sahiplerinin beğenisine sunuldu.\n\nUygulama kapsamında sunulan abonelik modellerine ilişkin de detaylar netleşti. Yapılan açıklamalara göre, yeni uygulamada ücretsiz seçenekler dâhil olmak üzere tüm Claude abonelikleri geçerli sayılıyor. Kullanıcılar, abonelik türlerinden bağımsız olarak yapay zeka asistanına saatleri üzerinden erişim sağlayabiliyor.\n\nApple Watch üzerindeki Claude uygulaması, kullanıcılara sesli iletişim kurma imkanı tanıyor. Tüketiciler, yapay zeka asistanıyla doğrudan sesli olarak etkileşime girebiliyor. Saatin ekranında ise Claude’un o anki durumu görsel olarak takip edilebiliyor; uygulamanın o sırada dinleyip dinlemediği, düşünüp düşünmediği veya konuşup konuşmadığı ekran üzerinden görülebiliyor.\n\nUygulama içerisinde çeşitli kişiselleştirme ve ayar seçenekleri de yer alıyor. Kullanıcılar uygulama üzerinden model seçimi yapabiliyor, yanıt hızını ayarlayabiliyor. Ayrıca konuşma dili ve ses tonu gibi parametreler de yine uygulama üzerinden değiştirilebiliyor.\n\nSistem, kullanıcıların verdiği izinler doğrultusunda bazı kişisel verilere de erişim sağlayabiliyor. Claude, verilen izinler çerçevesinde takvime, hatırlatıcılara ve konum bilgilerine erişim yetkisi alabiliyor. Bu sayede yapay zeka, kullanıcıların günlük programları hakkında yöneltilen soruları yanıtlayabiliyor. Söz konusu izinlerin yönetimi ise saatin ayarlar menüsünden yapılabiliyor.\n\nUygulamanın çalışabilmesi için bazı teknik gereksinimlerin karşılanması gerekiyor. Claude uygulamasını kullanabilmek için saatlerde watchOS 26 işletim sisteminin yüklü olması şart koşuluyor. Bununla birlikte, eşleştirilmiş olan iPhone cihazında da Claude uygulamasının en güncel sürümünün yüklü olması gerekiyor.\n\nAnthropic’in Apple Watch entegrasyonu, giyilebilir teknoloji pazarındaki yapay zeka rekabetinin geldiği noktayı gözler önüne seriyor. Bu hamle, giyilebilir teknolojilerde yapay zeka yarışının giderek kızıştığını gösteren örneklerden biri olarak değerlendiriliyor.\n\nPazardaki diğer teknoloji şirketleri de benzer alanlarda çalışmalar yürütüyor. Örneğin Meta, Muse Charm adını taşıyan yapay zeka destekli kolye ucunu bu hafta tanıttı. Diğer yandan OpenAI'ın ChatGPT için özel bir cihaz geliştirme süreci üzerinde çalıştığı bilinirken, Apple'ın da benzer özelliklere sahip yeni giyilebilir ürünler geliştirdiği söyleniyor.",
+      "highlights": [
+        "Anthropic, Claude uygulamasını Apple Watch kullanıcıları için resmen yayınladı.",
+        "Uygulama, kullanıcılara yapay zeka asistanıyla sesli iletişim kurma imkanı tanıyor ve watchOS 26 gerektiriyor.",
+        "Meta Muse Charm'ı tanıtıp OpenAI ve Apple da giyilebilir yapay zeka ürünleri üzerinde çalışırken, sektördeki rekabet kızışıyor."
+      ],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/claude-apple-watcha-geldi-3502043",
+      "publishedAt": "2026-12-05T10:58:47.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/teknoloji/iyi-sesi-kesfetmenin-yolu-3502039",
       "headline": "İyi sesi keşfetmenin yolu",
@@ -22,6 +46,50 @@
       "externalUrl": "https://www.cnnturk.com/teknoloji/iyi-sesi-kesfetmenin-yolu-3502039",
       "publishedAt": "2026-12-05T10:48:19.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "source": "NPR",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
+      "imageUrl": "https://images.unsplash.com/photo-1627856905289-241d258ab2fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NDY4MDY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Xavier Li",
+        "photographerUrl": "https://unsplash.com/@xlnyc",
+        "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "World Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage December 5, 2026 5:43 AM ET By The Associated Press This is a locator map for Pakistan with its capital, Islamabad, and the Kashmir region. (AP Photo) AP Photo/AP hide caption toggle caption i AP Photo/AP Four civilians and a member of Pakistan's security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top Pakistani government official said on Saturday. About two dozen people, including several foreign nationals, were still held hostage. The Australian government was the first to report that two of its citizens were among the hostages. In a post on X,…",
+      "highlights": [],
+      "externalUrl": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "publishedAt": "2026-12-05T10:43:08.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+      "headline": "Trump'ın sert güç çağında savaşı durdurmak | Bölüm 3",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1549923746-c502d488b3ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8cGVhY2UlMjBuZWdvdGlhdGlvbnxlbnwxfDB8fHwxNzk2NDY4MDgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Sebastian Herrmann",
+        "photographerUrl": "https://unsplash.com/@officestock",
+        "unsplashUrl": "https://unsplash.com/photos/two-men-facing-each-other-while-shake-hands-and-smiling-NbtIDoFKGO8"
+      },
+      "videoEmbedAttemptedAt": "2026-12-05T10:54:36.610Z",
+      "timeAgo": "15 dk önce",
+      "body": "Hızlı çözüm barış anlaşmaları, dron savaşı ve değişen güçlerin olduğu bir çağda, çatışma müzakere sanatı öldü mü? Bu soru, günümüzdeki küresel gelişmeler ve değişen dinamikler çerçevesinde ele alınmaktadır. Sert gücün ön plana çıktığı bu dönemde barışın nasıl sağlanacağı tartışılmaktadır. Geleneksel müzakere yöntemlerinin etkinliği sorgulanmaktadır. Teknolojik gelişmelerin ve yeni savaş biçimlerinin diplomasiye etkileri incelenmektedir. Dünyadaki güç dengelerinin dönüşümü müzakere süreçlerini doğrudan etkilemektedir. Liderlerin izlediği politikalar çatışmaların çözümünde yeni yaklaşımlar gerektirmektedir. Uzmanlar mevcut durumun diplomatik çabaları nasıl şekillendirdiğini değerlendirmektedir. Savaşın ve barışın tanımı bu süreçte yeniden gözden geçirilmektedir.",
+      "highlights": [
+        "Hızlı çözüm barış anlaşmaları ve dron savaşı çağında müzakere sanatının durumu sorgulanıyor",
+        "Değişen güçler ve sert güç politikaları ele alınıyor"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+      "publishedAt": "2026-12-05T10:39:19.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -16845,55 +16913,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T11:34:27.659Z"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/osmanli-padisahinin-ispanya-kralina-yolladigi-dev-mektup-tarihi-nasil-bastan-yazdi-ispanyol-ve-turk-tarihciler-anlatti-7709821",
-      "headline": "Osmanlı Padişahı'nın İspanya Kralı'na yolladığı mektup tarihi nasıl baştan yazdı?",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b0aa72ed71aab190dd814a2.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/gundem/osmanli-padisahinin-ispanya-kralina-yolladigi-dev-mektup-tarihi-nasil-bastan-yazdi-ispanyol-ve-turk-tarihciler-anlatti-7709821"
-      },
-      "timeAgo": "4 dk önce",
-      "body": "İspanya Milli Araştırma Konseyi'nden Dr. Rubén González Cuerva tarafından yürütülen araştırma sonucunda, 17. yüzyıla ait yaklaşık 3 metrelik bir Osmanlı belgesi gün yüzüne çıkarıldı. Nisan 1650'de İstanbul'dan dönemin İspanya Kralı IV. Felipe'ye gönderilen ve üst kısmında IV. Mehmed'in tuğrasını taşıyan nâme-i hümayun, iki ülke arasındaki diplomatik ilişkilerin kabul görenden 130 yıl daha önce başladığına işaret ediyor. Belge, Akdeniz'in iki rakip imparatorluğu arasındaki temasların kronolojisini tartışmaya açıyor.\n\nMektubun Jorge Fernández-Santos tarafından tespit edildiği, 2020'de Dr. Öğr. Üyesi Hüseyin Serdar Tabakoğlu tarafından transkribe edildiği ve restorasyonun ardından Doç. Dr. Evrim Türkçelik tarafından İspanyolcaya çevrildiği belirtiliyor. Doğrudan padişahın iradesiyle gönderilen mektupta barış ve ticari işbirliği vurgusu yer alıyor. Dr. Cuerva, bu girişimi Venedik'le yapılan Kandiya Savaşı atmosferinde Katolik ittifakını bölmeyi amaçlayan oportünist bir hamle olarak değerlendirirken, Osmanlı'nın Katolik prenslere karşı geleneksel lütuf üslubunu koruduğunu ifade ediyor.\n\nProf. Dr. İdris Bostan ise belgenin en üst düzeyde temas kurulduğunu gösterdiğini, ancak tek başına resmi ilişkiler kurulduğunu veya antlaşma yapıldığını kanıtlamayacağını vurguluyor. 16. yüzyılda dahi ikili ilişkiler kurma teşebbüsleri bulunduğunu belirten Prof. Dr. Bostan, İspanya'nın o dönem Fransa ile ölüm kalım savaşı yürüttüğünü ve Batı Akdeniz ile Flandre'a odaklandığını aktarıyor. İspanya'nın geleneksel düşmanlığın ötesinde barış önerisini dinlemeye istekli olduğu ifade ediliyor.\n\nAraştırmada mektubu ileten Dergâh-ı âli müteferrikalarından Ahmed Ağa'nın önemine de dikkat çekiliyor. Prof. Dr. Bostan, İspanyol basınında Ahmed Ağa'nın statüsünün yeterince vurgulanmadığını, o dönemde Avrupa'ya gönderilen Osmanlı elçilerinin müteferrika ve ağa unvanlı kişilerden seçildiğini belirtiyor. Uzmanlar, tek bir belgenin kalıcı bir antlaşma anlamına gelmediğinde birleşirken, Madrid'deki arşivlerde Kuzey Afrika beylerbeylerinin yazdıkları mektuplar başta olmak üzere çok sayıda belgenin bulunduğunu kaydediyorlar.",
-      "highlights": [
-        "1650 tarihli 3 metrelik Osmanlı mektubu iki ülke arasındaki diplomatik temasların kronolojisini değiştiriyor.",
-        "Mektup barış ve ticari işbirliği vurgusu taşırken, doğrudan IV. Mehmed'in iradesiyle gönderildi.",
-        "Uzmanlar belgenin resmi bir antlaşma anlamına gelmediğini ancak en üst düzeyde temas kurulduğunu gösterdiğini belirtiyor."
-      ],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/osmanli-padisahinin-ispanya-kralina-yolladigi-dev-mektup-tarihi-nasil-bastan-yazdi-ispanyol-ve-turk-tarihciler-anlatti-7709821",
-      "publishedAt": "2026-11-28T10:50:33.000Z",
-      "category": "Gündem",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/spor/nba/antetokounmpodan-yeni-kariyer-rekoru-3499070",
-      "headline": "Antetokounmpo'dan yeni kariyer rekoru",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0a87344e094da32235d009.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/spor/nba/antetokounmpodan-yeni-kariyer-rekoru-3499070"
-      },
-      "timeAgo": "şimdi",
-      "body": "Amerikan Basketbol Ligi (NBA) Kupası'nda Miami Heat, Giannis Antetokounmpo'nun 23 ribauntluk kariyer rekoru kırarak yıldızlaştığı maçta deplasmanda New York Knicks'i 108-105 mağlup etti. Bu sonuçla Heat, rakibinin 6 maçlık galibiyet serisini sona erdirdi.\n\nKarşılaşmada galibiyete önemli katkı sağlayan Giannis Antetokounmpo 22 sayı ve kariyer rekoru olan 23 ribaunt ile oynarken, takım arkadaşı Bam Adebayo 25 sayı kaydetti. New York Knicks cephesinde ise Jalen Brunson attığı 27 sayı ile maçın en skorer ismi oldu.\n\nÖte yandan Philadelphia 76ers, LeBron James'in 21 sayı, 7 ribaunt ve 6 asistlik performans sergilediği mücadelede deplasmanda Indiana Pacers'ı 111-87 yendi. 76ers forması giyen milli oyuncu Adem Bona maçı 3 ribaunt ve 1 blok ile tamamlarken, Pacers'ta Jay Huff 18 sayı, Andrew Nembhard ise 14 sayı üretti.",
-      "highlights": [
-        "Giannis Antetokounmpo 23 ribauntla kariyer rekoru kırdı",
-        "Miami Heat deplasmanda New York Knicks'i 108-105 yendi",
-        "Philadelphia 76ers deplasmanda Indiana Pacers'ı 111-87 mağlup etti"
-      ],
-      "externalUrl": "https://www.cnnturk.com/spor/nba/antetokounmpodan-yeni-kariyer-rekoru-3499070",
-      "publishedAt": "2026-11-28T10:48:43.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T10:54:20.872Z"
     }
   ],
   "rejectedIds": [
