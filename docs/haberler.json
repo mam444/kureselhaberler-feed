@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:44:41.516Z",
+  "generatedAt": "2026-12-05T17:54:38.352Z",
   "articles": [
     {
       "id": "https://www.haberturk.com/magazin/foto/rahimcan-kapkap-cocukken-pazarda-calistim-3932638",
@@ -46,6 +46,30 @@
       "externalUrl": "https://www.diken.com.tr/simsek-cumhurbaskanimiz-reform-yapin-diyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=simsek-cumhurbaskanimiz-reform-yapin-diyor",
       "publishedAt": "2026-12-05T17:31:02.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/gundem/beyoglu-nda-okul-duvari-yaninda-toprak-kaymasi-3932639",
+      "headline": "Beyoğlu'nda okul duvarı yanında toprak kayması!",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/05/ver1796491752/3932639/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/gundem/beyoglu-nda-okul-duvari-yaninda-toprak-kaymasi-3932639"
+      },
+      "timeAgo": "24 dk önce",
+      "body": "Beyoğlu'nda bir okulun bahçe duvarının bitişiğindeki alanda toprak kayması meydana geldi. Olay, 5 Aralık 2026 tarihinde saat 20:30'da güncellenen bilgilere göre yaşandı.\n\nToprak kayması, Bedrettin Mahallesi'nde bulunan Beyoğlu Dr. Tevfik Sağlam Ortaokulunun bahçe duvarının hemen bitişiğinde yer alan alanda gerçekleşti.\n\nYaşanan kayma neticesinde hareket eden topraklar, Refik Saydam Caddesi'nden Tarihi Sokak'a inen merdivenlerin üzerine doğru sürüklendi.\n\nDurumun bildirilmesi üzerine olay yerine hızla belediye ekipleri sevk edildi ve güvenlik önlemleri alınmaya başlandı.\n\nBölgeye gelen zabıta ekipleri, merdivenlerin tehlike oluşturan bir bölümünü şerit çekerek yaya kullanımına kapattı.\n\nOlayla ilgili olarak kaynak metinde başka bir ek bilgi, yaralanma veya hasar detayı yer almamaktadır.",
+      "highlights": [
+        "Beyoğlu Dr. Tevfik Sağlam Ortaokulunun bahçe duvarı bitişiğinde toprak kayması oldu",
+        "Kayan topraklar Refik Saydam Caddesi'nden Tarihi Sokak'a inen merdivenlere sürüklendi",
+        "Zabıta ekipleri merdivenlerin bir bölümünü şerit çekerek kullanıma kapattı"
+      ],
+      "externalUrl": "https://www.haberturk.com/gundem/beyoglu-nda-okul-duvari-yaninda-toprak-kaymasi-3932639",
+      "publishedAt": "2026-12-05T17:30:07.000Z",
+      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -238,6 +262,30 @@
       "publishedAt": "2026-12-05T16:55:13.000Z",
       "category": "Sağlık",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "headline": "Orta Nijerya'daki Köy Saldırılarında Silahlı Kişiler En Az 30 Kişiyi Öldürdü",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1603279760408-ba34e1b9857c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8TmlnZXJpYSUyMHZpb2xlbmNlfGVufDF8MHx8fDE3OTY0OTMyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Salem Ochidi",
+        "photographerUrl": "https://unsplash.com/@salemochidi",
+        "unsplashUrl": "https://unsplash.com/photos/people-gathering-in-a-field-with-flags-during-daytime-nmLJAvTfanU"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Nijerya'nın orta kesiminde yer alan Plateau Eyaleti'nde gerçekleştirilen silahlı saldırılarda en az 30 kişi hayatını kaybetti. Bölgede yaşanan bu yeni şiddet dalgası, artan güvenlik endişelerini beraberinde getirdi.\n\nYaşanan olayların ardından binlerce kişinin evlerini terk ederek kaçtığı bildirildi. Saldırılar, bölgedeki güvenlik durumunun kritik olduğu bir dönemde gerçekleşti.\n\nOrtaya çıkan bu son şiddet olayları, yaklaşan seçimler öncesinde güvenlik kaygılarının daha da artmasına yol açtı. Yetkililer ve gözlemciler, seçim süreci yaklaşırken yaşanan bu gelişmelerin güvenlik risklerini tetiklediğine dikkat çekti.",
+      "highlights": [
+        "Orta Nijerya'daki köy saldırılarında en az 30 kişi öldürüldü",
+        "Binlerce kişi evlerini terk ederek kaçtı",
+        "Şiddet olayları yaklaşan seçimler öncesinde güvenlik endişelerini artırdı"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "publishedAt": "2026-12-05T16:51:11.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -766,6 +814,30 @@
       ],
       "externalUrl": "https://www.france24.com/en/missing-in-uganda-where-is-human-rights-activist-praise-alokin-opoloje",
       "publishedAt": "2026-12-05T15:33:21.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
+      "headline": "Etiyopya'da gerçekleştirilen büyük anayasal reform, Başbakan Abiy Ahmed'in gelecekte cumhurbaşkanı olmasının yolunu açtı.",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/ac462420-f0bc-11f1-ae11-3d6b480227b1/w:1024/p:16x9/EN-20261204-214212-214534-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "Etiyopya'da gerçekleştirilen büyük anayasal reform, Başbakan Abiy Ahmed'in gelecekte cumhurbaşkanı olmasının yolunu açtı. Perşembe günü Parlamento tarafından kabul edilen kapsamlı anayasal değişiklik, ülkede güç dengelerini kökten değiştirirken, aynı zamanda etnik toplulukların ülkeden ayrılma (secesyon) hakkını da ortadan kaldırdı. Yapılan bu yeni düzenlemeler, Etiyopya'nın siyasi yapısında önemli bir dönüm noktası oluşturuyor.\n\nKabul edilen reformlar neticesinde, Başbakan Abiy Ahmed'in iktidarda kalma süresi uzayabilir. FRANCE 24 muhabiri Tom Canetti'nin Addis Ababa'dan aktardığı detaylara göre, Abiy Ahmed'in 2039 yılına kadar iktidarda kalması muhtemel görünüyor. Bu durum, ülkenin liderlik kademesinde uzun vadeli bir istikrar veya devamlılık arayışının bir parçası olarak değerlendiriliyor.\n\nAnayasal reformun en dikkat çekici sonuçlarından biri de Abiy Ahmed'in gelecek nisan ayında cumhurbaşkanlığı makamına gelmesinin beklenmesi. Planlanan bu geçişle birlikte Ahmed, altı yıllık bir görev süresi için cumhurbaşkanlığı koltuğuna oturacak. Yeni sistem, yürütme erki ve devlet başkanlığı yapısında önemli yenilikleri beraberinde getiriyor.\n\nGetirilen yeni kurallara göre, Abiy Ahmed'in cumhurbaşkanlığı görevi süresince yeniden seçilme hakkı da bulunuyor. Parlamentonun yapacağı olası bir seçimle Ahmed, bir kez daha bu göreve gelebilecek. Bu yetki sayesinde liderin siyasi ömrü ve iktidardaki varlığı yasal olarak güvence altına alınmış oluyor.\n\nPerşembe günü gerçekleştirilen oylamada Parlamento, ülkenin güç dengesini değiştiren bu hamleyi onayladı. Yasama organının kabul ettiği reform paketi, sadece cumhurbaşkanlığı makamının statüsünü değil, aynı zamanda devletin temel işleyiş mekanizmalarını da yeniden şekillendiriyor.\n\nReform paketinin en tartışmalı ve köklü maddelerinden biri etnik toplulukları ilgilendiriyor. Yapılan düzenleme ile daha önce var olan etnik grupların federasyondan ayrılma hakkı tamamen kaldırıldı. Bu hamle, ülkenin idari bütünlüğünü korumaya yönelik kritik bir adım olarak öne çıkıyor.\n\nEtiyopya'daki bu gelişmeler uluslararası kamuoyunun da dikkatini çekerken, sürecin ayrıntıları FRANCE 24'ün sahadaki muhabiri Tom Canetti tarafından takip edildi. Haberin video içerikleri ve detayları da yine aynı yayın kuruluşu aracılığıyla kamuoyuna duyuruldu. Ülkedeki siyasi dinamiklerin nisan ayındaki olası cumhurbaşkanlığı seçimiyle birlikte nasıl şekilleneceği yakından izleniyor.",
+      "highlights": [
+        "Parliament passed a sweeping constitutional reform on Thursday.",
+        "The reform eliminates the right of ethnic communities to secede.",
+        "Abiy Ahmed is expected to become president next April for a six-year term."
+      ],
+      "externalUrl": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
+      "publishedAt": "2026-12-05T15:30:46.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -18123,55 +18195,6 @@
       "isBreaking": true,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T18:14:24.516Z"
-    },
-    {
-      "id": "https://www.yenisafak.com/gundem/barajda-kaybolan-ramazan-gurbuzun-cesedine-ulasildi-4877501",
-      "headline": "Adıyaman'da acı haber: Barajda kaybolan Ramazan Gürbüz'ün cesedine ulaşıldı",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://img.piri.net/piri/ys/img/2026/11/28/57b8e81f-15mfeueg8m8vsfoxs1kt5a.webp",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Yeni Şafak",
-        "sourceUrl": "https://www.yenisafak.com/gundem/barajda-kaybolan-ramazan-gurbuzun-cesedine-ulasildi-4877501"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "Adıyaman'da balık tutmak için gittiği Atatürk Barajı'nda kaybolan 21 yaşındaki Ramazan Gürbüz'ün cansız bedenine ulaşıldı.\n\nOlay, merkeze bağlı İncebağ köyü sınırlarında akşam saatlerinde meydana geldi. 4 arkadaşıyla birlikte baraj kenarına balık tutmaya giden Gürbüz, arızalanan yemleme botunu almak için suya girdi ve bir süre sonra gözden kayboldu.\n\nArkadaşlarının ihbarı üzerine olay yerine AFAD, sağlık, jandarma, UMKE ve polis dalgıç ekipleri sevk edildi. Ekipler bölgede çalışma başlattı.\n\nPolis dalgıçlarının yürüttüğü arama çalışmaları sonucunda Gürbüz'ün cesedine ulaşıldı. Yapılan incelemenin ardından cenaze, Adıyaman Eğitim ve Araştırma Hastanesi morguna kaldırıldı.",
-      "highlights": [
-        "Adıyaman'da Atatürk Barajı'na balık tutmak için giden 21 yaşındaki Ramazan Gürbüz kayboldu.",
-        "Arızalanan yemleme botunu almak için suya giren Gürbüz'ü bulmak için AFAD, sağlık, jandarma, UMKE ve polis dalgıç ekipleri sevk edildi.",
-        "Polis dalgıçlarının yürüttüğü arama çalışmaları sonucunda Gürbüz'ün cansız bedeni bulunarak hastane morguna kaldırıldı."
-      ],
-      "externalUrl": "https://www.yenisafak.com/gundem/barajda-kaybolan-ramazan-gurbuzun-cesedine-ulasildi-4877501",
-      "publishedAt": "2026-11-28T17:51:54.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T18:04:20.067Z"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138",
-      "headline": "Yunanistan'ın Girit ve Gavdos Adalarına İki Günde 1.100'den Fazla Göçmen Ulaştı, İki Kişi Hayatını Kaybetti",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1718449852407-2d0710ca760b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8bWlncmFudHMlMjBib2F0JTIwZ3JlZWNlfGVufDF8MHx8fDE3OTU4ODg0Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Anastasius",
-        "photographerUrl": "https://unsplash.com/@anastasius1985",
-        "unsplashUrl": "https://unsplash.com/photos/a-boat-with-two-people-on-it-in-the-water-C9DfEETUufc"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Kuzey Afrika'dan yola çıkan teknelerle seyahat eden 1.100'den fazla göçmen, son iki gün içinde Yunanistan'ın Girit ve Gavdos adalarına ulaştı. Sahil güvenlik verilerine göre, cuma sabahından cumartesi öğleden sonrasına kadar Girit ve Gavdos yakınlarındaki sularda seyreden teknelerden 1.100'den fazla kişi Yunan makamları ve Avrupa sınır ajansı Frontex tarafından alındı.\n\nYetkililer, cumartesi günü sahile ulaşan iki kişinin cansız bedeninin bulunduцunu açıkladı. Gavdos adasının kayalık bir kesiminde bulunan iki kişinin nasıl hayatını kaybettiği ilk anda netlik kazanmazken, yerel medya bu kişilerin bulundukları teknenin adaya varırken kayalara çarptığını bildirdi. Aynı olayda sağ kurtulan 41 kişiden dördünün tıbbi müdahale için yakınlardaki Girit adasında bir hastaneye nakledildiği belirtildi.\n\nLibya'dan Yunanistan'ın güney kıyılarına uzanan deniz geçişi, Afrika, Asya ve Orta Doğu'daki çatışma ve yoksulluktan kaçanlar için Avrupa'ya geçişte en sık kullanılan göç rotalarından biri haline gelmiş durumda. Bu tehlikeli yolculukta fırtınalar veya zorlu koşullar nedeniyle pek çok insan yaşamını yitiriyor. Daha önce bu ay başında da Libya'dan güney Yunanistan'a gelen iki teknede 22 kişinin cesedi bulunmuştu.\n\nArtan göçmen akını, Yunan hükümetinin göç konusundaki sert tutumuna rağmen gerçekleşti. Ülke, reddedilen sığınmacıların gelecekte gönderilebileceği Ruanda'da bir dönüş merkezi kurmayı hedefleyen beş Avrupa Birliği ülkesi arasında yer alıyor. Avusturya, Danimarka, Almanya, Yunanistan ve Hollanda'nın bu planı insan hakları gruplarının eleştirileriyle karşılaştı.",
-      "highlights": [
-        "Son iki günde Girit ve Gavdos adalarına 1.100'den fazla göçmen ulaştı.",
-        "Gavdos kıyılarında iki kişinin cesedi bulundu ve dört sağ kalan hastaneye kaldırıldı.",
-        "Yunanistan, reddedilen sığınmacılar için Ruanda'da dönüş merkezi planlayan beş AB ülkesinden biridir."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138",
-      "publishedAt": "2026-11-28T17:46:59.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
