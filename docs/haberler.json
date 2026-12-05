@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-05T14:34:41.555Z",
+  "generatedAt": "2026-12-05T14:44:30.472Z",
   "articles": [
+    {
+      "id": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+      "headline": "Hürmüz Boğazı yakınlarında yaşanan bir askeri olay sonucunda bir ABD F-16 savaş uçağının düştüğü bildirildi.",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/9fd823a4-f0b8-11f1-a9f4-39135063a4e7/w:1024/p:16x9/EN-20261205-150415-150557-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Hürmüz Boğazı yakınlarında yaşanan bir askeri olay sonucunda bir ABD F-16 savaş uçağının düştüğü bildirildi. Olay, bölgedeki askeri hareketlilik ve güvenlik endişelerini bir kez daha gündeme taşıdı. İran askeri karargahı tarafından Cumartesi günü yapılan açıklamada, söz konusu kazanın detaylarına dair iddialara yer verildi. İranlı yetkililer, düşen uçağın kazara bir başka ABD F-16 savaş uçağı tarafından vurulduğunu öne sürdü. Bu açıklama, olayın arkasındaki sebeplere ilişkin ilk resmi değerlendirmelerden biri olarak dikkat çekti.\n\nOlayın zamanlamasına ilişkin paylaşılan bilgilere göre, Amerikan F-16 savaş uçağı Cuma günü Hürmüz Boğazı yakınlarında düştü. Kazanın ardından bölgede derhal arama ve kurtarma faaliyetleri başlatıldı. ABD ordusu, olayla ilgili daha erken saatlerde yaptığı açıklamada pilotun durumuna ilişkin bilgi vermşti. Buna göre, uçağın pilotunun fırlatma koltuğunu kullanarak uçaktan güvenli bir şekilde atladığı ve Umman sahilinde kurtarıldığı belirtildi.\n\nABD ordusunun yaptığı ilk açıklamalarda pilotun sağlık durumunun iyi olduğu ifade edildi. Ancak ABD askeri makamları, İran karargahının ortaya attığı dost ateşi iddiası hakkında henüz resmi bir yorumda bulunmadı. ABD tarafı kazanın nedenine ilişkin net bir açıklamayı henüz kamuoyuyla paylaşmadı.\n\nHaberin yayına alındığı tarih ve saat bilgileri de raporda yer aldı. Buna göre olay 05/12/2026 tarihinde saat 15:37'de kamuoyuna duyuruldu. Haberin hazırlanması ve sunumu Şirli Sitbon tarafından gerçekleştirilirken, videonun yapımcılığını da yine Şirli Sitbon üstlendi.\n\nBölgedeki gelişmeler ve olayla ilgili haber akışı uluslararası medya kuruluşları tarafından yakından takip ediliyor. Fransa 24 kaynaklı haberde, olayın taraflarının açıklamaları ve coğrafi konumu dikkat çeken unsurlar arasında yer aldı. Hürmüz Boğazı'nın stratejik önemi ve bölgedeki askeri varlıklar, kazanın uluslararası yankı uyandırmasına neden oldu.\n\nOlayın ardından tarafların konuya ilişkin yapacağı yeni açıklamalar bekleniyor. ABD ordusunun kazanın kesin nedenine dair ilerleyen saatlerde detaylı bir inceleme yayımlayıp yayımlamayacağı ise belirsizliğini koruyor. İran askeri makamlarının sunduğu dost ateşi tezinin ABD tarafından doğrulanıp doğrulanmayacağı da önümüzdeki günlerde netlik kazanacak konular arasında bulunuyor.",
+      "highlights": [
+        "İran askeri karargahı, ABD F-16'nın başka bir ABD F-16 tarafından kazara vurulduğunu iddia etti.",
+        "ABD ordusu pilotun Umman sahilinde fırlatma koltuğuyla kurtarıldığını ve sağlık durumunun iyi olduğunu bildirdi.",
+        "ABD askeri makamları kazanın nedenine ilişkin henüz bir yorum yapmadı."
+      ],
+      "externalUrl": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+      "publishedAt": "2026-12-05T14:37:16.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-parlamenterler-arasi-kudus-ve-filistin-platformu-uyelerini-kabul-etti/4148983",
       "headline": "TBMM Başkanı Kurtulmuş, Parlamenterler Arası Kudüs ve Filistin Platformu üyelerini kabul etti",
@@ -50,6 +74,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.trthaber.com/haber/gundem/iletisim-baskanligindan-osmanli-yildiz-sarayi-albumunde-endonezya-fotograflari-kitabi-965558.html",
+      "headline": "İletişim Başkanlığı'ndan Osmanlı Yıldız Sarayı Albümünde Endonezya Fotoğrafları kitabı",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/smanli-yildiz-sarayi-albumunde-endonezya-fotograflari-iletisim-baskanligi-2508812.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/gundem/iletisim-baskanligindan-osmanli-yildiz-sarayi-albumunde-endonezya-fotograflari-kitabi-965558.html"
+      },
+      "timeAgo": "25 dk önce",
+      "body": "Cumhurbaşkanlığı İletişim Başkanlığı yeni bir eseri okuyucularla buluşturdu. Yayımlanan çalışmanın adı “Osmanlı Yıldız Sarayı Albümünde Endonezya Fotoğrafları (1876–1909)” olarak açıklandı.\n\nSöz konusu eser, Türkiye ile Endonezya arasındaki tarihi ilişkileri konu alıyor.\n\nKitapta, iki ülke arasındaki kültürel bağlar da ele alınıyor.\n\nÇalışmanın içeriği, Yıldız Sarayı Fotoğraf Koleksiyonu’nda bulunan arşiv belgelerine dayanıyor.\n\nEserde yer alan görseller ve belgeler, belirtilen döneme ışık tutuyor.\n\nKitap, 05/12/2026 tarihinde yayımlandı.",
+      "highlights": [
+        "Cumhurbaşkanlığı İletişim Başkanlığı yeni bir kitap yayımladı.",
+        "Eser Türkiye ile Endonezya arasındaki tarihi ve kültürel ilişkileri ele alıyor.",
+        "Çalışmanın kaynağını Yıldız Sarayı Fotoğraf Koleksiyonu'ndaki arşiv belgeleri oluşturuyor."
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/gundem/iletisim-baskanligindan-osmanli-yildiz-sarayi-albumunde-endonezya-fotograflari-kitabi-965558.html",
+      "publishedAt": "2026-12-05T14:19:00.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
       "headline": "Husilerin Tehdidine Rağmen Babülmendep Boğazı'ndan Gemi Geçişleri Aralık 2023'ten Bu Yana En Yüksek Seviyede",
       "source": "Al Jazeera",
@@ -68,6 +116,30 @@
       ],
       "externalUrl": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
       "publishedAt": "2026-12-05T14:15:48.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+      "headline": "Kudüs Günlük: Gazze'de 22 bin çadır sular altında kaldı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1702024284245-c22c329a10ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8R2F6YSUyMHRlbnRzJTIwZmxvb2R8ZW58MXwwfHx8MTc5NjQ4MTg2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Emad El Byed",
+        "photographerUrl": "https://unsplash.com/@emad_el_bayed",
+        "unsplashUrl": "https://unsplash.com/photos/a-car-driving-down-a-dirt-road-next-to-tall-buildings-FG_AIoyhwZc"
+      },
+      "videoEmbedAttemptedAt": "2026-12-05T14:44:26.282Z",
+      "timeAgo": "29 dk önce",
+      "body": "Kış fırtınaları, Gazze'de binlerce çadırın yaşanılamaz hale gelmesine yol açtı. Yaşanan bu olumsuz hava koşulları ve fırtınalar, bölgedeki çadırların su baskınlarıyla karşı karşıya kalmasına neden oldu.\n\nYetkililer ve kaynaklar tarafından aktarılan bilgilere göre, yaşanan bu kış koşulları ve su baskını tehlikesi bölgede büyük bir risk oluşturuyor.\n\nMevcut durum, Gazze'de yaşam mücadelesi veren yaklaşık bir milyon Filistinliyi doğrudan etkiliyor.\n\nSöz konusu bir milyon Filistinli için su baskını riski ciddi bir tehdit teşkil etmeye devam ediyor.\n\nBölgedeki kış fırtınalarının yarattığı tahribat, çadırların durumunu her geçen gün daha da kötüleştiriyor.\n\nOrtaya çıkan bu tablo, halihazırda zor şartlar altında yaşayan halkın üzerindeki yükü daha da artırıyor.\n\nMevcut veriler, fırtınaların ve su baskınlarının yarattığı tehlikenin boyutunu gözler önüne seriyor.",
+      "highlights": [
+        "Winter storms left thousands of tents uninhabitable in Gaza",
+        "Nearly a million Palestinians are at risk of flooding"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+      "publishedAt": "2026-12-05T14:15:20.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -17405,31 +17477,6 @@
       "externalUrl": "https://www.cnnturk.com/video/turkiye/huseyin-yaymandan-ozele-hataya-gel-cagrisi-muhalefetin-deprem-turistligi-iflas-etmis-durumda-3499125",
       "publishedAt": "2026-11-28T14:48:50.000Z",
       "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T14:55:39.858Z"
-    },
-    {
-      "id": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
-      "headline": "Taipei Belediye Başkanı Chiang Wan-an, ada genelinde gerçekleştirilen yerel seçimlerde çekişmeli geçen…",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "Taipei Belediye Başkanı Chiang Wan-an, ada genelinde gerçekleştirilen yerel seçimlerde çekişmeli geçen bir yarışın ardından Cumartesi günü yeniden seçildi.\n\nKuomintang partisinden olan Chiang Wan-an'ın bu zaferi, Çin eleştirmeni Puma Shen'e karşı kıyasıya bir mücadelenin sonucunda elde edildi.\n\nTayvan'daki seçmenler, belediye başkanlarını ve diğer yerel liderleri belirlemek sandık başına gitti. Seçim sonuçları, Çin'in yakından takip ettiği süreçler arasında yer aldı.\n\nSeçimlere dair gelişmeler ve oylama süreci 28 Kasım 2026 tarihinde kamuoyuna duyuruldu.",
-      "highlights": [
-        "Taipei Belediye Başkanı Chiang Wan-an yeniden seçildi.",
-        "Seçim çekişmeli bir yarış sonucunda gerçekleşti.",
-        "Chiang Wan-an'ın rakibi Çin eleştirmeni Puma Shen oldu."
-      ],
-      "externalUrl": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
-      "publishedAt": "2026-11-28T14:35:57.000Z",
-      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T14:55:39.858Z"
