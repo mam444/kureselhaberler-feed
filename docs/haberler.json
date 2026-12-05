@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-05T10:14:46.053Z",
+  "generatedAt": "2026-12-05T10:24:33.872Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/gundem/bakan-ciftci-turkiyenin-konumu-bize-bolgesel-bir-sorumluluk-da-yukluyor-7714816",
+      "headline": "Bakan Çiftçi: Türkiye'nin konumu bize bölgesel bir sorumluluk da yüklüyor",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b13e5355b0d8f2b27244e28.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/bakan-ciftci-turkiyenin-konumu-bize-bolgesel-bir-sorumluluk-da-yukluyor-7714816"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Bakan Çiftçi, Recep Tayyip Erdoğan Fuar ve Kongre Merkezi'nde Cumhurbaşkanlığı himayesinde düzenlenen 2. Palandöken Ekonomi Forumu'nda yaptığı konuşmada, forumda olmaktan büyük bir mutluluk duyduğunu söyledi. Geçen yıl bu forumun ilk buluşmasında katılımcıları Erzurum Valisi olarak karşıladığını hatırlatan Çiftçi, \"O gün Palandöken'den yükselen sesin Filistinli kardeşlerimize ulaşmasını, bu kürsünün mazlumların sesine ses olmasını temenni etmiştim. Bugün İçişleri Bakanı olarak yeniden aranızdayım. Erzurum'a, bu mübarek şehre hizmet etmiş olmanın bahtiyarlığını da o gün burada dile getirdiğim mesuliyeti de yüreğimde taşıyorum.\" ifadelerini kullandı. Çiftçi, geçen yıl teknolojik ilerlemenin sunduğu imkanların insanlığın ortak refahına nasıl…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/bakan-ciftci-turkiyenin-konumu-bize-bolgesel-bir-sorumluluk-da-yukluyor-7714816",
+      "publishedAt": "2026-12-05T10:20:29.000Z",
+      "category": "Ekonomi",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ekonomidunya.com/abdnin-petrol-sondaj-kulesi-sayisi-sabit-kaldi/115977",
       "headline": "ABD'nin petrol sondaj kulesi sayısı sabit kaldı",
@@ -551,6 +571,30 @@
       "externalUrl": "https://www.yenisafak.com/gundem/istanbulda-pazartesi-okullar-tatil-olacak-mi-istanbul-valisi-davut-gul-yanitladi-4880092",
       "publishedAt": "2026-12-05T08:34:07.000Z",
       "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
+      "headline": "Çin'deki otoyol tünelinde çıkan yangında 26 kişi hayatını kaybetti",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-china-tunnel_7424763.jpg?20261205093447",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "Çin'in güneydoğusundaki bir tünelde seyir halindeki bir kamyonun alev alması sonucu araçlar mahsur kaldı. Devlet medyası tarafından paylaşılan bilgilere göre, tünelde yaşanan bu olayda toplam 26 kişi yaşamını yitirdi. Kamyonun tünel içerisindeyken henüz belirlenemeyen bir nedenle alev aldığı ve arkasındaki araçların çıkış yolunun kapanmasına yol açarak mahsur kalmasına neden olduğu aktarıldı. Kazanın ardından olay yerine intikal eden ekiplerin durumu ve kurtarma çalışmalarının ayrıntıları hakkında resmi makamlarca başka bir bilgi paylaşılmadı. Çin'de yayın yapan devlet medyasının aktardığı bu ilk veriler doğrultusunda olayla ilgili resmi inceleme ve gelişmelerin takip edildiği bildirildi.",
+      "highlights": [
+        "Çin'in güneydoğusundaki bir tünelde kamyon alev aldı",
+        "Araçların tünelde mahsur kalması sonucu 26 kişi hayatını kaybetti",
+        "Olay devlet medyası tarafından duyuruldu"
+      ],
+      "externalUrl": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
+      "publishedAt": "2026-12-05T08:34:00.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -1405,6 +1449,30 @@
       "externalUrl": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153",
       "publishedAt": "2026-12-05T04:35:00.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+      "headline": "Teksas'ta bir kişi ICE memuru tarafından vurularak hastaneye kaldırıldı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1538115081112-32c7d8401807?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8cG9saWNlJTIwc2hvb3Rpbmd8ZW58MXwwfHx8MTc5NjQ2NjI3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "AJ Colores",
+        "photographerUrl": "https://unsplash.com/@ajcolores",
+        "unsplashUrl": "https://unsplash.com/photos/group-of-police-in-the-middle-of-the-road-aZ-TRPezwt0"
+      },
+      "timeAgo": "6 sa önce",
+      "body": "Teksas eyaletinin San Antonio şehrinde yaşanan olayda, bir kişinin Göçmenlik ve Gümrük Muhafaza (ICE) memuru tarafından vurularak yaralandığı ve hastaneye kaldırıldığı bildirildi.\n\nYaşanan bu çatışma ve silahlı yaralama olayı, ajanların ABD Başkanı Donald Trump'ın kitlesel sınır dışı etme hamlesini ülke genelinde uygulamaya koyduğu süreçte meydana gelen bir dizi silahlı olayın son halkası olarak kayıtlara geçti.\n\nOlayın detayları ve tarafların durumuna ilişkin kaynak metinde başka bir resmi açıklama veya ek ayrıntı yer almadı.",
+      "highlights": [
+        "Teksas'ın San Antonio şehrinde bir kişi ICE memuru tarafından vuruldu",
+        "Yaralanan kişi hastaneye kaldırıldı",
+        "Olay, Trump'ın kitlesel sınır dışı etme operasyonları sürecinde gerçekleşti"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+      "publishedAt": "2026-12-05T04:33:57.000Z",
+      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -16780,77 +16848,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-28T10:44:23.574Z"
-    },
-    {
-      "id": "https://www.haberturk.com/gundem/son-dakika-sarigul-sorusturmasinda-ozgur-ozel-ve-4-isim-icin-fezleke-duzenlemesi-3930818",
-      "headline": "Sarıgül soruşturmasında Özgür Özel'e fezleke",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/11/28/ver1795861265/3930818/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/gundem/son-dakika-sarigul-sorusturmasinda-ozgur-ozel-ve-4-isim-icin-fezleke-duzenlemesi-3930818"
-      },
-      "timeAgo": "12 dk önce",
-      "body": "İstanbul Cumhuriyet Başsavcılığı, Mustafa Sarıgül hakkında yürütülen suç örgütü soruşturmasında adı geçen isimlerle ilgili yeni bir adım attı. Yürütülen soruşturma kapsamında, YENİ Parti Genel Başkanı Özgür Özel ile birlikte Veli Ağbaba, Umut Akdoğan, Burhanettin Bulut ve Gökhan Zeybek hakkında dosya hazırlandı.\n\nBaşsavcılık, belirtilen 5 isimle ilgili dosyanın fezleke düzenlenmesi amacıyla Ankara Cumhuriyet Başsavcılığı'na gönderildiğini bildirdi. Gelişme, soruşturma sürecinde adli makamlarca yürütülen işlemler arasında yer aldı.",
-      "highlights": [
-        "İstanbul Cumhuriyet Başsavcılığı soruşturma dosyasını gönderdi",
-        "Fezleke düzenlenmesi için Ankara Cumhuriyet Başsavcılığı'na iletildi",
-        "Özgür Özel ve 4 isim dosyada yer alıyor"
-      ],
-      "externalUrl": "https://www.haberturk.com/gundem/son-dakika-sarigul-sorusturmasinda-ozgur-ozel-ve-4-isim-icin-fezleke-duzenlemesi-3930818",
-      "publishedAt": "2026-11-28T10:22:10.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T10:44:23.574Z"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/facianin-esiginden-donuldu-zigana-daginda-yamactan-kopan-dev-kayalar-yolu-kapatti-7709845",
-      "headline": "Facianın eşiğinden dönüldü! Zigana Dağı’nda yamaçtan kopan dev kayalar yolu kapattı",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b0aaa46545758672f57a2f1.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/gundem/facianin-esiginden-donuldu-zigana-daginda-yamactan-kopan-dev-kayalar-yolu-kapatti-7709845"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "Sabah saatlerinde Gümüşhane-Trabzon karayolunun Köstere mevkii Zigana Dağı Geçidi güzergahında yamaçtan kopan devasa kayalar yola düştü. Tehlikeli madde taşıyan ve Yeni Zigana Tüneli’ni kullanması yasak olan tonajlı araçların kullandığı eski yolda meydana gelen heyelan nedeniyle çift şeritli yolun Gümüşhane istikameti tamamen trafiğe kapandı. Kapanan şerit nedeniyle trafik akışı karşı şeritten kontrollü olarak sağlanmaya başlandı. Olayın yaşandığı sırada bölgede herhangi bir aracın bulunmaması olası bir faciayı önledi.",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/facianin-esiginden-donuldu-zigana-daginda-yamactan-kopan-dev-kayalar-yolu-kapatti-7709845",
-      "publishedAt": "2026-11-28T10:19:38.000Z",
-      "category": "Gündem",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T10:34:23.795Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "headline": "Afganistan'da patlama: 7 öğrenci hayatını kaybetti, yaklaşık 100 yaralı var",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "Afganistan'da bir okulun yakınlarında meydana gelen patlama sonucunda en az yedi öğrenci yaşamını yitirdi, 99 kişi ise yaralandı. Olay, Kunar vilayetinin merkezi Esadabad'ın Anderseir bölgesinde cumartesi sabahı gerçekleşti. Taliban hükümetinin içişleri bakanlığı sözcüsü, olayın yaşandığını duyurdu.\n\nSosyal medya platformu X üzerinden açıklama yapan Abdul Mateen Qani, ilk incelemelere göre patlamanın yakınlardaki madencilik şirketlerine ait bir patlayıcı depolarındaki \"ihmal ve dikkatsizlikten\" kaynaklandığını belirtti.\n\nYetkililer, yaşanan patlamayla ilgili soruşturmanın devam ettiğini aktardı. Olayla ilgili gelişmelerin takip edildiği ve yeni ayrıntıların ilerleyen saatlerde paylaşılacağı ifade edildi.",
-      "highlights": [
-        "Patlama sonucunda en az yedi öğrenci hayatını kaybetti.",
-        "99 kişi yaralandı.",
-        "İlk incelemelere göre patlama patlayıcı deposundaki ihmalden kaynaklandı."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-28T10:14:37.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-28T10:34:23.795Z"
     }
   ],
   "rejectedIds": [
