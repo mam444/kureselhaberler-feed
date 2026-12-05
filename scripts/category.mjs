@@ -31,12 +31,12 @@ export function normalizeCategory(value) {
 const TOPIC_TERMS = {
   'Spor': ['spor', 'futbol', 'basketbol', 'voleybol', 'tenis', 'euroleague', 'nba', 'uefa', 'fifa', 'süper lig', 'super lig', 'derbi', 'şampiyon', 'sampiyon', 'maçında', 'maçı', 'maçı', 'transfer', 'milli takım', 'milli takim', 'formula 1', 'f1 yarışı', 'gol attı', 'gol atti', 'fenerbahçe', 'galatasaray', 'beşiktaş', 'trabzonspor', 'başakşehir', 'adana demirspor', 'anadolu efes', 'pınar karşıyaka'],
   'Ekonomi': ['ekonomi', 'enflasyon', 'faiz', 'borsa', 'döviz', 'doviz', 'dolar', 'euro kuru', 'altın fiyat', 'altin fiyat', 'yatırım', 'yatirim', 'ihracat', 'ithalat', 'bütçe', 'butce', 'asgari ücret', 'asgari ucret', 'merkez bankası', 'merkez bankasi', 'şirket', 'sirket', 'piyasa', 'vergi', 'kripto', 'bitcoin', 'finans'],
-  'Teknoloji': ['teknoloji', 'yapay zeka', 'yapay zekâ', 'yazılım', 'yazilim', 'akıllı telefon', 'akilli telefon', 'siber saldırı', 'siber saldiri', 'siber güvenlik', 'siber guvenlik', 'uygulama güncelle', 'uygulama guncelle', 'işlemci', 'islemci', 'çip', 'cip', 'robot', 'android', 'iphone', 'google', 'openai', 'yeni model', 'togg'],
+  'Teknoloji': ['teknoloji', 'yapay zeka', 'yapay zekâ', 'yazılım', 'yazilim', 'akıllı telefon', 'akilli telefon', 'siber saldırı', 'siber saldiri', 'siber güvenlik', 'siber guvenlik', 'uygulama güncelle', 'uygulama guncelle', 'işlemci', 'islemci', 'çip', 'cip', 'robot', 'android', 'iphone', 'google', 'openai', 'yeni model', 'togg', 'uydu', 'uydular', 'itki sistemi', 'satellite'],
   'Bilim': ['bilim', 'bilim insan', 'araştırma', 'arastirma', 'keşif', 'kesif', 'nasa', 'uzay teleskop', 'astronomi', 'arkeolog', 'fosil', 'deney', 'iklim araştır', 'botanik', 'bitki', 'bitki türü', 'endemik', 'herbaryum'],
-  'Sağlık': ['sağlık', 'saglik', 'hastalık', 'hastalik', 'kanser', 'tedavi', 'ilaç', 'ilac', 'doktor', 'hasta', 'salgın', 'salgin', 'ameliyat', 'aşı', 'asi', 'tıp ', 'tıp dünyası', 'tıp dunyasi', 'botoks', 'botox', 'estetik', 'kozmetik', 'medicare'],
+  'Sağlık': ['sağlık', 'saglik', 'hastalık', 'hastalik', 'kanser', 'tedavi', 'ilaç', 'ilac', 'doktor', 'hasta', 'salgın', 'salgin', 'ameliyat', 'aşı', 'asi', 'tıp ', 'tıp dünyası', 'tıp dunyasi', 'botoks', 'botox', 'estetik', 'kozmetik', 'medicare', 'hiv', 'hiv testi', 'aids'],
   'Kültür & Sanat': ['kültür', 'kultur', 'sanat', 'sergi', 'konser', 'festival', 'tiyatro', 'sinema', 'film', 'dizi', 'albüm', 'album', 'müzik', 'muzik', 'oyuncu', 'yazar', 'kitap', 'bienal'],
-  'Eğitim': ['eğitim', 'egitim', 'üniversite', 'universite', 'öğrenci', 'ogrenci', 'öğretmen', 'ogretmen', 'okul', 'sınav', 'sinav', 'müfredat', 'mufredat', 'yks', 'tyt', 'lgs', 'yök', 'yok'],
-  'Yaşam': ['yaşam', 'yasam', 'turizm', 'turist', 'tatil', 'otel', 'seyahat', 'gastronomi', 'tarif', 'moda', 'evcil hayvan', 'hava durumu', 'meteoroloji'],
+  'Eğitim': ['eğitim', 'egitim', 'üniversite', 'universite', 'öğrenci', 'ogrenci', 'öğretmen', 'ogretmen', 'okul', 'sınav', 'sinav', 'müfredat', 'mufredat', 'yks', 'tyt', 'lgs', 'yök', 'yok', 'eğitime kar engeli', 'okullar tatil', 'kar tatili'],
+  'Yaşam': ['yaşam', 'yasam', 'turizm', 'turist', 'tatil', 'otel', 'seyahat', 'gastronomi', 'tarif', 'moda', 'evcil hayvan', 'hava durumu', 'meteoroloji', 'beyaza büründü', 'kar yağışı', 'kar yağdı', 'yoğun kar'],
 };
 
 const GENERIC_CATEGORIES = new Set(['Gündem', 'Son Dakika', 'Dünya']);
@@ -70,7 +70,8 @@ function categoryFromUrl(url) {
       [/\bteknoloji\b|technology|\btech\b/, 'Teknoloji'], [/\bbilim\b|science/, 'Bilim'],
       [/\bsaglik\b|health/, 'Sağlık'], [/\begitim\b|education/, 'Eğitim'],
       [/\bturkiye\b|\bturkey\b/, 'Türkiye'], [/\bdunya\b|\bworld\b/, 'Dünya'],
-      [/\bkultur\b|\bculture\b|arts/, 'Kültür & Sanat'], [/\byasam\b|lifestyle|travel|tourism/, 'Yaşam'],
+      [/\bkultur\b|\bculture\b|arts|\bmagazin\b|entertainment|celebrity/, 'Kültür & Sanat'],
+      [/\byasam\b|lifestyle|travel|tourism/, 'Yaşam'],
     ];
     return paths.find(([pattern]) => pattern.test(key))?.[1] ?? null;
   } catch {
@@ -117,6 +118,9 @@ export function classifyArticleCategory({
   const pathCategory = categoryFromUrl(url);
   const sourceLabel = normalizeCategory(sourceCategory);
   const combinedScienceTechSource = COMBINED_SCIENCE_TECH_KEYS.has(categoryKey(sourceCategory));
+  // Specific publisher URL sections are more reliable than a mislabeled RSS
+  // feed default (for example /magazin/ stories surfaced under Spor).
+  if (pathCategory && pathCategory !== 'Gündem') return pathCategory;
   if (sourceLabel && !GENERIC_CATEGORIES.has(sourceLabel) && !combinedScienceTechSource) return sourceLabel;
 
   // International publishers label their entire Turkish-language section as
@@ -124,7 +128,6 @@ export function classifyArticleCategory({
   // the reader-facing section than that broad publisher default.
   if (headlineMentionsTurkey(headlineText)) return 'Türkiye';
 
-  if (pathCategory && pathCategory !== 'Gündem') return pathCategory;
   if (pathCategory) return pathCategory;
   if (combinedScienceTechSource) return 'Teknoloji';
   if (sourceLabel === 'Dünya' || String(sourceCategory).toLowerCase() === 'world' || lang === 'en') {
