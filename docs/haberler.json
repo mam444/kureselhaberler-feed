@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:14:55.443Z",
+  "generatedAt": "2026-12-06T05:24:51.584Z",
   "articles": [
     {
       "id": "https://abcnews.com/International/wireStory/market-building-collapses-indonesias-east-java-leaving-3-138699061",
@@ -74,6 +74,49 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "headline": "Surfer dies in shark attack in eastern Australia",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "Image source, NSW Government Image caption, The attack occurred at Handkerchief beach, near Narooma New South Wales. Published 6 December 2026, 01:45 GMT Updated 2 hours ago A surfer has died after being attacked by a shark off Handkerchief Beach in Narooma, eastern Australia. Police said a man in his 20s had gone missing from the beach early on Sunday morning. Emergency services were called to the beach at about 7:40am, following reports a surfer had been attacked by a shark and had not resurfaced. Human remains were found during a subsequent search and rescue mission. Part of a surfboard belonging to the man was also found, NSW police said in a statement. The attack is one of several that have occurred at Australian beaches this year. In…",
+      "highlights": [],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T03:04:45.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+      "headline": "Hegseth, Fort Hood Katliamcısının İnfazını 'Adalet' Olarak Nitelendirdi",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1562435689-46df58e2574b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8UGV0ZSUyMEhlZ3NldGh8ZW58MXwwfHx8MTc5NjUzNDY4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Josh Mackey",
+        "photographerUrl": "https://unsplash.com/@joshuaadamsmackey",
+        "unsplashUrl": "https://unsplash.com/photos/man-sitting-near-table-QOqwTctjCOo"
+      },
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:47.557Z",
+      "timeAgo": "3 sa önce",
+      "body": "ABD Savunma Bakanı Pete Hegseth, Fort Hood saldırganı Nidal Hasan'ın idam mangası tarafından infaz edilmesini 'adalet' olarak nitelendirdi.\n\nSöz konusu gelişme, ABD Savunma Bakanlığı ve basına yansıyan ifadeler doğrultusunda kamuoyuna duyuruldu.\n\nBakan Hegseth'in yaptığı bu açıklama, Fort Hood'daki silahlı saldırının faili Nidal Hasan'ın cezalandırılmasıyla ilgili doğrudan değerlendirmeleri içeriyor.\n\nİdam mangasıyla gerçekleştirilen infaz, yetkililer tarafından bu şekilde rapor edilirken, olayyla ilgili başka bir ayrıntı kaynak metinde yer almadı.\n\nSavunma Bakanı'nın konuya dair başka bir açıklaması veya sürecin arka planına ilişkin ek bir bilgi paylaşılmadı.\n\nKaynak metin, Hegseth'in bu nitelendirmesiyle sınırlı olup, olayın diğer detaylarına yer vermedi.",
+      "highlights": [
+        "ABD Savunma Bakanı Pete Hegseth, Fort Hood gunman Nidal Hasan'ın idam mangasıyla infaz edilmesini 'adalet' olarak nitelendirdi."
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+      "publishedAt": "2026-12-06T02:51:02.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
       "headline": "MI6 Başkanı'ndan Seçim Yılında Yapay Zeka Destekli Rus Yalanları Uyarısı",
       "source": "Sky News",
@@ -117,6 +160,29 @@
       ],
       "externalUrl": "https://www.haberturk.com/meteoroloji-pazar-gununden-itibaren-sicakliklarin-dusecegini-ve-firtina-beklendigini-duyurdu-3932644",
       "publishedAt": "2026-12-05T23:39:16.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/zonguldak-ve-kahramanmarasta-kar-yagisi-etkili-oldu/4149244",
+      "headline": "Zonguldak ve Kahramanmaraş'ta kar yağışı etkili oldu",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_713802ef78824366e88f3dec53387e6b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/zonguldak-ve-kahramanmarasta-kar-yagisi-etkili-oldu/4149244"
+      },
+      "timeAgo": "6 sa önce",
+      "body": "Zonguldak'ın yüksek kesimlerinde kar yağışının etkili olduğu bildirildi.\n\nKahramanmaraş'ın Göksun ilçesinde de kar yağışı görüldü.\n\nKar yağışı Göksun ilçesinin hem merkezinde hem de yüksek kesimlerinde etkisini gösterdi.",
+      "highlights": [
+        "Zonguldak'ın yüksek kesimlerinde kar yağışı etkili oldu",
+        "Kahramanmaraş'ın Göksun ilçesinin merkezinde ve yüksek kesimlerinde kar yağışı görüldü"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/zonguldak-ve-kahramanmarasta-kar-yagisi-etkili-oldu/4149244",
+      "publishedAt": "2026-12-05T23:24:40.000Z",
       "category": "Yaşam",
       "isBreaking": false,
       "lang": "tr"
@@ -5720,7 +5786,7 @@
         "photographerUrl": "https://unsplash.com/@fantasyflip",
         "unsplashUrl": "https://unsplash.com/photos/closeup-photo-of-turned-on-blue-and-white-laptop-computer-iIJrUoeRoCQ"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T23:12:57.985Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "20 dk önce",
       "body": "ABD Ulusal Güvenlik Ajansı (NSA), ulusal güvenlikle bağlantılı şirketlere şifreleme sistemlerini derhal güncellemeleri yönünde nadir görülen bir uyarıda bulundu.\n\nYetkililer tarafından yapılan bu çağrı, söz konusu kritik kuruluşların mevcut güvenlik altyapılarını gözden geçirmesini ve acil önlem almasını hedefliyor.\n\nAjansın yayınladığı uyarı metninde, özellikle şifreleme sistemlerinin güçlendirilmesi gerektiği vurgulanarak şirketlere acil eylem çağrısı yapıldı.\n\nSiber güvenlik alanında atılması istenen bu adımların, olası risklere karşı ulusal güvenlikle ilişkili ağları koruma amacı taşıdığı belirtildi.\n\nNSA'nın bu denli açık ve aceleci bir tonla uyarı yayınlamasının olağan dışı bir durum olduğuna dikkat çekiliyor.\n\nŞirketlerin şifreleme altyapılarını yükseltmek için atacağı adımların süreci ve kapsamı hakkında ise kaynak metinde başka bir detay yer almıyor.",
       "highlights": [
@@ -9414,7 +9480,7 @@
         "photographerUrl": "https://unsplash.com/@sharegrid",
         "unsplashUrl": "https://unsplash.com/photos/time-lapse-photography-of-dji-mavic-pro-k-qTq7gHRyw"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:04:21.547Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "25 dk önce",
       "body": "Arnavutluk'ta hafta sonu düzenlenen büyük çaplı hükümet karşıtı gösterilerde, polisin müdahale için İsrail yapımı dronlar kullandığı bildirildi.\n\nGerçekleştirilen kitlesel eylemler sırasında güvenlik güçlerinin kalabalığı kontrol altına almak amacıyla bu araçları devreye soktuğu aktarıldı.\n\nYetkililerin bu dronlar vasıtasıyla protestoculara karşı göz yaşartıcı gaz müdahalesinde bulunduğu kaydedildi.\n\nSöz konusu olayların, ülke genelinde hafta sonu boyunca devam eden yoğun anti-hükümet gösterileri esnasında yaşandığı ifade edildi.",
       "highlights": [
@@ -10057,7 +10123,7 @@
         "photographerUrl": "https://unsplash.com/@yared_sima",
         "unsplashUrl": "https://unsplash.com/photos/a-bunch-of-sticks-that-are-burning-in-the-dark-rrcBtuYV9vU"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "38 dk önce",
       "body": "İsrailli yerleşimci grubu 'Hilltop Youth', Filistinlilere ait bir kiliseyi ateşe verdi. Yaşanan bu kundaklama olayının ardından kilisenin rahibi, saldırıyla ilgili olarak Al Jazeera'ya konuştu.\n\nSaldırıyı gerçekleştiren grubun 'Hilltop Youth' adlı İsrailli yerleşimci oluşumu olduğu belirtildi. Kilisenin hedef alındığı bu olay, bölgedeki gerginliği artırdı.\n\nKilise rahibi, ateşe verme olayının ardından yaşananları ve kendi duruşunu Al Jazeera muhabirine aktardı. Rahip, saldırıya karşı meydan okuyan bir mesaj verdi.\n\nKaynak metinde saldırının kesin zamanı, kilisenin tam konumu, yaralı veya can kaybı olup olmadığına dair başka bir ayrıntı yer almamaktadır.\n\nOlayın ardından yetkililerin veya diğer tarafların resmi açıklamaları kaynak metinde bulunmamaktadır.\n\nSaldırıyı düzenleyen 'Hilltop Youth' grubunun amaçları veya olay sırasındaki diğer eylemleri hakkında kaynakta ek bilgi yer almamaktadır.\n\nHaberin detayları yalnızca Al Jazeera'ya yapılan bu açıklama ve grubun kiliseyi ateşe verdiği bilgisiyle sınırlıdır.",
       "highlights": [
@@ -10297,7 +10363,7 @@
         "photographerUrl": "https://unsplash.com/@bp_miller",
         "unsplashUrl": "https://unsplash.com/photos/man-in-black-jacket-and-black-pants-standing-beside-woman-in-black-coat-QKe0o4KSZL4"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "27 dk önce",
       "body": "Chuck Schumer, ABD Senatosu Çoğunluk Liderliği yarışını kazanmasının ardından Demokratların mücadele etmek için \"birleşik\" kalacağına dair söz verdi.\n\nSchumer, bu açıklamayı Senato Çoğunluk Liderliği için yürüttüğü adaylık mücadelesini kazandıktan sonra yaptı.\n\nLiderlik yarışını zaferle tamamlayan Schumer, partisinin birlik içinde hareket edeceğini vurguladı.\n\nDemokratların mücadelesini sürdüreceğini belirten Schumer, birlik mesajının altını çizdi.\n\nSeçim sonucunun ardından yapılan bu açıklama, partinin ilerleyen süreçteki duruşuna dair ana hatları oluşturdu.\n\nSchumer'in liderliğindeki Demokrat senatörlerin ortak bir strateji izlemesi bekleniyor.\n\nABD Senatosu'ndaki bu yeni dönem, partinin iç dinamiklerini ve liderlik yaklaşımını şekillendirecek.",
       "highlights": [
@@ -10490,7 +10556,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/yurekleri-isitan-goruntuler-milyonlarca-kez-izlenmisti-galeri-onundeki-araclarla-fotograf-cektiren-aileye-araba-hediye-edilecek-4878627"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "5 dk önce",
       "body": "İstanbul'un Şişli ilçesinde dün öğle saatlerinde maddi hasarlı bir trafik kazası meydana geldi. Yaşanan kaza sonrasında olay yerine trafik ekipleri sevk edildi. Ekiplerin kazaya müdahale ettiği sırada, sürücülerden biri ile trafik polisi arasında tartışma çıktı.\n\nHalaskargazi Caddesi üzerinde gerçekleşen olayda, taraflar arasındaki gerginlik kısa sürede büyüdü. Kazaya karışan sürücülerden 27 yaşındaki A.S.İ. ile görevli polis memuru arasında tartışma yaşandı.\n\nYaşanan tartışma sırasında, 27 yaşındaki sürücü A.S.İ.'nin polis memuruna mukavemette bulunduğu tespit edildi. Olay yerindeki tansiyonun yükselmesi üzerine çevredeki vatandaşlar duruma müdahale etti.\n\nSöz konusu olayda çevrede bulunan vatandaşlar araya girerek sürücüyü sakinleştirmeye çalıştı. Vatandaşların çabalarına rağmen polise mukavemet gösterildiği belirlendi.\n\nOlayın ardından güvenlik güçleri tarafından kimlik bilgileri belirlenen şüpheli A.S.İ. yakalandı. Sürücü, gerçekleştirilen işlemlerin ardından gözaltına alındı.\n\nGözaltına alınan A.S.İ.'nin emniyetteki işlemlerinin tamamlanmasının ardından adli makamlara sevk edildiği öğrenildi. Olayla ilgili hukuki süreç devam ediyor.",
       "highlights": [
@@ -11188,7 +11254,7 @@
         "photographerUrl": "https://unsplash.com/@visitqatar",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-tall-buildings-sitting-next-to-a-body-of-water-ggB-yB154qM"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "17 dk önce",
       "body": "Katar Dışişleri Bakanlığı, Amerika Birleşik Devletleri ile İran arasındaki müzakere sürecini yeniden canlandırmak amacıyla çaba sarf ettiğini duyurdu. Yapılan açıklamada, ülkenin bu diplomatik temasları yeniden başlatmak için aktif bir çalışma yürüttüğü bilgisi paylaşıldı. Katar'ın arabuluculuk veya kolaylaştırgıçlık rolüne dair kaynak metinde başka bir detay yer almadı. Açıklama, iki ülke arasındaki geçmiş veya gelecekteki olası temasların tarihine ya da gündem maddelerine değinmedi. Sürecin hangi aşamada olduğuna ve tarafların bu girişime nasıl yanıt verdiğine dair kaynakta herhangi bir bilgi bulunmuyor. Katar'ın dış politika hamlesi olarak aktarılan bu girişim hakkındaki mevcut veriler yalnızca bakanlığın beyanıyla sınırlı kaldı. Haberde, görüşmelerin yeniden canlandırılması çabalarının somut sonuçları veya ne zaman sonuçlanacağına dair bir öngörü paylaşılmadı. Kaynak metnin darlığı nedeniyle süreçle ilgili başka bir ayrıntı aktarılamadı.",
       "highlights": [
@@ -11496,7 +11562,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/catalcada-kar-yagisi-kisa-sureli-etkili-oldu-4878602"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "2 dk önce",
       "body": "Tokat'ın Erbaa ilçesinde tefecilik ve suçtan kaynaklanan mal varlığını aklama iddiasıyla gerçekleştirilen operasyonda gözaltına alınan 4 şüpheliden 3'ü tutuklandı. Operasyon kapsamında toplam 71,5 milyon lira değerindeki taşınmazlar, araçlar ve banka hesaplarına el konulduğu bildirildi.\n\nTokat İl Jandarma Komutanlığı ekipleri, ilçede tefecilik faaliyetlerinde bulunduğu ve suç gelirlerini akladığı öne sürülen kişilerin yakalanması amacıyla bir çalışma başlattı. Yürütülen soruşturma çerçevesinde adli makamlardan arama kararı alındı.\n\nAlınan kararın ardından 4 şüphelinin yakalanması için belirlenen 5 adrese eş zamanlı operasyon düzenlendi. Güvenlik güçleri tarafından adreslerde gerçekleştirilen aramalarda çok sayıda dijital materyal ve belge ele geçirildi.\n\nSöz konusu aramalarda 4 cep telefonu, 1 dizüstü bilgisayar, 3 çek, 22 senet, 4 sözleşme belgesi ve 1 banka dekontu bulundu. Ele geçirilen bu deliller soruşturma dosyasına dahil edildi.\n\nOperasyonun mali boyutunda ise dikkat çekici tedbirler uygulandı. Suç gelirleriyle bağlantılı olduğu öne sürülen 71,5 milyon lira değerindeki 18 taşınmaz, 3 araç ve 12 banka hesabına resmi olarak el konuldu.\n\nJandarmadaki işlemleri tamamlanan 4 şüpheli, sağlık kontrolünün ardından adliyeye sevk edildi. Hakimlik karşısına çıkan şüphelilerden 3'ü tutuklanarak cezaevine gönderildi.\n\nOperasyonda gözaltına alınan diğer şüpheli ise çıkarıldığı hakimlikçe adli kontrol şartıyla serbest bırakıldı. Olayla ilgili hukuki süreç devam ediyor.",
       "highlights": [
@@ -11905,7 +11971,7 @@
         "photographerUrl": "https://unsplash.com/@fotoloredo",
         "unsplashUrl": "https://unsplash.com/photos/people-at-a-wooden-conference-table-P5YN73KrUAA"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "35 dk önce",
       "body": "Eski Filipinler Devlet Başkanı Rodrigo Duterte, insanlığa karşı suçlar işlediği iddiasıyla Uluslararası Ceza Mahkemesi'nin huzuruna çıktı. Uyuşturucu savaşının kurbanları da süreci takip etti. Duruşma, uluslararası alanda dikkat çeken gelişmeler arasında yer aldı.",
       "highlights": [
@@ -12075,7 +12141,7 @@
         "photographerUrl": "https://unsplash.com/@mohammed_ibrahim_mi",
         "unsplashUrl": "https://unsplash.com/photos/a-child-sits-amidst-rubble-holding-up-peace-signs-RFByqAGwhmI"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "32 dk önce",
       "body": "Al Jazeera, Gazze'deki Filistinlilere yabancı askerlerin olası konuşlandırılması hakkındaki düşüncelerini sordu. Kaynak metinde yabancı birliklerin görevlendirilmesi önerisine ilişkin başka bir ayrıntı veya katılımcıların yanıtlarına dair herhangi bir bilgi yer almamaktadır. Haberin içeriği yalnızca bu soru yöneltildiğini belirtmekle sınırlı tutulmuştur.",
       "highlights": [
@@ -12651,7 +12717,7 @@
         "photographerUrl": "https://unsplash.com/@nourtayeh",
         "unsplashUrl": "https://unsplash.com/photos/aerial-view-of-island-during-daytime-qdlnPVcQ91M"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "4 dk önce",
       "body": "İşgal altındaki Batı Şeria'da İsrailli yerleşimciler tarafından bir kilise papazına saldırı düzenlendiği bildirildi. Yaşanan olaylar sırasında bölgede bulunan üç kilise ile bir caminin ateşe verildiği belirtildi. \n\nSöz konusu saldırıların İsrailli yerleşimciler tarafından gerçekleştirildiği kaydedildi. Olayda hedef alınan yapılar arasında üç kilise ve bir cami yer aldı. \n\nAyrıca yerleşimcilerin saldırıları kapsamında bir kilise papazının da hedef alındığı ve saldırıya uğradığı aktarıldı. Olayın detaylarına ilişkin başka bir bilgi verilmedi. \n\nBatı Şeria'da meydana gelen bu saldırılara dair kaynak metinde ek bir ayrıntı veya resmi açıklama yer almadı.",
       "highlights": [
@@ -12771,7 +12837,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/canakkalede-feribot-seferleri-ne-zaman-duzelecek-canakkale-vapur-seferleri-basladi-mi-aciklama-geldi-mi-4878512"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "1 dk önce",
       "body": "İstanbul'un Şişli ilçesinde, maddi hasarlı bir trafik kazasının ardından olay yerinde görev yapan trafik polisi ile sürücülerden biri arasında tartışma çıktı.\n\nOlay, edinilen bilgilere göre dün öğle saatlerinde Halaskargazi Caddesi üzerinde meydana geldi.\n\nMaddi hasarla sonuçlanan trafik kazasına müdahale etmek üzere bölgede bulunan trafik ekipleri, işlemler sırasında sürücülerden biriyle tartışma yaşadı.\n\nYaşanan tartışma anlarında, 27 yaşındaki sürücü A.S.İ.'nin görevli polis memuruna mukavemette bulunduğu tespit edildi.\n\nOlayın yaşandığı sırada çevrede bulunan vatandaşlar araya girerek tepki gösteren sürücüyü sakinleştirmeye çalıştı.\n\nÇevredeki kişilerin müdahalesine rağmen, polise mukavemette bulunduğu belirlenen şüphelinin kimlik bilgileri tespit edildi.\n\nKimliği belirlenen 27 yaşındaki A.S.İ. olay yerinde yakalanarak polis ekiplerince gözaltına alındı.\n\nGözaltına alınan şüphelinin emniyetteki işlemlerinin tamamlanmasının ardından adli makamlara sevk edildiği öğrenildi.",
       "highlights": [
@@ -13918,7 +13984,7 @@
         "photographerUrl": "https://unsplash.com/@levimeirclancy",
         "unsplashUrl": "https://unsplash.com/photos/man-in-green-and-brown-camouflage-jacket-wearing-green-cap-sitting-on-brown-wooden-chair-FhLWOzSMus8"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:24:27.420Z",
       "timeAgo": "26 dk önce",
       "body": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ülkesinin bir uzlaşmaya varmaya hazır olduğunu belirtti.\n\nZelenskiy, buna karşılık Rusya Devlet Başkanı Vladimir Putin'in aynı tutum içinde olmadığını ifade etti.\n\nKaynak metinde, söz konusu uzlaşı arayışının detaylarına veya olası müzakere başlıklarına yer verilmedi.\n\nİki liderin tutumlarındaki bu ayrılığın arka planına dair başka bir ayrıntı paylaşılmadı.\n\nAçıklama, mevcut durum itibarıyla tarafların pozisyonlarındaki farklılığı ortaya koydu.",
       "highlights": [
@@ -17909,54 +17975,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-29T05:54:18.840Z"
-    },
-    {
-      "id": "https://www.yenisafak.com/galeri/gundem/39-il-ve-istanbul-icin-sari-kodlu-uyari-hissedilen-sicaklik-0-dereceye-dusecek-4877589",
-      "headline": "39 il ve İstanbul için sarı kodlu uyarı: Hissedilen sıcaklık 0 dereceye düşecek",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://img.piri.net/piri/ys/img/2026/11/29/e17f78cd-39-il-ve-istanbul-icin-sari-kodlu-uyari-hissedilen.webp",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Yeni Şafak",
-        "sourceUrl": "https://www.yenisafak.com/galeri/gundem/39-il-ve-istanbul-icin-sari-kodlu-uyari-hissedilen-sicaklik-0-dereceye-dusecek-4877589"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "Türkiye genelinde önümüzdeki hafta itibarıyla etkili olması beklenen soğuk hava dalgası nedeniyle Meteoroloji Genel Müdürlüğü, İstanbul'un tüm ilçeleri de dahil olmak üzere toplam 39 il için sarı kodlu uyarı yayımladı. Uyarıda kuvvetli yağış, fırtına ve kar yağışı riskine karşı dikkatli olunması istendi. İstanbul Valiliği ise 29 Kasım 2026 Pazar gününden itibaren kentin Balkanlar ve Karadeniz üzerinden gelen soğuk ve yağışlı havanın etkisine gireceğini duyurarak buzlanma ve don riskine karşı uyardı.\n\nİstanbul Valiliği'nin açıklamasına göre, il genelinde rüzgarın kuzey yönlerden saatte 40 ila 60 kilometre, yer yer ise 70 kilometre hızla fırtına şeklinde esmesi öngörülüyor. Valilik 29 Kasım-2 Aralık tarihlerindeki sıcaklık tahminlerini 29 Kasım Pazar günü 9-10 derece, 30 Kasım Pazartesi günü 4-5 derece, 1 Aralık Salı günü 3-6 derece ve 2 Aralık Çarşamba günü 3-5 derece olarak paylaştı. NTV Meteoroloji Editörü Dilek Çalışkan, fırtınanın rüzgar soğuğuna yol açacağını belirterek pazartesi günü İstanbul'da hissedilen sıcaklığın 0 dereceye kadar düşeceğini ve yağışların sulu kara çevireceğini ifade etti.\n\nFırtınanın Marmara ve Ege kıyılarında daha da güçleneceğini vurgulayan Çalışkan, Bursa, Çanakkale, Ayvalık, Balıkesir ve Çeşme çevrelerinde poyrazın hızının saatte 80 kilometreye ulaşabileceğini kaydetti. Karadeniz kıyılarında denizde kabarma, Ege kıyılarında ise rüzgarın karadan esmesi sebebiyle denizde çekilme yaşanabileceği belirtilerek, balıkçıların teknelerini korunaklı yerlere çekmeleri konusunda uyarıda bulunuldu.\n\nSoğuk hava dalgasının yurt geneline yayılacağı ve İzmir'de pazartesi günü hissedilen sıcaklığın 6 dereceye gerileyeceği aktarıldı. Salı ve çarşamba günleri ise Ankara başta olmak üzere İç Ege, İç Anadolu, Bolu, Akdeniz'in yüksek kesimleri ile Doğu Anadolu'da kar yağışı beklenirken, Diyarbakır, Batman ve Mardin arasında şiddetli yağmur ve sel tehlikesi bulunduğu bildirildi. Meteoroloji tarafından sarı kodlu uyarı verilen 39 il arasında İstanbul, Balıkesir, Bursa, İzmir, Ankara'nın yanı sıra Doğu ve Güneydoğu Anadolu ile Karadeniz'den çok sayıda il yer alıyor.",
-      "highlights": [
-        "İstanbul'un tüm ilçeleri dahil 39 il için sarı kodlu uyarı yayımlandı.",
-        "İstanbul'da pazartesi günü hissedilen sıcaklığın 0 dereceye düşmesi bekleniyor.",
-        "Ankara ve birçok bölgede kar yağışı, Doğu'da ise sel riski bulunuyor."
-      ],
-      "externalUrl": "https://www.yenisafak.com/galeri/gundem/39-il-ve-istanbul-icin-sari-kodlu-uyari-hissedilen-sicaklik-0-dereceye-dusecek-4877589",
-      "publishedAt": "2026-11-29T05:22:34.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/dunya/irakta-petrol-isleri-karistirdi-7710167",
-      "headline": "Irak’ta petrol işleri karıştırdı",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b0b5877545758672f57a485.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/dunya/irakta-petrol-isleri-karistirdi-7710167"
-      },
-      "timeAgo": "15 dk önce",
-      "body": "Irak Petrol Bakanlığına bağlı Kuzey Petrol Şirketine yönelik petrol kaçakçılığı ve yolsuzluk iddialarıyla başlatılan soruşturma, Bağdat ile Irak Kürt Bölgesel Yönetimi (IKBY) arasında gerilime yol açtı. Bağdat’ın IKBY denetimindeki Suriye ve İran’a bakan iki sınır kapısını kapatması, kararın diğer stratejik noktalara da uygulanabileceği beklentisini doğurdu. Yaşanan gelişmelerin ardından hafta başından bu yana taraflar karşılıklı askeri sevkiyat ve yol tedbirlerini artırdı.\n\nBarzani ve Talabani’ye bağlı peşmerge güçleri ana yollara barikatlar kurarak petrol sahalarının çevresinde askeri yığınak yaparken, peşmergenin “gerekirse çatışırız” mesajı vermesi dikkat çekti. Irak ordusu ise ülkenin kuzeyine ağır silahlar sevk etti. Barzani yönetimi, merkezi hükümetin petrol kaçakçılığını önlemekten ziyade bölgeyi zayıflatmayı amaçladığını öne sürdü. Batılı ülkelerin desteğini alan Bağdat hükümeti ise geri adım sinyali vermezken, taraflar 1 Aralık Salı günü Bağdat’ta ulusal diyalog toplantısında bir araya gelecek.\n\nToplantı öncesinde KDP ve KYB Süleymaniye’de ortak bir toplantı gerçekleştirerek oturuma ortak tutumla katılma kararı aldı. Öte yandan Irak, 12 yıldır kapalı olan eski Irak-Türkiye petrol boru hattını yeniden faaliyete geçirmek için çalışmalara başladı. Irak Başbakanı Ali ez-Zeydi ile Fransa Cumhurbaşkanı Emmanuel Macron telefon görüşmesi gerçekleştirirken, İran liderinin danışmanı Muhammed Muhbir de Irak yönetimine uyarı mesajı gönderdi.",
-      "highlights": [
-        "Kuzey Petrol Şirketine yönelik yolsuzluk soruşturması Bağdat ile IKBY arasında gerilim yarattı.",
-        "Peşmerge güçleri petrol sahaları çevresinde yığınak yaparken gerekirse çatışırız mesajı verdi.",
-        "Taraflar 1 Aralık'ta Bağdat'ta ulusal diyalog toplantısında bir araya gelecek."
-      ],
-      "externalUrl": "https://www.milliyet.com.tr/dunya/irakta-petrol-isleri-karistirdi-7710167",
-      "publishedAt": "2026-11-29T05:19:22.000Z",
-      "category": "Dünya",
-      "isBreaking": true,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
