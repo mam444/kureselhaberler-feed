@@ -10,6 +10,10 @@ const FALLBACK_MODEL = 'gemini-3.6-flash';
 const geminiUrl = (model) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
 const AGNES_MODEL = 'agnes-2.0-flash';
+const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
+const GROQ_MODEL = 'openai/gpt-oss-20b';
+const MAX_GROQ_CALLS_PER_PROCESS = 3;
+let groqCallsThisProcess = 0;
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 const MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION = 550;
 
@@ -178,6 +182,41 @@ async function generateAgnesContent(payload, apiKey) {
   return response;
 }
 
+async function generateGroqContent(payload, apiKey) {
+  if (groqCallsThisProcess >= MAX_GROQ_CALLS_PER_PROCESS) {
+    throw new Error('Groq yedek çağrı sınırına ulaşıldı');
+  }
+  groqCallsThisProcess += 1;
+  const systemText = payload.systemInstruction?.parts?.map((part) => part.text ?? '').join('\n').trim();
+  const messages = [
+    ...(systemText ? [{ role: 'system', content: systemText }] : []),
+    ...(payload.contents ?? []).map((item) => ({
+      role: item.role === 'model' ? 'assistant' : item.role,
+      content: (item.parts ?? []).map((part) => part.text ?? '').join('\n'),
+    })),
+  ];
+  const response = await fetch(GROQ_URL, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      model: GROQ_MODEL,
+      messages,
+      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 3000,
+      response_format: { type: 'json_object' },
+      temperature: 0.2,
+    }),
+    signal: AbortSignal.timeout(90_000),
+  });
+  if (!response.ok) {
+    const details = (await response.text()).slice(0, 500);
+    throw new Error(`Groq API ${response.status}: ${details}`);
+  }
+  return response;
+}
+
 export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 5) {
   const userContent = [
     `Başlık: ${headline}`,
@@ -199,6 +238,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   };
 
   const agnesApiKey = process.env.AGNES_API_KEY;
+  const groqApiKey = process.env.GROQ_API_KEY;
   const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
     const raw = provider === 'Gemini'
@@ -232,21 +272,36 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         geminiError = error;
-        if (!agnesApiKey) throw error;
-        console.warn(`[agnes] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
+        if (!agnesApiKey && !groqApiKey) throw error;
+        console.warn(`[model] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
       }
     }
-    if (!agnesApiKey) throw geminiError ?? new Error('Gemini veya Agnes API anahtarı tanımlı değil');
-    try {
-      return {
-        article: await parseResponse(await generateAgnesContent(requestPayload, agnesApiKey), 'Agnes'),
-        provider: 'Agnes',
-      };
-    } catch (agnesError) {
-      console.warn(`[agnes] yedek üretim başarısız: ${agnesError.message}`);
-      if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
-      throw agnesError;
+    let agnesError = null;
+    if (agnesApiKey) {
+      try {
+        return {
+          article: await parseResponse(await generateAgnesContent(requestPayload, agnesApiKey), 'Agnes'),
+          provider: 'Agnes',
+        };
+      } catch (error) {
+        agnesError = error;
+        console.warn(`[agnes] yedek üretim başarısız: ${error.message}`);
+      }
     }
+    if (groqApiKey) {
+      try {
+        return {
+          article: await parseResponse(await generateGroqContent(requestPayload, groqApiKey), 'Groq'),
+          provider: 'Groq',
+        };
+      } catch (error) {
+        console.warn(`[groq] yedek üretim başarısız: ${error.message}`);
+        if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
+        throw error;
+      }
+    }
+    if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
+    throw agnesError ?? geminiError ?? new Error('Gemini, Agnes veya Groq API anahtarı tanımlı değil');
   };
 
   const firstResult = await requestArticle(payload);
