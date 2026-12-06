@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-06T06:04:31.103Z",
+  "generatedAt": "2026-12-06T06:14:28.211Z",
   "articles": [
+    {
+      "id": "https://www.yenisafak.com/gundem/arnavutkoyde-silahli-kavga-bacagindan-yaralanan-1-kisi-4880299",
+      "headline": "Arnavutköy'de sosyal medya tartışması silahlı kavgaya dönüştü: 1 yaralı",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/06/86ce9a5f-arnavutkoyde-sosyal-medya-tartismasi-silahli.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/gundem/arnavutkoyde-silahli-kavga-bacagindan-yaralanan-1-kisi-4880299"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Arnavutköy'de sosyal medya üzerinden başlayan bir anlaşmazlık, iki arkadaş arasında silahlı kavgaya dönüştü. Yaşanan olay neticesinde 1 kişi bacağından yaralanırken, ateş açan şüpheli ise kısa süre içinde suç aletiyle birlikte güvenlik güçleri tarafından yakalandı.\n\nOlay, Arnavutköy ilçesine bağlı Karlıbayır Mahallesi Selçuklu Caddesi üzerinde bulunan bir parkta meydana geldi. Edinilen bilgilere göre olay, dün akşam saat 21.45 sıralarında gerçekleşti.\n\nSosyal medya platformları üzerinden aralarında bir anlaşmazlık yaşayan 20 yaşındaki B.B. ile yine 20 yaşındaki K.E.Ş. isimli iki arkadaş, meseleyi konuşmak üzere belirtilen parkta bir araya geldi.\n\nParkta bir süre görüşen taraflar arasındaki tartışma kısa sürede büyüdü ve anlaşmazlık şiddet olayına dönüştü. Tartışmanın büyümesi üzerine B.B., yanında bulunan silahla K.E.Ş.'in bacağına ateş açarak onu yaraladı.\n\nÇevrede bulunan vatandaşların durumu fark etmesi üzerine olay 112 Acil Çağrı Merkezine bildirildi. İhbarın ardından olay yerine çok sayıda sağlık ve polis ekibi sevk edildi.\n\nSağlık ekipleri, olay yerinde yaralı K.E.Ş.'ye yaptıkları ilk müdahalenin ardından şahsı ambulansla hastaneye kaldırdı. Yaralının hastanedeki durumu hakkında detaylı bilgi verilmedi.\n\nÖte yandan Arnavutköy İlçe Emniyet Müdürlüğü ekipleri, olay yerinden kaçan şüpheliyi yakalamak için hızlı bir çalışma başlattı. Yürütülen çalışmalar sonucunda B.B., olayda kullandığı silahla birlikte olaydan sadece 5 dakika sonra yakalanarak gözaltına alındı.\n\nEmniyetteki ifade işlemlerinin tamamlanmasının ardından şüpheli şahsın adliyeye sevk edileceği öğrenildi. Olayla ilgili soruşturma devam ediyor.",
+      "highlights": [
+        "Sosyal medya tartışması silahlı kavgaya dönüştü, 1 kişi bacağından yaralandı.",
+        "Şüpheli B.B., olayda kullandığı silahla birlikte 5 dakika içinde yakalandı.",
+        "Yaralı K.E.Ş., sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırıldı."
+      ],
+      "externalUrl": "https://www.yenisafak.com/gundem/arnavutkoyde-silahli-kavga-bacagindan-yaralanan-1-kisi-4880299",
+      "publishedAt": "2026-12-06T06:10:02.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldirida-3-filistinli-hayatini-kaybetti/4149269",
       "headline": "İsrail'in Gazze'deki apartman saldırısında 3 kişi hayatını kaybetti",
@@ -21,6 +45,31 @@
       ],
       "externalUrl": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldirida-3-filistinli-hayatini-kaybetti/4149269",
       "publishedAt": "2026-12-06T05:57:27.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+      "headline": "Chavistalar Venezuela'daki Tapınağa Giden Machado Konvoyuna Saldırdı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1581260502159-c9204828728c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8VmVuZXp1ZWxhJTIwcHJvdGVzdHxlbnwxfDB8fHwxNzk2NTM3NjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Bianca Bauza",
+        "photographerUrl": "https://unsplash.com/@biancab",
+        "unsplashUrl": "https://unsplash.com/photos/person-walking-on-beach-during-daytime-fP44mZBa2zQ"
+      },
+      "videoEmbedAttemptedAt": "2026-12-06T06:14:15.456Z",
+      "timeAgo": "26 dk önce",
+      "body": "Pro-Maduro destekçileri, 'Umut Hac Yolculuğu' kapsamında seyahat eden bir Venezuela muhalefet konvoyuna saldırdı.\n\nSaldırı, konvoyun Venezuela'daki bir tapınağa doğru ilerlediği sırada gerçekleşti.\n\nOlay, pro-Maduro gruplar tarafından muhalefet konvoyunu hedef alan bir eylem olarak rapor edildi.\n\nMuhalefet heyeti yolculuğunu 'Umut Hac Yolculuğu' adı altında sürdürüyordu.\n\nYaşanan saldırının ardından konvoyun durumu ve olası hasarlar hakkında başka bir detay paylaşılmadı.\n\nYetkililer veya taraflar konvoyun güvenliği konusunda henüz ek bir açıklamada bulunmadı.",
+      "highlights": [
+        "Pro-Maduro destekçileri bir muhalefet konvoyuna saldırdı",
+        "Konvoy 'Umut Hac Yolculuğu' kapsamında seyahat ediyordu",
+        "Saldırı bir Venezuela tapınağına giden güzergahta gerçekleşti"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+      "publishedAt": "2026-12-06T05:48:16.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -491,6 +540,30 @@
       ],
       "externalUrl": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108",
       "publishedAt": "2026-12-05T21:17:30.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "headline": "Luigi Mangione'nin avukatları en fazla 25 yıl hapis cezası talep etti",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "9 sa önce",
+      "body": "Luigi Mangione'nin avukatları, UnitedHealthcare CEO'su Brian Thompson'ın 2024 yılındaki cinayeti nedeniyle müvekkillerinin en fazla 25 yıl hapis cezasına çarptırılmasını talep etti. Cumartesi günü sunulan mahkeme dosyasında, avukatlar cinayetin kasıtlı ve planlı olduğunu kabul etmekle birlikte, bunun asla değişemeyecek ya da hayatının geri kalanını hapishanede geçirmeyi hak eden zalim ve şiddet yanlısı bir genç adamın tablosunu yansıtmadığını savundu.\n\nSeksen bir sayfalık belgede, yirmi sekiz yaşındaki Mangione'nin kronik ağrı ve akıl hastalığıyla verdiği mücadeleler ayrıntılı olarak ele alındı ve dosyada sevdiklerinin kaleme aldığı mektuplara yer verildi. Ayrı eyalet cinayeti suçlamalarıyla da karşı karşıya olan Mangione, ağustos ayında ölümle sonuçlenen iki federal takip suçlamasını kabul etmişti.\n\nDosyadaki bilgilere göre avukatları, Mangione'nin şiddetli sırt ağrısı ve ağır depresyon geçirdikten sonra sağlık sistemine karşı bir saplantı geliştirdiğini öne sürdü. Metinde, Thompson'a saldırarak CEO'yu Midtown Manhattan'da bir konferansa girerken öldürdüğü olaydan önceki yıllarda sanığın zayıflatıcı beyin sisi, zayıf bilişsel işlev, hafıza sorunları ve diğer açıklanamayan semptomlar yaşadığı ifade edildi.\n\nAvukatları, ABD Bölge Yargıcı Margaret Garnett'ten Mangione'nin genel iyi karakterini ve pişmanlığını ceza verirken göz önünde bulundurmasını istedi. Savcı Jamie McDonald hükümetin müebbet hapis cezası talep edeceğini belirtirken, sanık şartlı tahliye olmaksızın ömür boyu hapis cezası tehlikesiyle karşı bulunuyor.\n\nOlayın ardından idam cezası ilk başta masadaydı, ancak ocak ayında bir federal yargıç bu cezayı içeren suçlamayı düşürmüştü. Ceza duruşmasının 18 Aralık tarihinde yapılması planlanıyor.\n\nDosyada, Mangione'nin arkadaşlarının ve ailesinin karakterini doğrulayan kırktan fazla mektup yer aldı. Annesi Kathleen, hakime yazdığı mektupta luigi'nin içinde hâlâ toplumda olumlu bir etki yaratabilecek canlı bir insan olduğunu dikkate almasını rica etti.\n\nBabası Louis ise oğlunun karanlık bir izolasyon, acı, depresyon ve kayıp tüneline düşüşünün dengesiz zihinsel durumunu yanlış yönde tetiklemiş gibi göründüğünü ifade etti. Baba Louis, Luigi'nin kalbinde hiçbir zaman kötü niyet olmadığını vurgulayarak hem oğlu hem de Thompson'ın ailesi için her gün dua ettiğini belirtti.\n\nDosyada ayrıca Mangione'nin Thompson ailesinden özür dilediği ve cinayeti öven destekçilerini eleştirdiği bir mektubu da bulunuyor. Sanık mektubunda kesinlikle bir kahraman olmadığını, kendisine yöneltilen hayranlığın hem yersiz hem de yanlış olduğunu yazdı.\n\nAğustos ayında Mangione suçunu kabul ettikten sonra Thompson ailesi bir açıklama yayımlamıştı. Aile, federal adalet sisteminin bu korkunç eylemin sorumlusunu sorumlu tutmasından minnettar olduklarını belirterek mahkemenin cezanın suçun ciddiyetini yansıtmasını sağlayacağını umduklarını ifade etmişti.",
+      "highlights": [
+        "Luigi Mangione'nin avukatları en fazla 25 yıl hapis cezası istedi.",
+        "Sanık ağustos ayında iki federal takip suçlamasını kabul etmişti.",
+        "Ceza duruşmasının 18 Aralık'ta yapılması planlanıyor."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T20:46:13.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -18042,79 +18115,6 @@
       "isBreaking": false,
       "lang": "tr",
       "sourceTextAttemptedAt": "2026-11-29T06:44:33.132Z"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/philippine-president-duterte-faces-icc-trial-drug-war-138508673",
-      "headline": "Eski Filipinler Devlet Başkanı Duterte, uyuşturucu savaşı ölümleri nedeniyle ICC'de yargılanıyor",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1714645917199-bb28e447cbd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8SW50ZXJuYXRpb25hbCUyMENyaW1pbmFsJTIwQ291cnR8ZW58MXwwfHx8MTc5NTkzNDY3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "kian zhang",
-        "photographerUrl": "https://unsplash.com/@hellokian",
-        "unsplashUrl": "https://unsplash.com/photos/a-large-building-sitting-on-the-side-of-a-road-B-dct95Z4FY"
-      },
-      "timeAgo": "31 dk önce",
-      "body": "Eski Filipinler Devlet Başkanı Rodrigo Duterte, uyuşturucuya karşı yürütülen mücadele kapsamındaki yargısız infazlardan sorumlu tutulduğu suçlamalarıyla Lahey'deki Uluslararası Ceza Mahkemesi'nde (ICC) hakim karşısına çıkıyor. Pazartesi günü başlayacak olan dava, 24 yıllık mahkeme için milli siyasi liderlerin görevdeyken işledikleri iddia edilen suçlar nedeniyle yargılanabilme kapasitesini test eden önemli bir dönüm noktası olarak değerlendiriliyor. Bu süreç, mahkemenin Ukrayna ve Gazze'deki rollerinden ötürü Rusya Devlet Başkanı Vladimir Putin ile İsrail Başbakanı Binyamin Netanyahu hakkında çıkardığı tutuklama emirlerinin bulunduğu bir döneme denk geliyor.\n\nDuterte'nin savunma avukatları, müvekkilinin suçlandığı cinayetlerin insanlığa karşı suç teşkil etmediğini savunurken, 81 yaşındaki müvekkilinin zayıf sağlığının duruşmalara tam olarak katılmasına engel olduğunu belirtiyor. Savunma ekibi tarafından sunulan 77 sayfalık ön duruşma belgesinde, Duterte'nin bilişsel bozukluk yaşadığı ve savunmasına katkıda bulunma yeteneğinin neredeyse hiç olmadığı ifade edildi. Avukatlar, eski başkanın on yıl veya daha uzun süre önce gerçekleşen olayları hatırlayamadığını vurguladı.\n\nUyuşturucu savaşı kurbanlarının yakınları için bu dava adalet arayışında önemli bir fırsat sunuyor. Manila'dan Lahey'e seyahat eden 72 yaşındaki anne ve masaj terapisti Llore Pasco, iki oğlunun 2017 yılında Quezon City'de öldürülmesinden Duterte'nin kanlı operasyonlarını sorumlu tuttuğunu belirtti. Pasco, çocuklarının eski uyuşturucu kullanıcıları olduğunu ancak çoktan ıslah olduklarını dile getirdi. Katolik misyoner rahip Flavie Villanueva da kurban yakınlarının uzun süredir bu günü beklediğini ve bu davanın iyileşme sürecine yardımcı olacağını kaydetti.\n\nICC hakimleri bu yılın başında, Kasım 2011 ile Mart 2019 arasındaki uyuşturucu operasyonları sırasında işlenen cinayet ve cinayete teşebbüs suçlarından dolaylı ortak fail olarak Duterte'nin sorumlu olduğuna dair önemli gerekçeler bulunduğuna hükmetmişti. İlk suçlama Duterte'nin Davao Belediye Başkanı olduğu dönemdeki cinayetleri kapsarken, savcılar Davao Ölüm Timi adlı grubun uyuşturucu satıcıları ve kullanıcılarını hedef aldığını iddia ediyor. Diğer suçlamalar ise devlet başkanlığı dönemindeki hedefli cinayetler ile 2016-2018 yılları arasındaki temizlik operasyonlarını içeriyor.\n\nToplamda dava 84 cinayet ve iki cinayete teşebbüs suçlamasını listeliyor, ancak savcılar bu rakamın çok daha yüksek bir ölü sayısının sadece bir örneklemi olduğunu belirtiyor. Duterte'nin devlet başkanlığı dönemindeki uyuşturucu operasyonlarında ölenlerin sayısı ulusal polisin raporuna göre 6.000'den fazla iken, insan hakları gruplarına göre 30.000'e kadar çıkabiliyor. Savcılar kurbanların polisler ve ödüllendirilen tetikçiler tarafından öldürüldüğünü söylüyor.\n\nDuruşma boyunca savcılığın kimliklerini korumak için koruyucu önlemler altında ifade verebilecek 70 ila 100 arasında tanık çağrılması planlanıyor. Aylarca sürebilecek yargılama sonucunda suçlu bulunması halinde Duterte, ömür boyu hapis cezasıyla karşı karşıya kalabilir. Filipinler, başsavcının ön soruşturma başlatacağını duyurmasının ardından 2019 yılında mahkemeden ayrılmış olsa da, ICC Manila'nın çekilmesinden önce işlenen suçlar üzerinde yargı yetkisini korumaya devam ediyor.\n\nİnsan Hakları İzleme Örgütü (Human Rights Watch), davanın başlangıcını mevcut Devlet Başkanı Ferdinand Marcos Jr.'ın uyuşturucu savaşıyla ilgili suçları ülke içinde kovuşturmadaki başarısızlığını vurgulamak için kullandı. Örgüt, Filipin hükümetinin tüm kurbanlar için adaleti öncelik haline getirmesi ve ailelerine yeterli tazminatı sağlaması gerektiği çağrısında bulundu. Öte yandan dava, Trump yönetiminin mahkemenin kilit personeline bireysel ve kurumsal yaptırımlar uyguladığı bir dönemde görüiliyor.",
-      "highlights": [
-        "Rodrigo Duterte insanlığa karşı suç işlediği iddiasıyla ICC'de yargılanıyor.",
-        "Savunma avukatları Duterte'nin sağlık sorunları nedeniyle duruşmalara katılamayacağını savunuyor.",
-        "Filipinler 2019'da mahkemeden ayrılsa da ICC eski suçlar üzerindeki yetkisini koruyor."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/philippine-president-duterte-faces-icc-trial-drug-war-138508673",
-      "publishedAt": "2026-11-29T06:13:42.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/taiwan-votes-end-nuclear-free-homeland-policy-reopen-138508857",
-      "headline": "Tayvan, 'nükleersiz anavatan' politikasını sonlandırmak ve nükleer enerjiye dönüş için oy kullandı",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1630142896875-d71a6ee6db03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8bnVjbGVhciUyMHBvd2VyJTIwcGxhbnR8ZW58MXwwfHx8MTc5NTkzNzY3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Lukáš Lehotský",
-        "photographerUrl": "https://unsplash.com/@llehotsky",
-        "unsplashUrl": "https://unsplash.com/photos/cooling-towers-at-industrial-power-plant-ixcHGhae2mg"
-      },
-      "timeAgo": "1 sa önce",
-      "body": "Tayvan'da düzenlenen yerel seçimlerde oy kullanan çoğunluk, adanın nükleer santrallerini devre dışı bırakan politikayı terk etme yönünde karar aldı. Muhalefetteki Milliyetçi Parti tarafından başlatılan referandum sorusu, seçmenlere adanın nükleer enerjiden aşamalı olarak vazgeçmesini öngören “nükleersiz anavatan” politikasını iptal etmek isteyip istemediklerini sordu. Ada, sonfaaliyetteki nükleer santralini 2025 yılında durdurmuştu; ancak tesis yenileniyor ve iki yıl içinde yeniden faaliyete geçebilecek durumda bulunuyor.\n\nNükleer enerji Tayvan'da yasal olarak yasak değil, ancak hükümet politikaları tarafından yönlendiriliyor. Referandum bu politikayı ortadan kaldırarak iktidardaki Demokratik İlerlemeci Parti yönetimindeki hükümete konuyu ele alması için siyasi bir yetki veriyor, ancak bu durum herhangi bir santralin hemen inşa edileceği veya yeniden açılacağı anlamına gelmiyor. Tayvan Devlet Başkanı Lai Ching-te daha önce yaptığı açıklamada, nükleer endüstriye uzun süredir karşı çıkan eski başkan Tsai Ing-wen ve partisinin geçmişinden farklı olarak, Tayvan'ın enerji seçenekleri arasında nükleer enerjinin kullanımını dışlamayacağını belirtmişti.\n\nKMT lideri Cheng Li-wun, cumartesi gecesi referandum sonuçlarına atıfta bulunarak Tayvan'ın nükleer enerjiyi “mümkün olan en kısa sürede yeniden başlatması” gerektiğini ifade etti. Tarihsel olarak nükleer enerjiyi destekleyen Milliyetçi Parti, bu referandumu koalisyon ortağı Tayvan Halk Partisi'nin yardımıyla gündeme getirdi ve onaylattı. KMT, referandumu yapay zeka ve yarı iletken endüstrilerinin elektrik taleplerini karşılamak amacıyla istikrarlı bir güç kaynağı sağlamak istediğini belirterek Tayvan'ın ekonomisiyle doğrudan ilişkilendirdi.\n\nTayvan kabinesi olan Yürütme Yuanı, üyelerin oylama sonuçlarına saygı duyacağını bildirdi, ancak nükleer enerjinin yalnızca üç koşul altında başlayabileceğini vurguladı. Yürütme Yuanı sözcüsü Michelle Lee cumartesi gecesi yaptığı açıklamada, nükleer güvenliğin sağlanması, nükleer atık sorununa bir çözüm bulunması ve toplumsal bir mutabakatın oluşması gerektiğini belirtti.\n\nUzmanlar, kampanya sürecinde bu konu hakkında kamuoyunda çok az tartışma olmasından endişe duyduklarını dile getirdiler. National Sun Yat-sen Üniversitesi'nde siyaset bilimi profesörü olan Wei-hao Huang, meclis konuyu ilk kez gündeme getirdiğinde yapılanlar dışında insanların bunu konuştuğunu görmediğini belirterek, oylama sonuçlarının KMT seçmenleri tarafından yönlendirildiğini öne sürdü. Huang, kampanya döneminde KMT sloganlarında veya broşürlerinde bile bunu çok az gördüğünü ifade ederek partinin bu konuyu seçmenlerini mobilize etmek ve yerel seçimlerdeki seçmen katılımını artırmak için kullanmak istediğini ekledi.",
-      "highlights": [
-        "Tayvan'da seçmenler, nükleer santralleri devre dışı bırakan 'nükleersiz anavatan' politikasını kaldırmak için oy kullandı.",
-        "Muhalefetteki Milliyetçi Parti, referandumun ekonomiyi ve yapay zeka ile yarı iletken endüstrilerini destekleyeceğini savundu.",
-        "Yürütme Yuanı, nükleer enerjinin başlaması için güvenlik, atık çözümü ve toplumsal mutabakat olmak üzere üç koşula dikkat çekti."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/taiwan-votes-end-nuclear-free-homeland-policy-reopen-138508857",
-      "publishedAt": "2026-11-29T06:13:39.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-kadem-ekibiyle-bulustu-2-onemli-basari-ayni-sofrada-kutlandi-7710193",
-      "headline": "Cumhurbaşkanı Erdoğan KADEM ekibiyle buluştu: İki önemli başarı kutlandı",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b0bc15e545758672f57a4c1.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-kadem-ekibiyle-bulustu-2-onemli-basari-ayni-sofrada-kutlandi-7710193"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kadın ve Demokrasi Derneği (KADEM) yöneticileri ve çalışanlarıyla bir araya geldiği özel buluşmaya katıldı. Gerçekleştirilen bu buluşmada KADEM Yönetim Kurulu üyeleriyle sohbet eden Cumhurbaşkanı Erdoğan, vakfın yürüttüğü çalışmalar hakkında detaylı bilgiler aldı. Katılımcılara hitaben bir konuşma yapan Erdoğan, programın sonunda yönetim kurulu üyeleri ve vakıf çalışanlarıyla birlikte hatıra fotoğrafı çektirdi. Buluşma, vakfın son dönemde elde ettiği önemli başarıların kutlanması amacıyla düzenlendi.\n\nVakfın sosyal medya hesabı üzerinden buluşmaya dair yapılan resmi paylaşımda, elde edilen gurur verici başarıların aynı sofrada paylaşıldığı vurgulandı. Paylaşımda, 7. Uluslararası Kadın ve Adalet Zirvesi ile 6 yıldızla taçlandırılan EFQM mükemmellik ödülünün sevincinin, KADEM ailesinin bir araya geldiği bu özel buluşmada yaşandığı ifade edildi. Açıklamada, kutlamayı teşrif ederek sevince ortak olan Cumhurbaşkanı Recep Tayyip Erdoğan'a ve bu özel organizasyonu hayata geçiren Mütevelli Heyet Başkanı Sümeyye Erdoğan Bayraktar'a gönülden teşekkürler iletildi. Vakfın varlığının, kadınların hayatına değer katmak amacıyla inançla sürdürülen çalışmalara güç ve cesaret verdiği kaydedildi.\n\nYapılan sosyal medya paylaşımında, bu büyük gururda fikriyle yol açan, emeğiyle iz bırakan ve gönlüyle destek olan herkesin bir payı bulunduğu ayrıca belirtildi. Yol arkadaşlarına, tüm gönüllülere ve büyük bir özveriyle görev yapan KADEM ekibine yürekten teşekkür edilirken, gelecekte nice güzel başarılara hep birlikte ulaşılması temennisinde bulunuldu. Vakfın çalışmalarının toplumsal alanda ses getiren projelerle kararlılıkla devam edeceği sinyali verildi.\n\nKADEM Yönetim Kurulu Başkanı Canan Sarı da kendi sosyal medya hesabı üzerinden buluşmaya ve kutlanan başarılara dair açıklamalarda bulundu. Sarı, 2026 Türkiye Mükemmellik Ödülleri Töreni'nde almaya hak kazandıkları EFQM 6 Yıldız Belgesi'nin ve 7. Uluslararası Kadın ve Adalet Zirvesi'nin ardından Cumhurbaşkanı Recep Tayyip Erdoğan'ın KADEM ekibiyle bir araya geldiğini belirtti. Yönetim Kurulu Başkanı Canan Sarı, tüm süreçler boyunca büyük bir özveriyle çalışan tüm ekiplere bir kez daha teşekkürlerini iletti.\n\nGerçekleştirilen 7. Uluslararası Kadın ve Adalet Zirvesi, KADEM'in ulusal ve uluslararası düzeyde yürüttüğü faaliyetlerin en önemli halkalarından biri olarak öne çıkıyor. Zirve, kadın hakları, adalet ve toplumsal cinsiyet rolleri gibi kritik konuların ele alındığı geniş katılımlı bir platform olma özelliği taşıyor. Vakıf, bu tür uluslararası organizasyonlarla kadınların sorunlarına kalıcı çözümler üretmeyi ve küresel düzeyde farkındalık yaratmayı hedefliyor.\n\nBuluşmada kutlanan bir diğer önemli başarı olan EFQM 6 Yıldız Belgesi ise KADEM'in kurumsal mükemmellik ve yönetim kalitesi alanındaki standartlarını tescilledi. 2026 Türkiye Mükemmellik Ödülleri Töreni'nde kazanılan bu belge, vakfın kurumsal yapısının şeffaflık, etkinlik ve sürdürülebilirlik ilkelerine uygun olarak profesyonelce yönetildiğini ortaya koyuyor. KADEM yönetimi, bu belgenin tüm çalışanların ortak emeği ve özverili çalışmaları sayesinde elde edildiğini ifade ediyor.\n\nCumhurbaşkanı Erdoğan'ın katılımıyla gerçekleşen bu anlamlı buluşma, KADEM camiasında büyük bir moral ve motivasyon kaynağı oldu. Vakıf yönetimi ve çalışanları, devletin en üst kademesinden gelen bu desteğin, önümüzdeki dönemde hayata geçirilecek yeni projeler için kendilerine büyük bir sorumluluk yüklediğini belirtti. Kutlama programı, çekilen hatıra fotoğrafları ve iyi dilek temennileriyle sona erdi.",
-      "highlights": [
-        "Cumhurbaşkanı Erdoğan, KADEM yöneticileri ve çalışanlarıyla buluştu.",
-        "7. Uluslararası Kadın ve Adalet Zirvesi ve EFQM 6 Yıldız Belgesi kutlandı.",
-        "Kadem Yönetim Kurulu Başkanı Canan Sarı süreçte emeği geçenlere teşekkür etti."
-      ],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-kadem-ekibiyle-bulustu-2-onemli-basari-ayni-sofrada-kutlandi-7710193",
-      "publishedAt": "2026-11-29T06:12:13.000Z",
-      "category": "Gündem",
-      "isBreaking": true,
-      "lang": "tr",
-      "sourceTextAttemptedAt": "2026-11-29T06:24:27.277Z"
     }
   ],
   "rejectedIds": [
