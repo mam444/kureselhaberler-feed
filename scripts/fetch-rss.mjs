@@ -2,6 +2,7 @@ import { XMLParser } from 'fast-xml-parser';
 import { iconUrlFor } from './sources.mjs';
 import { decodeHtmlEntities } from './html-text.mjs';
 import { classifyArticleCategory, isBreakingArticle } from './category.mjs';
+import { isPublisherVideoTitleConsistent } from './publisher-guards.mjs';
 
 const parser = new XMLParser({
   ignoreAttributes: false,
@@ -335,6 +336,10 @@ function parseRssItem(item, source) {
       '',
   ).trim();
   if (!title || !link) return null;
+  if (!isPublisherVideoTitleConsistent(stripHtml(title), link)) {
+    console.warn(`[guard] Yeni Şafak video başlığı URL ile uyuşmadığı için atlandı: ${stripHtml(title)}`);
+    return null;
+  }
 
   // Some publishers put richer copy in content:encoded than in description.
   // Keep the longer RSS field for our original summary, without scraping or

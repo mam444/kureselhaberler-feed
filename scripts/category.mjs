@@ -34,12 +34,18 @@ const TOPIC_TERMS = {
   'Teknoloji': ['teknoloji', 'yapay zeka', 'yapay zekâ', 'yazılım', 'yazilim', 'akıllı telefon', 'akilli telefon', 'siber saldırı', 'siber saldiri', 'siber güvenlik', 'siber guvenlik', 'uygulama güncelle', 'uygulama guncelle', 'işlemci', 'islemci', 'çip', 'cip', 'robot', 'android', 'iphone', 'google', 'openai', 'yeni model', 'togg', 'uydu', 'uydular', 'itki sistemi', 'satellite'],
   'Bilim': ['bilim', 'bilim insan', 'araştırma', 'arastirma', 'keşif', 'kesif', 'nasa', 'uzay teleskop', 'astronomi', 'arkeolog', 'fosil', 'deney', 'iklim araştır', 'botanik', 'bitki', 'bitki türü', 'endemik', 'herbaryum'],
   'Sağlık': ['sağlık', 'saglik', 'hastalık', 'hastalik', 'kanser', 'tedavi', 'ilaç', 'ilac', 'doktor', 'hasta', 'salgın', 'salgin', 'ameliyat', 'aşı', 'asi', 'tıp ', 'tıp dünyası', 'tıp dunyasi', 'botoks', 'botox', 'estetik', 'kozmetik', 'medicare', 'hiv', 'hiv testi', 'aids'],
-  'Kültür & Sanat': ['kültür', 'kultur', 'sanat', 'sergi', 'konser', 'festival', 'tiyatro', 'sinema', 'film', 'dizi', 'albüm', 'album', 'müzik', 'muzik', 'oyuncu', 'yazar', 'kitap', 'bienal'],
+  'Kültür & Sanat': ['kültür', 'kultur', 'sanat', 'sergi', 'sergisi', 'exhibit', 'exhibition', 'konser', 'festival', 'tiyatro', 'sinema', 'film', 'dizi', 'albüm', 'album', 'müzik', 'muzik', 'oyuncu', 'şarkıcı', 'sarkici', 'singer', 'yazar', 'kitap', 'bienal', 'monet', 'impressionist', 'impressionism', 'müze', 'müzeler', 'museum', 'museums', 'painting', 'ressam', 'fashion'],
   'Eğitim': ['eğitim', 'egitim', 'üniversite', 'universite', 'öğrenci', 'ogrenci', 'öğretmen', 'ogretmen', 'okul', 'sınav', 'sinav', 'müfredat', 'mufredat', 'yks', 'tyt', 'lgs', 'yök', 'yok', 'eğitime kar engeli', 'okullar tatil', 'kar tatili'],
-  'Yaşam': ['yaşam', 'yasam', 'turizm', 'turist', 'tatil', 'otel', 'seyahat', 'gastronomi', 'tarif', 'moda', 'evcil hayvan', 'hava durumu', 'meteoroloji', 'beyaza büründü', 'kar yağışı', 'kar yağdı', 'yoğun kar'],
+  'Yaşam': ['turizm', 'turist', 'tatil', 'otel', 'seyahat', 'gastronomi', 'tarif', 'moda', 'evcil hayvan', 'hava durumu', 'meteoroloji', 'beyaza büründü', 'kar yağışı', 'kar yağdı', 'yoğun kar'],
 };
 
 const GENERIC_CATEGORIES = new Set(['Gündem', 'Son Dakika', 'Dünya']);
+const INTERNATIONAL_CONFLICT_LOCATIONS = [
+  'Ukraine', 'Ukrayna', 'Kharkiv', 'Harkiv', 'Kyiv', 'Kiev', 'Gaza', 'Gazze',
+  'Palestine', 'Filistin', 'Israel', 'İsrail', 'Lebanon', 'Lübnan', 'Sudan',
+  'Syria', 'Suriye', 'Iran', 'İran', 'Russia', 'Rusya', 'Somalia', 'Somali',
+  'Paris', 'France', 'Fransa',
+];
 const TURKEY_PLACE_NAMES = [
   'Türkiye', 'Turkey', 'Adana', 'Adıyaman', 'Afyon', 'Ağrı', 'Amasya', 'Ankara', 'Antalya',
   'Artvin', 'Aydın', 'Balıkesir', 'Bilecik', 'Bingöl', 'Bitlis', 'Bolu', 'Burdur', 'Bursa',
@@ -90,10 +96,18 @@ export function classifyArticleCategory({
     .filter((label) => !COMBINED_SCIENCE_TECH_KEYS.has(categoryKey(label)))
     .map(normalizeCategory)
     .find((label) => CATEGORY_ALIASES.has(categoryKey(label)) && !GENERIC_CATEGORIES.has(label));
-  if (explicitFeedCategory) return explicitFeedCategory;
 
   const headlineText = categoryKey(headline);
   const bodyText = categoryKey(body);
+  const internationalLocation = INTERNATIONAL_CONFLICT_LOCATIONS
+    .some((location) => headlineText.includes(categoryKey(location)));
+  const conflictHeadline = /\b(saldiri|attack|bombardiman|hava saldirisi|airstrike|strike|shelling|killed|hayatini kaybetti|olduruldu|ateskes|arrested|arrests|detained|protest|clash)[a-z]*\b/.test(headlineText);
+  const disasterHeadline = /\b(flood|flooded|floods|flooding|sel|su altinda|sular altinda|yagmur|firtina|earthquake|deprem)[a-z]*\b/.test(headlineText);
+  const photographerHeadline = /\b(fotografcisi|photographer)\b/.test(headlineText);
+  if (photographerHeadline) return 'Kültür & Sanat';
+  if ((internationalLocation && (conflictHeadline || disasterHeadline))
+      && !headlineMentionsTurkey(headlineText)) return 'Dünya';
+
   const scores = Object.entries(TOPIC_TERMS).map(([category, terms]) => {
     let headlineScore = 0;
     let bodyScore = 0;
@@ -107,7 +121,7 @@ export function classifyArticleCategory({
       const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       const expression = new RegExp(`(?:^| )${escaped}[a-z]*(?: |$)`);
       if (expression.test(headlineText)) headlineScore += key.includes(' ') ? 4 : 3;
-      else if (expression.test(bodyText)) bodyScore += 1;
+      else if (!['Kültür & Sanat', 'Yaşam'].includes(category) && expression.test(bodyText)) bodyScore += 1;
     }
     return { category, score: headlineScore + Math.min(bodyScore, 4) };
   }).sort((a, b) => b.score - a.score);
@@ -121,6 +135,7 @@ export function classifyArticleCategory({
   // Specific publisher URL sections are more reliable than a mislabeled RSS
   // feed default (for example /magazin/ stories surfaced under Spor).
   if (pathCategory && pathCategory !== 'Gündem') return pathCategory;
+  if (explicitFeedCategory) return explicitFeedCategory;
   if (sourceLabel && !GENERIC_CATEGORIES.has(sourceLabel) && !combinedScienceTechSource) return sourceLabel;
 
   // International publishers label their entire Turkish-language section as
