@@ -16,6 +16,24 @@ const MAX_GROQ_CALLS_PER_PROCESS = 3;
 let groqCallsThisProcess = 0;
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 const MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION = 550;
+const GROQ_ARTICLE_RESPONSE_FORMAT = {
+  type: 'json_schema',
+  json_schema: {
+    name: 'kuresel_haber_article',
+    strict: true,
+    schema: {
+      type: 'object',
+      properties: {
+        headline: { type: 'string' },
+        body: { type: 'string' },
+        imageKeyword: { type: ['string', 'null'] },
+        highlights: { type: 'array', items: { type: 'string' } },
+      },
+      required: ['headline', 'body', 'imageKeyword', 'highlights'],
+      additionalProperties: false,
+    },
+  },
+};
 
 const SYSTEM_PROMPT = `Sen Küresel Haberler için kaynak metne sadık bir haber editörüsün. Sana bir haberin
 başlığı ve RSS kaynağının sağladığı metin veya tarama kuralları izin verdiğinde yayıncının yapılandırılmış
@@ -205,7 +223,8 @@ async function generateGroqContent(payload, apiKey) {
       model: GROQ_MODEL,
       messages,
       max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 3000,
-      response_format: { type: 'json_object' },
+      reasoning_effort: 'low',
+      response_format: GROQ_ARTICLE_RESPONSE_FORMAT,
       temperature: 0.2,
     }),
     signal: AbortSignal.timeout(90_000),
