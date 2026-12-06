@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-06T18:14:44.804Z",
+  "generatedAt": "2026-12-06T18:24:43.146Z",
   "articles": [
+    {
+      "id": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
+      "headline": "Kar yağışı: İstanbul'da önlemler; bazı illerde eğitime ara verildi",
+      "source": "BBC Türkçe",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50f3/live/87ba9750-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC Türkçe",
+        "sourceUrl": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Türkiye’nin çeşitli bölgelerinde etkili olan yoğun kar yağışı ve buzlanma nedeniyle 7 Aralık Pazartesi günü bazı illerde eğitime tamamen veya kısmen ara verildi. Engelli ve hamile kamu çalışanlarının da idari izinli sayılacağı bildirildi.\n\nErzurum Valiliği, kent genelinde beklenen yoğun kar yağışı ve buzlanma riski nedeniyle il genelindeki tüm okullar, kurslar ve rehabilitasyon merkezlerinde eğitime bir gün ara verildiğini açıkladı. Bu karar, bölgedeki kar miktarının 20 santimetreyi aşması ve yol koşullarının tehlikeli olması nedeniyle alındı.\n\nKocaeli Valiliği ise okullarla birlikte sürücü kurslarının, rehabilitasyon merkezlerinin ve açık öğretim kurumlarının bir gün süreyle tatil edildiğini duyurdu. Aynı zamanda motosiklet gibi iki tekerlekli araçların trafiğe çıkışı da kısıtlandı.\n\nDüzce Valiliği, üniversiteler hariç kent genelinde pazartesi günü eğitime bir gün süreyle ara verildiğini açıkladı. Bu karar, bölgedeki kar yağışının yoğunluğu ve yol güvenliği endişeleriyle ilgili olarak alındı.\n\nOrdu’nun Akkuş ilçesinde devam eden yoğun kar yağışı nedeniyle 7 Aralık'ta eğitime ara verildi. İl genelinde kar miktarının 15-20 santimetre arasında olduğu bildirildi.\n\nİstanbul Valiliği kentte beklenen kar yağışına karşı gerekli tedbirlerin alındığını duyurdu. Kent genelinde bu gece saatlerinden itibaren karla karışık yağmur ve kar yağışının etkisinin artması bekleniyor. İstanbul’da kar yağışı nedeniyle bazı yolların kapanması ve toplu taşıma hizmetlerinde aksaklık yaşanması söz konusu.\n\nMeteoroloji Genel Müdürlüğü (MGM), 6 Aralık'ta yayımladığı bildirimde Marmara’nın doğusunda kuvvetli kar yağışı beklendiğini uyardı. Bu uyarı, Marmara’nın doğu kesimlerinde 5 ila 20 santimetre, yüksek rakımlı bölgelerde ise yer yer 20 santimetrenin üzerinde kar yağışı bekleniyor.\n\nAfet ve Acil Durum Yönetimi Başkanlığı (AFAD), 6-8 Aralık tarihlerinde Meteoroloji Genel Müdürlüğü’nün altı il için turuncu uyarı; 44 il için de verdiği sarı uyarılar kapsamında önlemler alındığını açıkladı. Turuncu uyarı verilen iller Bingöl, Düzce, Erzincan, Giresun, Malatya ve Ordu’da sel, su baskını, tipi, buzlanma ve don riskine karşı tedbirli olunması tavsiye ediliyor.\n\nYetkililer, buzlanma, don, tipi ve ulaşımda aksamalara karşı tedbirli olunmasını istedi. Kar yağışı nedeniyle yol güvenliği, toplu taşıma ve sürüş koşulları ciddi şekilde etkileniyor. Bu nedenle, ilgili illerde eğitim kurumları ve bazı kamu hizmetleri bir gün ara vererek vatandaşların güvenliğini sağlamaya çalışıyor.\n\nSonuç olarak, Türkiye’nin birçok ilinde kar yağışı ve buzlanma nedeniyle eğitim ve bazı kamu hizmetlerinde ara verildi. Vatandaşların güvenliği için alınan önlemler, yetkililerin uyarıları ve meteorolojik tahminler ışığında şekilleniyor.",
+      "highlights": [
+        "Erzurum ve Kocaeli’de 7 Aralıkta eğitime ara verildi",
+        "İstanbul’da kar yağışı nedeniyle önlemler alındı",
+        "AFAD turuncu uyarı verdi"
+      ],
+      "externalUrl": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T18:16:49.000Z",
+      "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/video/ekonomi/maasa-zam-gelmeden-etiketler-degisti-3502645",
       "headline": "Maaşa Zam Gelmeden Etiketler Değişti",
@@ -24,6 +48,30 @@
       "externalUrl": "https://www.cnnturk.com/video/ekonomi/maasa-zam-gelmeden-etiketler-degisti-3502645",
       "publishedAt": "2026-12-06T18:15:49.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/spor/euro-2028-elemeleri-nde-kuralar-cekiliyor-iste-a-milli-takim-in-muhtemel-rakipleri-euro-2028-kura-3932701",
+      "headline": "EURO 2028 yolunda rakipler belli oldu!",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/06/ver1796579779/3932701/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/spor/euro-2028-elemeleri-nde-kuralar-cekiliyor-iste-a-milli-takim-in-muhtemel-rakipleri-euro-2028-kura-3932701"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "A Milli Futbol Takımı'nın 2028 Avrupa Şampiyonası (EURO 2028) Elemeleri'ndeki grup rakipleri, gerçekleştirilen kura çekimi sonucunda resmen belirlendi. Turnuvanın elemelerine dair merakla beklenen kura çekimi süreci tamamlanırken, Türkiye'nin turnuva yolundaki grubu ve muhtemel eşleşmeleri de netlik kazandı. Organizasyonun grup kuraları Kuzey İrlanda'nın başkenti Belfast'ta organize edildi.\n\nKuzey İrlanda'nın başkenti Belfast'ta düzenlenen kura çekimi törenine Belfast Uluslararası Kongre ve Fuar Merkezi (ICC Belfast) ev sahipliği yaptı. TSİ 20.00'de başlayan kura çekimi ile birlikte toplam 54 takımın 12 gruba dağılımı gerçekleştirildi. Organizasyon, Birleşik Krallık ve İrlanda Cumhuriyeti'nin ortak ev sahipliğinde futbolseverlerle buluşacak.\n\nKura çekimi organizasyonunda Türkiye Futbol Federasyonu (TFF) geniş bir heyetle temsil edildi. TFF'yi Belfast'taki törende Başkan İbrahim Ethem Hacıosmanoğlu, Genel Sekreter Serdar Yıldız, Başdanışman Yusuf Yerkel, A Milli Takım Teknik Direktörü Sergen Yalçın, Dış İlişkiler ve Milli Takımlar İdari Direktörü Buğra İmamoğulları ile A ve U21 Milli Takım İdari Müdürü Mert Tuncay temsil etti.\n\nToplam 54 takımın katıldığı ve 12 gruba ayrıldığı kura çekiminde ay-yıldızlılar ikinci torbada yer aldı. Yapılan kura çekimi neticesinde A Milli Futbol Takımı, turnuva elemelerinde I Grubu'nda mücadele etme hakkı kazandı. Gerçekleşen eşleşmeler sonucunda millilerin grubu şekillendi.\n\nA Milli Futbol Takımı'nın I Grubu'ndaki rakipleri Almanya - Belçika maçının mağlubu, Slovakya, San Marino ve Azerbaycan takımları oldu. Ay-yıldızlılar, bu rakiplerle EURO 2028 bileti alabilmek için eleme grubunda karşılaşacak.\n\nElemelerdeki diğer grup eşleşmeleri de kura çekiminde tamamlandı. A Grubu'nda İspanya - Fransa maçının galibi, Çekya, Polonya ve Faroe Adaları yer alırken; B Grubu'nda İspanya - Fransa maçının mağlubu, İrlanda Cumhuriyeti, Kuzey Makedonya ve Ermenistan eşleşti. C Grubu Hollanda - Portekiz maçının galibi, Slovenya, İzlanda ve Bulgaristan'dan oluştu.\n\nD Grubu'nda Norveç - İngiltere maçının mağlubu, Sırbistan, İsrail ve Estonya yer alırken; E Grubu'nda Norveç - İngiltere maçının kazananı, İsveç, Romanya ve Belarus eşleşti. F Grubu Almanya - Belçika maçının galibi, Galler, Gürcistan ve Güney Kıbrıs'ı bir araya getirdi.\n\nG Grubu'nda Hollanda - Portekiz maçının mağlubu, Kuzey İrlanda, Karadağ, Lüksemburg ve Litvanya yer alırken; H Grubu'nda Yunanistan, Macaristan, Ukrayna, Kazakistan ve Lihtenştayn mücadele edecek. J Grubu'nda Danimarka, İsviçre, İskoçya, Letonya ve Malta yer aldı.\n\nK Grubu'nda İtalya, Bosna Hersek, Arnavutluk, Finlandiya ve Andorra eşleşirken; L Grubu'nda ise Hırvatistan, Avusturya, Kosova, Moldova ve Cebelitarık takımları yer aldı. Kura çekiminin ardından tüm gruplardaki takımların yol haritası netleşti.",
+      "highlights": [
+        "A Milli Futbol Takımı'nın EURO 2028 Elemeleri'ndeki rakipleri belli oldu.",
+        "Kura çekimi Kuzey İrlanda'nın başkenti Belfast'taki ICC Belfast'ta TSİ 20.00'de gerçekleştirildi.",
+        "I Grubu'nda yer alan Türkiye'nin rakipleri Almanya - Belçika maçının mağlubu, Slovakya, San Marino ve Azerbaycan oldu."
+      ],
+      "externalUrl": "https://www.haberturk.com/spor/euro-2028-elemeleri-nde-kuralar-cekiliyor-iste-a-milli-takim-in-muhtemel-rakipleri-euro-2028-kura-3932701",
+      "publishedAt": "2026-12-06T18:13:21.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -2631,6 +2679,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "headline": "British runner ‘stable’ after Colombia crash",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "8 sa önce",
+      "body": "Mike Humphreys, 40, of Hedon in East Yorkshire, was in a stable condition after a serious crash in Colombia, his support team confirmed. The endurance runner was only five days away from finishing a grueling run that stretched across the length of South America when he was struck by a motorbike in the city of Riohacha on 30 November.\n\nHumphreys had begun his journey in March, running to raise awareness and funds for My Chance, a charity that supports research into motor neurone disease (MND). By the time of the accident he had already raised more than £76,000 for the cause.\n\nFollowing the collision, the runner was air‑lifted to Medellín, where surgeons performed emergency operations on his stomach, pelvis and leg. He remains sedated and intubated, but medical staff report that his condition is stable.\n\nHarry Barber, a friend of Humphreys who is currently in Colombia, posted on Facebook on Saturday that the runner was “being well looked after” and thanked the overwhelming outpouring of love and support from friends and followers.\n\nBarber urged people to keep sending messages, prayers and positive energy, noting that although Humphreys is still sedated he will eventually receive the encouragement.\n\nThe accident occurred in Riohacha, a city on the Caribbean coast of Colombia. While the exact circumstances of the crash were not detailed, the incident has drawn attention to the risks faced by long‑distance runners who travel through remote regions.\n\nHumphreys’ family and support team have called on the public to continue backing his mission, saying: “Let’s make Mike proud when he wakes.” They also highlighted the importance of the charity’s work, which funds medical research that could one day lead to a cure for MND.\n\nThe incident has sparked a wave of solidarity from the running community and beyond. Social media posts from fans and fellow athletes have flooded the runner’s accounts, offering words of encouragement and updates on his progress.\n\nWhile the medical team has not yet released a detailed prognosis, the stable status reported by Barber suggests that Humphreys is currently receiving the care he needs to recover from the injuries sustained.\n\nThe story has been covered by local media in the UK, with BBC Hull and East Yorkshire providing live updates and a special episode of Look North to keep the community informed.\n\nAs the runner’s condition remains critical, supporters are urged to keep sending messages of hope and to continue contributing to the My Chance fund, which has already benefited from the generosity of thousands of donors.\n\nThe incident underscores the physical and logistical challenges of long‑distance endurance events, especially when undertaken in regions with limited medical infrastructure.\n\nFor now, the focus remains on Mike Humphreys’ recovery and the ongoing support from his friends, family, and the broader community.\n\nThe story continues to develop as more information becomes available from the medical team in Medellín.\n\nThe runner’s journey, which began in March, was a testament to human resilience and the power of community support in the face of adversity.\n\nThe incident has also prompted discussions about safety measures for athletes traveling through high‑risk areas, with organizers of similar events calling for better coordination with local authorities.\n\nIn the meantime, the community remains hopeful that Mike Humphreys will recover and return to the road to finish his run and continue his advocacy for MND research.\n\nThe story is being monitored closely by the BBC and other news outlets, with updates expected as the medical team provides further details.\n\nThe runner’s family has expressed gratitude for the outpouring of support and has requested privacy during this difficult time.\n\nThe incident serves as a reminder of the unpredictable nature of endurance sports and the importance of preparedness and support networks.\n\nThe story will be updated as new information becomes available.",
+      "highlights": [
+        "Mike Humphreys was hit by a motorbike in Riohacha on 30 November",
+        "He was flown to Medellín for emergency surgery on stomach, pelvis and leg",
+        "Supporters urged to keep sending messages and prayers for his recovery"
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T10:48:06.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
       "id": "https://www.aa.com.tr/tr/gundem/izmirde-yoldan-cikan-belediye-otobusunun-yokustan-asagi-kaymasi-guvenlik-kamerasinda-/4149444",
       "headline": "İzmir'de yoldan çıkan otobüsün kayma anı güvenlik kamerasında",
       "source": "Anadolu Ajansı",
@@ -4190,7 +4262,7 @@
         "photographerUrl": "https://unsplash.com/@biancab",
         "unsplashUrl": "https://unsplash.com/photos/person-walking-on-beach-during-daytime-fP44mZBa2zQ"
       },
-      "videoEmbedAttemptedAt": "2026-12-06T12:14:28.223Z",
+      "videoEmbedAttemptedAt": "2026-12-06T18:24:19.356Z",
       "timeAgo": "26 dk önce",
       "body": "Pro-Maduro destekçileri, 'Umut Hac Yolculuğu' kapsamında seyahat eden bir Venezuela muhalefet konvoyuna saldırdı.\n\nSaldırı, konvoyun Venezuela'daki bir tapınağa doğru ilerlediği sırada gerçekleşti.\n\nOlay, pro-Maduro gruplar tarafından muhalefet konvoyunu hedef alan bir eylem olarak rapor edildi.\n\nMuhalefet heyeti yolculuğunu 'Umut Hac Yolculuğu' adı altında sürdürüyordu.\n\nYaşanan saldırının ardından konvoyun durumu ve olası hasarlar hakkında başka bir detay paylaşılmadı.\n\nYetkililer veya taraflar konvoyun güvenliği konusunda henüz ek bir açıklamada bulunmadı.",
       "highlights": [
