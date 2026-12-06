@@ -218,6 +218,7 @@ async function generateGroqContent(payload, apiKey) {
 }
 
 export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 5) {
+  const groqCallsAtStart = groqCallsThisProcess;
   const userContent = [
     `Başlık: ${headline}`,
     body ? `Kaynakta doğrulanabilen haber metni: ${body}` : null,
@@ -378,6 +379,29 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   if (bestWordCount > firstWordCount) {
     console.log(`[haber] Uzun sürüm ${firstWordCount} kelimeden ${bestWordCount} kelimeye genişletildi.`);
   }
+
+  // If Gemini and Agnes still return a condensed draft despite a substantial
+  // source, use the configured Groq key for one source-bounded expansion. The
+  // per-process cap also keeps the scheduled feed's fallback usage bounded.
+  if (bestWordCount < 600
+      && sourceWordCount >= MIN_SOURCE_WORDS_FOR_LONG_FORM
+      && groqApiKey
+      && groqCallsThisProcess === groqCallsAtStart) {
+    try {
+      const groqDraft = await parseResponse(
+        await generateGroqContent(fullerPayload, groqApiKey),
+        'Groq',
+      );
+      const groqWordCount = groqDraft.body.split(/\s+/u).filter(Boolean).length;
+      if (groqWordCount > bestWordCount) {
+        console.log(`[groq] Uzun haber taslağı ${bestWordCount} kelimeden ${groqWordCount} kelimeye genişletildi.`);
+        best = groqDraft;
+      }
+    } catch (error) {
+      console.warn(`[groq] Uzun sürüm genişletilemedi; en uzun geçerli taslak korundu: ${error.message}`);
+    }
+  }
+
   return best;
 }
 
