@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:24:51.584Z",
+  "generatedAt": "2026-12-06T05:34:33.706Z",
   "articles": [
     {
       "id": "https://abcnews.com/International/wireStory/market-building-collapses-indonesias-east-java-leaving-3-138699061",
@@ -23,6 +23,30 @@
       "publishedAt": "2026-12-06T05:06:25.000Z",
       "category": "Dünya",
       "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/dunya/husilerin-riyadi-hedef-alan-2-iha-saldirisi-engellendi-965582.html",
+      "headline": "Husilerin Riyad'ı hedef alan 2 İHA saldırısı engellendi",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2442000/suudi-arabistan-riyad-reuters-2443628.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/husilerin-riyadi-hedef-alan-2-iha-saldirisi-engellendi-965582.html"
+      },
+      "timeAgo": "38 dk önce",
+      "body": "Yemen'deki meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, bölgedeki gelişmelerle ilgili yeni bir açıklama yaptı. Yapılan açıklamada, İran destekli Husilerin başkent Riyad'ı hedef alarak gönderdiği 2 insansız hava aracının (İHA) tespit edildiği bildirildi. Tespit edilen hava araçlarının, hava savunma sistemleri tarafından başarılı bir şekilde imha edildiği belirtildi. Olay, 06 Aralık 2026 tarihinde saat 07:56'da TRT Haber tarafından duyuruldu. Saldırı girişimine ilişkin koalisyon güçleri ve yetkililer tarafından başka bir ayrıntı paylaşılmadı.",
+      "highlights": [
+        "Arap Koalisyonu, Riyad'a gönderilen 2 İHA'nın imha edildiğini açıkladı",
+        "İHA'ların İran destekli Husiler tarafından gönderildiği belirtildi",
+        "Saldırı hava savunma sistemleri tarafından engellendi"
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/husilerin-riyadi-hedef-alan-2-iha-saldirisi-engellendi-965582.html",
+      "publishedAt": "2026-12-06T04:56:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
       "lang": "tr"
     },
     {
@@ -112,6 +136,53 @@
       ],
       "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
       "publishedAt": "2026-12-06T02:51:02.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+      "headline": "Avustralya'da sörfçüye saldıran köpekbalığının ardından insan kalıntıları bulundu",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-narooma-australia_7425764.jpg?20261206032030",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "Avustralya'nın Yeni Güney Galler eyaletinde bir plajda sörf yaparken köpekbalığı saldırısına uğrayan bir adam hayatını kaybetti. Olay, polisin açıklamalarına göre sörf sporu sırasında meydana geldi. Yetkililer, saldırının ardından bölgede yapılan arama çalışmaları sonucunda insan kalıntılarının bulunduğunu bildirdi. Köpekbalığının saldırısına uğrayan sörfçünün kurtarılamadığı ve olay yerinde yaşamını yitirdiği belirtildi. Polis ekipleri olayla ilgili incelemelerini sürdürürken, saldırının gerçekleştiği sahil ve çevresindeki güvenlik önlemleri artırıldı. Yaşanan bu trajik olay, bölgedeki sörfçüler ve yerel halk arasında büyük üzüntüye yol açtı. Yetkililer, saldırının detaylarını ve olayla ilgili diğer bilgileri netleştirmek için çalışmalarına devam ediyor.",
+      "highlights": [
+        "Avustralya'nın Yeni Güney Galler eyaletinde sörf yapan bir adam köpekbalığı saldırısında hayatını kaybetti.",
+        "Polis açıklamasına göre saldırının ardından yapılan çalışmalarda insan kalıntıları bulundu."
+      ],
+      "externalUrl": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "headline": "İsrailli ultra-Ortodoks liderler Eisenkot'un koalisyon teklifini görüştü",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1521618602568-18d984a3ea32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8SXNyYWVsaSUyMHBvbGl0aWNpYW5zJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk2NTM1MjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Rafael Nir",
+        "photographerUrl": "https://unsplash.com/@rafael_tc",
+        "unsplashUrl": "https://unsplash.com/photos/group-of-people-sitting-on-chairs-dtP89KBWrxE"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "İsrailli ultra-Ortodoks liderler, askeri hizmet muafiyetleri konusundaki görüşmeler sürerken Eisenkot'un koalisyon teklifini ele aldı. Gerçekleşen bu görüşmelerin arkasındaki temel dinamiklerden biri olarak, Eisenkot'un yeni bir hükümet kurma konusunda belirli bir süreyle (deadline) karşı karşıya olduğu bildirildi.\n\nMevcut süreçte, askeri hizmet muafiyetlerine ilişkin müzakerelerin devam ettiği ve taraflar arasında bu konudaki temasların sürdüğü ifade ediliyor. Konuyla ilgili başka bir ayrıntı veya resmi bir anlaşma metni kaynakta yer almamaktadır.",
+      "highlights": [
+        "İsrailli ultra-Ortodoks liderler Eisenkot'un koalisyon teklifini görüştü",
+        "Askeri hizmet muafiyetleri üzerine görüşmeler devam ediyor",
+        "Eisenkot yeni bir hükümet kurmak için süreyle karşı karşıya"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "publishedAt": "2026-12-06T02:28:16.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -14248,7 +14319,7 @@
         "photographerUrl": "https://unsplash.com/@jesswilsonww24",
         "unsplashUrl": "https://unsplash.com/photos/a-large-building-with-a-flag-flying-in-front-of-it-sg8V9XjARao"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:14:20.008Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "15 dk önce",
       "body": "Lübnan, Fransa'nın adli talebi doğrultusunda eski Suriyeli askeri komutan Bassam al-Hassan'ı tutukladığını açıkladı. Gözaltına alınan ismin, 2013 yılında Guta'da gerçekleştirilen kimyasal saldırılarla bağlantılı olarak arandığı belirtildi.",
       "highlights": [
@@ -15209,7 +15280,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/ozgur-ozelin-imamoglu-cikisi-akillara-gel-bakalim-muharremi-getirdi-bak-nasil-okuttuk-cocugu-4878150"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "2 dk önce",
       "body": "Politika ve siyaset kulislerinde cumhurbaşkanlığı adaylığına ilişkin yeni bir iddia gündeme geldi. Siyasi kulisleri sarsabileceği belirtilen bu iddiaya göre, görevinden uzaklaştırılan eski Üsküdar Belediye Başkanı Sinem Dedetaş'ın adı cumhurbaşkanlığı adaylığı için geçiyor.\n\nTV100 canlı yayınında değerlendirmelerde bulunan gazeteci Sinan Burhan, kadın aday seçeneğinin gündeme gelmesi durumunda dikkat çekici bir senaryonun konuşulduğunu aktardı. Burhan, bu kapsamda Yeni Parti Genel Başkanı Özgür Özel ile Cumhuriyet Halk Partisi Genel Başkanı Kemal Kılıçdaroğlu'nun Dedetaş ismi üzerinde uzlaşabileceğini öne sürdü.\n\nCanlı yayında aktarılan kulis bilgilerine göre, Özgür Özel'in olası bir kadın aday konusunda Sinem Dedetaş'ı değerlendirdiğinin konuşulduğu ifade edildi. Özel ile Kılıçdaroğlu'nun bu isim üzerinde anlaşabilecekleri iddialar arasında yer aldı.\n\nSöz konusu kulis hareketliliğine ilişkin bir diğer detay ise geçmiş ziyaretler oldu. Gazeteci Sinan Burhan, Kemal Kılıçdaroğlu'nun da geçtiğimiz günlerde Sinem Dedetaş'ı ziyaret ettiğini hatırlatarak bu görüşmeye dikkat çekti.\n\nBurhan, aktardığı kulis bilgileri sırasında, \"Sinem Dedetaş'ın cumhurbaşkanlığı adaylığı için isminin geçtiği ifade ediliyor. Özgür Özel'in kadın aday olması durumunda Dedetaş üzerinde durduğu, Özgür Özel ile Kılıçdaroğlu'nun bu isimde anlaşabilecekleri öne sürülüyor. Kemal Bey de geçtiğimiz günlerde Dedetaş'ı ziyaret etmişti\" ifadelerini kullandı.\n\n30 Kasım 2026 tarihinde paylaşılan bu iddialar, siyaset sahnesindeki olası cumhurbaşkanlığı yarışına dair tartışmaları ve kulis hareketliliğini yansıtıyor. Kaynak metinde yer alan bilgiler bu iddialarla sınırlı kalırken, taraflardan konuya ilişkin başkaca resmi bir açıklama yer almadı.",
       "highlights": [
@@ -15886,7 +15957,7 @@
         "photographerUrl": "https://unsplash.com/@kindandcurious",
         "unsplashUrl": "https://unsplash.com/photos/fire-in-black-background-with-black-background-qiSITz9nJhs"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "19 dk önce",
       "body": "İnternette paylaşılan video kayıtları, Umman açıklarında, stratejik öneme sahip Hürmüz Boğazı yakınlarında seyreden bir gemide yangın çıktığını ve alevlerin yükseldiğini gözler önüne serdi.\n\nSöz konusu görüntülerde, denizde bulunan ve alevlere teslim olduğu görülen gemiden yükselen dumanlar ve ateş dikkat çekiyor.\n\nOlayın yaşandığı bölgenin Umman kıyılarında ve Hürmüz Boğazı'na yakın bir konseptte yer aldığı aktarıldı.\n\nSosyal medya platformlarında paylaşılan bu görsel materyaller dışında geminin kimliği, bayrağı veya taş yükü hakkında henüz resmi bir açıklama yapılmadı.\n\nYangının çıkış nedeni ve gemide bulunan mürettebatın durumu ile ilgili olarak kaynak metinde herhangi bir bilgi yer almıyor.\n\nYetkililer veya ilgili denizcilik makamları tarafından olaya ilişkin henüz detaylı bir doğrulama veya kurtarma operasyonu bilgisi paylaşılmadı.",
       "highlights": [
@@ -15954,7 +16025,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/saganak-sonrasi-catalcada-tasan-dere-yuzunden-mahsur-kalan-vatandaslarin-kurtarilma-ani-kamerada-4877710"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "4 dk önce",
       "body": "İstanbul'da etkili olan şiddetli sağanak yağış, Çatalca Karamandere bölgesinde sel ve su baskınlarının meydana gelmesine neden oldu. Şiddetli yağışların etkisiyle Karatepe Çıkmazı Sokak ve civarındaki dere taştı.\n\nDerat taşkını sonucunda sular sokağın tamamını ve çevredeki alanları kapladı. Bölgede bulunan birçok araç su altında kaldı.\n\nAraçlarıyla ilgili edinilen bilgilere göre, sel sularından etkilenen 4 otomobil gece saatlerinde dere kenarına yakın bir konuma park edilmişti. Yağışların aralıksız sürmesi ve derenin taşması neticesinde tamamen suya gömülen bu araçlarda maddi hasar oluştu.\n\nTaşkın esnasında araçlarıyla karşı tarafa geçmeye çalışan 2 kişi, yükselen sular sebebiyle yolda mahsur kaldı. Çevredeki vatandaşlar durumu hemen AFAD ve itfaiye ekiplerine bildirdi ve bölgeye çok sayıda ekip sevk edildi.\n\nKaracaköy Mahallesi'nde ise bir minibüsle tarlaya tarım işi için giden 9 kişi, sel sularının ortasında kalarak mahsur kaldı. Ekipler, bu kişileri kurtarmak için botlarla çalışma başlattı ve bu operasyonlar saatlerce sürdü.\n\nKaramandere'de sular altında kalan geniş araziler ile AFAD, itfaiye ve jandarma ekiplerinin ortaklaşa yürüttüğü kurtarma faaliyetleri havadan da kaydedildi.\n\nYaşanan bu sel felaketinde herhangi bir can kaybı ya da yaralanma meydana gelmediği bildirildi. AFAD ve itfaiye ekiplerinin müdahaleleri sonucunda mahsur kalan toplam 32 kişi güvenli noktalara tahliye edilerek kurtarıldı.\n\nÖte yandan bölge sakinleri, Karatepe Çıkmazı'nda daha evvel de benzer taşkın ve su baskınlarının yaşandığını belirterek, bu olayların tekrarlanmaması adına kalıcı tedbirler alınmasını talep etti.",
       "highlights": [
@@ -16338,7 +16409,7 @@
         "photographerUrl": "https://unsplash.com/@sadswim",
         "unsplashUrl": "https://unsplash.com/photos/assorted-color-hot-air-balloons-during-daytime-DuBNA1QMpPA"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "20 dk önce",
       "body": "Myanmar'da düzenlenen bir balon festivalinde yaşanan arıza sonucunda, sıcak hava balonundan ateşlenen havai fişekler doğrudan aşağıdaki kalabalığın üzerine yöneldi.\n\nOlay, festival sırasında kullanılan sıcak hava balonunda meydana gelen bir arıza sebebiyle gerçekleşti. Bu arıza neticesinde havai fişeklerin fırlatılma yönü değişti.\n\nNormal şartlarda gökyüzüne yönelmesi beklenen havai fişekler, bu teknik aksaklık dolayısıyla festival alanını dolduran kalabalık kitleye doğru ateşlendi.\n\nYaşanan bu tehlikeli anlar, festival alanındaki izleyicilerin doğrudan hedef haline gelmesine yol açtı.\n\nFestivaldeki arızanın ve havai fişeklerin kalabalığı vurmasının ardından yaşanan gelişmelerin ayrıntıları kaynak metinde yer almamaktadır.\n\nOlayın ardından herhangi bir yaralanma veya hasar bildirilip bildirilmediği mevcut bilgiler arasında bulunmamaktadır.\n\nYetkililerin veya organizatörlerin konuya ilişkin bir açıklama yapıp yapmadığı kaynak metinde belirtilmemiştir.",
       "highlights": [
@@ -16481,7 +16552,7 @@
         "photographerUrl": "https://unsplash.com/@jentheodore",
         "unsplashUrl": "https://unsplash.com/photos/group-of-men-holding-hunting-gun-and-flag-vkAPZtoMdrI"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "29 dk önce",
       "body": "Deja Vu programı, İç Savaş'ın ardından yaşanan dönemi ve köleliğin sona ermesinin ardından yaşananları ele alıyor.\n\nNikole Hannah-Jones'un konuk olduğu yayında, Amerikan İç Savaş'ı sonrasındaki süreç yeniden masaya yatırılıyor.\n\nProgram kapsamında, Siyah Amerikalıların özgürlüğünün nasıl gasp edildiği sorusu inceleniyor.\n\nKaynak metin, İç Savaş sonrasındaki döneme odaklanarak bu konudaki tarihsel tartışmaları ve iddiaları gündeme getiriyor.",
       "highlights": [
@@ -16912,7 +16983,7 @@
         "photographerUrl": "https://unsplash.com/@ervinerviansyah",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-building-uv9Z_Po2TFY"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "56 dk önce",
       "body": "Batı Şeria'da yerleşimci şiddeti hakkında haber yapan İspanyol gazeteci Laura de Chiclana, İsrailli yerleşimcilerin saldırısına uğradı. Olay, bölgedeki olayları takip eden gazetecinin mesleğini icra ettiği sırada gerçekleşti.",
       "highlights": [
@@ -17127,7 +17198,7 @@
         "photographerUrl": "https://unsplash.com/@asamw",
         "unsplashUrl": "https://unsplash.com/photos/a-city-with-many-buildings-vNTrQ49rByg"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "29 dk önce",
       "body": "Suudi Arabistan liderliğindeki koalisyon güçleri, Yemen'de Husi hedeflerine yönelik hava saldırıları düzenledi. Koalisyon tarafından yapılan açıklamada ve yayınlanan videoda, söz konusu saldırıların Yemen'deki bazı noktaları hedef aldığı belirtildi. Görüntülerde, operasyonların Husilerin füze üretimine ait hayati kaynakları hedef aldığı kaydedildi. Saldırıların zamanlaması ve sahadaki güncel duruma ilişkin başka bir ayrıntı veya resmi makamların ek açıklaması kaynak metinde yer almadı. Operasyon sonrasında meydana gelen olası hasar ya da kayıplar hakkında da herhangi bir bilgi paylaşılmadı. Bölgedeki gelişmeler koalisyon güçlerinin açıklamaları doğrultusunda takip edilirken, füze üretimiyle ilgili altyapının hedef alındığı bilgisi paylaşılan tek detay olarak öne çıktı.",
       "highlights": [
@@ -17270,7 +17341,7 @@
         "sourceName": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
       },
-      "videoEmbedAttemptedAt": "2026-12-05T13:24:20.476Z",
+      "videoEmbedAttemptedAt": "2026-12-06T05:34:25.418Z",
       "timeAgo": "2 sa önce",
       "body": "İspanya'da milyonlarca seçmen, Başbakan Pedro Sánchez'in iktidardaki sekiz yıllık dönemini sona erdirebilecek erken bir genel seçim için oy kullanıyor. Ülke genelinde gerçekleştirilen bu kritik seçim, sandıkların yerel saatle pazar günü 20:00'de kapanmasıyla sonuçlanacak bir süreci kapsıyor.\n\nSeçimlerin erken bir tarihe alınmasının arkasında, parlamenterlerin hükümetin konut krizini ele almak amacıyla hazırladığı yasayı reddetmesi yer alıyor. Bu durum, mevcut hükümetin parlamentodaki destek dengelerinin sarsılmasına yol açan önemli bir dönüm noktası olarak öne çıkıyor.\n\nKonut krizinin yanı sıra kamuoyunda hükümete yönelik öfkenin artmasında çeşitli meseleler etkili oldu. Kaynaklara göre yolsuzluk skandalları, yaşanan iki ölümcül tren kazası ve artan göç dalgası halk arasındaki hoşnutsuzluğu tırmandıran diğer başlıklar arasında bulunuyor.\n\nKamuoyu yoklamaları, Başbakan Pedro Sánchez'in Sosyalist Partisi'nin, Alberto Núñez Feijóo liderliğindeki muhafazakâr Halk Partisi'nin dar bir farkla gerisinde olduğunu gösteriyor.\n\nMuhafazakâr Halk Partisi'nin olası bir seçim zaferinde iktidara gelebilmesi ve bir hükümet çoğunluğu sağlayabilmesi için aşırı sağcı Vox partisinin desteğine ihtiyaç duyabileceği ifade ediliyor.\n\nBBC muhabiri Mark Lowen, sürecin merkez üssü olan Madrid'den aktardığı bilgilerle seçimin gidişatını takip ediyor ve oy verme işlemlerinin yerel saatle 20:00'de sona ereceğini bildiriyor.\n\nAvrupa kategorisinde değerlendirilen bu gelişmeler, İspanya'nın siyasi geleceğinin yanı sıra kıta genelindeki politik dengeler açısından da yakından izlenen bir dönüm noktası oluşturuyor.",
       "highlights": [
