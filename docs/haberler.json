@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-06T07:44:41.524Z",
+  "generatedAt": "2026-12-06T07:54:38.791Z",
   "articles": [
+    {
+      "id": "https://www.haberturk.com/ekonomi/anthropic-ile-openai-dan-kritik-sifreleme-aciklama-3932689",
+      "headline": "Anthropic ile OpenAI'dan ortak kriptografi açıklaması",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/06/ver1796542792/3932689/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/ekonomi/anthropic-ile-openai-dan-kritik-sifreleme-aciklama-3932689"
+      },
+      "timeAgo": "15 dk önce",
+      "body": "ABD merkezli yapay zeka şirketleri Anthropic ve OpenAI, yayımlanmamış modellerini test ederken internetin güvenliğini sağlayan bazı kriptografik sistemlerde zafiyetler tespit ettiklerini duyurdu. İki şirket, kriptografideki son gelişmelere ilişkin ortak bir açıklama yayımladı. Yapılan açıklamada, şirket araştırmacılarının birbirlerinden bağımsız olarak, son aylarda henüz piyasaya sürülmemiş modelleri test ederken internetin güvenliğini sağlayan birtakım kriptografi sistemlerinde zayıflıklar belirlediği aktarıldı.\n\nTespit edilen zafiyetlerin sistemlerin temelindeki matematikten kaynaklandığı ve her zaman mevcut olduğu vurgulandı. Açıklamada, \"Bu bulgular ABD Ulusal Standartlar ve Teknoloji Enstitüsünün (NIST) kuantum sonrası standartlarını etkilememekte olup kamuoyu için acil bir tehdit oluşturmamaktadır.\" ifadelerine yer verildi. Ayrıca söz konusu zayıflıkların derhal ABD hükümetine bildirildiği ve hangi bilgilerin ne zaman paylaşılacağı hususunda hükümetle yakın iş birliği yürütüldüğü kaydedildi.\n\nHükümetin 2 Aralık tarihli açıklamasında bu keşiflere atıfta bulunduğu anımsatılan ortak metinde, kuantum sonrası kriptografiye geçişi hızlandırma çağrısının güçlü bir şekilde desteklendiği belirtildi. Açıklamada, yeni standartların, tespit edilen zayıflıklarla aynı sorunları barındırmayan farklı matematiksel ilkelere dayandığına işaret edildi.\n\nYapay zekanın hızla geliştiğine ve bu alandaki araştırmaların yalnızca ABD'deki laboratuvarlarla sınırlı olmadığını vurgulayan açıklamada, her iki şirketin de kendi sistemlerini kuantum sonrası kriptografiye geçirme takvimini birkaç yıl sonrasından 2027'nin ilk yarısına çektiği bildirildi. Kritik sistemlerdeki geçiş sürecinin ise daha erken tamamlanacağı ifade edildi.\n\nModellerin kriptografi alanındaki yeteneklerinin piyasaya sürülmeden önce test edildiği belirtilerek, olası zayıflıkların erken tespit edilmesinin savunma mekanizmalarını güçlendirmek için zaman kazandırdığı aktarıldı. Kriptografik sistemlerin güvenilirliğinin, tekrarlanan saldırı girişimlerine karşı dayanıklılıklarıyla kanıtlandığına işaret edildi.\n\nAçıklamada, meşru araştırma faaliyetlerini yavaşlatmanın kötü niyetli aktörlerin benzer keşifler yapmasını engellemeyeceği vurgulandı. Her iki şirketin de söz konusu bulgulara erişimi kısıtladığı, en yetenekli modellerinin güvenliğini artırdığı ve keşif yöntemleriyle kesin tespit zamanlarını kamuoyuyla paylaşmadığı kaydedildi.\n\nAnthropic ile OpenAI'ın açıklamasında, ticari ve dahili modellerin yaygın olarak kullanılan kriptografi sistemlerine yönelik yeni saldırılar geliştirilmesine yardımcı olmasını önlemek amacıyla güvenlik önlemlerinin artırıldığı bildirildi.",
+      "highlights": [
+        "Anthropic ve OpenAI, yayımlanmamış modellerini test ederken internetin güvenliğini sağlayan bazı kriptografik sistemlerde zafiyetler tespit etti.",
+        "Bulguların ABD Ulusal Standartlar ve Teknoloji Enstitüsünün (NIST) kuantum sonrası standartlarını etkilemediği ve acil tehdit oluşturmadığı bildirildi.",
+        "Her iki şirket de kendi sistemlerini kuantum sonrası kriptografiye geçirme takvimini 2027'nin ilk yarısına çekti."
+      ],
+      "externalUrl": "https://www.haberturk.com/ekonomi/anthropic-ile-openai-dan-kritik-sifreleme-aciklama-3932689",
+      "publishedAt": "2026-12-06T07:39:52.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/dunya/ulkede-firari-kaplan-alarmi-komandolar-termal-ihalar-ve-canli-keciler-devrede-7715233",
       "headline": "Ülkede firari kaplan alarmı: Komandolar, termal İHA'lar ve canlı keçiler devrede!",
@@ -1137,6 +1161,30 @@
       ],
       "externalUrl": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
       "publishedAt": "2026-12-05T19:56:33.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
+      "headline": "Food fighters & the French feast police",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/0a61bf5c-f0df-11f1-a37c-6f4f4903fd92/w:1024/p:16x9/DLS-PHOTO-SPLEET-POLICE-VANNES-V2-0-00-00-00.png",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police"
+      },
+      "timeAgo": "12 sa önce",
+      "body": "Fransa'da binlerce kişiye yönelik bölgesel yemekli etkinlikler düzenleyen gezici ziyafet şirketi Canon Francais, son dönemde protestoların hedefi haline geldi. \"Fransa'yı Dans Ettiren Dev Ziyafet\" sloganıyla faaliyet gösteren ve katılımcıların uzun masalarda bölgesel yemekler paylaşıp bere takarak eski şansonlar söylediği bu etkinliklerin biletleri sürekli olarak tükeniyor. Ancak şirket, art arda iki hafta sonu boyunca sol görüşlü protestocuların hedefi oldu.\n\nProtestocular, bu ziyafetlerin aşırı sağ ideolojiyi yayma çabalarını gizleyen bir Truva atı olduğunu iddia ediyor. Yaşanan bu gerilimler ve protesto iddiaları üzerine yetkililer güvenlik önlemlerini artırdı. Vannes kentinde düzenlenen son ziyafet için yüzlerce çevik kuvvet polisi görevlendirildi.\n\nOlaylar ve güvenlik önlemleri kapsamında, gazeteci Gavin Lee Vannes'ta Canon Francais'in kurucu ortağı Pierre Alexandre de Boisse ile görüştü. Yapılan açıklamalarda ve yaşanan gelişmelerde şirketin hedef alındığı vurgulandı.\n\nŞirket yönetimi ise yöneltilen suçlamaları ve protestoları reddederek kendilerinin bir \"terörist azınlığın\" kurbanı olduğunu savundu. Şirket ile protestocular arasındaki bu anlaşmazlık ve güvenlik güçlerinin müdahalesi kamuoyunun gündeminde yer almaya devam ediyor.\n\nEtkinliklerin yayınlanan video içeriği ve program detayları kapsamında France 24 ekranlarında izleyiciyle buluştuğu belirtildi. Gösterilen video içeriğinin görüntülenmesi için kullanıcıların reklam takibi ve kitle ölçümüne onay vermesi gerektiği, ayrıca tarayıcı uzantılarının video oynatıcıyı engelleyebileceği bilgisi paylaşıldı.\n\nKapak görselinde \"FOOD FIGHTERS AND THE FEAST POLICE\" ibaresine yer verilen programın France 24 tarafından yayımlandığı, yayım tarihinin 05/12/2026 olduğu ve saat 20:27'de paylaşıldığı belirtildi. Programın süresinin 11 dakika 57 saniye olduğu ifade edildi.\n\nHaberin künyesinde yer alan bilgilere göre içerik Théophile Vareille ve Elisa Amiri imzasını taşıyor. Ayrıca haberle ilişkilendirilen anahtar kelimeler arasında \"police\" ve \"protest\" ifadeleri yer alıyor. Gavin Lee'nin Vannes'taki röportajı ve bölgedeki polis varlığı haberin ana unsurlarını oluşturuyor.",
+      "highlights": [
+        "Canon Francais adlı gezici ziyafet şirketinin düzenlediği etkinlikler sol görüşlü protestocuların hedefi oldu.",
+        "Protestocular, ziyafetlerin aşırı sağ ideolojiyi yaymaya çalışan bir Truva atı olduğunu iddia ediyor.",
+        "Yüzlerce çevik kuvvet polisi Vannes kentindeki ziyafeti korumak için görevlendirildi."
+      ],
+      "externalUrl": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
+      "publishedAt": "2026-12-05T19:27:20.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -18381,29 +18429,6 @@
       "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-duzenledigi-iha-saldirilarinda-biri-cocuk-2-filistinli-hayatini-kaybetti/4141824",
-      "headline": "İsrail ordusunun Gazze'ye düzenlediği İHA saldırılarında biri çocuk 2 Filistinli hayatını kaybetti",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/11/29/thumbs_b_c_415b6fe0930b2002b8e8b9a527610846.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-duzenledigi-iha-saldirilarinda-biri-cocuk-2-filistinli-hayatini-kaybetti/4141824"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "İsrail ordusunun Gazze Şeridi'ne yönelik olarak insansız hava araçlarıyla (İHA) düzenlediği saldırılar sonucunda can kayıpları ve yaralanmalar yaşandı. Gelen son bilgilere göre, gerçekleştirilen bu saldırılarda biri çocuk olmak üzere toplam 2 Filistinli yaşamını yitirdi.\n\nSaldırıların ardından bölgede çok sayıda kişinin de yaralandığı bildirildi. Olayla ilgili olarak yetkililer tarafından aktarılan resmi ve doğrulanabilir bilgiler bu kadarıyla sınırlı kalırken, bölgedeki gelişmeler yakından takip ediliyor.",
-      "highlights": [
-        "İsrail ordusunun İHA saldırılarında biri çocuk 2 kişi hayatını kaybetti",
-        "Saldırılarda çok sayıda kişi yaralandı"
-      ],
-      "externalUrl": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-duzenledigi-iha-saldirilarinda-biri-cocuk-2-filistinli-hayatini-kaybetti/4141824",
-      "publishedAt": "2026-11-29T07:47:20.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -18704,6 +18729,7 @@
     "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
-    "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss"
+    "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+    "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss"
   ]
 }
