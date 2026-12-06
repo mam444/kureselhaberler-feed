@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:24:42.855Z",
+  "generatedAt": "2026-12-06T15:34:31.470Z",
   "articles": [
     {
       "id": "https://medyascope.tv/2026/12/06/bakirkoy-belediyesi-davasinda-6-kisi-hakkinda-tahliye-karari-savcilik-itiraziyla-yeniden-tutuklandilar/",
@@ -45,6 +45,30 @@
       "externalUrl": "https://www.rfi.fr/en/culture/20261206-how-the-1867-paris-world-s-fair-brought-photography-to-the-masses",
       "publishedAt": "2026-12-06T15:11:20.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/hukuk-okulunun-9uncusu-genc-hukukculari-uzman-isimlerle-bulusturdu/4149649",
+      "headline": "Hukuk Okulunun 9'uncusu genç hukukçuları uzman isimlerle buluşturdu",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_0561b653a5de8aed119b044c51a1434c.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/hukuk-okulunun-9uncusu-genc-hukukculari-uzman-isimlerle-bulusturdu/4149649"
+      },
+      "timeAgo": "33 dk önce",
+      "body": "Hukukçular Derneği tarafından bu yıl dokuzuncusu gerçekleştirilen \"Hukuk Okulu 9\" organizasyonu, Türkiye genelindeki çeşitli üniversitelerde öğrenim gören hukuk fakültesi öğrencilerini bir araya getirdi.\n\nDüzenlenen bu büyük buluşmaya, ülkenin farklı üniversitelerinden iki binden fazla hukuk fakültesi öğrencisi katılım sağladı.\n\nEtkinlik, geleceğin hukukçusu adayı olan genç öğrencileri alanında uzman isimlerle buluşturmayı amaçlayan bir yapı sunuyor.\n\nOrganizasyonun detayları ve içeriğine dair başka bir resmi açıklama veya ek bilgi kaynak metinde yer almamaktadır.\n\nKatılımcı öğrencilerin mesleki gelişimlerine katkı sunması hedeflenen bu tür buluşmaların devam edip etmeyeceği konusunda da metinde herhangi bir ayrıntı bulunmuyor.\n\nDernek tarafından organize edilen program, geniş katılımcı kitlesiyle dikkat çekti.\n\nTürkiye'nin dört bir yanından gelen öğrenciler bu çatı altında buluştu.",
+      "highlights": [
+        "Hukukçular Derneği tarafından 9'uncusu düzenlendi",
+        "Türkiye'nin farklı üniversitelerinden 2 binden fazla hukuk fakültesi öğrencisi katıldı",
+        "Genç hukukçuları uzman isimlerle buluşturdu"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/hukuk-okulunun-9uncusu-genc-hukukculari-uzman-isimlerle-bulusturdu/4149649",
+      "publishedAt": "2026-12-06T15:01:16.000Z",
+      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -10609,6 +10633,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.rfi.fr/en/international/20261204-eu-tightens-the-net-around-russia-s-shadow-fleet-ahead-of-paris-meeting",
+      "headline": "EU 'tightens the net' around Russia’s shadow fleet ahead of Paris meeting",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/7d9365ac-c8d0-11f1-a880-638c1c1f5fd6/w:1024/p:16x9/000-D3C7264.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/international/20261204-eu-tightens-the-net-around-russia-s-shadow-fleet-ahead-of-paris-meeting"
+      },
+      "timeAgo": "2 gün önce",
+      "body": "Russia sanctions EU 'tightens the net' around Russia’s shadow fleet ahead of Paris meeting European Union naval forces have carried out their first boarding of a tanker suspected to belong to Russia’s so-called shadow fleet in the Arabian Sea – a move which adds momentum to a meeting in Paris on Friday aimed at coordinating further action against vessels used to evade sanctions. Add RFI to your favorites on Google to see RFI content appear first in your search results. Issued on: 04/12/2026 - 07:10 2 min Reading time The Russian shadow fleet oil tanker DF PEAK is escorted by the French Navy towards La Possession bay, off the coast of the French Indian Ocean island of La Réunion, 15 October. AFP - RICHARD BOUHET By: RFI | Jan van der Made…",
+      "highlights": [],
+      "externalUrl": "https://www.rfi.fr/en/international/20261204-eu-tightens-the-net-around-russia-s-shadow-fleet-ahead-of-paris-meeting",
+      "publishedAt": "2026-12-04T06:10:34.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
       "id": "https://www.milliyet.com.tr/gundem/corum-valisi-mehmet-mut-duyurdu-depremin-oldugu-corum-iskilipte-egitime-bir-gun-ara-7713815",
       "headline": "Çorum Valisi Mehmet Mut duyurdu! Depremin olduğu Çorum İskilip'te eğitime bir gün ara",
       "source": "Milliyet",
@@ -20126,6 +20170,7 @@
     "https://www.yenisafak.com/video/gundem/yurekleri-isitan-goruntuler-milyonlarca-kez-izlenmisti-galeri-onundeki-araclarla-fotograf-cektiren-aileye-araba-hediye-edilecek-4878627",
     "https://www.yenisafak.com/video/gundem/catalcada-kar-yagisi-kisa-sureli-etkili-oldu-4878602",
     "https://www.yenisafak.com/video/gundem/canakkalede-feribot-seferleri-ne-zaman-duzelecek-canakkale-vapur-seferleri-basladi-mi-aciklama-geldi-mi-4878512",
-    "https://www.milliyet.com.tr/gundem/live-son-dakika-kocaeli-valiligi-duyurdu-yarin-tum-okullar-tatil-edildi-7715588"
+    "https://www.milliyet.com.tr/gundem/live-son-dakika-kocaeli-valiligi-duyurdu-yarin-tum-okullar-tatil-edildi-7715588",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss"
   ]
 }
