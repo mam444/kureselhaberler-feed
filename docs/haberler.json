@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-07T17:55:10.138Z",
+  "generatedAt": "2026-12-07T18:05:39.318Z",
   "articles": [
+    {
+      "id": "https://www.ntv.com.tr/turkiye/istanbulda-yarin-okullar-acik-1754399",
+      "headline": "İstanbul'da Yarın Tüm Okullar Açık Kalacak",
+      "source": "NTV",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
+      "imageUrl": "https://images.ntv.com.tr/images/AA-20261207-43285263-43285262-ISTANBULDA_KAR_YAGISI_YER_YER_ETKILI_OLUYOR-791571-514378.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV",
+        "sourceUrl": "https://www.ntv.com.tr/turkiye/istanbulda-yarin-okullar-acik-1754399"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "İstanbul Valisi Davut Gül tarafından yapılan son dakika açıklamasına göre, kent genelindeki 39 ilçenin tamamında eğitim ve öğretime kesintisiz bir şekilde devam edilecek. Öğrencilerin merakla beklediği kar tatili beklentileri bu aşamada karşılık bulmazken, yarın okulların açık olacağı resmi olarak duyuruldu.\n\nKentte son zamanlarda etkisini gösteren soğuk hava dalgası ve kar yağışı olayları sonrasında, eğitim camiası ve öğrenciler gözlerini valilikten gelecek açıklamalara çevirmişti. Valilik makamı, ilgili meteorolojik verilerin kapsamlı bir şekilde incelenmesi ve değerlendirilmesi neticesinde, yarın için herhangi bir tatil kararının alınmadığını netleştirdi.\n\nİstanbul Valisi Davut Gül, sosyal medya mecraları üzerinden öğrencilere hitaben doğrudan bir mesaj yayımladı. Yaptığı paylaşımda, çocuklara ve gençlere yönelik değerlendirmelerini ve kararın gerekçesini samimi bir üslupla aktardı.\n\nVali Gül, mesajında kar tatili haberini bekleyen öğrencilere hitaben, meteorolojik raporların detaylıca incelendiğini belirtti. Beklenen tatil haberinin bu aşamada gelmediğini ve kentteki tüm ilçelerde derslerin süreceğini ifade etti.\n\nValilik açıklamasında, mevcut hava ve yol durumunun 8 Aralık Salı günü tüm ilçelerde eğitime engel teşkil etmediği vurgulandı. Vali Gül, öğrencilere yönelik seslenişinde kar yağışının beklendiği ileriki dönemler için tatil taleplerinin ertelenmesi yönünde esprili ve sevecen bir dille çağrıda bulundu.\n\nPaylaşımının devamında öğrencilerin gözlerinden öptüğünü belirten Vali Gül, onlara iyi uykular dileyerek mesajını sonlandırdı. Alınan karar doğrultusunda megakentteki ilköğretim ve ortaöğretim kurumlarında yarın rutin eğitim takvimi uygulanacak.\n\nÖte yandan, İstanbul genelinde daha önce yaşanan olumsuz hava koşullarının etkileri de hatırlatıldı. Bugün, elverişsiz hava şartları ve meteorolojik durumlar sebebiyle yalnızca Çatalca ve Silivri ilçelerinde tedbir amaçlı olarak eğitime bir günlük ara verildiği bilgisi paylaşıldı.\n\nAncak yarın itibarıyla Çatalca ve Silivri dahil olmak üzere İstanbul'un tüm 39 ilçesinde okulların kapılarını öğrencilere açacağı ve ders başı yapılacağı kesinleşti. Yetkililer, ilerleyen günlerde hava muhalefeti durumuna göre olası yeni değerlendirmelerin yapılabileceğini ancak yarın için durumun olağan seyrinde devam edeceğini belirtti.",
+      "highlights": [
+        "İstanbul'da 8 Aralık Salı günü 39 ilçenin tamamında okullar açık olacak.",
+        "İstanbul Valisi Davut Gül, kar tatili beklentisinin bu aşamada karşılanmadığını duyurdu.",
+        "Olumsuz hava koşulları nedeniyle bugün sadece Çatalca ve Silivri'de eğitime bir gün ara verilmişti."
+      ],
+      "externalUrl": "https://www.ntv.com.tr/turkiye/istanbulda-yarin-okullar-acik-1754399",
+      "publishedAt": "2026-12-07T18:03:33.000Z",
+      "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/son-dakika-bartinda-maden-ocaginda-patlama-iceride-iscilerin-oldugu-bildiriliyor-7716481",
       "headline": "Bartın'da maden ocağında patlama: Bakan Çiftçi 14 yaralı madencinin kurtarıldığını açıkladı",
@@ -604,6 +628,32 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+      "headline": "Paris'te Notre-Dame Katedrali İçin Tartışmalı Yeni Pencereler Tanıtıldı",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/08e1fd5e-f256-11f1-991a-7347ce762d59/w:1024/p:16x9/EN-20261207-162413-162608-CS-01.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/BCCECC77-DAE6-405A-9B99-7B0B266DE2CF",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.173Z",
+      "timeAgo": "2 sa önce",
+      "body": "Fransa Cumhurbaşkanı Emmanuel Macron, Pazartesi günü Paris'teki Notre-Dame Katedrali'nde yeni vitray pencerelerin açılışını gerçekleştirdi. Açılışı yapılan bu yeni pencereler, katedralin simgesel yapısına yapılan son eklemeler arasında yer alıyor. Ancak bu yeni ekleme, kamuoyunda ve sanat çevrelerinde bazı tartışmalara yol açmış durumda. Katedralin genelinde süregelen yenileme ve restorasyon çalışmaları devam ederken, bu pencerelerin eklenmesi dikkat çeken gelişmelerden biri oldu. Yapılan bu değişiklik, ülkedeki ilgili çevrelerin ve vatandaşların gündeminde kendine yer buldu.\n\nSanatçı Claire Tabouret tarafından tasarlanan modern vitray pencereler, katedralde yer alan 19. yüzyıla ait bazı eski camların yerine yerleştiriliyor. Bu modern tasarım tercihi, katedralin tarihi dokusuyla uyumu konusunda farklı görüşlerin ortaya çıkmasına neden oldu. Tasarımları gerçekleştiren sanatçı Claire Tabouret'in eserleri, katedralin iç mekanındaki görsel yapıda belirgin bir yenilik meydana getiriyor. Eski pencerelerin sökülerek yerine bu modern çalışmaların konulması, mimari açıdan tartışılan ana unsurlardan birini oluşturuyor.\n\nEski pencerelerin değiştirilmesine karar verilmesinin ardındaki en dikkat çekici detaylardan biri, bu eski camların 2019 yılında yaşanan büyük yangında hiçbir zarar görmemiş olmasıdır. Yangından sağ çıkan ve tarihi değeri bulunan 19. yüzyıl camlarının, hasar görmemiş olmalarına rağmen kaldırılması kararının alınması eleştirilerin odağında yer alıyor. Birçok kişi ve uzman, zarar görmemiş tarihi unsurların değiştirilmesini sorgularken, bu durum kararın tartışmalı boyutunu daha da artırıyor.\n\nYaşanan bu gelişmelerin ardından Fransa genelinde kamuoyu ve uzmanlar arasında konuyla ilgili görüş ayrılıkları yaşanıyor. Kimi çevreler katedralin modern sanat eserleriyle zenginleştirilmesini olumlu bir adım olarak değerlendirirken, kimileri ise tarihi dokunun ve orijinal 19. yüzyıl unsurlarının korunması gerektiğini savunuyor. Ülke genelindeki bu bölünmüş yapı, kararın sadece mimari değil, aynı zamanda kültürel bir tartışma konusu haline gelmesine yol açtı.\n\nCumhurbaşkanı Emmanuel Macron'un katılımıyla Pazartesi günü gerçekleştirilen açılış töreni, katedralin yenilenme sürecindeki önemli aşamalardan biri olarak kayıtlara geçti. Macron'un bizzat sahada bulunarak pencereleri incelemesi ve açılışı yapması, hükümetin projeye verdiği önemi gösteriyor. Törenle birlikte yeni pencereler resmi olarak görücüye çıkmış ve katedralin ziyaretçilerine sunulan yeni yüzünün bir parçası haline gelmiştir.\n\nNotre-Dame Katedrali, 2019 yılında geçirdiği felaketin ardından uluslararası çapta büyük bir restorasyon sürecinden geçmektedir. Dünyanın dört bir yanından ilgi gören bu tarihi yapıdaki her türlü yenilik, küresel kamuoyu tarafından yakından takip edilmektedir. Claire Tabouret'in modern vitray pencereleri de katedralin yeniden inşa ve ihya sürecindeki en güncel ve en çok konuşulan sanatsal müdahalelerinden biri olarak öne çıkmaktadır.\n\nFransa'da tartışmalara sebep olan bu modern vitray pencerelerin katedralin genel estetiğine ve gelecekteki ziyaretçi deneyimine nasıl bir etki yapacağı önümüzdeki dönemde netleşecektir. Ülkedeki fikir ayrılıklarının devam ettiği bu süreçte, katedralin yönetimi ve projede yer alan sanatçılar atılan adımları savunmaya devam ediyor. Tarihi ve modern unsurların bir arada bulunacağı Notre-Dame Katedrali, kapılarını açmaya hazırlandığı bu yeni dönemde mimari tartışmaların merkezinde kalmayı sürdürüyor.",
+      "highlights": [
+        "Fransa Cumhurbaşkanı Emmanuel Macron, Paris'teki Notre-Dame Katedrali'nde yeni vitray pencerelerin açılışını yaptı.",
+        "Sanatçı Claire Tabouret'in tasarladığı modern pencereler, 19. yüzyıla ait eski camların yerini alıyor.",
+        "Eski pencereler 2019 yılındaki yangında zarar görmemiş olmasına rağmen değiştirilmesi ülkede tartışma yarattı."
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+      "publishedAt": "2026-12-07T15:59:11.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-xml-mrss",
       "headline": "Balochistan'daki Terör Saldırısı, Pakistan'ın Yabancı Yatırım Çabalarını Tehdit Etti",
       "source": "DW English",
@@ -864,6 +914,29 @@
       "externalUrl": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss",
       "publishedAt": "2026-12-07T15:19:54.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss",
+      "headline": "Manchester City'nin Finansal Kural İhlalleri Raporu Yayımlandı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1589487391730-58f20eb2c308?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8Zm9vdGJhbGwlMjByZXBvcnR8ZW58MXwwfHx8MTc5NjY2NjczOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Daniel Norin",
+        "photographerUrl": "https://unsplash.com/@daniel_norin",
+        "unsplashUrl": "https://unsplash.com/photos/white-and-blue-soccer-ball-on-green-grass-field-during-daytime-lBhhnhndpE0"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "Bağımsız komisyon, Manchester City'nin Premier League kurallarını ihlal etmesine ilişkin 958 sayfalık tam raporunu kamuoyuyla paylaştı. Bu kapsamlı rapor, kulübün Premier League kurallarına aykırı hareket ettiği iddialarını ve bu duruma yönelik yürütülen incelemelerin detaylarını içeriyor. Bağımsız komisyon tarafından hazırlanan doküman, toplamda 958 sayfadan oluşuyor ve Manchester City'nin finansal düzenlemelerle ilgili durumunu ayrıntılı bir şekilde ele alıyor. Yayımlanan tam rapor, futbol dünyasında geniş yankı uyandıran soruşturmanın resmi bulgularını gözler önüne seriyor. Raporun içeriği, kulübün lig kurallarına uyumu konusunda atılan adımları ve komisyonun değerlendirmelerini barındırıyor. Konuyla ilgili tüm gelişmeler ve ayrıntılar, yayımlanan bu 958 sayfalık kapsamlı belgede yer alıyor.",
+      "highlights": [
+        "Bağımsız komisyon 958 sayfalık rapor yayımladı",
+        "Manchester City'nin Premier League kural ihlalleri incelendi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss",
+      "publishedAt": "2026-12-07T15:17:09.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -2416,7 +2489,7 @@
         "photographerUrl": "https://unsplash.com/@vruyr",
         "unsplashUrl": "https://unsplash.com/photos/houses-near-snow-mountain-56Q7NasRWrc"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "24 dk önce",
       "body": "Tahran'dan sadece 40 dakikalık bir teleferik yolculuğu mesafesinde bulunan kayak merkezinde sporseverler, deniz seviyesinden yaklaşık 4.000 metre yükseklikteki pistlerde kayak yapıyor. Kaynak metinde yer alan bilgilere göre bu konum, kişilerin iş gününe başlamadan önce kayak yapabilmesine olanak sağlıyor. Tahran yakınlarında yer alan bu tesis, yüksek rakımlı pistleriyle dikkat çekiyor. Ulaşım süresinin teleferikle 40 dakika sürmesi, bölgeye erişimin kısa sürede gerçekleşmesini sağlıyor. Kayak merkezinin sunduğu bu imkan, bölgedeki spor faaliyetlerinin günlük yaşamla birleştirilmesine olanak tanıyor. Haber metninde bu tesisin konumu ve sunduğu olanaklar dışında başka bir ayrıntıya yer verilmemektedir.",
       "highlights": [
@@ -2489,7 +2562,7 @@
         "photographerUrl": "https://unsplash.com/@monk333",
         "unsplashUrl": "https://unsplash.com/photos/a-building-with-a-flag-on-top-of-it-PL8xpcq-P94"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "2 sa önce",
       "body": "Katar Başbakanı ve Dışişleri Bakanı, Amerika Birleşik Devletleri ile sahip olunan ortaklığın İran saldırılarını haklı gösteremeyeceğini belirtti.\n\nYetkili, Katar'ın ABD ile olan ilişkilerinin ve iş birliğinin, ülkeye yönelik herhangi bir İran saldırısı karşısında bir gerekçe oluşturamayacağını vurguladı.\n\nSöz konusu açıklama, bölgesel güvenlik dinamikleri ve Katar ile ABD arasındaki stratejik ortaklık bağlamında gündeme geldi.\n\nKatar yönetimi, bölgesel gerilimler ve saldırılar karşısındaki tutumunu bu değerlendirmeyle açıkça ortaya koymuş oldu.\n\nBölgedeki aktörler arasındaki ilişkiler ve güvenlik endişeleri, yapılan bu üst düzey açıklamanın temel arkaplanını oluşturdu.\n\nAçıklamada, ikili ilişkilerin mahiyetine rağmen dışarıdan gelen saldırıların meşru bir temele dayandırılamayacağının altı çizildi.",
       "highlights": [
@@ -2724,7 +2797,7 @@
         "photographerUrl": "https://unsplash.com/@snowscat",
         "unsplashUrl": "https://unsplash.com/photos/panoramic-view-of-jerusalem-old-city-JRwrVhI3ePM"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "18 dk önce",
       "body": "Jerusalem Daily gazetesinin haberine göre Gadi Eisenkot, Benjamin Netanyahu'nun yerine geçmek için çalışmalara hazırlanıyor. Mevcut durumda Eisenkot, ülkeyi yönetmeye başlayabilmek için hâlâ Knesset'in desteğine ihtiyaç duyuyor. Haberde aktarılan bilgilere göre, Eisenkot'un hükümeti kurma yolundaki hamleleri ve siyasi geleceği bu desteğin sağlanmasına bağlı bulunuyor. Siyasi arenadaki bu gelişmeler ve olası değişiklikler yakından takip ediliyor.",
       "highlights": [
@@ -2836,7 +2909,7 @@
         "photographerUrl": "https://unsplash.com/@aljannatrakin",
         "unsplashUrl": "https://unsplash.com/photos/young-man-in-patterned-jacket-looking-directly-at-camera-CrLbFA-hKNs"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "15 dk önce",
       "body": "İran Dışişleri Bakanı Abbas Arakçi, Al Jazeera televizyonuna değerlendirmelerde bulundu. Yapılan açıklamalara göre Arakçi, bölgenin ne savaş ne de barış durumunda bu şekilde devam edemeyeceğini ifade etti.\n\nBakan Arakçi, ülkesine yönelik uygulanan ablukaların ve yaptırımların, İran'ın izlediği politikanın ve sahip olduğu egemenliğin bir bedeli olduğunu dile getirdi.\n\nAktarılan bilgilere göre röportajda bölgesel duruma dikkat çeken İranlı Bakan, mevcut istikrarsız tablonun sürdürülemez olduğunu vurguladı.\n\nİran Dışişleri Bakanı'nın Al Jazeera'ye yaptığı bu açıklamalar, bölgesel gelişmeler ve Tahran yönetimi üzerindeki dış baskılara ilişkin mesajlar içerdi.\n\nKaynak metinde, söz konusu röportajın diğer detaylarına veya taraflar arası olası diplomatik adımlara yer verilmedi.\n\nBakan Arakçi'nin ifadeleri, mevcut ambargo ve kısıtlamaların Tahran yönetimi tarafından nasıl değerlendirildiğini ortaya koydu.",
       "highlights": [
@@ -3100,7 +3173,7 @@
         "photographerUrl": "https://unsplash.com/@pixie_wee",
         "unsplashUrl": "https://unsplash.com/photos/brown-and-white-house-g1_qduahbDg"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "21 dk önce",
       "body": "Robert Mugabe'nin hükümeti, Matabeleland bölgesinde binlerce kişinin öldürüldüğü iddialarını yıllar boyunca reddetti. Gukurahundi döneminde ne yaşandığına dair sorular, bu tarihsel olayların karanlık yönlerini yeniden gündeme getiriyor. Yaşanan kayıplar ve katliam iddiaları, bölge halkı üzerinde derin izler bırakmaya devam ediyor.\n\nGeçmişte yaşanan bu olaylar, resmi makamlar tarafından uzun süre sessizlikle karşılandı ve inkâr edildi. Hükümetin tutumu, mağdur ailelerin ve insan hakları savunucularının gerçeği arama çabalarını engelledi. Gukurahundi olarak bilinen bu dönemin karanlıkta kalan yönleri, uluslararası alanda da tartışma konusu olmayı sürdürüyor.\n\nMatabeleland'de binlerce kişinin hayatını kaybetmesine yol açan olayların detayları, dönemin baskıcı politikalarının bir parçası olarak değerlendiriliyor. Robert Mugabe yönetimi altındaki bu süreç, ülkenin yakın tarihindeki en tartışmalı ve acı verici bölümlerden biri olarak kayıtlara geçti. Konuyla ilgili resmi açıklamalar ve raporlar, yaşanan trajedinin boyutlarını gözler önüne sermeye devam ediyor.",
       "highlights": [
@@ -3172,7 +3245,7 @@
         "photographerUrl": "https://unsplash.com/@koorwayne",
         "unsplashUrl": "https://unsplash.com/photos/elderly-woman-wearing-a-headscarf-and-traditional-clothing-iJfXmdyniKM"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "19 dk önce",
       "body": "Somali'nin güneyinde yer alan Baidoa şehrinde kontrolü ele geçirmek amacıyla çatışmalar çıktığı bildirildi.\n\nRakip güçlerin karşı karşıya geldiği bu çatışmalar sonucunda en az sekiz kişinin yaralandığı kaydedildi.\n\nYaşanan olayların ardından bölgedeki gerginliğin ve çatışma ortamının devam ettiği aktarıldı.\n\nŞehrin kontrolünü sağlamak için taraflar arasında yaşanan mücadelenin detayları ise henüz sınırlı tutuluyor.\n\nBölgeden aktarılan ilk bilgilere göre, çatışmalarda yaralananların sayısı en az sekiz olarak açıklandı.\n\nGüvenlik güçleri ve rival (rakip) güçler arasındaki bu mücadelenin kentin genel durumunu nasıl etkileyeceği yakından takip ediliyor.",
       "highlights": [
@@ -3384,7 +3457,7 @@
         "photographerUrl": "https://unsplash.com/@titusdale",
         "unsplashUrl": "https://unsplash.com/photos/a-large-group-of-people-holding-a-green-banner-mEHlWwPySfk"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "1 sa önce",
       "body": "Londra'da bir araya gelen protestocular, yapay zeka teknolojilerine yönelik daha fazla denetim yapılması çağrısında bulundu. Göstericiler, yapay zekanın iş imkanlarını ortadan kaldırabileceği yönündeki endişelerini dile getirdiler. Yapılış amaçları arasında yaşam kalitesinin düşmesine yol açma ihtimali de yer alan bu teknolojik gelişmeler, katılımcılar tarafından kaygıyla karşılandı. Eylemciler, yapay zekanın etkileri konusunda seslerini duyurmak için Londra'da toplandı.",
       "highlights": [
@@ -3758,7 +3831,7 @@
         "photographerUrl": "https://unsplash.com/@vourou",
         "unsplashUrl": "https://unsplash.com/photos/a-building-with-columns-and-a-flag-on-top-aiRtQ5dQP3s"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "59 dk önce",
       "body": "Yunanistan Başbakanı Kyriakos Mitsotakis, Avrupalı ülkelerin kendi güvenliklerinin sorumluluğunu üstlenmeleri gerektiği yönündeki baskılar konusunda eski ABD Başkanı Donald Trump'ın haklı olduğunu belirtti. Mitsotakis, Trump'ın Avrupa'yı kendi savunma harcamalarını finanse etmeye çağırmasının yerinde bir yaklaşım olduğunu ifade etti. Yapılan bu açıklama, Avrupalı liderlerin kendi savunma kapasitelerini artırma tartışmalarının sürdüğü bir dönemde geldi.",
       "highlights": [
@@ -3782,7 +3855,7 @@
         "sourceName": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "10 dk önce",
       "body": "Binlerce kişi, ölümcül saldırının birinci yıl dönümüne günler kala, Yahudi bayramı Hanuka sırasında Sidney'deki Bondi Beach'te bir araya geldi. Pazar günü gerçekleştirilen ve \"We Are One - From Darkness to Light\" adını taşıyan etkinlik, topluluğu bir araya getirerek kurbanları onurlandırmayı ve Yahudi gururuyla birlik ve direnç içinde durmayı amaçladı.\n\nAvustralya'da yaklaşık otuz yıldır yaşanan en ölümcül toplu silahlı saldırı olma özelliğini taşıyan 14 Aralık 2025 tarihindeki saldırıda, 10 yaşında bir kız çocuk dahil 15 kişi hayatını kaybetmişti. Olayın ardından yaralanan 16. bir kişi ise geçtiğimiz ay yaşamını yitirdi.\n\nDüzenleyiciler, gerçekleştirilen bu festivalin Avustralya tarihindeki en büyük Yahudi etkinliklerinden biri olmasını umut ettiklerini ifade ettiler.\n\nAnma etkinliği, kurbanların anılması ve toplumun birliğinin vurgulanması amacıyla planlandı ve binlerce katılımcıyı Bondi Beach'te buluşturdu.\n\nSaldırının yıl dönümüne yaklaşırken düzenlenen bu toplumsal buluşma, Avustralya genelinde geniş yankı uyandıran trajedinin kurbanlarının unutulmadığını gösterdi.\n\nEtkinlik, karanlıktan aydınlığa geçiş temasıyla organize edilerek topluluk üyelerine dayanışma mesajı verdi.",
       "highlights": [
@@ -4683,7 +4756,7 @@
         "photographerUrl": "https://unsplash.com/@willianjusten",
         "unsplashUrl": "https://unsplash.com/photos/birds-eye-photography-of-white-boat-g5FyZvIzUS4"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "21 dk önce",
       "body": "İran tarafından yayımlanan video kaydında, Hürmüz Boğazı üzerinde düşen bir F-16 savaş uçağının pilotunu kurtarmak amacıyla kullanılan ABD yapımı drona ait olduğu belirtilen görüntülere yer verildi. Açıklanan bu gelişmeler doğrultusunda, İran'ın söz konusu insansız deniz aracını ele geçirdiği bilgisi paylaşıldı. Olayın detayları ve yaşandığı ana ilişkin video kanıtları, İran makamları tarafından kamuoyuyla paylaşıldı. Paylaşılan görüntülerde, ABD üretimi olduğu ifade edilen dron teknenin kurtarma operasyonunda kullanıldığına dair iddialar aktarıldı. Bölgede yaşanan bu olayla ilgili olarak taraflardan gelen sınırlı bilgiler, İran'ın açıklamaları ve sunulan video materyali çerçevesinde şekillendi. Konuya ilişkin başka herhangi bir ayrıntı veya resmi makamların ek açıklaması kaynak metinde yer almadı.",
       "highlights": [
@@ -5155,7 +5228,7 @@
         "photographerUrl": "https://unsplash.com/@jannerboy62",
         "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-v3F5gFBRwCA"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "40 dk önce",
       "body": "Fort Hood saldırganı Nidal Hasan'ın infazına iki gazeteci katıldı. Gazeteciler, infaz sürecini gerçeküstü ve neredeyse tamamen sessiz bir olay olarak tanımladılar. İnfazın detaylarına ve gerçekleşme biçimine ilişkin başka herhangi bir resmi açıklama veya ek ayrıntı kaynak metinde yer almadı. Olayın tanıkları olan gazetecilerin aktardığı bu izlenimler, infaz ortamının sessiz atmosferine dikkat çekti. Bu durum, olayın izleyiciler üzerindeki etkisini yansıtan sınırlı bilgiler arasında yer aldı. Kaynak metinde infazın tarihi, yeri veya diğer katılımcılara dair başka bir bilgi bulunmamaktadır. Haber, yalnızca bu iki gazetecinin gözlemlerine ve tanıklıklarına dayanmaktadır.",
       "highlights": [
@@ -5490,7 +5563,7 @@
         "photographerUrl": "https://unsplash.com/@spinnn",
         "unsplashUrl": "https://unsplash.com/photos/the-white-house-stands-with-people-gathered-nearby-NCk5A_CkrRc"
       },
-      "videoEmbedAttemptedAt": "2026-12-07T12:01:39.405Z",
+      "videoEmbedAttemptedAt": "2026-12-07T18:04:18.086Z",
       "timeAgo": "1 sa önce",
       "body": "Mike Waltz, yeni Beyaz Saray'daki görevine hazırlanırken Başkan Donald Trump için bir 'fighter' olacağını belirtti. Waltz, yaptığı açıklamada bu ifadeleri kullanarak yeni dönemdeki duruşunu vurguladı. Kaynak metinde yer alan bu bilgiler, Waltz'un Beyaz Saray'daki rolüne yönelik yaklaşımını ortaya koymaktadır. Haber detayları, sağlanan sınırlı kaynak metin ile sınırlı kalmaktadır.",
       "highlights": [
@@ -21044,78 +21117,6 @@
       "externalUrl": "https://www.yenisafak.com/gundem/meb-sozlesmeli-egitim-personeli-basvurusu-nasil-yapilir-e-devlet-mebakbis-basvuru-ekrani-ve-tarihleri-4878206",
       "publishedAt": "2026-11-30T18:10:31.000Z",
       "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.yenisafak.com/hayat/hafizanin-140inci-bolumu-yayinda-turkistanin-yuz-yillik-takvimi-4878201",
-      "headline": "Hafıza'nın 140'ıncı bölümü yayında: Türkistan'ın yüz yıllık takvimi ve İmamoğlu diploması tartışması",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://img.piri.net/piri/ys/img/2026/11/30/62f6b4a1-hafizanin-140inci-bolumu-yayinda-turkistanin-yuz.webp",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Yeni Şafak",
-        "sourceUrl": "https://www.yenisafak.com/hayat/hafizanin-140inci-bolumu-yayinda-turkistanin-yuz-yillik-takvimi-4878201"
-      },
-      "timeAgo": "4 dk önce",
-      "body": "Hafıza programının 140'ıncı bölümü yayına girerken, program kapsamında Türkistan'ın yüz yıllık takvimi ele alındı. Öte yandan güncel siyaset gündeminde, Ekrem İmamoğlu’nun Belçika’daki Vrije Universiteit Brussel Üniversitesinden aldığı öne sürülen İşletme Ekonomisi diploması tartışma konusu oldu.\n\nAvukat Müge Özarmağan, söz konusu Belçika diplomasının Türkiye’de hiçbir hukuki geçerliliğinin bulunmadığını kamuoyuna açıkladı. Özarmağan, üç yıllık normal sürece sahip olan lisans programının yaklaşık bir yıl gibi kısa bir sürede tamamlanmış olmasını dikkat çekici buldu.\n\nAvukat Özarmağan sorgulamasında, Ekrem İmamoğlu’nun cezaevinde tutukluyken bu eğitim sürecini nasıl yürüttüğünü ve derslere katılım sağladığını da gündeme getirdi. \n\nAçıklamada, İstanbul Üniversitesi diplomasının iptal edilmesinin, Belçika diplomasının da hukuki dayanağını tamamen ortadan kaldırdığı özellikle vurgulandı.\n\nÖzarmağan, Yükseköğretim Kurulu'nun (YÖK) da hukuken bu yabancı diplomayı tanıyamayacağını ve denklik veremeyeceğini ifade etti.\n\nKonuya ilişkin değerlendirmelerini sürdüren Özarmağan, açıklamasını Ekrem İmamoğlu’na yönelik ironik ifadeler kullanarak sonlandırdı. Program ve tartışmalar 30 Kasım 2026 tarihinde kamuoyunun gündeminde yer aldı.",
-      "highlights": [
-        "Ekrem İmamoğlu'nun Belçika'daki üniversiteden aldığı öne sürülen diplomanın Türkiye'de hukuki geçerliliği olmadığı açıklandı.",
-        "Avukat Müge Özarmağan, 3 yıllık lisans programının yaklaşık 1 yılda tamamlanmasını ve tutukluluk sürecindeki eğitimi sorguladı.",
-        "İstanbul Üniversitesi diplomasının iptal edilmesinin Belçika diplomasının dayanağını ortadan kaldırdığı ve YÖK'ün bu diplomayı tanıyamayacağı belirtildi."
-      ],
-      "externalUrl": "https://www.yenisafak.com/hayat/hafizanin-140inci-bolumu-yayinda-turkistanin-yuz-yillik-takvimi-4878201",
-      "publishedAt": "2026-11-30T18:00:09.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
-      "headline": "Ukrayna uzlaşıya hazır olduğunu, Rusya lideri Putin'in ise olmadığını açıkladı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1620607035670-a57878a8f074?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8Vm9sb2R5bXlyJTIwWmVsZW5za3l5fGVufDF8MHx8fDE3OTYwNjMwNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Levi Meir Clancy",
-        "photographerUrl": "https://unsplash.com/@levimeirclancy",
-        "unsplashUrl": "https://unsplash.com/photos/man-in-green-and-brown-camouflage-jacket-wearing-green-cap-sitting-on-brown-wooden-chair-FhLWOzSMus8"
-      },
-      "videoEmbedAttemptedAt": "2026-12-07T14:44:21.659Z",
-      "timeAgo": "26 dk önce",
-      "body": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ülkesinin bir uzlaşmaya varmaya hazır olduğunu belirtti.\n\nZelenskiy, buna karşılık Rusya Devlet Başkanı Vladimir Putin'in aynı tutum içinde olmadığını ifade etti.\n\nKaynak metinde, söz konusu uzlaşı arayışının detaylarına veya olası müzakere başlıklarına yer verilmedi.\n\nİki liderin tutumlarındaki bu ayrılığın arka planına dair başka bir ayrıntı paylaşılmadı.\n\nAçıklama, mevcut durum itibarıyla tarafların pozisyonlarındaki farklılığı ortaya koydu.",
-      "highlights": [
-        "Ukrayna Devlet Başkanı Volodimir Zelenskiy uzlaşıya hazır olduğunu söyledi",
-        "Zelenskiy, Rusya lideri Putin'in uzlaşıya hazır olmadığını belirtti"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
-      "publishedAt": "2026-11-30T17:58:57.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/son-dakika-chp-kurultayi-davasinda-gerekceli-karar-aciklandi-3499656",
-      "headline": "CHP Kurultayı Davasında Gerekçeli Karar Açıklandı",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b0d8e9c23710802fb06753a.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/turkiye/son-dakika-chp-kurultayi-davasinda-gerekceli-karar-aciklandi-3499656"
-      },
-      "timeAgo": "şimdi",
-      "body": "Cumhuriyet Halk Partisi'nin (CHP) 38'inci Olağan Kurultayı'na ilişkin hukuki süreçte yeni bir aşamaya geçildi. Kamuoyunda geniş yankı uyandıran ve aralarında Ekrem İmamoğlu'nun da adının geçtiği davada merakla beklenen gerekçeli karar taraflarla ve kamuoyuyla paylaşıldı. 30 Kasım 2026 tarihinde saat 17:55 itibarıyla duyurulan ve kısa sürede günün en önemli gündem maddelerinden biri haline gelen kararın ayrıntıları, dava dosyasındaki tespitleri gözler önüne serdi.\n\nDHA kaynaklı bilgilere göre, söz konusu dava kapsamında Ekrem İmamoğlu'nun da aralarında bulunduğu toplam 9 sanık yargılandı. Yargılama sonucunda mahkeme, bu 9 sanığın her birini 2 yıl 1'er ay hapis cezasına mahkum etti. Açıklanan gerekçeli kararla birlikte, bu cezaların verilmesine gerekçe gösterilen somut deliller ve mahkemenin hukuki değerlendirmeleri de netlik kazanmış oldu.\n\nGerekçeli kararda, davanın merkezinde yer alan olayların mahiyeti detaylı bir şekilde aktarıldı. Kararda yer alan tespitlere göre, Ekrem İmamoğlu'nun organizasyonunda hareket eden sanıkların kurultay sürecinde belirli bir strateji izlediği ifade edildi. Bu doğrultuda, Özgür Özel'in genel başkan seçilmesini sağlamak amacıyla delege iradesine etki edilmeye çalışıldığına dikkat çekildi.\n\nMahkemenin gerekçeli kararında, oylamaya hile karıştırıldığı yönündeki iddiaların sabit görüldüğü vurgulandı. Delegelerin oylarını etkilemek amacıyla çeşitli maddi menfaatlerin devreye sokulduğu, kararda açıkça ifade edilen hususlar arasında yer aldı. Bu kapsamda delegelere nakit para teklif edildiği ve verildiği yönündeki tespitler karara yansıdı.\n\nMaddi menfaatler arasında nakit paranın yanı sıra teknolojik cihazların da bulunduğu belirtildi. Kararda, delegelere telefon ve tablet gibi hediye ve menfaatlerin sağlandığına dair bulgulara yer verildi. Ayrıca konut temini ve alışveriş kartı dağıtımı gibi unsurların da oylamaya hile karıştırılması sürecinde kullanıldığı kaydedildi.\n\nSadece doğrudan hediye ve nakit parayla sınırlı kalmayan iddialar, gerekçeli kararda daha geniş bir ekonomik ve idari çerçevede ele alındı. Kararda, belediyeler üzerinden sağlanan menfaatlere de dikkat çekildi. Belediyelerde işe alım süreçlerinin ve çeşitli ihalelerin, delege iradesini etkilemek amacıyla birer araç olarak kullanıldığı belirtildi.\n\nAçıklanan gerekçeli kararın ardından hukuki sürecin nasıl ilerleyeceği ve tarafların atacağı adımlar yakından takip ediliyor. Mahkemenin 9 sanık hakkında kurduğu hüküm ve gerekçelerinde yer verdiği bu tespitler, CHP'nin 38'inci Olağan Kurultayı'na gölge düşüren iddiaların yargı önündeki resmi değerlendirmesini oluşturuyor. Gelişmeler kamuoyu tarafından izlenmeye devam ediyor.",
-      "highlights": [
-        "CHP'nin 38'inci Olağan Kurultayı davasında gerekçeli karar açıklandı.",
-        "Aralarında Ekrem İmamoğlu'nun da bulunduğu 9 sanık 2 yıl 1'er ay hapis cezasına çarptırıldı.",
-        "Kararda, delegelere para, telefon, tablet, konut ve alışveriş kartı verilerek oylamaya hile karıştırıldığı belirtildi."
-      ],
-      "externalUrl": "https://www.cnnturk.com/turkiye/son-dakika-chp-kurultayi-davasinda-gerekceli-karar-aciklandi-3499656",
-      "publishedAt": "2026-11-30T17:56:31.000Z",
-      "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr"
     }
