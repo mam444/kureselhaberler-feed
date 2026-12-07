@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-06T21:12:10.114Z",
+  "updatedAt": "2026-12-07T02:33:48.681Z",
   "usdTry": {
-    "price": 50.9681,
-    "changePct": 0.08758235392304661,
-    "quoteAt": "2026-12-06T21:12:08.000Z",
+    "price": 51.0129,
+    "changePct": 0.09909266439571045,
+    "quoteAt": "2026-12-07T02:33:47.000Z",
     "stale": false
   },
   "eurTry": {
-    "price": 55.157,
-    "changePct": 0.012148619318471601,
-    "quoteAt": "2026-12-06T21:08:09.000Z",
+    "price": 55.1579,
+    "changePct": -0.010514160580237897,
+    "quoteAt": "2026-12-07T02:33:45.000Z",
     "stale": false
   },
   "goldGramTry": {
-    "price": 6199.551708315773,
-    "changePct": 0,
-    "quoteAt": "2026-12-04T21:59:58.000Z",
-    "stale": true
+    "price": 6224.682231344633,
+    "changePct": 0.3171834113075886,
+    "quoteAt": "2026-12-07T02:23:43.000Z",
+    "stale": false
   },
   "bist100": {
     "price": 10922.46,
