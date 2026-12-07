@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-07T18:05:39.318Z",
+  "generatedAt": "2026-12-07T18:15:22.611Z",
   "articles": [
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/istanbulda-yarin-okullarda-egitim-ogretime-devam-edilecek/4150976",
+      "headline": "İstanbul'da yarın okullarda eğitim öğretime devam edilecek",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/07/thumbs_b_c_74f14e84e923748d759d25661807be4e.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/istanbulda-yarin-okullarda-egitim-ogretime-devam-edilecek/4150976"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "İstanbul Valisi Davut Gül tarafından yapılan açıklamaya göre, meteorolojik veriler dikkate alınarak kent genelindeki okulların durumu değerlendirildi. Alınan karar doğrultusunda, yarın İstanbul'un 39 ilçesinin tamamında eğitim öğretime devam edileceği ve okulların açık bulundurulacağı bildirildi.",
+      "highlights": [
+        "İstanbul'da yarın tüm ilçelerde okullar açık olacak",
+        "Vali Davut Gül kararın meteorolojik verilere göre alındığını bildirdi",
+        "39 ilçede eğitim öğretime devam edilecek"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/istanbulda-yarin-okullarda-egitim-ogretime-devam-edilecek/4150976",
+      "publishedAt": "2026-12-07T18:07:24.000Z",
+      "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ntv.com.tr/turkiye/istanbulda-yarin-okullar-acik-1754399",
       "headline": "İstanbul'da Yarın Tüm Okullar Açık Kalacak",
@@ -654,6 +678,32 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+      "headline": "Heavy rains in Ecuador unleash deadly landslide and floods",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/e7fcd524-f254-11f1-9e87-bb901a9e300d/w:1024/p:16x9/EN-20261207-161615-161731-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/A4053D8B-95B7-49FF-980B-698FF43B2F59",
+      "videoEmbedAttemptedAt": "2026-12-07T18:14:31.205Z",
+      "timeAgo": "2 sa önce",
+      "body": "A severe landslide triggered by heavy rains in northwest Ecuador resulted in the tragic loss of at least five children from the same family in the rural community of Nuevo Israel. The incident occurred when the downpour caused the slope to give way, burying the family’s home. Rescue teams were able to reach and evacuate other members of the family who survived the collapse.\n\nLocal authorities confirmed that the landslide was directly linked to the intense rainfall that had been affecting the region for several days. The sudden collapse of the hillside left the victims’ dwelling completely submerged, making rescue operations extremely challenging.\n\nEmergency crews responded promptly to the scene, conducting search and rescue operations in the affected area. While they managed to locate and evacuate several family members, the five children who had been inside the house at the time of the collapse could not be saved.\n\nThe incident highlights the vulnerability of rural communities in Ecuador to natural hazards, especially during periods of intense precipitation. Authorities are urging residents in similar high‑risk zones to remain vigilant and to follow any evacuation orders issued by local officials.\n\nThe government has pledged to investigate the circumstances surrounding the landslide and to assess whether additional measures are needed to prevent future tragedies in the region.\n\nFamilies and community members in Nuevo Israel are mourning the loss of their loved ones, while local officials continue to provide support and assistance to those affected by the disaster.\n\nThe event has drawn attention to the broader issue of climate‑related hazards in Ecuador, prompting discussions about infrastructure resilience and disaster preparedness.\n\nIn the wake of the tragedy, emergency services are reviewing their response protocols to ensure that future incidents can be managed more effectively, potentially saving lives in similar situations.\n\nThe Ecuadorian government has called for international cooperation to strengthen disaster response capabilities and to share best practices in mitigating the impacts of extreme weather events.\n\nThe community’s resilience will be tested as they work to rebuild and recover from the devastating landslide, with support from both national authorities and international aid organizations.\n\nThe incident serves as a stark reminder of the human cost of natural disasters and the importance of proactive measures to safeguard vulnerable populations.",
+      "highlights": [
+        "At least five children died in a landslide in Nuevo Israel",
+        "Heavy rains triggered the collapse of the hillside",
+        "Rescue teams evacuated other family members"
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
+      "publishedAt": "2026-12-07T15:56:58.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
       "id": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-xml-mrss",
       "headline": "Balochistan'daki Terör Saldırısı, Pakistan'ın Yabancı Yatırım Çabalarını Tehdit Etti",
       "source": "DW English",
@@ -1179,6 +1229,29 @@
       "externalUrl": "https://www.france24.com/en/tv-shows/perspective/20261207-ukraine-has-to-have-its-own-on-the-ground-independent-voice-the-kyiv-independent",
       "publishedAt": "2026-12-07T14:48:05.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions?traffic_source=rss",
+      "headline": "Barcelona ile Manchester City Şampiyonlar Ligi'nde Karşılaşıyor",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1614632537190-23e4146777db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8Y2hhbXBpb25zJTIwbGVhZ3VlJTIwZm9vdGJhbGx8ZW58MXwwfHx8MTc5NjY2NzMyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Janosch Jost",
+        "photographerUrl": "https://unsplash.com/@janoschphotos",
+        "unsplashUrl": "https://unsplash.com/photos/white-and-blue-soccer-ball-on-green-grass-field-vKk7thmr9Mc"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "Barcelona ve Manchester City, Şampiyonlar Ligi tarihinde yalnızca yedinci kez karşı karşıya gelmeye hazırlanıyor. Bu önemli mücadele, teknik direktörler Hansi Flick ile Enzo Maresca'yı karşı karşıya getirecek. Karşılaşma öncesinde iki takımın durumu ve hazırlıkları futbolseverler tarafından yakından takip ediliyor. Maçın detayları ve yaşanacak taktiksel mücadele, turnuvanın bu aşamasındaki heyecanı artırıyor. Her iki ekip de sahadan galibiyetle ayrılmak için sahaya çıkacak. Bu dev randevu, Avrupa futbolunun en üst düzey organizasyonunda dikkat çeken eşleşmeler arasında yer alıyor.",
+      "highlights": [
+        "Barcelona ve Manchester City Şampiyonlar Ligi'nde yedinci kez karşılaşıyor.",
+        "Hansi Flick ile Enzo Maresca bu maçta rakip oluyor."
+      ],
+      "externalUrl": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions?traffic_source=rss",
+      "publishedAt": "2026-12-07T14:47:23.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -21093,30 +21166,6 @@
       "externalUrl": "https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig",
       "publishedAt": "2026-11-30T18:22:19.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.yenisafak.com/gundem/meb-sozlesmeli-egitim-personeli-basvurusu-nasil-yapilir-e-devlet-mebakbis-basvuru-ekrani-ve-tarihleri-4878206",
-      "headline": "MEB'den akademi merkezlerine yeni kadro: Öğretim üyeleri ve öğretmenler için başvuru şartları belli oldu",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://img.piri.net/piri/ys/img/2026/11/30/c72a95ed-mebden-akademi-merkezlerine-yeni-kadro-ogretim.webp",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Yeni Şafak",
-        "sourceUrl": "https://www.yenisafak.com/gundem/meb-sozlesmeli-egitim-personeli-basvurusu-nasil-yapilir-e-devlet-mebakbis-basvuru-ekrani-ve-tarihleri-4878206"
-      },
-      "timeAgo": "14 dk önce",
-      "body": "Milli Eğitim Bakanlığı, Milli Eğitim Akademisi bünyesinde faaliyet gösteren eğitim ve uygulama merkezlerinde değerlendirilmek üzere toplam 450 sözleşmeli eğitim personelinin istihdam edileceğini açıkladı. Yayımlanan resmi kılavuza göre, personel alımı süreci için belirlenen tarihler ve esaslar netleşti.\n\nAdayların başvuru işlemlerini 1-4 Aralık 2026 tarihleri arasında gerçekleştireceği bildirildi. Başvuruların elektronik ortamda ve belirlenen takvim doğrultusunda tamamlanması öngörülüyor.\n\nAlınacak toplam 450 sözleşmeli eğitim personelinin kadro dağılımı da kılavuzda yer aldı. Buna göre, istihdam edilecek kişilerden 355'inin Milli Eğitim Bakanlığı kadrolarından, 95'inin ise öğretim üyesi kadrolarından karşılanacağı belirtildi.\n\nÖğretim üyesi kadroları için yapılacak başvurularda adayların unvan şartını sağlaması gerekiyor. Bu kapsamda profesör, doçent ve doktor öğretim üyesi unvanlarına sahip olanlar başvuru hakkından yararlanabilecek.\n\nMilli Eğitim Bakanlığı kadrolarında görev yapan personelin başvuruları için de akademik ve mesleki kriterler belirlendi. Bakanlık bünyesinde çalışıp doktora veya daha üst akademik unvana sahip olanlar ile uzman öğretmen ve başöğretmen unvanını taşıyanlar başvuru yapabilecek.\n\nBaşvuru işlemlerinin yürütüleceği internet adresi ve yöntem de duyuruldu. Adaylar, 2026-2027 Yılı Milli Eğitim Akademisi Sözleşmeli Eğitim Personeli İstihdamına İlişkin Kılavuz çerçevesinde başvurularını e-Devlet kullanıcı adı ve şifresiyle \"https://mebakbis.meb.gov.tr/basvuru\" adresi üzerinden iletecek.\n\nBaşvuru aşamasında kadro türlerine göre çeşitli tercih ve kaynak sınırlamalarının uygulanacağı ifade edildi. Öğretim üyesi kadrolarından başvuru yapacak adayların, görev alabilecekleri eğitim ve uygulama merkezlerinden yalnızca birini tercih edebileceği kaydedildi. Bakanlık kadrolarında görev yapan adayların ise yalnızca bir istihdam kaynağından başvuru yapabileceği açıklandı.\n\nÖğretim üyesi kadrolarından yapılacak personel alımlarında aday belirleme sürecinin farklı yürütüleceği bildirildi. Bu kapsamda adayların, Millî Eğitim Akademisi Akademik Kurulunun teklif ettiği isimler arasından bakan tarafından belirleneceği ifade edildi.\n\nBakanlık kadrolarından başvuran adaylar için ise farklı bir değerlendirme sürecinin işletileceği aktarıldı. Bu gruptaki adayların Eğitim Personeli Değerlendirme Formu üzerinden yapılacak değerlendirme sonucuna göre belirleneceği, bu değerlendirme sonrasında ise ilan edilen kontenjanın üç katı kadar adayın sözlü sınava çağrılacağı bilgisi verildi.",
-      "highlights": [
-        "Milli Eğitim Akademisi bünyesinde 450 sözleşmeli eğitim personeli istihdam edilecek.",
-        "Başvurular 1-4 Aralık 2026 tarihleri arasında e-Devlet üzerinden alınacak.",
-        "Kadro dağılımının 355'i MEB kadrolarından, 95'i öğretim üyesi kadrolarından olacak."
-      ],
-      "externalUrl": "https://www.yenisafak.com/gundem/meb-sozlesmeli-egitim-personeli-basvurusu-nasil-yapilir-e-devlet-mebakbis-basvuru-ekrani-ve-tarihleri-4878206",
-      "publishedAt": "2026-11-30T18:10:31.000Z",
-      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     }
