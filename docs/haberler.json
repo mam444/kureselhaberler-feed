@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-08T15:07:13.775Z",
+  "generatedAt": "2026-12-08T15:15:39.567Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-suriye-cumhurbaskani-ahmed-sara-ile-gorustu-7717442",
+      "headline": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile görüştü",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b181b6c593a0c3b3e492650.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-suriye-cumhurbaskani-ahmed-sara-ile-gorustu-7717442"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile bir telefon görüşmesi gerçekleştirdi. İletişim Başkanlığı tarafından paylaşılan bilgilere göre, görüşme kapsamında ikili ilişkiler ve bölgesel gelişmeler ele alındı.\n\nCumhurbaşkanı Erdoğan, görüşmede Suriye devriminin ikinci yıl dönümünü tebrik etti. Türkiye'nin geçmişte olduğu gibi gelecekte de ülkelerine sahip çıkan kardeş Suriye halkının yanında olmayı sürdüreceğini vurguladı.\n\nErdoğan, Suriye'nin yeniden ayağa kalkma gayretlerini takdirle karşıladıklarını dile getirdi. Ayrıca süreç içerisinde tahriklere karşı sağduyuyla hareket etmenin önemine dikkat çekti.\n\nGörüşmenin içeriğine dair Cumhurbaşkanlığı İletişim Başkanlığı tarafından sağlanan ayrıntılar bu bilgilerle sınırlı kalırken, temasın diğer detaylarına yer verilmedi.",
+      "highlights": [
+        "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefon görüşmesi yaptı.",
+        "Erdoğan, Suriye devriminin ikinci yıl dönümünü tebrik etti.",
+        "Türkiye'nin Suriye halkının yanında yer almayı sürdüreceği belirtildi."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-suriye-cumhurbaskani-ahmed-sara-ile-gorustu-7717442",
+      "publishedAt": "2026-12-08T15:08:56.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis",
+      "headline": "Almanya'da aşırı sağ, Nazi döneminden bu yana ilk kez bir eyaleti yönetmeye hazırlanıyor",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/01c2fcb2-f319-11f1-af06-6f4f4903fd92/w:1024/p:16x9/AfD-thumbnail.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis"
+      },
+      "videoEmbedAttemptedAt": "2026-12-08T15:14:26.340Z",
+      "timeAgo": "7 dk önce",
+      "body": "Almanya'da aşırı sağcı parti müttefiki veya adayı üzerinden önemli bir siyasi gelişmeye sahne oldu. Alternatif için Almanya (AfD) partisinin adayı Ulrich Siegmund, Salı günü doğudaki Saksonya-Anhalt eyaletinde başbakan olarak seçildi. Bu seçim sonucunun ardından, Nazi döneminden bu yana ilk kez Alman eyaletlerinden biri aşırı sağcı bir parti tarafından yönetilmiş olacak. Gelişme, ülkenin siyasi tarihinde son dönemin en dikkat çeken olayları arasında yer alıyor.",
+      "highlights": [
+        "AfD adayı Ulrich Siegmund Saksonya-Anhalt başbakanı seçildi.",
+        "Seçim, Nazi döneminden beri bir Alman eyaletinde ilk kez aşırı sağın yönetime gelmesini sağladı."
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis",
+      "publishedAt": "2026-12-08T15:07:15.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders",
+      "headline": "Ebola in the DRC: how a rare strain spread beyond its borders",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/df14a1be-cf39-11f1-872b-4d317af013fd/w:1024/p:16x9/2026-10-22T140653Z-588759255-RC2D8OAXHDGQ-RTRMADP-3-HEALTH-EBOLA-NIGERIA.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "The Democratic Republic of Congo (DRC) has been grappling with a severe Ebola outbreak that began in the first half of 2026 and has since spread to neighboring countries and even reached distant shores. The outbreak, which started in the eastern provinces of Ituri, North Kivu and South Kivu, is caused by the rare Bundibugyo strain of the virus, a variant that has not been seen in the region for decades.\n\nThe first cases were reported on 14 May 2026, and by the end of the year the virus had infected more than 12,000 people and claimed over 6,000 lives. The numbers are rising at record levels, making this the second‑largest Ebola outbreak on record worldwide. The DRC’s health authorities and international partners have struggled to contain the spread due to a combination of factors: ongoing armed conflict, limited humanitarian access, shortages of medical supplies, and poor coordination among agencies.\n\nWithin weeks of the initial outbreak, the virus crossed borders into Uganda and Kenya. Health officials in those countries reported isolated cases, but no large‑scale outbreaks occurred. The virus also reached Nigeria, where a case was confirmed on 22 October 2026 in Lagos. The case was linked to a traveler who had recently returned from the DRC. In France, a health worker who had participated in a humanitarian mission from the DRC tested positive, but the case did not spark a wider outbreak.\n\nEast Africa has since brought the virus under control, thanks in part to coordinated surveillance, rapid response teams and community engagement. However, the situation in eastern DRC remains critical. The region is still beset by armed conflict, which hampers the delivery of essential supplies and the deployment of medical teams. Humanitarian organizations report that many areas remain inaccessible, and the lack of reliable transportation infrastructure has slowed the distribution of vaccines and personal protective equipment.\n\nThe Bundibugyo strain is notable for its rapid spread. Public health officials in Kinshasa have warned that the virus is moving faster than any previous outbreak in the DRC. The strain’s genetic makeup appears to allow it to transmit more efficiently, raising concerns about the potential for future outbreaks in other parts of the world.\n\nIn response to the crisis, the DRC government has launched a vaccine trial targeting the Bundibugyo strain. The trial aims to evaluate the efficacy of a new vaccine candidate that could provide protection against this particular variant. The initiative is part of a broader effort to develop a comprehensive vaccination strategy that can be deployed quickly in future outbreaks.\n\nExperts from across Africa have weighed in on the situation. In Kinshasa, conservation leader and wildlife crime investigator Adams Cassinga discussed the importance of protecting wildlife and preventing zoonotic spillover events. Nairobi‑based physician Kevin M. De Cock highlighted the need for stronger global health governance and better coordination between national and international agencies. From Kenya, Jeffrey Okoro of CFK Africa shared lessons learned from the country’s own experience with Ebola, emphasizing community trust and transparent communication.\n\nThe outbreak has also had ripple effects on other health initiatives. Anna Frellsen, CEO of the Maternity Foundation, noted that the Safe Delivery App—a tool designed to improve maternal health—has been disrupted by the crisis. The app’s development and deployment have faced delays as resources are diverted to emergency response efforts.\n\nDespite the challenges, international partners continue to support the DRC’s response. The Africa Centres for Disease Control and Prevention (Africa CDC) has issued warnings about the outbreak’s potential to spread beyond the region. The organization has called for increased funding, better surveillance systems, and a coordinated approach to vaccine distribution.\n\nThe situation remains fluid, and health officials urge the public to remain vigilant. They emphasize the importance of early detection, rapid isolation of cases, and strict adherence to infection prevention protocols. As the outbreak continues to evolve, the international community watches closely, hoping that lessons learned from this crisis will strengthen global preparedness for future epidemics.",
+      "highlights": [
+        "Bundibugyo strain spreads faster than any previous DRC outbreak",
+        "Over 12,000 cases and 6,000 deaths recorded in 2026",
+        "Vaccination trial launched to target rare Ebola variant"
+      ],
+      "externalUrl": "https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders",
+      "publishedAt": "2026-12-08T15:04:13.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
     {
       "id": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-sara-ile-telefonda-gorustu-1754560",
       "headline": "Cumhurbaşkanı Erdoğan, Şara ile telefonda görüştü",
@@ -20022,54 +20094,6 @@
       "externalUrl": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
       "publishedAt": "2026-12-01T15:16:02.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/samsung-dan-dunyanin-ilk-buyuk-olcekli-yuzer-veri-merkezi-hamlesi--213611",
-      "headline": "Samsung'dan dünyanın ilk büyük ölçekli yüzer veri merkezi hamlesi",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213611/1200x675samsung-dan-dunyanin-ilk-buyuk-olcekli-yuzer-veri-merkezi-hamlesi.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/samsung-dan-dunyanin-ilk-buyuk-olcekli-yuzer-veri-merkezi-hamlesi--213611"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Güney Koreli gemi üreticisi Samsung Heavy Industries, Amerika Birleşik Devletleri'nin Teksas eyaletinde yer alacak bir nehir üzerine kurulması planlanan dünyanın ilk büyük ölçekli yüzer veri merkezi için sipariş almayı hedefliyor. Tasarlanan projenin, artan enerji ve soğutma ihtiyaçlarına alternatif bir çözüm sunabileceği belirtiliyor. Geliştirici Mousterian Inc. ortaklığıyla yürütülen çalışmalarda temel tasarım aşaması büyük oranda geride bırakıldı. Samsung Heavy Industries yöneticisi Kim Kyung-hee tarafından yapılan açıklamalara göre, planlanan tesisin her biri 50 MW gücünde iki ayrı üniteden meydana gelmesi ve toplamda 100 MW kapasiteye ulaşması öngörülüyor.\n\nProjenin potansiyel müşterisi konumunda ABD merkezli büyük ölçekli bulut ve yapay zeka altyapısı sağlayıcıları bulunuyor. Buna karşın Samsung'un resmi olarak sipariş alabilmesi için tesisi işletme görevini üstlenecek olan Mousterian şirketinin öncelikle bir müşteriyle anlaşma sağlaması gerekiyor. Günümüzde deniz, göl veya nehir üzerinde faaliyette olan büyük ölçekli herhangi bir yüzer veri merkezi halihazırda yer almıyor. Öte yandan Japon deniz taşımacılığı şirketi Mitsui O.S.K. Lines ile Singapurlu Keppel gibi diğer bazı küresel şirketlerin de benzer alanlarda projeler geliştirdiği biliniyor.\n\nSamsung, yürüttüğü çalışmaların tasarımlarını şekillendirmek amacıyla OpenAI, Anthropic, Nvidia ve Google gibi sektörün önde gelen teknoloji şirketleriyle istişarelerde bulundu. Gerçekleştirilen bu görüşmelerde elde edilen teknik gereksinimlerin tasarım sürecine entegre edilmesi hedeflendi. Uzmanlar tarafından paylaşılan değerlendirmelere göre, optimize edilen soğutma sistemleri soğutma amacıyla harcanan elektriği yüzde 50 oranından fazla düşürebilir. Elde edilecek bu tasarrufun, bir veri merkezinin toplam elektrik tüketiminde yaklaşık yüzde 10'luk bir azalma sağlayabileceği hesaplanıyor.\n\nKlasik kara tesisleriyle kıyaslandığında yüzer veri merkezlerinin sunduğu en büyük avantajlardan biri, nehir veya deniz sularından faydalanılarak maliyeti düşük soğutma yapılabilmesi olarak öne çıkıyor. Yüksek enerji tüketiminde önemli paya sahip bulunan soğutma süreçleri, su kaynaklarından doğrudan yararlanan bu tarz tasarımlar sayesinde daha yüksek verimlilik sunabilir. Bir diğer mühim avantaj ise arazi ihtiyacını bütünüyle ortadan kaldırmasıdır. Yatırım için uygun alan bulmanın güçleştiği bölgelerde yüzer tesisler alternatif bir zemin oluştururken, kara tesislerinin elektrik tüketimi ve su kaynaklarına etkileri yüzünden karşılaştığı yerel tepkileri de hafifletebilir.\n\nBununla birlikte yüzer veri merkezlerinin aşması gereken bazı altyapısal ve çevresel engeller de bulunuyor. Bu bağlamda tesislerin karadaki iletişim altyapısına ve elektrik şebekesine sorunsuz bağlanması şart koşuluyor. Aynı zamanda soğutma işlemi esnasında ısınan suların tekrar nehre veya denize deşarj edilecek olmasının yaratabileceği olumsuz neticeler üzerinde duruluyor. Diğer taraftan şirket, yüzer veri merkezlerinin ilk yatırım maliyetlerinin karadaki muadillerine kıyasla genel anlamda daha yüksek olmasını bekliyor.\n\nSamsung, imalat sürecini Güney Kore tersanelerinde yürüterek işçilik giderlerini düşürmeyi ve inşaat takvimini kısaltmayı planlıyor. ABD'deki yüksek işçilik masrafları ile uzun inşaat süreçleri hesaba katıldığında, bu üretim modelinin toplam maliyeti geleneksel veri merkezlerinin seviyesine çekebileceği öngörülüyor. Şirket, imalatın Güney Kore'de yapılmasının ABD'de karada kurulacak benzer bir tesise kıyasla yaklaşık bir yıl zaman kazandıracağını savunuyor. Kim Kyung-hee, hazırlanan yüzer veri merkezlerinin yaklaşık 12 aylık kısa bir sürede teslim edilebileceğini aktarıyor.\n\nBu inşaat modelinde sunucu salonları dahil diğer altyapı bileşenleri Güney Kore'de hazırlanırken, tesisin ABD'de yanaşacağı kıyı alanı veya liman da eş zamanlı olarak düzenlenebiliyor. Samsung; Teksas sahasının haricinde Kanada, Japonya ve Güneydoğu Asya bölgelerinde de benzer yüzer veri merkezi fırsatlarını inceliyor. Sektördeki diğer Güney Koreli gemi üreticileri de bu pazara yönelmiş durumda bulunuyor. Hanwha Ocean 60 MW kapasiteli yüzer veri merkezi tasarımı geliştirirken, Hyundai Heavy Industries ise Schneider Electric ile ortak çalışmalar yürütüyor.\n\nÖte yandan Samsung, elektrik şebekesine erişimin sınırlı olduğu coğrafyalar için küçük modüler nükleer reaktörler ve yakıt hücreleri kullanarak kendi enerjisini üretebilen tesis alternatiflerini de masada tutuyor. Şirket yetkilileri, bu yeni nesil çözümlerin gelecekteki enerji kısıtlamalarına karşı önemli bir esneklik sağlayabileceğini değerlendiriyor. Tasarım çalışmalarının olgunlaşması ve müşteri anlaşmalarının netleşmesiyle birlikte projenin sonraki aşamalarına geçilmesi bekleniyor. Küresel çaptaki teknolojik gelişmeler doğrultusunda şekillendirilen bu yatırımlar, veri merkezi sektöründe yeni bir dönemin kapılarını aralayabilir. Sektör temsilcileri, projelerin hayata geçirilmesiyle birlikte çevresel etkiler ve maliyet dengeleri konusundaki verilerin daha net görüleceğini ifade ediyor.",
-      "highlights": [
-        "Samsung Heavy Industries, Teksas'ta nehir üzerine kurulacak yüzer veri merkezi için sipariş hedefliyor.",
-        "Proje her biri 50 MW gücünde iki üniteden oluşacak ve toplam kapasite 100 MW'a ulaşacak.",
-        "Yüzer veri merkezleri deniz ve nehir suyunu kullanarak soğutma maliyetlerini düşürmeyi amaçlıyor."
-      ],
-      "externalUrl": "https://www.donanimhaber.com/samsung-dan-dunyanin-ilk-buyuk-olcekli-yuzer-veri-merkezi-hamlesi--213611",
-      "publishedAt": "2026-12-01T15:13:00.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/tv-shows/arts24/20261201-jeremy-dutcher-the-multi-award-winning-indigenous-artist-reshaping-canada-s-musical-story",
-      "headline": "Jeremy Dutcher: Kanada'nın Müzik Hikayesini Yeniden Şekillendiren Çok Ödüllü Yerli Sanatçı",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/07da2924-ed7c-11f1-a353-1991d4929b54/w:1024/p:16x9/capture-62d0ed3f.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/tv-shows/arts24/20261201-jeremy-dutcher-the-multi-award-winning-indigenous-artist-reshaping-canada-s-musical-story"
-      },
-      "timeAgo": "43 dk önce",
-      "body": "Kanada'nın prestijli Polaris Müzik Ödülü'nü iki kez kazanan tek sanatçı olma unvanını taşıyan Jeremy Dutcher, klasik müzik eğitimi almış bir tenor, besteci ve aktivist olarak karşımıza çıkıyor. Sanatçı, müziği tehlike altındaki Wolastoqey dilini canlandırmak ve Yerli hikayelerini yeniden sahiplenmek için aktif bir araç olarak kullanıyor. Wolastoqiyik halkının bir üyesi olan Dutcher, atalarından kalma kayıtları çağdaş müzikle buluşturduğu \"Wolastoqiyik Lintuwakonawa\" albümüyle 2018 yılında ilk Polaris Ödülü'nü kazanmıştı.\n\nBaşarılarını 2024 yılında \"Motewolonuwok\" albümüyle bir kez daha taçlandıran Dutcher, bu ödülü iki kez kazanan tarihteki ilk sanatçı olarak büyük bir tarihe imza attı. Müzikal kariyerinin yanı sıra kültürel mirasını koruma mücadelesini sürdüren sanatçı, şu sıralar Fransa'da turnesine devam ediyor. Bu kapsamda Eve Jackson'ın konuğu olan Jeremy Dutcher, ana dilini canlı tutma mücadelesini ve New Brunswick'te kurulmasına öncülük ettiği dil okulunu detaylarıyla anlatıyor.\n\nFransa turnesi sırasında gerçekleştirdiği söyleşide Dutcher, son dönemdeki Japonya müzikal yolculuğuna da değiniyor. Japonya'da yerli topluluklarla bağ kuran sanatçı, bu süreçte yeni EP albümü olan \"Jeremy Dutcher Trio Live in Japan\" kaydını da gerçekleştirdi. Japonya'daki bu etkileşimler, onun uluslararası alandaki sanat vizyonunu ve farklı coğrafyalardaki yerli kültürlerle kurduğu köprüleri gözler önüne seriyor.\n\nSöyleşi boyunca yerli sanatçıların uluslararası alanda artan görünürlüğüne dikkat çeken Dutcher, müziğin insanları kültürleri ve tarihleriyle yeniden bağlama gücünü ele alıyor. Sanatçının çalışmaları, sadece bireysel bir müzikal başarı öyküsü olmanın ötesinde, unutulmaya yüz tutmuş dillerin ve anlatıların küresel sahnede ses bulmasına aracı oluyor.\n\nKültür programı kapsamında FRANCE 24 ekranlarında yayınlanan içerik, sanatçının 12 dakika 46 saniyelik özel röportajıyla izleyicilere aktarıldı. 1 Aralık 2026 tarihinde yayınlanan program, Dutcher'ın sanat yoluyla toplumsal hafızayı nasıl tazelediğini ve yerli kimliğini uluslararası platformlarda nasıl temsil ettiğini gözler önüne seriyor.",
-      "highlights": [
-        "Jeremy Dutcher, Kanada'nın Polaris Müzik Ödülü'nü iki kez kazanan ilk ve tek sanatçıdır.",
-        "Sanatçı, tehlike altındaki Wolastoqey dilini canlandırmak için müzik ve aktivizmi birleştirmektedir.",
-        "Dutcher, New Brunswick'te bir dil okulunun kurulmasına yardımcı olmuş ve Japonya'da kayıtlar yapmıştır."
-      ],
-      "externalUrl": "https://www.france24.com/en/tv-shows/arts24/20261201-jeremy-dutcher-the-multi-award-winning-indigenous-artist-reshaping-canada-s-musical-story",
-      "publishedAt": "2026-12-01T15:12:05.000Z",
-      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
     }
