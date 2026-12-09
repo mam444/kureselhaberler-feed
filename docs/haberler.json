@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-09T14:57:28.972Z",
+  "generatedAt": "2026-12-09T15:06:33.374Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/100-km-de-35-tl-yerli-elektrikli-karea-fit-alinir-mi--213965",
+      "headline": "100 KM'de 35 TL! Yerli Elektrikli Karea Fit'i #evchargeshow da konuştuk",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213965/1200x675100-km-de-35-tl-yerli-elektrikli-karea-fit-alinir-mi.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/100-km-de-35-tl-yerli-elektrikli-karea-fit-alinir-mi--213965"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Elektrikli Karea Fit modelinin fiyatı, gerçek kullanım menzili, şarj maliyeti ve yokuş performansı EV Charge Show kapsamında ele alındı. 799 bin TL fiyat etiketine sahip olan yerli aracın, benzinli otomobillere bir alternatif oluşturup oluşturamayacağı sorusu değerlendirildi.\n\nTürkiye'de geliştirilen ve Gebze tesislerinde üretilen kompakt sınıftaki elektrikli araç Karea Fit, belirlenen 799 bin TL'lik satış fiyatıyla ikinci el benzinli otomobillerin karşısına bir seçenek olarak çıkıyor.\n\nEtkinlikte, Karea Fit'in deneyim merkezi sorumlusu Murat Bey ile yapılan görüşmede aracın teknik özellikleri detaylı bir şekilde masaya yatırıldı.\n\nSöz konusu görüşmede aracın gerçek kullanım menzili, yokuşlardaki performansı, şarj maliyetleri, sahip olduğu güvenlik donanımları ve servis ağı konuları ele alındı.\n\nAyrıca bu araç sınıfındaki fiyatların artmasına neden olan ÖTV uygulaması ile yerli üretime yönelik duyulan teşvik ihtiyacı da değerlendirilen başlıklar arasında yer aldı.\n\nKarea Fit'in bu fiyat seviyesiyle şehir içi ulaşım için mantıklı ve satın alınabilir bir alternatif olup olmadığı sorusu katılımcılara ve takipçilere yöneltildi.",
+      "highlights": [
+        "Karea Fit 799 bin TL fiyatla satışa sunuluyor",
+        "Araç Gebze'de üretiliyor",
+        "Deneyim merkezi sorumlusu ile teknik özellikler ve şarj maliyeti konuşuldu"
+      ],
+      "externalUrl": "https://www.donanimhaber.com/100-km-de-35-tl-yerli-elektrikli-karea-fit-alinir-mi--213965",
+      "publishedAt": "2026-12-09T15:00:51.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+      "headline": "Megaspeed, Nvidia skandalıyla suçlanan Çinli iş insanıyla bağlarını reddetti",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1663427929917-333d88949f7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8Z2xvYmFsJTIwZWNvbm9teSUyMG1hcmtldHxlbnwxfDB8fHwxNzk2ODI4NjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Carl Wang",
+        "photographerUrl": "https://unsplash.com/@carl_wang",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-the-earth-from-space-OCe8cTGymSQ"
+      },
+      "timeAgo": "10 dk önce",
+      "body": "Singapur merkezli Megaspeed şirketi, Nvidia skandalında adı geçen Shao ile operasyonları arasında bağ kuran iddiaları kesin bir dille yalanladı. Yapılan açıklamada, şirketin bu iddialara karşı yasal yollara başvurma hakkını saklı tuttuğu belirtildi. Söz konusu Çinli iş insanı Shao, daha önce Nvidia skandalıyla suçlanmıştı. Megaspeed ise bu iddialarla herhangi bir ilişkisinin bulunmadığını vurguladı. Şirket, operasyonlarının Shao ile ilişkilendirilmesine tepki gösterdi. Konuya ilişkin hukuki hakların kullanılacağı ifade edildi. Haber metninde bu iddiaların ve yalanlamanın ötesinde başka bir ayrıntıya yer verilmedi.",
+      "highlights": [
+        "Megaspeed, Shao ile bağları yalanladı",
+        "Şirket yasal yollara başvuru hakkını saklı tutuyor",
+        "Shao, Nvidia skandalıyla suçlanıyor"
+      ],
+      "externalUrl": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+      "publishedAt": "2026-12-09T14:54:41.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.haberturk.com/magazin/foto/sanat-dunyasinin-agabeyi-necati-akpinar-a-veda-yurek-yakan-detay-3933447",
       "headline": "Necati Akpınar'a veda",
@@ -643,6 +691,32 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages",
+      "headline": "İran, Enerji Kıtlığı Nedeniyle Resmi Tatil ve Hükümet Kapanması İlan Etti",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/7fd0bcc0-f3c3-11f1-bc89-6f4f4903fd92/w:1024/p:16x9/EN-20261209-120543-120951-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/34F02814-4503-4A7B-BF5E-A7AF0C47E048",
+      "videoEmbedAttemptedAt": "2026-12-09T15:04:36.660Z",
+      "timeAgo": "2 sa önce",
+      "body": "İran, Orta Doğu'daki savaşın enerji arzını zorlaması nedeniyle yakıt tasarrufu sağlamak amacıyla çarşamba günü bir günlük hükümet kapanması ve resmi tatil ilan ettiğini duyurdu. 09/12/2026 tarihinde yayımlanan habere göre, bu gelişme yaşanırken ABD'li yetkililer, Amerikan ekonomik baskısının Tahran'ı \"eşiğin eşiğine\" getirdiğini öne sürdü.\n\nKonuya ilişkin en son bilgileri aktaran France 24'ün İran'daki muhabiri Reza Sayah, yaşanan süreçle ilgili detayları paylaştı. Kararın, enerji sıkıntısı ve yakıt koruma ihtiyacından kaynaklandığı belirtilirken, Orta Doğu'daki çatışmaların enerji kaynakları üzerindeki baskısı vurgulandı.\n\nAmerikan ekonomik baskısının etkilerine değinen ABD'li yetkililer, Tahran yönetiminin bu baskılar sebebiyle ciddi bir noktaya sürüklendiğini iddia etti. Resmi tatil ve hükümetin bir gün süreyle kapanması kararı, bu süreçte atılan adımlar arasında yer aldı. Kaynak metinde yer alan bilgiler bu gelişmelerle sınırlı kalırken, haberin yayın tarihi 09/12/2026 olarak kaydedildi.",
+      "highlights": [
+        "İran, enerji arzını korumak için resmi tatil ve hükümet kapanması ilan etti.",
+        "Kararın Orta Doğu'daki savaşın enerji tedariğini zorlaması nedeniyle alındığı bildirildi.",
+        "ABD'li yetkililer, Amerikan ekonomik baskısının Tahran'ı zor durumda bıraktığını öne sürdü."
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages",
+      "publishedAt": "2026-12-09T12:58:40.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-with-united-torah-judaism-in-major-step-towards-ousting-netanyahu-his-party-says-13621894",
@@ -19450,30 +19524,6 @@
       "externalUrl": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
       "publishedAt": "2026-12-02T15:04:31.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/ofis-ve-okul-icin-gayet-iyi-hp-omnibook-3--213685",
-      "headline": "Ofis ve okul için gayet iyi: HP OmniBook 3",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213685/1200x675ofis-ve-okul-icin-gayet-iyi-hp-omnibook-3.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/ofis-ve-okul-icin-gayet-iyi-hp-omnibook-3--213685"
-      },
-      "timeAgo": "4 dk önce",
-      "body": "HP OmniBook 3 modeli, ofis ve okul kullanımı için değerlendirilen dizüstü bilgisayarlar arasında yer alıyor. Cihazın incelemesi kapsamında 16 inç ekranı ve 1,64 kg ağırlığı dikkat çeken özellikler olarak öne çıkıyor. İncelemede HP OmniBook 3'ün performansı, ekran kalitesi, pil ömrü ve taşınabilirliği ele alınıyor. Bu inceleme doğrultusunda potansiyel alıcılar için HP OmniBook 3 alınır mı sorusuna yanıt aranıyor. Cihazın teknik detayları ve kullanım özellikleri inceleme içeriğinde incelenirken, satış noktası olarak Teknosa adresi de paylaşılıyor.",
-      "highlights": [
-        "16 inç ekran ve 1,64 kg ağırlık",
-        "Performans, pil ömrü ve taşınabilirlik incelemesi",
-        "Teknosa üzerinden satın alınabilme"
-      ],
-      "externalUrl": "https://www.donanimhaber.com/ofis-ve-okul-icin-gayet-iyi-hp-omnibook-3--213685",
-      "publishedAt": "2026-12-02T15:00:49.000Z",
-      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     }
