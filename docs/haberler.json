@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:34:59.627Z",
+  "generatedAt": "2026-12-10T17:44:42.570Z",
   "articles": [
     {
       "id": "https://www.ntv.com.tr/turkiye/rizede-firari-katil-yakalandi-1754901",
@@ -288,6 +288,30 @@
       "externalUrl": "https://www.yenisafak.com/gundem/cumhurbaskani-erdogandan-bozdag-ailesine-taziye-ziyareti-4881938",
       "publishedAt": "2026-12-10T16:32:25.000Z",
       "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900",
+      "headline": "Ankara'da Beklenen Kar Yağışı Nedeniyle Okullar Tatil Edildi",
+      "source": "NTV",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
+      "imageUrl": "https://images.ntv.com.tr/images/AA-20261202-43237194-43237190-ANKARADA_KAR_YAGISI-591432.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV",
+        "sourceUrl": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Ankara Valiliği, 11 Aralık Cuma günü il genelinde beklenen yoğun kar yağışı, buzlanma ve don olayları nedeniyle eğitime bir gün ara verildiğini duyurdu. Valilik açıklamasında, Meteoroloji Genel Müdürlüğü’nden alınan son verilere göre sabah saatlerinden itibaren kar yağışının etkili olacağı belirtilmişti.\n\nValilik, ulaşım ve günlük yaşamda oluşabilecek riskleri önlemek amacıyla, il genelindeki resmi ve özel tüm örgün ve yaygın eğitim kurumlarında, Kur'an kurslarında, kamu kurumlarına bağlı kreş ve gündüz bakımevlerinde, çocuk birimlerinde eğitime ara verildiğini bildirdi. Aynı zamanda, valiliğe bağlı kamu kurum ve kuruluşlarında görev yapan gazi, malul, engelli, hamile ve ağır kronik rahatsızlığı bulunan çalışanlar ile çocuğu kreş, anaokulu veya ilkokula devam eden kadın personelin de cuma günü idari izinli sayılacağı açıklandı.\n\nMeteoroloji Genel Müdürlüğü’nün beş günlük hava tahminine göre, başkentte cuma günü yoğun kar yağışı beklenirken hava sıcaklığının en düşük sıfırın altında 1 derece, en yüksek 3 derece olacağı öngörülüyor. Cumartesi günü karla karışık yağmurun, pazar günü ise yeniden kar yağışının etkili olması bekleniyor. Yeni haftanın başlamasıyla birlikte yağışların yerini parçalı bulutlu havaya bırakacağı, gece sıcaklıklarının ise sıfırın altında 6 dereceye kadar düşeceği tahmin ediliyor.\n\nValilik yetkilileri, kar yağışının özellikle ulaşım açısından ciddi aksaklıklara yol açabileceğini ve öğrencilerin güvenliğinin sağlanması için bu önlemin alınması gerektiğini vurguladı. Okulların tatil edilmesiyle birlikte, öğrencilerin ve öğretmenlerin güvenli bir şekilde evlerine dönmeleri hedefleniyor.\n\nKamu kurumlarına bağlı kreş ve gündüz bakımevlerinde de aynı tatil kararı alındı. Bu kurumlarda çalışan personelin de idari izinli sayılması, çalışanların ve çocukların güvenliğini sağlamak amacıyla alınan bir önlemdir.\n\nValilik, kar yağışının etkili olduğu günlerde yol güvenliğinin sağlanması için ilgili kurum ve kuruluşlarla koordineli çalışacağını belirtti. Ayrıca, kar temizleme çalışmalarının da hızlandırılacağı ifade edildi.\n\nMeteoroloji Genel Müdürlüğü’nün beş günlük tahminine göre, cumartesi günü karla karışık yağmurun, pazar günü ise kar yağışının devam edeceği öngörülüyor. Bu durum, hafta sonu boyunca Ankara’da kar yağışının süreceğini gösteriyor.\n\nYeni haftanın başlamasıyla birlikte, hava koşullarının parçalı bulutlu bir havaya geçmesi bekleniyor. Ancak gece sıcaklıklarının sıfırın altında 6 dereceye kadar düşmesi, vatandaşların dikkatli olmalarını gerektirecek.\n\nValilik yetkilileri, kar yağışının etkili olduğu günlerde vatandaşların güvenliğini sağlamak için gerekli önlemleri alacaklarını ve ilgili kurumlarla iş birliği içinde çalışacaklarını söyledi.\n\nSonuç olarak, Ankara’da beklenen yoğun kar yağışı nedeniyle 11 Aralık Cuma günü il genelinde eğitime bir gün ara verildi. Bu karar, ulaşım ve günlük yaşamda oluşabilecek riskleri önlemek ve öğrencilerin güvenliğini sağlamak amacıyla alındı.",
+      "highlights": [
+        "Ankara'da 11 Aralık Cuma günü kar yağışı nedeniyle okullar tatil edildi",
+        "Valilik, gazi, malul, engelli, hamile ve kronik hastalıktaki çalışanlara idari izin verdi",
+        "Meteoroloji Genel Müdürlüğü'nden beş günlük hava tahmini kar yağışının devam edeceğini gösteriyor"
+      ],
+      "externalUrl": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900",
+      "publishedAt": "2026-12-10T16:26:39.000Z",
+      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -584,6 +608,32 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions",
+      "headline": "Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/4094a34e-f4b0-11f1-a83d-f7e012e49acf/w:1024/p:16x9/EN-20261209-214918-215030-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/A9CD4913-A61D-444B-8B07-3AE6AA57C37C",
+      "videoEmbedAttemptedAt": "2026-12-10T17:44:31.738Z",
+      "timeAgo": "2 sa önce",
+      "body": "Two months after Ethiopian federal forces took control of the capital of the northern Tigray region, fighting continues to intensify, with no clear sign of an end to the violence. Major counteroffensives have recently been reported in both Tigray and neighbouring Amhara, where Fano rebels are also fighting government forces.\n\nThe video footage released by France 24 shows scenes of ongoing clashes in the Tigray region, with soldiers and civilians caught in the crossfire. The footage also highlights the presence of Fano rebels in the Amhara region, indicating that the conflict has spread beyond the original front lines.\n\nAccording to the report, the Ethiopian federal forces have been attempting to consolidate their gains in Tigray, but the resistance remains strong. The Fano rebels, a local militia group, have been actively engaging government troops in Amhara, further complicating the security situation.\n\nThe continued hostilities have raised concerns among international observers about the potential for a prolonged humanitarian crisis. The lack of a clear ceasefire or negotiated settlement suggests that the conflict could persist for an extended period.\n\nFrance 24’s coverage emphasizes that the fighting is not limited to a single area but is affecting multiple regions, thereby increasing the complexity of any potential diplomatic resolution.\n\nThe video also captures the emotional toll on civilians, many of whom are displaced or have lost family members. The ongoing violence has disrupted daily life and access to essential services.\n\nWhile the report does not provide specific casualty figures or detailed timelines, it underscores the intensity of the clashes and the resilience of the opposition forces.\n\nThe situation remains fluid, and the international community continues to monitor developments closely, hoping for a swift de-escalation of hostilities.\n\nThe report concludes by noting that the conflict’s trajectory is uncertain, with no definitive indication that the violence will subside in the near future.",
+      "highlights": [
+        "Fighting continues in Tigray and Amhara",
+        "Fano rebels are active in Amhara",
+        "No clear sign of an end to the violence"
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions",
+      "publishedAt": "2026-12-10T15:59:26.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
@@ -19581,30 +19631,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-      "headline": "Bahreyn'in Antik Kalesi ve Değişen İmparatorluklar",
-      "source": "NPR",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
-      "imageUrl": "https://images.unsplash.com/photo-1684254472203-b6161cf27180?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8QmFocmFpbiUyMGZvcnQlMjBjYXN0bGV8ZW58MXwwfHx8MTc5NjMxOTg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Favour Anyula",
-        "photographerUrl": "https://unsplash.com/@fbanyula",
-        "unsplashUrl": "https://unsplash.com/photos/a-black-and-white-photo-of-a-tower-with-a-flag-on-top-PLu1gXsf8sU"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "Bahreyn, Arap Yarımadası'nın kıyısında yer alan küçük bir ada ülkesi olarak dikkat çekiyor. Basra Körfezi'nin karşısında ise çok daha büyük bir komşusu olan İran bulunuyor. Ülkenin sahip olduğu coğrafi konum ve küçük yüz ölçümü, yabancı güçlerin uzun süredir burada güç ve nüfuz projeksiyonu yapmasının temel nedenini oluşturuyor. Bahreyn'de bulunan ve Qal'at al-Bahrain olarak bilinen tarihi kale, UNESCO tarafından yaklaşık 4.500 yıllık kesintisiz yerleşimin istisnai bir örneği şeklinde tanımlanıyor.\n\nSöz konusu bu antik kale, milattan önce altıncı yüzyıla kadar gelişmeye devam eden eski Dilmun İmparatorluğu'nun bir dönem başkenti olma özelliği taşıyor. Tarih sayfalarında bin yıl ileriye gidildiğinde ise bu bölgenin Portekizliler için önemli bir ticaret merkezi haline geldiği görülüyor. Kale daha sonra Pers Safevilerinin kontrolüne geçti. Günümüzde ise Bahreyn kıyıları modern gökdelenler ve denizden doldurularak genişletilmiş deniz tabanı alanlarıyla çevrelenmiş durumda bulunuyor.\n\nBölgeye giden yazar, kalenin etrafındaki bu modernleşmenin ortasında hâlâ dokunulmamış küçük bir parça bulmak amacıyla bu tarihi yapıya geldiğini aktarıyor. Günümüz dünyasının süper gücü konumundaki Amerika Birleşik Devletleri de Bahreyn'de deniz gücü varlığı bulunduruyor. Ancak savaş süresince yaşanan şiddetli İran saldırılarının ardından, ABD'nin Beşinci Filosu'nun buradaki geleceğinin belirsizlik taşıdığı ifade ediliyor.\n\nBütün bu tarihsel değişimlere, bölgesel çatışmalara ve modernleşme dalgalarına rağmen antik kale ayakta kalmaya devam ediyor. Bahreyn'in antik kalesi, imparatorluklar gelip geçerken zamana meydan okuyan yapısıyla varlığını sürdürüyor. Kaynak metinde, NPR'ın haber ve mülakatlar için hiçbir şekilde para teklif etmediği veya kabul etmediği de ayrıca vurgulanıyor.\n\nBöyle bir teklif ya da talepte bulunan kişilerin NPR çalışanı olmadığı ve kurumu temsil etmediği özellikle belirtiliyor. Haberin sonunda okuyuculara daha fazla Uzak Kartpostal içeriği için ilgili bağlantıya tıklayabilecekleri hatırlatılıyor. Bahreyn'in kültürel mirasıyla ilgili bu detaylar, ülkenin geçmişten bugüne taşıdığı stratejik ve tarihi önemi gözler önüne seriyor.",
-      "highlights": [
-        "Bahreyn'deki Qal'at al-Bahrain kalesi 4.500 yıllık kesintisiz yerleşim sunuyor.",
-        "ABD'nin Bahreyn'deki Beşinci Filosu'nun geleceği İran saldırıları sonrası belirsiz.",
-        "Kale geçmişte Dilmun, Portekiz ve Pers Safevilerine ev sahipliği yaptı."
-      ],
-      "externalUrl": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-      "publishedAt": "2026-12-03T17:34:54.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -19952,6 +19978,7 @@
     "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss"
   ]
 }
