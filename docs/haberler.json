@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-10T15:36:29.555Z",
+  "generatedAt": "2026-12-10T15:44:33.041Z",
   "articles": [
+    {
+      "id": "https://shiftdelete.net/apartmanlarda-sarj-istasyonu-yonetmelik-degisikligi",
+      "headline": "Apartmanlarda şarj istasyonu kuralı değişti",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/10/apartman-otopark-elektrikli-arac-sarj-istasyonu-kapak-1012.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/apartmanlarda-sarj-istasyonu-yonetmelik-degisikligi"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Site kapsamında olmayan apartmanların ortak alanlarına elektrikli araç şarj istasyonu kurulabilmesine imkan tanıyan yeni düzenleme hayata geçirildi. Yapılan değişiklikle birlikte, daha önce yaşanan bazı kısıtlamaların önü açılmış oldu.\n\nAlınan karar doğrultusunda, site statüsünde bulunmayan normal apartmanların ortak kullanım alanlarında şarj istasyonu kurulumu yapılabilecek. Bu sayede bina sakinlerinin elektrikli araç şarj ihtiyaçlarının karşılanması amaçlanıyor.\n\nAncak yeni kurala göre, apartmanların ortak alanlarına kurulacak olan bu şarj istasyonlarından yalnızca o binada ikamet edenler faydalanabilecek. Binada oturanlar dışındaki kişilerin bu istasyonları kullanmasına izin verilmeyecek.",
+      "highlights": [
+        "Site kapsamında olmayan apartmanların ortak alanlarına şarj istasyonu kurulabilecek",
+        "İstasyonları yalnızca binada oturanlar kullanabilecek"
+      ],
+      "externalUrl": "https://shiftdelete.net/apartmanlarda-sarj-istasyonu-yonetmelik-degisikligi",
+      "publishedAt": "2026-12-10T15:38:48.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.france24.com/en/tv-shows/entre-nous/20261210-the-little-black-dress-from-shopgirls-to-coco-chanel-to-diana-s-revenge",
       "headline": "Küçük Siyah Elbisenin Tarihi: Mağaza Çalışanlarından Coco Chanel ve Prenses Diana'ya",
@@ -498,6 +521,30 @@
       "externalUrl": "https://www.france24.com/en/tv-shows/focus/20261210-as-sexual-tourism-grows-japanese-lawmakers-seek-to-change-prostitution-law",
       "publishedAt": "2026-12-10T13:59:56.000Z",
       "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
+      "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/0cf6d932-a517-11f1-b815-005056bfb2b6/w:1024/p:16x9/AP26233420530465.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "Spanish police on Thursday released a report alleging that Moroccan authorities deliberately fomented and exploited the unprecedented migrant influx into Ceuta, the small Spanish enclave on the North African coast. The claim follows the arrival of tens of thousands of migrants on July 30‑31, a period during which the city’s population—about 84,000—was temporarily surpassed by the number of newcomers.\n\nThe report, seen by AFP, is the first official statement suggesting Moroccan involvement. It cites a possible power struggle over the succession of King Mohammed VI as a motive for the crisis, while dismissing the idea that the surge was merely a spontaneous movement of people. The document also estimates that up to 85,000 migrants entered Ceuta, a figure that exceeds the city’s official estimate of 72,000.\n\nSpanish police said the hypothesis that a segment of the Moroccan government intentionally generated or took advantage of the crisis has the fewest inconsistencies. They linked the migration wave to a broader political context, including the recent visit of former Prime Minister Pedro Sánchez to Rabat and the ongoing negotiations for a new Spanish government.\n\nThe allegations come amid a tense political climate. The conservative and far‑right opposition parties, which defeated Sánchez in the November 29 election, have accused Morocco of a “hybrid warfare” tactic. They argue that the Moroccan government’s actions were aimed at destabilizing Spain’s border security and influencing European Union policy.\n\nIn the days following the influx, Spanish authorities launched operations to clear migrants from Ceuta’s beaches. Many were escorted from Benítez Beach to a temporary camp at the port. The situation led to several deaths, primarily by drowning, as migrants attempted to swim around a border barrier in the Mediterranean.\n\nThe incident sparked a debate within the European Union. Right‑wing governments criticized Sánchez for his relatively open immigration policies, which they claim have made Spain an outlier on the politically sensitive issue of migration. The crisis also highlighted the longstanding dispute over sovereignty, with Morocco claiming authority over Ceuta and Melilla.\n\nThe report’s findings are significant because they represent a formal accusation by Spanish law enforcement against a foreign government. No concrete evidence has yet been presented publicly, and Morocco has denied any involvement. The allegations remain unverified, and the situation continues to evolve as authorities investigate the origins of the migrant surge.\n\nThe incident underscores the complex dynamics of migration, border control, and international relations in the Mediterranean region. It also raises questions about the role of state actors in influencing migration flows, a topic that has become increasingly contentious in recent years.\n\nAs the investigation proceeds, both Spanish and Moroccan officials are expected to provide further statements. The European Union is monitoring the situation closely, given its implications for regional security and migration policy.\n\nThe case serves as a reminder of the fragile balance between national sovereignty, humanitarian concerns, and geopolitical strategy in the context of migration crises.",
+      "highlights": [
+        "Spanish police allege Moroccan government involvement in Ceuta migrant surge",
+        "Up to 85,000 migrants entered Ceuta, exceeding the city’s population",
+        "The report links the crisis to a possible power struggle over Morocco’s succession"
+      ],
+      "externalUrl": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
+      "publishedAt": "2026-12-10T13:52:17.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
     },
@@ -19762,6 +19809,7 @@
     "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss"
   ]
 }
