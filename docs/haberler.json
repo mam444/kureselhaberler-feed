@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-10T16:39:50.475Z",
+  "generatedAt": "2026-12-10T16:45:01.788Z",
   "articles": [
+    {
+      "id": "https://shiftdelete.net/ios-27-android-telefonda-calistiran-uygulama-idroid",
+      "headline": "iOS 27 Android telefonlarda uygulama gibi açıldı",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/10/idroid-ios-27-android-telefon-kapak-1012.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/ios-27-android-telefonda-calistiran-uygulama-idroid"
+      },
+      "timeAgo": "1 dk önce",
+      "body": "Açık kaynaklı iDroid projesi, iOS 27 işletim sisteminin bir Android telefonda sıradan bir uygulamanın içerisinde çalıştırılmasına olanak tanıdı.\n\nGeliştirilen bu yöntem sayesinde, iOS deneyimini yaşamak için cihazda herhangi bir root işlemi yapılmasına gerek duyulmuyor.\n\nAynı şekilde kullanıcıların telefonlarının sistem yazılımında da herhangi bir değişiklik yapması gerekmiyor.\n\nAncak mevcut durumda iDroid projesinin henüz deneme aşamasında olduğu bilgisi paylaşıldı.",
+      "highlights": [
+        "iDroid iOS 27'yi Android'de açtı",
+        "Root veya sistem değişikliği gerektirmiyor",
+        "Proje henüz deneme aşamasında"
+      ],
+      "externalUrl": "https://shiftdelete.net/ios-27-android-telefonda-calistiran-uygulama-idroid",
+      "publishedAt": "2026-12-10T16:43:23.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.yenisafak.com/gundem/cumhurbaskani-erdogandan-bozdag-ailesine-taziye-ziyareti-4881938",
       "headline": "Cumhurbaşkanı Erdoğan'dan Bozdağ ailesine taziye ziyareti",
@@ -218,6 +242,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+      "headline": "İngiltere, Sınır Dışı Edilenleri Geri Almayı Reddeden Eritreliler İçin Ziyaretçi Vizelerini Engelledi",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1623577287452-68b18b24a4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8VUslMjBmbGFnfGVufDF8MHx8fDE3OTY5MjEwODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Reinaldo Sture",
+        "photographerUrl": "https://unsplash.com/@rsture",
+        "unsplashUrl": "https://unsplash.com/photos/us-a-flag-on-pole-under-blue-sky-during-daytime-G4On6eN-QiI"
+      },
+      "timeAgo": "49 dk önce",
+      "body": "İngiltere, sınır dışı edilen kişileri geri almayı reddeden Eritreliler için ziyaretçi vizelerini engelleme kararı aldı.\n\nAlınan bu kararın ardından, İngiltere İçişleri Bakanı Shabana Mahmood konuyla ilgili açıklamalarda bulundu.\n\nİçişleri Bakanı Shabana Mahmood, getirilen bu vize yasağı hakkında değerlendirmelerde bulundu.\n\nMahmood, uygulanan yasağın diğer ülkelere de bir uyarı niteliği taşıması gerektiğini belirtti.\n\nBakan Shabana Mahmood'un konuya ilişkin net ifadesinde, \"Bunun diğer ülkelere bir uyarı olarak kalmasına izin verin\" dediği aktarıldı.",
+      "highlights": [
+        "İngiltere, sınır dışı edilenleri geri almayan Eritreliler için ziyaretçi vizelerini engelledi.",
+        "İçişleri Bakanı Shabana Mahmood kararı duyurdu.",
+        "Mahmood, uygulamanın diğer ülkelere uyarı olmasını istedi."
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+      "publishedAt": "2026-12-10T15:55:26.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://medyascope.tv/2026/12/10/10-aralik-2026-gunun-en-onemli-haberleri/",
       "headline": "Bugün bilmeniz gerekenler: 10 Aralık 2026",
       "source": "Medyascope",
@@ -400,6 +448,30 @@
       "highlights": [],
       "externalUrl": "https://www.ntvspor.net/futbol/galeri-arda-turanin-iki-yildizi-ingilizlerin-radarinda-100-milyon-euroluk-transfer-paketi-434553",
       "publishedAt": "2026-12-10T15:32:21.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
+      "headline": "Esad'ın Sporu Nasıl Silah Hale Getirdiği Üzerine",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1473976345543-9ffc928e648d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8c3BvcnQlMjBzdGFkaXVtfGVufDF8MHx8fDE3OTY5MjExMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Mitch Rosen",
+        "photographerUrl": "https://unsplash.com/@focusmitch",
+        "unsplashUrl": "https://unsplash.com/photos/crowd-watching-football-game-inside-stadium-g9SNY0aLMF0"
+      },
+      "videoEmbedAttemptedAt": "2026-12-10T16:44:51.421Z",
+      "timeAgo": "1 sa önce",
+      "body": "Esad'ın düşüşünün üzerinden iki yıl geçmesinin ardından, rejimin yarım asırdan uzun süren yönetimi boyunca sporu nasıl silah haline getirdiği ele alınıyor.\n\nSöz konusu dönem, Esad rejiminin iktidarda bulunduğu elli yılı aşkın süreyi kapsıyor.\n\nBu süreçte spor alanının rejim tarafından nasıl bir araç olarak kullanıldığı inceleniyor.\n\nElde edilen bilgiler, rejimin bu alandaki politikalarının uzun vadeli etkilerine odaklanıyor.\n\nKonuyla ilgili değerlendirmeler, rejim karşıtı veya rejimin kontrolündeki dinamiklerin spor üzerindeki yansımalarını aktarıyor.\n\nAnaliz, rejim yönetiminin sona ermesinden sonraki iki yıllık dönüm noktasında kamuoyuna sunuluyor.",
+      "highlights": [
+        "Esad rejiminin elli yılı aşkın sürede sporu silah haline getirdiği belirtiliyor",
+        "Düşüşün üzerinden iki yıl geçtiği ifade ediliyor"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
+      "publishedAt": "2026-12-10T15:28:27.000Z",
       "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
@@ -19576,54 +19648,6 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T16:46:35.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/gundem/son-dakika-ankara-da-hissedilen-deprem-3932116",
-      "headline": "Çorum İskilip'te 5.5'lik deprem! Ankara ve 6 ilde hissedildi",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/03/ver1796301569/3932116/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/gundem/son-dakika-ankara-da-hissedilen-deprem-3932116"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "Çorum'un İskilip ilçesinde, saat 15.01 sıralarında yerin 12 kilometre derinliğinde 5.5 büyüklüğünde bir deprem meydana geldi. AFAD tarafından yapılan açıklamalarda, sarsıntının Kuzey Anadolu Fay Hattı üzerinde gerçekleştiği kaydedildi. Depremin ardından bölgede 3.9 büyüklüğünde bir artçı deprem yaşandığı da gelen bilgiler arasında yer aldı.\n\nEdinilen ilk bilgilere göre, Çorum merkezli sarsıntı Ankara'nın yanı sıra Samsun, Kastamonu, Çankırı, Yozgat, Amasya ve Sinop'un da aralarında bulunduğu toplam 7 kentte hissedildi. Geniş bir coğrafyada hissedilen deprem, vatandaşlar arasında kısa süreli paniğe neden oldu.\n\nAfet ve Acil Durum Yönetimi Başkanlığı (AFAD), depremin hemen ardından yaptığı ilk açıklamada, an itibarıyla olumsuz bir durumun bulunmadığını ve saha tarama çalışmalarının devam ettiğini duyurdu. Yetkililer, gelen ihbarların ve durumun yakından takip edildiğini bildirdi.\n\nİçişleri Bakanı Mustafa Çiftçi, sosyal medya hesabından yaptığı açıklamada, AFAD, kolluk kuvvetleri ve ilgili tüm kurumların ekiplerinin saha çalışmalarını sürdürdüğünü belirtti. Bakan Çiftçi, süreci yakından takip ettiklerini ifade etti.\n\nUlaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu da konuya ilişkin yaptığı paylaşımda, depremden etkilenen tüm vatandaşlara geçmiş olsun dileklerini iletti. Uraloğlu, ilk tespitlere göre ulaşım ve haberleşme altyapısında herhangi bir olumsuzluk bulunmadığını, ilgili kurumlarla koordinasyon halinde gelişmeleri takip ettiklerini kaydetti.\n\nÇevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum ise ilk gelen bilgilere göre olumsuz bir durumun olmadığını vurguladı. Bakan Kurum, tüm ihbarları titizlikle değerlendirdiklerini, hasar tespit ekiplerinin bölgede ihbarlar doğrultusunda incelemeler yaparak vatandaşları bilgilendireceğini aktardı.\n\nSağlık Bakanı Kemal Memişoğlu da depremden etkilenen vatandaşlara geçmiş olsun dileğinde bulunarak, ilgili tüm kurumlarla eş gümin hâlinde süreci yakından takip ettiklerini bildirdi.\n\nJeolog Prof. Dr. Naci Görür ise sosyal medya üzerinden yaptığı değerlendirmede, depremin Kuzey Anadolu Fay Hattı'nın bir kolu olan Merzifon-Esençay fay zonu üzerinde, sağ yönlü ve sığ bir deprem olduğunu belirtti. Görür, bu fayın deprem üretme kapasitesinin daha fazla olduğuna dikkat çekti.",
-      "highlights": [
-        "Çorum'un İskilip ilçesinde 12 kilometre derinlikte 5.5 büyüklüğünde deprem meydana geldi.",
-        "Sarsıntı Ankara'nın yanı sıra Samsun, Kastamonu, Çankırı, Yozgat, Amasya ve Sinop'ta hissedildi.",
-        "İlgili bakanlıklar ve AFAD ekipleri saha tarama ve inceleme çalışmalarını sürdürüyor."
-      ],
-      "externalUrl": "https://www.haberturk.com/gundem/son-dakika-ankara-da-hissedilen-deprem-3932116",
-      "publishedAt": "2026-12-03T16:35:09.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/3-men-charged-enter-uk-steel-plant-forges-138637384",
-      "headline": "Ukrayna Silahları İçin Namlu Üreten İngiltere Çelik Fabrikasına Girmeye Çalışan 3 Kişi Suçlandı",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1761414500570-0b835cdcf3c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8c3RlZWwlMjBwbGFudHxlbnwxfDB8fHwxNzk2MzE2MzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Gérard GRIFFAY",
-        "photographerUrl": "https://unsplash.com/@ggriffay",
-        "unsplashUrl": "https://unsplash.com/photos/industrial-complex-illuminated-at-night-with-red-lights-bhpyQFlKysQ"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "Terörle mücadele polisi Perşembe günü yaptığı açıklamada, İngiltere ordusu tarafından işletilen ve Ukrayna için top namluları ile nükleer denizaltı parçaları üreten bir çelik fabrikasına girmeye çalıştığı iddia edilen üç İngiliz erkeğin suçlandığını bildirdi. Olayla ilgili olarak adli makamlar tarafından harekete geçildiği ve şüphelilerin yargı sürecinin başlatıldığı ifade edildi.\n\nYetkililer tarafından yapılan açıklamalara göre, suçlanan kişilerin isimleri Callum Cromwell, Joshua Barter ve Joshua Cornock olarak belirlendi. 26 yaşındaki Callum Cromwell, 35 yaşındaki Joshua Barter ve 22 yaşındaki Joshua Cornock'un, 6 Haziran tarihinde kuzey İngiltere'de bulunan Sheffield Forgemasters adlı tesise girmeye çalışarak Ulusal Güvenlik Yasası'nı ihlal etmekle suçlandığı kaydedildi.\n\nŞüphelilerin, yasaklı bir yere Birleşik Krallık'ın çıkarlarına zarar verecek bir amaçla girmeye teşebbüs etme ve yasaklı bir yere izinsiz giriş suçlamalarıyla karşı karşıya olduğu belirtildi. Sanıkların, 14 Aralık tarihinde Westminster Sulh Ceza Mahkemesi'nde hâkim karşısına çıkmasının planlandığı açıklandı.\n\nSöz konusu tesisin geçmişine ve önemine dair bilgiler de paylaşıldı. İngiltere Savunma Bakanlığı'nın, hayati askeri bileşenlerin tedarikini garanti altına almak amacıyla tesisi 2021 yılında satın aldığı bilgisi aktarıldı.\n\nTesise ilişkin resmi ziyaretler ve stratejik hedefler de haberde yer aldı. Haziran 2025'te NATO Genel Sekreteri Mark Rutte ile birlikte tesisi ziyaret eden dönemin Savunma Bakanı John Healey'nin, fabrikanın egemen savunma sanayisini savaş operasyonlarına hazırlık durumuna geçirme çabalarının merkezinde yer aldığını söylediği belirtildi.\n\nFabrikanın üretim faaliyetleriyle ilgili olarak, tesisin geçen yıl onlarca yıldır ilk kez İngiltere'de topçu silahları için çelik üretimini yeniden başlattığı ifade edildi. Fabrikanın, Ukrayna'ya gönderilen obüsler için ve Kraliyet Donanması'na ait taarruz denizaltıları için parçalar ürettiği bilgisi paylaşıldı.",
-      "highlights": [
-        "Üç İngiliz erkek, askeri çelik fabrikasına girmeye çalışmakla suçlandı.",
-        "Şüpheliler Ulusal Güvenlik Yasası'nı ihlal etmekle suçlanıyor.",
-        "Tesis Ukrayna silahları ve nükleer denizaltılar için parça üretiyor."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/3-men-charged-enter-uk-steel-plant-forges-138637384",
-      "publishedAt": "2026-12-03T16:34:57.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
