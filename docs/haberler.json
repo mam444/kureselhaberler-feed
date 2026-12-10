@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-10T16:15:44.076Z",
+  "generatedAt": "2026-12-10T16:25:54.871Z",
   "articles": [
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/yurt-genelinde-regaip-kandili-idrak-ediliyor/4154895",
+      "headline": "Yurt genelinde Regaip Kandili idrak ediliyor",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/10/thumbs_b_c_cdef4a85afa20fca48a2fbf28f831f09.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/yurt-genelinde-regaip-kandili-idrak-ediliyor/4154895"
+      },
+      "timeAgo": "9 dk önce",
+      "body": "İslam aleminde rahmeti ve bereketi bol üç ayların başlangıcını simgeleyen Regaip Kandili, yurt genelindeki camilerde idrak ediliyor.\n\nVatandaşlar bu mübarek gecede camileri doldurarak ibadetlerini gerçekleştiriyorlar.\n\nKandil dolayısıyla camilerde programlar düzenleniyor.\n\nİslam dünyası için manevi bir öneme sahip olan bu gece, dualarla idrak ediliyor.",
+      "highlights": [
+        "Regaip Kandili yurt genelindeki camilerde idrak ediliyor",
+        "Üç ayların başlangıcını simgeliyor"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/yurt-genelinde-regaip-kandili-idrak-ediliyor/4154895",
+      "publishedAt": "2026-12-10T16:16:29.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+      "headline": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/b1c31822-f4b3-11f1-96cb-79671445f994/w:1024/p:16x9/Macron-AI-warfare-thumbnail.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/WBMZ610686-F24-EN-20261210",
+      "videoEmbedAttemptedAt": "2026-12-10T16:24:19.556Z",
+      "timeAgo": "13 dk önce",
+      "body": "Emmanuel Macron, French president, warned on Thursday that artificial intelligence and other technological advances are \"transforming the art of war\" and that France must evolve to keep up. He made the remarks during a speech at Paris's École de guerre officer training school.\n\nMacron emphasized that the rapid development of AI technologies is changing how conflicts are fought and that military forces worldwide need to adapt to these new realities. He called for a strategic response from France to ensure that its armed forces remain capable and relevant.\n\nThe president highlighted the importance of integrating AI into defense planning and training, suggesting that the country should invest in research and development to maintain a competitive edge.\n\nMacron also noted that the changing nature of warfare could have significant implications for national security and international stability, urging policymakers to consider the broader consequences of AI deployment in military contexts.\n\nWhile the speech focused on the challenges posed by AI, Macron did not provide specific policy proposals or timelines for implementation. He did, however, stress the urgency of addressing these issues.\n\nThe remarks were made in the context of ongoing discussions about the role of emerging technologies in modern conflict, reflecting a growing concern among world leaders about the potential impact of AI on global security.\n\nMacron's comments come as part of a broader effort by France to position itself as a leader in defense innovation and to ensure that its military capabilities remain aligned with technological advancements.",
+      "highlights": [
+        "Macron warns AI is transforming warfare",
+        "France must evolve to keep up with AI developments"
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+      "publishedAt": "2026-12-10T16:12:20.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
       "headline": "Almanya’nın Doğusunda AfD’nin Yeni Gücü Ne Yapacak?",
@@ -22,6 +70,30 @@
       "externalUrl": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-10T16:12:12.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
+      "headline": "Kanada Başbakanı Mark Carney Perşembe günü yaptığı açıklamada, ülkenin ticaret, diplomasi ve küresel siyaset konularında yurt dışında istihbarat toplamak amacıyla yeni bir dış…",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1591696331111-ef9586a5b17a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8aW50ZWxsaWdlbmNlJTIwc2VydmljZXxlbnwxfDB8fHwxNzk2OTE5OTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Markus Winkler",
+        "photographerUrl": "https://unsplash.com/@markuswinkler",
+        "unsplashUrl": "https://unsplash.com/photos/white-and-black-typewriter-with-white-printer-paper-tGBXiHcPKrM"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "Kanada Başbakanı Mark Carney Perşembe günü yaptığı açıklamada, ülkenin ticaret, diplomasi ve küresel siyaset konularında yurt dışında istihbarat toplamak amacıyla yeni bir dış istihbarat servisi kuracağını duyurdu. Associated Press'ten Rob Gillies'in aktardığı bilgilere göre, Toronto'da CSIS merkezinde yapılan duyuruda bu yeni adımın ülkenin güvenlik altyapısındaki uzun süredir tespit edilen bir boşluğu dolduracağı ifade edildi.\n\nMevcut durumda Kanada'nın güvenlik teşkilatı olan Kanada Güvenlik İstihbarat Servisi (CSIS), denizaşırı ülkelerde terörizm ve yabancı müdahale gibi tehditlere yönelik istihbarat topluyor. Ancak teşkilatın daha geniş kapsamlı dış istihbarat toplama yetkisi genellikle Kanada sınırları içindeki çalışmalarla sınırlı kalıyordu. Yeni yetkilerin Ottawa yönetiminin örneğin başka bir hükümetin ticaret müzakerelerinde ne talep ettiğini öğrenmesine yardımcı olabileceği belirtildi.\n\nBaşbakan Carney, yeni servisin ilk etapta CSIS bünyesinde faaliyet göstereceğini ve 18 ay sonra yapılacak bir incelemenin ardından bağımsız bir ajansa dönüşebileceğini söyledi. Hazırlanan konuşma metninde Carney, Kanada'nın dış insan istihbaratı servisi bulunmayan tek G7 ülkesi ve az sayıdaki OECD ülkesinden biri olduğuna dikkat çekti. Carney ayrıca tüm rakip ve düşman ülkelerin dış casusluk ajanslarına sahip olduğunu ve bunları Kanada'ya karşı kullandıklarını vurguladı.\n\nHükümetin yetkililere bir yıl kadar önce bir dış istihbarat servisi için hazırlıklara başlama talimatı verdiği, bunun göreve geldikleri ilk icraatlardan biri olduğu aktarıldı. Gizli görevler için memur alımı, eğitimi ve görevlendirilmesine yönelik sistemlerin artık hazır olduğu bildirildi. Yeni servisin CSIS ile aynı denetime tabi olacağı da Carney tarafından açıklandı.\n\nOttawa yönetimi 2027'nin başlarında parlamentoya yasa tasarısı sunmayı planlıyor ve yeni servisin yetkilerini kullanabilmesi için parlamentonun bu tasarıyı onaylaması gerekecek. Yetkililer personel alımı, eğitimi ve görevlendirilmesinin zaman alacağını belirterek operasyonların ne zaman başlayacağına dair herhangi bir tarih vermedi. Kanada'nın Beş Göz (Five Eyes) istihbarat paylaşımı ortakları arasında Avustralya, Yeni Zelanda, Birleşik Krallık ve Amerika Birleşik Devletleri yer alıyor. İngiltere'nin MI6 teşkilatı ekonomik kararları bilgilendirmek ve ulusal güvenliği korumak amacıyla denizaşırı ülkelerde istihbarat topluyor.\n\nCarney, Ocak ayında Davos'ta dünya düzeninde bir kırılma yaşandığı konusunda uyarılarda bulunmuş ve büyük güçlerin diğer ülkeleri baskı altına almak için ekonomik bağları kullandığını söylemişti. Çarşamba günü açıklanan Kanada'nın yeni dış politikası, ekonomik güvenliğe ve ABD'ye olan bağımlılığın azaltılmasına daha fazla vurgu yapıyor. Fransızca bir açıklama yapan Carney, ekonomik zorlamanın refahı, stratejik endüstrileri ve egemenliği giderek daha fazla tehdit ettiğini belirtti.\n\nOttawa yönetimi, daha fazla istihbarat toplamanın Kanada'nın müttefiklerine daha az bağımlı olmasına, ticaret fırsatlarını fark etmesine ve Kanada işletmeleri ile tedarik zincirlerine yönelik tehditleri belirlemesine yardımcı olacağını savunuyor. Perşembe günü yayımlanan Kanada'nın ilk kamu istihbarat stratejisi, yurt dışına daha fazla memur gönderilmesini ve CSIS'in Arktik bölgesinde kalıcı bir varlık bulundurmasını da öngörüyor. Kasım ayındaki bütçesinde Ottawa, ajans için 10 yıl boyunca 6 milyar Kanada doları (4,2 milyar ABD doları) teklif etmişti.\n\nCarney açıklamasında, Kanada'nın bir dış istihbarat servisi kurmasını tavsiye eden 1951 yılına ait bir notu bulduğunu belirtti. O dönemdeki bakanın bir ihtiyaç olduğunu kabul ettiğini ancak kararı erteleyerek kenarına \"Korkarım daha sonra\" notunu düştüğünü aktaran Carney, \"Bugün o 'daha sonra' günüdür\" dedi. Carney, 2013 ile 2020 yılları arasında İngiltere Merkez Bankası Başkanlığı görevini de yürütmüştü. Başbakan ayrıca hükümetin hazırlık süreçlerine değinerek sistemlerin kurulduğunu yineledi. Açıklamada yer alan diğer detaylar arasında, ülkenin dış politika ve ekonomik güvenlik hamlelerinin stratejik önemi de vurgulandı.",
+      "highlights": [
+        "Canada plans to create a foreign intelligence service to spy on trade, diplomacy and global politics.",
+        "The service would operate within CSIS and could become a stand-alone agency after an 18-month review.",
+        "The government plans to introduce legislation in early 2027 to grant the service new powers."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
+      "publishedAt": "2026-12-10T16:11:30.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -19553,106 +19625,6 @@
       ],
       "externalUrl": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T16:26:47.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://medyascope.tv/2026/12/03/konusmazsak-olmaz-53-imamoglunun-yeni-diplomasi-gecerli-mi-video-siyaset-bilimci-onur-alp-yilmaz-madem-brukselin-adami-bunun-hesaplasmasini-sandikta-millet-yapsin/",
-      "headline": "Konuşmazsak Olmaz'da Siyaset Bilimci Onur Alp Yılmaz'ın Açıklamaları",
-      "source": "Medyascope",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": "https://images.unsplash.com/photo-1758294449756-3b1c31a68362?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8cG9saXRpY2FsJTIwZGlzY3Vzc2lvbnxlbnwxfDB8fHwxNzk2MzE1MTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Steve A Johnson",
-        "photographerUrl": "https://unsplash.com/@steve_j",
-        "unsplashUrl": "https://unsplash.com/photos/street-sign-for-democracy-burning-at-night-9xojIuTqumg"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Konuşmazsak Olmaz programının elli üçüncü bölümünde Ali Deniz Çakır'ın konuğu olan siyaset bilimci Onur Alp Yılmaz, programda güncel siyasi konuları değerlendirdi.\n\nMedyascope'ta yayınlanan programda Yılmaz, tartışmalara ilişkin olarak \"Madem Brüksel’in adamı, bunun hesaplaşmasını sandıkta millet yapsın\" ifadelerini kullandı.\n\nProgramın bu haftaki bölümünde ele alınan konular arasında bu açıklama ve değerlendirmeler öne çıktı.",
-      "highlights": [
-        "Konuşmazsak Olmaz programının 53. bölümü yayınlandı.",
-        "Ali Deniz Çakır'ın konuğu siyaset bilimci Onur Alp Yılmaz oldu.",
-        "Yılmaz programda sandık vurgusu yaptı."
-      ],
-      "externalUrl": "https://medyascope.tv/2026/12/03/konusmazsak-olmaz-53-imamoglunun-yeni-diplomasi-gecerli-mi-video-siyaset-bilimci-onur-alp-yilmaz-madem-brukselin-adami-bunun-hesaplasmasini-sandikta-millet-yapsin/",
-      "publishedAt": "2026-12-03T16:23:35.000Z",
-      "category": "Bilim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/tv-shows/business/20261203-ai-and-healthcare-can-smart-rings-transform-personal-health",
-      "headline": "Yapay zeka ve sağlık: Akıllı yüzükler kişisel sağlığı dönüştürebilir mi?",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/3a60e31a-ef34-11f1-bfef-abf6b28f8633/w:1024/p:16x9/capture-76e3b773.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/tv-shows/business/20261203-ai-and-healthcare-can-smart-rings-transform-personal-health"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "Yapay zeka, sağlık sektöründe yeni olanaklar sunmaya devam ederken giyilebilir teknolojiler de giderek daha kişiselleştirilmiş sağlık verileri sağlamaktadır. Finlandiya merkezli Oura şirketi, kullanıcıların biyometrik verilerini takip eden akıllı yüzüğü ile bu trendin öncülcülüğünde yer almaktadır.\n\nBununla birlikte, teknolojinin getirdiği yeniliklerin yanı sıra gizlilik, güvenilirlik ve güven konularında soru işaretleri varlığını sürdürmektedir. Sektördeki bu gelişmeler ve endişeler, akıllı yüzük teknolojisinin geleceği açısından önem arz etmektedir.\n\nFRANCE 24'e konuşan Oura CEO'su Tom Hale, teknolojinin sahip olduğu potansiyeli ve endüstrinin karşı karşıya kaldığı zorlukları değerlendirdi. Hale, yapılan bu açıklamalarda akıllı yüzüklerin kişisel sağlık alanındaki rolüne dair değerlendirmelerde bulundu.\n\nYapay zeka destekli giyilebilir cihazların sağlık alanındaki yeri genişlerken, tüketicilerin bu verilere ne ölçüde güvenebileceği ve gizlilik haklarının nasıl korunacağı sektörün başlıca gündem maddeleri arasında yer almaktadır. Şirket yetkilileri bu zorluklarla başa çıkmak için çalışmalarını sürdürmektedir.\n\nOura'nın geliştirdiği akıllı yüzük teknolojisi, kullanıcıların günlük biyometrik verilerini toplayarak onlara sağlık analizleri sunmayı hedeflemektedir. Bu verilerin işlenmesinde yapay zekanın sunduğu imkanlardan yararlanılmaktadır.\n\nTeknoloji dünyasında akıllı yüzüklerin kişisel sağlığı dönüştürüp dönüştüremeyeceği tartışılırken, CEO Tom Hale'in FRANCE 24'e yaptığı açıklamalar sektörün geleceğine ışık tutmaktadır. Karşılaşılan zorluklar ve potansiyel fırsatlar, bu alandaki dengeleri belirlemeye devam etmektedir.",
-      "highlights": [
-        "Oura, kullanıcıların biyometrik verilerini takip eden akıllı yüzüğü ile bu trendin öncülüğünü yapıyor.",
-        "Gizlilik, güvenilirlik ve güven konularında sorular bulunuyor.",
-        "CEO Tom Hale, teknolojinin potansiyelini ve zorluklarını FRANCE 24'e değerlendirdi."
-      ],
-      "externalUrl": "https://www.france24.com/en/tv-shows/business/20261203-ai-and-healthcare-can-smart-rings-transform-personal-health",
-      "publishedAt": "2026-12-03T16:22:03.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary",
-      "headline": "FRANCE 24 Muhabirleri Gazze'deki Savaşın Haberciliğini Değerlendiriyor",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/7fc136c2-ef33-11f1-944c-39135063a4e7/w:1024/p:16x9/GAZA-EN.jpeg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary"
-      },
-      "videoEmbedAttemptedAt": "2026-12-04T08:59:13.076Z",
-      "timeAgo": "54 dk önce",
-      "body": "FRANCE 24'ün 20. kuruluş yıl dönümü kapsamında, kanalın muhabirleri Gazze'deki savaşı haberleştirme süreçlerini ve bu durumun meslekleri üzerindeki etkilerini değerlendirdi. Kaynak metne göre, 7 Ekim 2023 tarihinde Hamas'ın İsrail'e düzenlediği saldırıda yüzlerce kişi hayatını kaybetti. Bu saldırı, Gazze Şeridi'nde yıkıcı bir savaşın başlamasına yol açtı.\n\nUluslararası medya kuruluşları için bu çatışmayı takip etmek benzeri görülmemiş bir meydan okuma olarak öne çıktı. Bölgeye erişimin son derece kısıtlı olması, haber alma ve aktarma süreçlerini zorlaştırdı. Kanalın gazetecileri, bölgeye fiziksel olarak erişemedikleri bir savaşı nasıl takip ettiklerini paylaştı.\n\nSüreç boyunca yaşanan zorluklar, gazetecilik mesleğinin icra edilme biçimini de etkiledi. Muhabirler, insanların yaşamlarının çok hızlı bir şekilde altüst olabildiğine dikkat çekti. Haber metninde, bu kısıtlı ve zorlu koşullarda gazetecilik yapmanın anlamı üzerinde duruldu.\n\nFRANCE 24 ekibinin değerlendirmeleri, uluslararası medyanın Gazze'deki kriz sırasında karşılaştığı engelleri ve habercilik reflekslerini ortaya koydu. Çatışmanın başladığı tarihten bu yana bölgedeki gelişmelerin dışarıdan takip edilmesi, haber üretim yöntemlerinde de farklı yaklaşımların benimsenmesini zorunlu kıldı.",
-      "highlights": [
-        "Hamas'ın 7 Ekim 2023'teki saldırısı yıkıcı bir savaşı tetikledi",
-        "Gazze Şeridi'ne erişim uluslararası medya için kısıtlandı",
-        "FRANCE 24 gazetecileri savaş haberciliğini değerlendirdi"
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary",
-      "publishedAt": "2026-12-03T16:21:07.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr",
-      "videoEmbedUrl": "https://embed.france24.com/en/video/WBMZ608570-F24-EN-20261203"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza",
-      "headline": "Şiddetli Yağmur Savaşın Harabeye Çevirdiği Gazze'de Çadırları, Okulları ve Hastaneleri Su Altında Bıraktı",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/e94c8208-ef2a-11f1-b037-7347ce762d59/w:1024/p:16x9/EN-20261203-151742-151929-CS.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/ECF068FA-44C6-468D-8AC7-17FB88A384D7",
-      "videoEmbedAttemptedAt": "2026-12-03T18:34:52.858Z",
-      "timeAgo": "2 sa önce",
-      "body": "Savaşın harabeye çevirdiği Gazze'de yerinden edilmiş Filistinliler, salı gecesini aşınmış çadırlarını kum torbalarıyla güçlendirmeye çalışarak geçirdi. Ancak şiddetli yağmur, binlerce çadırı sular altında bıraktı.\n\nTanıklar ve yetkililerin aktardığı bilgilere göre, şiddetli yağışlar yalnızca çadırları değil, aynı zamanda bazı hastane koğuşlarını da çamurlu suyla doldurdu.\n\nHamas yönetimindeki Gazze hükümet medya ofisi, yağmur ve kuvvetli rüzgarlar nedeniyle 20 binden fazla çadırın sular altında kaldığını veya hasar gördüğünü açıkladı.\n\nYaşanan bu olumsuz hava koşulları, büyük çatışmaları durduran ateşkesin üzerinden bir yıl geçmesine rağmen bölgedeki 2 milyondan fazla sakinin perişan durumunu daha da kötüleştirdi.\n\nBölgedeki okullar ve hastaneler de olumsuz hava şartlarından ve su baskınlarından etkilendi.\n\nYetkililer ve tanıklar, sığınma alanlarının ve sağlık altyapısının maruz kaldığı zararları rapor etmeye devam ediyor.\n\nBölge halkı, kısıtlı imkanlarla zorlu hava koşullarına karşı yaşam mücadelesini sürdürüyor.",
-      "highlights": [
-        "Şiddetli yağmur Gazze'de binlerce çadırı sular altında bıraktı.",
-        "Hükümet medya ofisine göre 20 binden fazla çadır zarar gördü.",
-        "Hastane koğuşları çamurlu suyla doldu."
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza",
-      "publishedAt": "2026-12-03T16:19:41.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
