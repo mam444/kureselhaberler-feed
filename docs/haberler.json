@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-12T15:24:38.969Z",
+  "generatedAt": "2026-12-12T15:34:26.721Z",
   "articles": [
+    {
+      "id": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
+      "headline": "Several killed in Serbia explosions",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/814db39e-f640-11f1-8e03-efe0e62d6892/w:1024/p:16x9/EN-20261212-160344-160845-CS.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/86318F17-7ABE-4B02-B837-A85C0985CF82",
+      "videoEmbedAttemptedAt": "2026-12-12T15:34:18.183Z",
+      "timeAgo": "6 dk önce",
+      "body": "Serbia’s government declared a state of emergency after a major explosion at an explosives factory near the town of Baric on Saturday. The blast, which occurred in the early afternoon, killed 11 people, including a firefighter, and injured about 1,600 others. The factory, located roughly 30 kilometres from the capital Belgrade, suffered extensive damage, and nearby homes were also affected, prompting authorities to evacuate residents.\n\nSerbian Defence Minister said that only a small number of employees were inside the factory at the time of the blast. He added that the situation was still developing and that authorities were monitoring the situation closely.\n\nThe incident has raised concerns about the safety of the region’s drinking water. Officials warned that water supplies in the area might be contaminated as a result of the explosion.\n\nThe town of Baric, which lies close to Belgrade, has experienced widespread destruction. The explosion caused significant damage to the factory’s infrastructure and surrounding buildings.\n\nThe death toll and the number of injured have been confirmed by local authorities. The exact cause of the explosion has not yet been determined.\n\nThe incident has prompted a response from international bodies. The President of the International Advisory Committee at the Belgrade Centre for Security Policy, Srdjan Cvijic, has provided updates on the situation.\n\nThe Serbian government has called for calm and urged residents to follow safety instructions. Emergency services are still working to assess the full extent of the damage and to provide assistance to those affected.\n\nThe incident has drawn attention to the importance of safety protocols in facilities handling explosives.\n\nThe government has not yet released a detailed investigation report.\n\nThe incident is still developing, and further updates are expected as authorities continue to assess the situation.",
+      "highlights": [
+        "State of emergency declared after explosion at explosives factory near Baric",
+        "11 people killed, 1,600 injured",
+        "Water supplies in the region may be contaminated"
+      ],
+      "externalUrl": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
+      "publishedAt": "2026-12-12T15:28:31.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/turkiye/yargitay-bayramlarda-yalniz-tatile-giden-kocayi-agir-kusurlu-buldu-966364.html",
+      "headline": "Yargıtay'dan Boşanma Davasında Emsal Karar: Bayramda Yalnız Tatile Giden Koca Ağır Kusurlu Sayıldı",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1642000/yargitay-1643800.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/turkiye/yargitay-bayramlarda-yalniz-tatile-giden-kocayi-agir-kusurlu-buldu-966364.html"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Yargıtay 2. Hukuk Dairesi, bir boşanma davasında dikkat çeken bir karara imza attı. Yüksek mahkeme, tarafların eşit kusurlu olduğuna hükmeden Bölge Adliye Mahkemesi kararını bozarak yeni bir değerlendirme yaptı.\n\nAlınan karara göre, eşiyle yeterince vakit geçirmeyen ve bayram tatillerinde yalnız başına tatile giden koca ağır kusurlu bulundu.\n\nOlayın gelişimi ve dava süreciyle ilgili olarak, yerel mahkemenin ardından dosyanın gittiği Bölge Adliye Mahkemesi tarafları eşit kusurlu bulmuştu.\n\nAncak Yargıtay 2. Hukuk Dairesi bu kararı hukuka uygun bulmayarak bozma gerekçesini açıkladı.\n\nBozma kararının temelinde, kocanın eşine karşı yükümlülüklerini yerine getirmemesi ve ortak yaşamda eşiyle vakit geçirmekten kaçınması yer aldı.\n\nÖzellikle bayram gibi özel ve ortak zamanlarda eşini yalnız bırakarak tek başına tatile gitmesi, koca açısından ağır kusur olarak değerlendirildi.\n\n12/12/2026 tarihinde saat 18:27'de yansıyan bu karar, benzer boşanma davaları için emsal niteliği taşıyan gelişmeler arasında yerini aldı.",
+      "highlights": [
+        "Yargıtay 2. Hukuk Dairesi Bölge Adliye Mahkemesi kararını bozdu.",
+        "Eşiyle vakit geçirmeyen ve bayramlarda yalnız tatile giden koca ağır kusurlu bulundu.",
+        "Karar 12/12/2026 tarihinde açıklandı."
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/turkiye/yargitay-bayramlarda-yalniz-tatile-giden-kocayi-agir-kusurlu-buldu-966364.html",
+      "publishedAt": "2026-12-12T15:27:00.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/video/egitim/okullarin-cevresinde-denetimler-artirilacak-3506048",
       "headline": "Okulların çevresinde denetimler artırılacak",
@@ -18424,151 +18474,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "headline": "İran, ABD topraklarını vuramasa da üslerini hedef alabilir: Arakçi Doha Forumu'nda konuştu",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1653157930619-c5e3ffa50ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2NDU5MDcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "George Nifakos",
-        "photographerUrl": "https://unsplash.com/@gnifakos",
-        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T12:54:26.745Z",
-      "timeAgo": "21 dk önce",
-      "body": "İran Dışişleri Bakanı Abbas Arakçi, Doha Forumu sırasında yaptığı açıklamada ülkesinin Amerika Birleşik Devletleri topraklarına doğrudan saldırı düzenleyemediğini ancak komşu ülkelerde bulunan ABD üslerini hedef alabildiğini belirtti. Arakçi'nin bu ifadeleri, bölgedeki stratejik askeri varlıklara yönelik İran'ın yaklaşımını ortaya koydu. Yapılan açıklamada, İran'ın askeri kapasitesi ve menzil kısıtlamaları çerçevesinde hedef alınan noktaların konumu teyit edildi. Dışişleri Bakanı'nın bu değerlendirmesi, forumda uluslararası katılımcılar ve medya tarafından takip edildi. Açıklamalar, Tahran yönetimi ile Washington arasındaki gerilimin bölgesel üsler eksenindeki seyrini bir kez daha gündeme taşıdı. Kaynak metinde yer alan bilgiler bu çerçevede sınırlı kalırken, Arakçi'nin sözleri İran'ın dış politika ve savunma doktrinine dair mevcut durumu özetledi.",
-      "highlights": [
-        "İran, ABD topraklarını vuramıyor",
-        "Komşu ülkelerdeki ABD üsleri hedef alınıyor",
-        "Açıklama Doha Forumu'nda yapıldı"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "publishedAt": "2026-12-05T15:33:49.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/missing-in-uganda-where-is-human-rights-activist-praise-alokin-opoloje",
-      "headline": "Uganda'da Kayıp: İnsan Hakları Aktivisti Praise Alokin Opoloje Nerede?",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/f3dc8666-f0bd-11f1-9c26-bb901a9e300d/w:1024/p:16x9/EN-20261204-214535-214738-CS.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/missing-in-uganda-where-is-human-rights-activist-praise-alokin-opoloje"
-      },
-      "timeAgo": "1 sa önce",
-      "body": "Uganda'da insan hakları aktivisti Praise Alokin Opoloje'nin kaybolması endişelere yol açarken, avukatları konuyla ilgili resmi bir dava açtı. Fransa 24'ün Ruanda bölgesinden muhabiri Aurore Bayoud'un aktardığı detaylara göre, 27 yaşındaki aktivistten haber alınamıyor.\n\nAktivist Praise Alokin Opoloje, 25 Kasım tarihinde Entebbe Havalimanı'na varış yaptıktan sonra ortadan kayboldu. Havalimanına ayak basmasının ardından kendisinden bir daha haber alınamadığı bildirildi.\n\nOpoloje'nin ortadan kayboluşu, Uganda'da muhalif figürlerin gizli gözaltı merkezlerinde tutulması ve kaçırılması olaylarına dair artan endişelerin bulunduğu bir döneme denk geldi.\n\nSosyal medya platformu X üzerinde yaşanan durumla ilgili olarak General Kainerugaba'nın, muhalif isimleri kendi bodrum katında tuttuğunu düzenli olarak iddia ettiği belirtildi.\n\nFransa 24'ün haberine göre, kayıp aktivistin avukatları yaşanan bu gelişmelerin ardından hukuki süreç başlattı ve bir dava dosyası sundu.\n\nYaşanan olay, Uganda genelinde hak savunucuları ve muhalifler üzerindeki baskı iddialarını bir kez daha gündeme taşıdı.\n\nKayıp aktivistin akıbeti ve nerede olduğuna ilişkin belirsizlikler hem ulusal hem de uluslararası düzeyde takip ediliyor.",
-      "highlights": [
-        "Praise Alokin Opoloje 25 Kasım'da Entebbe Havalimanı'na varışından bu yana kayıp",
-        "Avukatlar Praise Alokin Opoloje için dava açtı",
-        "General Kainerugaba X'te muhalifleri bodrumunda tuttuğunu iddia ediyor"
-      ],
-      "externalUrl": "https://www.france24.com/en/missing-in-uganda-where-is-human-rights-activist-praise-alokin-opoloje",
-      "publishedAt": "2026-12-05T15:33:21.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
-      "headline": "Etiyopya'da gerçekleştirilen büyük anayasal reform, Başbakan Abiy Ahmed'in gelecekte cumhurbaşkanı olmasının yolunu açtı.",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/ac462420-f0bc-11f1-ae11-3d6b480227b1/w:1024/p:16x9/EN-20261204-214212-214534-CS.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Etiyopya'da gerçekleştirilen büyük anayasal reform, Başbakan Abiy Ahmed'in gelecekte cumhurbaşkanı olmasının yolunu açtı. Perşembe günü Parlamento tarafından kabul edilen kapsamlı anayasal değişiklik, ülkede güç dengelerini kökten değiştirirken, aynı zamanda etnik toplulukların ülkeden ayrılma (secesyon) hakkını da ortadan kaldırdı. Yapılan bu yeni düzenlemeler, Etiyopya'nın siyasi yapısında önemli bir dönüm noktası oluşturuyor.\n\nKabul edilen reformlar neticesinde, Başbakan Abiy Ahmed'in iktidarda kalma süresi uzayabilir. FRANCE 24 muhabiri Tom Canetti'nin Addis Ababa'dan aktardığı detaylara göre, Abiy Ahmed'in 2039 yılına kadar iktidarda kalması muhtemel görünüyor. Bu durum, ülkenin liderlik kademesinde uzun vadeli bir istikrar veya devamlılık arayışının bir parçası olarak değerlendiriliyor.\n\nAnayasal reformun en dikkat çekici sonuçlarından biri de Abiy Ahmed'in gelecek nisan ayında cumhurbaşkanlığı makamına gelmesinin beklenmesi. Planlanan bu geçişle birlikte Ahmed, altı yıllık bir görev süresi için cumhurbaşkanlığı koltuğuna oturacak. Yeni sistem, yürütme erki ve devlet başkanlığı yapısında önemli yenilikleri beraberinde getiriyor.\n\nGetirilen yeni kurallara göre, Abiy Ahmed'in cumhurbaşkanlığı görevi süresince yeniden seçilme hakkı da bulunuyor. Parlamentonun yapacağı olası bir seçimle Ahmed, bir kez daha bu göreve gelebilecek. Bu yetki sayesinde liderin siyasi ömrü ve iktidardaki varlığı yasal olarak güvence altına alınmış oluyor.\n\nPerşembe günü gerçekleştirilen oylamada Parlamento, ülkenin güç dengesini değiştiren bu hamleyi onayladı. Yasama organının kabul ettiği reform paketi, sadece cumhurbaşkanlığı makamının statüsünü değil, aynı zamanda devletin temel işleyiş mekanizmalarını da yeniden şekillendiriyor.\n\nReform paketinin en tartışmalı ve köklü maddelerinden biri etnik toplulukları ilgilendiriyor. Yapılan düzenleme ile daha önce var olan etnik grupların federasyondan ayrılma hakkı tamamen kaldırıldı. Bu hamle, ülkenin idari bütünlüğünü korumaya yönelik kritik bir adım olarak öne çıkıyor.\n\nEtiyopya'daki bu gelişmeler uluslararası kamuoyunun da dikkatini çekerken, sürecin ayrıntıları FRANCE 24'ün sahadaki muhabiri Tom Canetti tarafından takip edildi. Haberin video içerikleri ve detayları da yine aynı yayın kuruluşu aracılığıyla kamuoyuna duyuruldu. Ülkedeki siyasi dinamiklerin nisan ayındaki olası cumhurbaşkanlığı seçimiyle birlikte nasıl şekilleneceği yakından izleniyor.",
-      "highlights": [
-        "Parliament passed a sweeping constitutional reform on Thursday.",
-        "The reform eliminates the right of ethnic communities to secede.",
-        "Abiy Ahmed is expected to become president next April for a six-year term."
-      ],
-      "externalUrl": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
-      "publishedAt": "2026-12-05T15:30:46.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/spor/futbol/galatasaray-aek-maci-calismalarina-basladi-3502120",
-      "headline": "Galatasaray, AEK maçı çalışmalarına başladı",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b1403b4fb52983302555ebe.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/spor/futbol/galatasaray-aek-maci-calismalarina-basladi-3502120"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "Galatasaray, UEFA Şampiyonlar Ligi'nde salı günü deplasmanda Yunan ekibi AEK ile karşı karşıya gelecektir. Sarı-kırmızılı ekip, bu kritik mücadelenin hazırlıklarına ara vermeden başlamıştır. İhlas Haber Ajansı'nın aktardığı bilgilere göre takım, karşılaşma öncesindeki ilk antrenmanını gerçekleştirmiştir.\n\nSöz konusu idman, Kemerburgaz Metin Oktay Tesisleri'nde yapılmıştır. Takımın çalışması Teknik Direktör Okan Buruk yönetiminde gerçekleştirilmiştir. Oyuncular, hazırlıkların ilk bölümünde saha altında ter dökerek antrenmana başlangıç yapmıştır.\n\nÇalışmanın açılış bölümü dinamik ısınma hareketleriyle organize edilmiştir. Isınma seansının ardından futbolcular iki ayrı gruba ayrılmıştır. Gruplara ayrılan oyuncular 8'e 2 pas çalışması gerçekleştirmiştir.\n\nPas organizasyonlarının ardından idmanın temposu artırılmıştır. Teknik heyet gözetiminde topa sahip olma çalışmaları yapılmıştır. Bu bölümün hemen akabinde dört takımlı bir turnuva organize edilmiştir.\n\nGünün ilk antrenmanı, turnuva maçlarının ardından oynanan çift kale maçla tamamlanmıştır. Futbolcular, bu son etütle birlikte günün programını noktalamıştır. Teknik direktör Okan Buruk, oyuncuların performansını bu süreçte yakından takip etmiştir.\n\nSarı-kırmızılı kulüp, AEK maçı hazırlıklarını ara vermeden sürdürecektir. Yapılan açıklamaya göre takım, yarın saat 17.00’de bir antrenman daha gerçekleştirecektir. Gerçekleştirilecek bu yeni idmanla birlikte hazırlık çalışmaları devam edecektir.",
-      "highlights": [
-        "Galatasaray, UEFA Şampiyonlar Ligi'nde salı günü AEK ile deplasmanda karşılaşacak.",
-        "Çalışmalar Teknik Direktör Okan Buruk yönetiminde Kemerburgaz Metin Oktay Tesisleri'nde başladı.",
-        "Antrenman dinamik ısınma, 8'e 2 pas, topa sahip olma, dört takımlı turnuva ve çift kale maçla sona erdi."
-      ],
-      "externalUrl": "https://www.cnnturk.com/spor/futbol/galatasaray-aek-maci-calismalarina-basladi-3502120",
-      "publishedAt": "2026-12-05T15:29:45.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
-      "headline": "Fransa, yabancı müdahale endişeleri nedeniyle Rus vatandaşlarına verilen turist vizelerini yarı yarıya indirecek",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/39811904-f094-11f1-bd8c-bb901a9e300d/w:1024/p:16x9/2026-12-04T101630Z-989973500-RC2X0PA5HCSF-RTRMADP-3-UKRAINE-CRISIS-FRANCE-BRITAIN.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Fransa, artan yabancı müdahale korkuları ve Rusya'nın Ukrayna'daki savaşı çerçevesinde yeni bir adım atarak Rus vatandaşlarına verdiği turist vizesi sayısını yarı yarıya düşürme kararı aldı. Fransa Dışişleri Bakanı Jean-Noël Barrot cumartesi günü yaptığı açıklamada, Paris yönetiminin bu doğrultuda yeni önlemleri hayata geçireceğini duyurdu. Alınan bu kararla birlikte, Fransa tarafından Rusya vatandaşlarına verilecek turist vizesi sayısının 2025 yılına kıyasla yarı yarıya azaltılması hedefleniyor.\n\nBakan Jean-Noël Barrot, söz konusu açıklamaları Rusya sınırına yakın konumda bulunan Estonya'nın Narva kentine gerçekleştirdiği resmi ziyareti sırasında gazetecilerle paylaştı. Estonya ve diğer Baltık devletleriyle dayanışma göstermek amacıyla bu ziyareti gerçekleştirdiğini belirten Barrot, bölgedeki güvenlik risklerine dikkat çekti. Estonya'nın güvenliğinin Fransa'nın güvenliğiyle eşdeğer olduğunu ifade eden dışişleri bakanı, Estonya sınırının aynı zamanda Avrupa'nın sınırı statüsünde bulunduğunu vurguladı.\n\nFransa Dışişleri Bakanı Barrot, vize kısıtlamalarının yanı sıra Rus diplomatların Schengen bölgesi içerisindeki hareketlerine yönelik denetimlerin de sıkılaştırılacağını açıkladı. Avrupalı ortakların, özellikle Baltık ülkeleri ile kuzey Avrupa ülkelerinin, Schengen alanı dahilindeki Rus vatandaşlarının hareketleriyle bağlantılı yabancı müdahale, sabotaj veya melez eylem risklerine karşı uzun süredir uyarılarda bulunduğu biliniyor. Paris yönetimi de artan bu endişeler doğrultusunda denetim mekanizmalarını güçlendirme kararı aldı.\n\nFransa Dışişleri Bakanlığı, geçtiğimiz yıl Rus turistlere verilen vizelerin kesin sayısına ilişkin herhangi bir rakam veya resmi veri açıklamadı. Rusya ile Fransa arasında doğrudan uçuş seferlerinin bulunmamasına rağmen, varlıklı Rus vatandaşlarının İstanbul veya Dubai üzerinden seyahat ederek Paris'i ziyaret ettiği biliniyor. Bu kişilerin ayrıca yaz aylarında Fransa Rivierası'nda vakit geçirdiği ya da kış sezonunda Courchevel gibi lüks kayak merkezlerinde tatil yaptığı ifade ediliyor.\n\nBakan Barrot'nun temaslarda bulunduğu Narva kentinde, Estonya ile Rusya arasındaki sınırı belirleyen Narva Nehri üzerinde yer alan Dostluk Köprüsü de güvenlik önlemleri kapsamında dikkat çekiyor. Söz konusu köprü, 1 Aralık tarihinde en az altı ay süreyle geçişlere kapatılmış durumda. Fransa ve İngiltere'nin, Rusya'nın yaptırımlardan kaçınan akaryakıt tankerlerinden oluşan gölge filosunu durdurmak amacıyla Paris'te bir toplantı düzenlediği de bilinen diğer gelişmeler arasında yer alıyor.\n\nFransa'nın attığı bu diplomatik ve idari adımlar, Avrupa genelinde Rusya'nın faaliyetlerine karşı alınan tedbirlerin ve artan güvenlik kaygılarının somut bir yansıması olarak öne çıkıyor. Rusya'nın Ukrayna'ya yönelik askeri harekâtının ardından Batılı ülkeler Moskova'ya karşı çeşitli yaptırımlar ve kısıtlamalar uygulamaya devam ederken, vize rejimindeki bu daralma iki taraf arasındaki gerilimi ve güvenlik odaklı sınır kontrollerini daha da artıracak bir gelişme olarak değerlendiriliyor.",
-      "highlights": [
-        "Fransa, Rus vatandaşlarına verilen turist vizesi sayısını yarı yarıya indirecek.",
-        "Karar, Schengen bölgesindeki yabancı müdahale ve sabotaj risklerine karşı alındı.",
-        "Fransa Rus diplomatların Schengen içindeki hareketlerine yönelik denetimleri sıkılaştıracak."
-      ],
-      "externalUrl": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
-      "publishedAt": "2026-12-05T15:27:36.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/yerel-haberler/canakkale/gokceada-ve-bozcaada-hatlarinda-yarin-yapilacak-bazi-feribot-seferlerine-firtina-engeli-3502136",
-      "headline": "Gökçeada ve Bozcaada hatlarında yarın yapılacak bazı feribot seferlerine fırtına engeli",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1724972504270-7ba6b6481d67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8ZmVycnklMjBzdG9ybXxlbnwxfDB8fHwxNzk2NDg0MjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Vidar Nordli-Mathisen",
-        "photographerUrl": "https://unsplash.com/@vidarnm",
-        "unsplashUrl": "https://unsplash.com/photos/a-cruise-ship-in-the-middle-of-a-body-of-water-euLU2P5cJgI"
-      },
-      "timeAgo": "şimdi",
-      "body": "Ege Denizi'nin kuzey bölgesinde etkili olması beklenen olumsuz hava koşulları, deniz ulaşımını olumsuz yönde etkilemeye devam ediyor. Alınan son bilgilere göre, bölgede yaşanan fırtına nedeniyle Gökçeada ve Bozcaada hatlarında yarın gerçekleştirilmesi planlanan bazı feribot seferleri iptal edildi. Çanakkale Boğazı ile adalar hattındaki deniz ulaşımını organize eden GESTAŞ AŞ tarafından konuyla ilgili resmi bir açıklama yapıldı.\n\nYapılan resmi açıklamada, fırtınanın yarınki tarifede aksamalara yol açacağı ve bazı seferlerin karşılıklı olarak gerçekleştirilemeyeceği ifade edildi. Bu kapsamda özellikle Kabatepe-Gökçeada ve Geyikli-Bozcaada hatlarındaki yolcuların ve işletmecilerin mağduriyet yaşamaması adına iptal edilen saatler tek tek duyuruldu.\n\nKabatepe-Gökçeada hattında yarın yapılması planlanan bazı seferlerin fırtına engeline takıldığı bildirildi. GESTAŞ AŞ'nin paylaştığı detaylara göre, Kabatepe kalkışlı seferlerden saat 09.00, 17.00 ve 21.00 hareketli feribot seferleri olumsuz hava şartları nedeniyle iptal edildi.\n\nAynı hat üzerinde karşılıklı olarak düzenlenmesi planlanan Gökçeada kalkışlı seferlerde de benzer iptaller yaşandı. Buna göre, Gökçeada'dan saat 07.00, 15.00 ve 19.00 saatlerinde hareket edecek olan feribotların da fırtına dolayısıyla sefere çıkamayacağı açıklandı.\n\nOlumsuz hava koşullarından Bozcaada hattı da etkilendi. Geyikli-Bozcaada hattında Geyikli kalkışlı seferlerden bazılarının yapılamayacağı bildirildi. Açıklamada, Geyikli'den saat 08.00 ile saat 23.00'te hareket etmesi planlanan feribot seferlerinin fırtına nedeniyle iptal edildiği bilgisine yer verildi.\n\nBozcaada'dan Geyikli yönüne yapılacak seferlerde de aynı gerekçeyle iptal kararı alındı. Bozcaada kalkışlı seferlerden saat 07.00 ve saat 22.00'de gerçekleştirilmesi öngörülen feribot seferlerinin fırtına engeline takıldığı ve yapılamayacağı kaydedildi.\n\nÖte yandan, GESTAŞ AŞ tarafından yapılan açıklamada, iptal edilen seferlerin dışındaki diğer hatlardaki ulaşım faaliyetlerinin normal tarifeye uygun olarak sürdürüleceği belirtildi. Yolcuların seyahat planları öncesinde güncel sefer durumlarını kontrol etmeleri önerildi.",
-      "highlights": [
-        "Ege Denizi'nin kuzeyindeki olumsuz hava koşulları nedeniyle Gökçeada ve Bozcaada hatlarında yarın yapılacak bazı feribot seferleri iptal edildi.",
-        "Kabatepe-Gökçeada hattında Kabatepe'den 3, Gökçeada'dan 3 sefer yapılamayacak.",
-        "Geyikli-Bozcaada hattında Geyikli'den 2, Bozcaada'dan 2 sefer fırtına nedeniyle iptal edildi."
-      ],
-      "externalUrl": "https://www.cnnturk.com/yerel-haberler/canakkale/gokceada-ve-bozcaada-hatlarinda-yarin-yapilacak-bazi-feribot-seferlerine-firtina-engeli-3502136",
-      "publishedAt": "2026-12-05T15:27:26.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -18932,6 +18837,7 @@
     "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/12/bbc-funding-row-can-traditional-tv-survive-the-streaming-era?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss"
   ]
 }
