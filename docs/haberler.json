@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-12T11:14:59.694Z",
+  "generatedAt": "2026-12-12T11:15:49.574Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/teknoloji/yapay-zeka-icin-dugmeye-basilmali-3506007",
+      "headline": "Yapay Zeka İçin Düğmeye Basılmalı",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b1d03799f1f3657696c3f9d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/yapay-zeka-icin-dugmeye-basilmali-3506007"
+      },
+      "timeAgo": "şimdi",
+      "body": "Microsoft teknoloji dünyasında tehlike çanlarının çalındığına işaret ederek, yapay zeka alanında yeni bir yol haritası hazırladı. Donanım Günlüğü tarafından aktarılan bilgilere göre, yazılım devinin hazırladığı bu yeni stratejik yol haritası Washington yönetimine kritik bir rol biçiyor. 12 Aralık 2026 tarihinde kamuoyuyla paylaşılan gelişmeler, yapay zeka teknolojilerinin denetimi ve güvenliği konusunda atılması gereken acil adımları gözler önüne seriyor. Microsoft Başkanı Brad Smith, ABD Kongresi’nden 2027’nin ilk yarısında yapay zeka güvenliğiyle ilgili yasal düzenlemelerin hayata geçirilmesini talep etti.\n\nBrad Smith tarafından dile getirilen endişelerin temelinde artan siber saldırılar, veri ihlalleri ve kontrolden çıkma eğilimi gösteren yapay zeka ajanları yer alıyor. Şirketlerin mevcut güvenlik önlemlerinin yaşanan bu hızlı değişim karşısında yetersiz kaldığına dikkat çekilirken, Microsoft’un tecrübeli yöneticisi mevcut durumu özetleyen “Yapay zeka kontrolümüzden çıkıyor” ifadeleriyle durumun ciddiyetini vurguladı.\n\nMicrosoft’un Washington yönetimine sunduğu öneriler arasında, tehlikeli modellere yasal engeller getirilmesi de bulunuyor. Bu kapsamda, gelişmiş yapay zeka modellerinin piyasaya sürülmeden önce devlet kurumları tarafından test edilmesi teklif ediliyor. Şirket ayrıca, tehlikeli olduğu tespit edilen modellerin yayınlanmasının durdurulması veya ertelenmesi yönünde hükümete yetki verilmesini istiyor.\n\nBrad Smith’e göre özellikle şifreleme yöntemlerini kırabilme yeteneğine sahip modeller çok büyük bir risk barındırıyor. Günümüzde bankacılık sektöründen elektrik şebekelerine, su dağıtım sistemlerinden kritik altyapılara kadar pek çok temel hizmetin güvenliği doğrudan şifreleme sistemlerine dayanıyor. Bu nedenle şifreleme kırabilecek düzeydeki yapay zeka araçlarının denetlenmesi hayati önem taşıyor.\n\nMicrosoft’un sunduğu teklifler arasında bulut bilişim şirketlerine yönelik yeni sorumluluklar da yer alıyor. Yapay zeka sistemlerine ve yüksek işlem gücüne erişim sağlayan bulut şirketlerinin, tıpkı bankacılık sektöründe olduğu gibi müşterilerinin kimliklerini doğrulaması öneriliyor. Bu sayede kötü niyetli kişi veya grupların veri merkezlerindeki devasa işlem gücünü zararlı faaliyetler için kullanmasının önüne geçilmesi amaçlanıyor.\n\nŞirket uluslararası alanda da iş birliğinin güçlendirilmesini savunuyor. Brad Smith güvenlik düzenlemeleri konusunda nükleer enerji ve biyoloji alanlarında uygulanan uluslararası denetim mekanizmalarının örnek alınabileceğini belirtti. Deneyimli yönetici, geleceğe yönelik daha köklü değişimlerin sinyallerini de verdi.\n\nSmith’in değerlendirmelerine göre, 2029 veya 2030 yıllarında en gelişmiş yapay zeka araçları için çok daha farklı bir yaklaşımın benimsenmesi gerekebilir. Microsoft başkanı, bu gelişmiş sistemlerin ihtiyaç duyduğu devasa işlem gücünün özel şirketlerin elinde olmak yerine ulusal laboratuvarlarda bulunabileceği ihtimalini dile getirdi. Hazırlanan yol haritası, yapay zeka teknolojilerinin geleceği açısından devletlerin daha aktif rol üstlenmesi gerektiğini savunuyor.",
+      "highlights": [
+        "Microsoft Başkanı Brad Smith, ABD Kongresi’nden 2027’nin ilk yarısında yapay zeka güvenliğiyle ilgili yasa çıkarmasını istedi.",
+        "Gelişmiş modellerin piyasaya sürülmeden önce devlet tarafından test edilmesi ve tehlikeli bulunanların yayınlanmasının durdurulması isteniyor.",
+        "Bulut şirketlerinin müşterilerinin kimliğini doğrulaması ve nükleer endüstrinin güvenlik süreçlerinin örnek alınması öneriliyor."
+      ],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/yapay-zeka-icin-dugmeye-basilmali-3506007",
+      "publishedAt": "2026-12-12T11:19:11.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/asker-arkadaslarinin-yolculugu-faciayla-bitti-son-anlari-canli-yayinda-7720334",
       "headline": "Asker arkadaşlarının yolculuğu faciayla bitti! Son anları canlı yayinda",
@@ -1976,6 +2000,30 @@
       "externalUrl": "https://www.diken.com.tr/saltta-2027-sedat-pakaydan-teoman-madraya-sergiler/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saltta-2027-sedat-pakaydan-teoman-madraya-sergiler",
       "publishedAt": "2026-12-11T21:17:30.000Z",
       "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "headline": "Harry, Meghan ve eski başbakanların pasaportları siber ihlalde açığa çıktı",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "14 sa önce",
+      "body": "Bir ABD'li güvenlik araştırmacısı, aralarında Sussex Dükü ve Düşesi'nin de bulunduğu tanınmış kişilere ait olduğu görülen sansürlenmiş pasaport fotoğraflarını çevrim içi olarak yayımladı. Eaton Zveare, BBC'ye yaptığı açıklamada, altı ülkenin göçmenlik sistemlerindeki açıkları suistimal ederek milyonlarca kişinin bilgilerine eriştiğini ve bu zafiyetlerin artık giderildiğini belirtti. Zveare ayrıca, Nijerya üzerinden eriştiğini söylediği eski başbakanlar Sir Tony Blair ve Boris Johnson'a ait pasaportlar ile Fransa Cumhurbaşkanı Emmanuel Macron ve OpenAI kurucusu Sam Altman'a ait vize başvurularını paylaştı. BBC, Zveare'in sunduğu belgeleri bağımsız olarak doğrulamadı.\n\nPerşembe günü yayımlanan blog yazısında Zveare; Nijerya, Etiyopya, Gana, Zambiya, Fiji ve Sri Lanka olmak üzere altı farklı ülkenin ulusal güvenlik ve sınır kontrol altyapısını tehlikeye attığını keşfettiğini ifade etti. BBC Radio 4'ün Today programına konuşan araştırmacı, bu sistemleri bilgiye erişmek için suistimal edebildiğini, bazı durumlarda vize başvurularını onaylayıp reddedebileceğini ve bu durumun dünya seyahatleri üzerinde daha geniş etkiler doğurabileceğini söyledi. Araştırmasının aylar sürdüğünü ve tamamen manuel, eski usul araç ve tekniklerle yapıldığını ekleyen Zveare, mevcut yapay zeka modellerini kullansaydı bu durumun bir günden kısa sürede bulunabileceğini belirtti.\n\nZveare, Nijerya göçmenlik sistemi aracılığıyla üst düzey Britanyalıların pasaportlarına erişebildiğini kaydetti. Araştırmacı, Perşembe günü Londra'daki Black Hat Europe güvenlik konferansında yapacağı konuşma öncesinde sansürlü pasaport görsellerini blogunda yayımladı. Nijerya sistemindeki zafiyetleri geçen yıl ABD yetkililerine bildirdiğini, onların da durumu Nijeryalı mevkidaşlarına ilettiğini aktaran Zveare, bulgularını yayımlamadan önce her ülkenin temsilcileriyle temasa geçtiğini ve onların minnettar olduğunu ifade etti. Nijerya sistemi üzerinden İskandinav kraliyet aileleri ile İngiltere ulusal güvenlik danışmanı Jonathan Powell ve Hindistan Başbakanı Narendra Modi'nin yanı sıra 830.000 uluslararası pasaport ve 400.000'den fazla vize başvurusuna erişebildiğini belirtti.\n\nNijerya göçmenlik servisi, sistem yükseltmeleri ve bakımı döneminde 2025 yılında gerçekleştiğini söylediği ihlali doğruladı. Nijerya göçmenlik sözcüsü Akinsola Akinlabi, BBC'ye yaptığı açıklamada ülkenin çevrim içi sınır sistemlerini güçlendirmek ve siber saldırıların tekrarlanmamasını sağlamak amacıyla yeni yapay zeka tabanlı yazılımlar devreye soktuğunu söyledi. Gana ise hassas bilgileri tehlikeye atabilecek zafiyetler konusunda uyarılmadan önce eski vize sistemini yenilemeye çoktan başladığını duyurdu. Ülkenin Siber Güvenlik Kurumu, yeni platformun gerekli siber güvenlik standartlarını karşıladığından emin olmak için lansman öncesinde güvenlik kontrollerinden geçirildiğini belirtti.\n\nEdinburgh Dükü, Microsoft kurucusu Bill Gates ve oyuncu Angelina Jolie'ye ait olduğu iddia edilen belgeler de Zveare'in blog yazısında yer aldı. Raporun adını geçirdiği ve ihlale uğradığı görülen diğer isimler arasında eski ABD Başkanı Joe Biden, eski ABD Dışişleri Bakanı ve First Lady Hillary Clinton ile eski Başkan Yardımcısı Kamala Harris bulunuyor. ABD yetkilileri, BBC Africa'ya göçmenlik sistemlerinin tehlikeye atılmadığını bildirdi. ABD Dışişleri Bakanlığı'ndan yapılan açıklamada raporlardan haberdar olunduğu belirtilerek pasaport veya vize sistemlerinin tehlikeye girmediği teyit edildi.\n\nSri Lanka göçmenlik servisleri, olayla ilgili olarak departmanlar arası bir soruşturmanın devam ettiğini açıkladı. Sri Lanka göçmenlik servisi kontrolörü general Iraj Chaminda Pathiraja, BBC Sinhala'ya yaptığı açıklamada, iddia edilen ihlalin yabancı ülkelerden sınır dışı edilen kişilerin Sri Lanka'ya geçici olarak getirilmesi sürecini kolaylaştırmak için kullanılan sistemle ilgili olduğunu belirtti. Kontrolör genel, pasaport veri tabanının güvenli olduğunu ifade etti. Zveare, bulgularını yayımlamak istemesinin sebebinin ihlalin etkisinin teorik olmadığını, gerçeğe dayandığını göstermek olduğunu söyledi.\n\nFiziksel pasaportlar, dolandırıcılık amacıyla kullanılmalarını önlemek için biyometrik çip gibi unsurlar barındırır. Ancak suçlular çalınan pasaport bilgilerini bu isimle hizmetlere kaydolmak veya daha fazla bilgi toplamak ya da dolandırıcılık yapmak amacıyla phising saldırıları düzenlemek için kullanabilirler. Bir suçlunun küresel seyahat sistemine de sızması halinde ünlü birini takip etmesi teorik olarak daha kolay olabilir. 2018 yılında milyonlarca misafirin pasaport bilgilerinin sızdırıldığı Marriott otel zinciri dahil geçmişteki büyük ihlaller, doğrudan, ani veya bariz zararlara yol açmamıştı. OpenAI'dan Sam Altman'ın pasaportunu yenilediği anlaşıldı; Altman üç yıldan uzun süre önce Nijerya'ya bir seyahat gerçekleştirmişti.\n\nPrens Harry ve Meghan'ı temsil eden ekip BBC'ye konu hakkında yorum yapmayacaklarını iletti. BBC, OpenAI, Hindistan Dışişleri Bakanlığı ve Fiji hükümetinden yorum talep etti. Savunma Bakanı Wes Streeting, BBC Breakfast'a yaptığı açıklamada ihlalle ilgili gerçeklerin hala netleştirilmekte olduğunu ve pasaport verileri tehlikeye giren kişilerin bilgilendirilip bilgilendirilmediğinden ya da kendilerine yeni belge verilip verilmediğinden emin olmadığını söyledi. Bir Birleşik Krallık hükümet yetkilisi, uluslararası veri tabanlarındaki bu ihlalin endişe verici olduğunu ancak bu ülkelere seyahat eden İngiliz pasaport sahiplerinin belgelerini yenilemesine gerek olmadığını belirtti; ayrıca verilerin yurt dışındaki veri tabanlarından nasıl ele geçirildiğini araştırmak için ulusal ve uluslararası ortaklarla yakın çalışıldığını ekledi. Prens Harry ile eşi Meghan 2024 yılında Nijerya'ya bir tur düzenlemiş, Boris Johnson ise 2017'de dışişleri bakanıyken ülkeyi ziyaret etmişti. Sir Tony ise 2023 yılında Nijerya Devlet Başkanı Bola Tinubu ile görüşmek üzere Abuja'ya gitmişti.",
+      "highlights": [
+        "ABD'li bir güvenlik araştırmacısı, altı ülkenin göçmenlik sistemlerindeki açıkları suistimal ettiğini duyurdu.",
+        "Prens Harry, Meghan ve eski başbakanların pasaportlarının sansürlü fotoğrafları internette paylaşıldı.",
+        "Nijerya ve Gana gibi ülkeler sistemlerindeki güvenlik açıklarını doğrulayarak önlem aldıklarını bildirdi."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T20:56:01.000Z",
+      "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -18641,6 +18689,7 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
     "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss"
   ]
 }
