@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-12T08:04:57.436Z",
+  "generatedAt": "2026-12-12T08:14:46.178Z",
   "articles": [
+    {
+      "id": "https://medyascope.tv/2026/12/12/sandigin-kara-kutusu-koyluler-secmenler-idiyotlar-onder-ozden/",
+      "headline": "Köylüler, seçmenler, idiyotlar: Sandığın kara kutusu",
+      "source": "Medyascope",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
+      "imageUrl": "https://images.unsplash.com/photo-1782998307726-f93ec14eda24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8dm90aW5nJTIwYmFsbG90JTIwYm94fGVufDF8MHx8fDE3OTcwNjMyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Jesse Paul",
+        "photographerUrl": "https://unsplash.com/@jesseapaul",
+        "unsplashUrl": "https://unsplash.com/photos/two-voting-booths-with-QpdNe6njPlw"
+      },
+      "timeAgo": "3 dk önce",
+      "body": "Önder Özden kaleme aldığı yazısında, demokrasinin yalnızca sandığa indirgenmesi meselesini ele alıyor. Yazının çıkış noktasını, Kemal Kılıçdaroğlu'nun emeklilere yönelik olarak sarf ettiği sözler oluşturuyor.\n\nMedyascope platformunda yayımlanan değerlendirmede, köylüler ve seçmenler gibi farklı toplumsal ve siyasi roller üzerinden sandık kavramının anlamı tartışmaya açılıyor.\n\nMetin, demokrasinin sadece oy verme eylemiyle sınırlı kalıp kalmadığı sorusu etrafında şekilleniyor ve sandığın ardındaki dinamiklere dikkat çekiyor.",
+      "highlights": [
+        "Kılıçdaroğlu'nun emeklilere yönelik sözleri ele alındı",
+        "Demokrasinin sandığa indirgenmesi sorunu tartışıldı"
+      ],
+      "externalUrl": "https://medyascope.tv/2026/12/12/sandigin-kara-kutusu-koyluler-secmenler-idiyotlar-onder-ozden/",
+      "publishedAt": "2026-12-12T08:11:16.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.dw.com/tr/araştırma-müzik-beyin-sağlığına-neden-iyi-geliyor/a-80160643?maca=tur-rss-tur-all-1495-xml-mrss",
       "headline": "Araştırma: Müzik beyin sağlığına neden iyi geliyor?",
@@ -46,6 +69,30 @@
       "externalUrl": "https://www.haberturk.com/yasam/dunyanin-en-yasli-insani-117-yasinda-hayatini-kaybetti-3934389",
       "publishedAt": "2026-12-12T07:48:04.000Z",
       "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+      "headline": "ABD Senatosu Hükümetin Kapanmasını Önleyecek Tasarıyı Kabul Etti ve Trump'a Gönderdi",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1570941144223-7e4f5d0624ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8VVMlMjBDYXBpdG9sfGVufDF8MHx8fDE3OTcwNjMyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Alejandro Barba",
+        "photographerUrl": "https://unsplash.com/@albrb",
+        "unsplashUrl": "https://unsplash.com/photos/white-concrete-building-under-clear-blue-sky-XU93D-JThyE"
+      },
+      "timeAgo": "27 dk önce",
+      "body": "ABD Senatosu, hükümetin kapanmasını önlemek amacıyla hazırlanan tasarıyı onayladı. Kabul edilen bu tasarı, Senato'daki oylamanın ardından başkanlık onayına ve imzaya sunulmak üzere Donald Trump'a gönderildi. Tasarı kapsamında, federal kurumların finansmanının süresi uzatıldı. Belirlenen yeni tarihe göre federal ajansların bütçe desteği 19 Mart'a kadar devam edecek. Bu tarih, Demokratların hem Temsilciler Meclisi'ni hem de Senato'yu kontrol edeceği döneme denk geliyor.",
+      "highlights": [
+        "ABD Senatosu hükümetin kapanmasını önleyecek tasarıyı kabul etti.",
+        "Tasarı federal ajansların finansmanını 19 Mart'a kadar uzatıyor.",
+        "Onaylanan tasarı Donald Trump'a gönderildi."
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+      "publishedAt": "2026-12-12T07:47:21.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -786,6 +833,30 @@
       "externalUrl": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-12T00:32:35.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "headline": "Kanada'nın Carney ve Hindistan'ın Modi Arasındaki İlişkileri Düzeltme Çabaları",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "9 sa önce",
+      "body": "Ottawa ve Delhi arasındaki ilişkiler, 2023 yılında Kanada topraklarında bir Sikh ayrılıkçı liderin öldürülmesi olayında Hindistan hükümeti ajanlarının parmağı olduğu iddialarının ardından iki yıldan uzun süre diplomatik soğukluk ve ticaret görüşmelerinin dondurulmasıyla gerilmişti. Hindistan suçlamaları reddetmiş, iki ülke karşılıklı olarak diplomatları sınır dışı etmiş, sert sözler sarf etmiş ve ticaret görüşmelerini aniden askıya almıştı. O dönemde bu diplomatik çatlağın onarılmasının yıllar alacağı düşünülüyordu.\n\nAncak Başbakan Mark Carney'nin liderliğinde Ottawa ve Delhi arasındaki ilişkiler dikkat çekici bir hızla toparlanma yoluna girdi. Kanadalı yetkililer Hindistan'ı artık \"güvenilir bir ortak\" olarak tanımlarken, son bir yılda iki ülkenin önceki on yıldakinden çok daha kapsamlı bir şekilde etkileşim kurduğunu belirtiyor. Cuma günü Hindistan Başbakanı Narendra Modi, 2015 yılından bu yana Kanada'ya ilk resmi ziyaretini başlatarak bozulmuş ilişkilerin onarılmasında büyük bir adım attı. Modi ayrıca Toronto'da binlerce kişinin katılması beklenen geleneksel diasporası mitinglerinden birini düzenleyecek.\n\nCarney mart ayında Hindistan'ı ziyaret etmiş, iki başbakan bu yılın sonuna kadar bir ekonomik ortaklık anlaşmasına varılması yönünde adım atma konusunda anlaşmıştı. Perşembe günü yaptığı açıklamada Modi, ortaklıklarının önemli bir ivme kazandığını ve karşılıklı yarar sağlayan iş birliği için yeni yollar açtığını belirtti. İki lider, ABD Başkanı Donald Trump'ın müttefiklere uygulanan tarifeler dahil ticaret politikalarının etkisini hafifletmek amacıyla ticaret anlaşmaları müzakere ediyor.\n\nHindistan için Kanada, uranyumun ana tedarikçilerinden biri olarak enerji güvenliği sağlarken daha yeni teknolojilere erişim de sunuyor. Ekonomik çıkarların ilişkiye yön vermesini sağlayan bu pragmatik yaklaşım, Kanada'nın en büyük ihracat pazarı olan ABD'den ticareti çeşitlendirmeye çalıştığı kritik bir döneme denk geliyor. Carney ve Modi cumartesi günü Ottawa'da bir araya gelerek 2030 yılına kadar ticareti yıllık 70 milyar dolara çıkarma hedefiyle ekonomik ortaklık anlaşmasını görüşecek.\n\nKıdemli bir Kanada hükümeti yetkilisi, uzun süredir askıda olan ticaret görüşmelerinin artık \"son aşamalarda\" olduğunu bildirdi. Anlaşma, bu hafta sonu imzalanmasa bile Modi'ye önemli bir siyasi ve diplomatik destek sağlayacak. Carney açısından ise Hindistan'ın 4 trilyon doları aşan ekonomisi ile enerji ve ileri teknoloji talebi ülkeyi cazip bir ortak haline getiriyor.\n\nAngus Reid Institute tarafından yapılan yakın tarihli bir anket, Kanadalıların yaklaşık yüzde 61'inin bir ticaret anlaşmasını, yüzde 57'sinin ise devam eden bazı endişelere rağmen Modi'nin ziyaretini desteklediğini gösteriyor. Aynı anket, Kanadalıların yüzde 65'inin Hindistan'a güvenmediğini ve yüzde 45'inin Ottawa'nın güvenlik ve yabancı müdahale konularını ele alma biçiminden kaygı duyduğunu ortaya koyuyor.\n\nMiting düzenleyicileri, kökleri Hindistan'a dayanan 1.8 milyon Kanadalı arasından yaklaşık 30 bin kişinin etkinliğe katılmasını bekliyor. Ancak Modi, Kanada topraklarında aktivistlerine saldırılar düzenlemekle suçlandığı Sikh ayrılıkçılarının protestolarıyla da karşılaştı. Cuma günü bir grup Sikh ayrılıkçı, ziyaret protestosu için miting alanının dışında toplanarak Hint bayrakları sallayan Modi destekçileriyle zaman zaman çatıştı ve polis taraflar arasında önlem aldı.\n\nSikh aktivistler Carney'yi ekonomik çıkarları Kanadalıların güvenliğinin önünde tutmakla suçlarken, Ottawa yetkilileri yaklaşımın \"dikkat ve etkileşim\" olduğunu vurguladı. Kamu Güvenliği Kanada sözcüsü Max Watson, ulusal güvenlik, savunma ve siyasi düzeyde kaygıları dile getirmek üzere ülkelerle iletişim kurduklarını belirtti. İki liderin ticareti ilerletirken bu meseleleri nasıl ele alacağı, ilişkilerin gelecekteki seyrini belirleyecek.",
+      "highlights": [
+        "Hindistan Başbakanı Narendra Modi, 2015'ten bu yana Kanada'ya ilk resmi ziyaretini gerçekleştirdi.",
+        "İki ülke, ticareti 2030 yılına kadar yıllık 70 milyar dolara çıkarma hedefiyle ekonomik ortaklık anlaşmasını görüşüyor.",
+        "Miting alanı dışında Sikh ayrılıkçılar ile Modi destekçileri arasında protestolar yaşandı ve polis güvenlik önlemi aldı."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T23:37:14.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -18247,78 +18318,6 @@
       "externalUrl": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
       "publishedAt": "2026-12-05T08:17:15.000Z",
       "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-tatili-aciklamasi-1754033",
-      "headline": "Pazartesi İstanbul'da okullar tatil olacak mı? Vali Gül'den kar tatili açıklaması",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.ntv.com.tr/images/4431402-413756.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "NTV",
-        "sourceUrl": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-tatili-aciklamasi-1754033"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "İstanbul Valisi Davut Gül, kentte pazar gecesi başlaması ve pazartesi sabahı etkisini artırması beklenen kar yağışıyla birlikte okulların tatil olup olmayacağına ilişkin açıklamalarda bulundu. Günlerdir etkili olan yağışlı havanın ardından megakente daha soğuk bir sistemin gelmesi beklenirken, Meteoroloji Genel Müdürlüğü ve İstanbul Büyükşehir Belediyesi Afet Koordinasyon Merkezi'nin uyarıları sonrasında kar yağışının tarihi kesinleşti. AKOM'un yaptığı son açıklamaya göre, megakentte hava sıcaklığının pazar akşam saatlerinde sıfır dereceye kadar gerilemesi ve kar yağışının bu saatlerde etkisini göstermeye başlaması öngörülüyor. Art arda gelen bu uyarıların ardından öğrenciler ve veliler, pazartesi günü okulların tatil edilip edilmeyeceğini merak etmeye başladı.\n\nİstanbul Valisi Davut Gül, katıldığı bir televizyon programında kentte beklenen kar yağışına dair değerlendirmelerde bulundu. Vali Gül, kar yağışı ihtimaline göre okullarda tatil kararını değerlendirebileceklerini ifade ederek hava durumunu yakından takip ettiklerini belirtti. Kar yağma ihtimali olduğunda tatil kararını düşünebileceklerini dile getiren Gül, İstanbul'da yağacak 5-10 santimetre karın Anadolu'nun herhangi bir yerinde hiçbir şey ifade etmeyeceğini ancak İstanbul'da 5 santimetre karın bile trafik akışının aksamasına sebep olabildiğini vurguladı.\n\nÖğrencilerin bu süreçte herhangi bir sıkıntı yaşamasını istemediklerini belirten İstanbul Valisi Davut Gül, kar yağışının gerçekleşmesi ve bunun trafiği olumsuz etkileyeceğine kanaat getirilmesi durumunda tatilin gündeme gelebileceğini, ancak halihazırda öyle bir durumun söz konusu olmadığını kaydetti.\n\nMeteorolojik tahminlere göre, pazar günü boyunca yer yer kuvvetli şekilde görülecek yağmur geçişlerinin akşam saat 16.00'dan itibaren şehrin yüksek kesimlerinde karla karışık yağmur ve kar şeklinde etkili olması bekleniyor. Pazartesi gününün ilk saatleri olan 03.00'ten itibaren ise yağışın kent genelinde kar şeklinde görülmesi öngörülüyor.\n\nSarı kodlu uyarı raporuna göre kar yağışının pazartesi ve salı günleri özellikle trafiğin en yoğun olduğu 06.00 ile 11.00 saatleri arasında şehir merkezi dahil olmak üzere etkili olabileceği tahmin ediliyor. Yağış anında yollarda beyaz örtü oluşabileceği ve kar yağışıyla birlikte rüzgarın saatte 40 ila 60 kilometre hızla eseceği öngörülüyor.\n\nAKOM, salı günü akşam saat 17.00'ye kadar bölgede etkisini sürdürmesi beklenen soğuk hava ve kar yağışı dolayısıyla kara, hava ve deniz ulaşımında aksamalar, don olayları ve yollarda buzlanma gibi risklerin oluşabileceğini bildirdi. Yetkililer, vatandaşların bu olumsuzluklara karşı tedbirli olmaları yönünde uyarıda bulundu.",
-      "highlights": [
-        "İstanbul Valisi Davut Gül, kar yağışı ve trafiği etkileme durumuna göre okulların tatil edilmesinin gündeme gelebileceğini, ancak şu an öyle bir durum olmadığını söyledi.",
-        "AKOM ve Meteoroloji uyarılarına göre, kar yağışının pazar akşamı başlaması ve pazartesi sabahından itibaren etkisini artırması bekleniyor.",
-        "Yetkililer, pazartesi ve salı günleri beklenen yoğun kar, buzlanma ve kuvvetli rüzgar nedeniyle ulaşımda aksamalara karşı tedbirli olunması konusunda uyardı."
-      ],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-tatili-aciklamasi-1754033",
-      "publishedAt": "2026-12-05T08:12:40.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "headline": "Pakistan'daki bir maden sahasına düzenlenen militan saldırıda beş kişi hayatını kaybetti, yabancı rehineler alındı",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "1 sa önce",
-      "body": "Pakistan'ın Belucistan bölgesinde bulunan Reko Diq madencilik projesine yönelik düzenlenen militan saldırıda beş kişinin yaşamını yitirdiği, 14 kişinin ise yaralandığı bildirildi. Bölgedeki üst düzey bir yetkiliye dayandırılan bilgilere göre, aralarında en az iki Avustralya ve en az iki Güney Afrika vatandaşının da bulunduğu yaklaşık iki düzine kişi saldırganlar tarafından rehine olarak tutuluyor.\n\nBelucistan Başbakanı Sarfaz Bugti cumartesi günü yaptığı açıklamada, terör saldırısı ve ardından yaşanan çatışma sırasında dört sivil ile bir güvenlik görevlisinin hayatını kaybettiğini belirtti. Bugti, Çagai Bölgesi'ndeki Reko Diq projesinde gerçekleştirilen saldırıda üç militanın da öldürüldüğünü ifade etti.\n\nKanadalı şirket Barrick Mining Corporation tarafından işletilen projede yaşanan saldırı şirket tarafından da doğrulandı. Barrick Mining Corporation, çalışanlarının güvenliğinin en büyük öncelikleri olduğunu ve duruma müdahale etmek adına yerel hükümet yetkilileriyle yakın bir şekilde çalıştıklarını kaydetti.\n\nBaşbakan Bugti, aralarında yabancı uyrukluların da bulunduğu 950'den fazla kişinin güvenlik güçleri tarafından şu ana kadar güvenli bir bölgeye alındığını aktardı. Kanada merkezli şirket tarafından yürütülen projede alıkonulan madenciler arasında en az iki Avustralyalı bulunduğu Avustralya tarafından daha önce teyit edilmişti.\n\nGüney Afrika'nın İslamabad'daki Yüksek Komiserliği de BBC'ye yaptığı açıklamada, gelen raporlara göre en az iki Güney Afrikalının kaçırıldığını bildirdi. Şirketin verilerine göre Reko Diq, dünyanın en büyük gelişmemiz bakır-altın projeleri arasında yer alıyor.\n\nSöz konusu maden sahası, eyalet başkenti Ketta'nın yaklaşık 310 mil (500 kilometre) batısında, Pakistan'ın İran ve Afganistan sınırları yakınlarında konumlanıyor. Yerel hükümet yetkilileri olayın ardından ilk olarak Belucistan Kurtuluş Ordusu'nu (BLA) işaret etmişti.\n\nSöz konusu ayrılıkçı grup, Pakistan'ın yanı sıra İngiltere ve ABD dahil olmak üzere Batılı ülkeler tarafından yasaklı bir terör örgütü olarak kabul ediliyor. BLA ve diğer isyancı gruplar, bağımsızlık talebiyle onlarca yıldır süren bir ayaklanma yürütüyor ve sıklıkla polis karakollarını, demiryollarını ve otoyolları hedef alan ölümcül saldırılar düzenliyor.\n\nBununla birlikte, farklı bir ayrılıkçı grup olan Belucistan Kurtuluş Cephesi (BLF) saldırının sorumluluğunu üstlendi. Grubun yayınladığı görüntülerde bir grup rehinenin tutulduğu görüldü. Bir BLF sözcüsü, savaşçılarının patlayıcı kullanarak bir giriş kapısını imha ettikten sonra maden sahasına girdiğini söyledi. İngiltere Dışişleri Bakanlığı ise Belucistan'a yönelik tüm seyahatlere karşı uyarıda bulunuyor.",
-      "highlights": [
-        "Pakistan'ın Belucistan bölgesindeki maden projesine düzenlenen saldırıda beş kişi hayatını kaybetti ve 14 kişi yaralandı.",
-        "Aralarında en az iki Avustralyalı ve en az iki Güney Afrikalının da bulunduğu yaklaşık yirmi rehin tutuluyor.",
-        "Saldırının sorumluluğunu Belucistan Kurtuluş Cephesi (BLF) üstlendi."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T08:10:36.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/tek-kullanimlik-plastik-urunler-yasaklaniyor-takvim-belli-oldu-3502007",
-      "headline": "Tek kullanımlık plastik ürünler yasaklanıyor: Takvim belli oldu",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b139bde9c55bf9d872a02a9.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/turkiye/tek-kullanimlik-plastik-urunler-yasaklaniyor-takvim-belli-oldu-3502007"
-      },
-      "timeAgo": "şimdi",
-      "body": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından hazırlanan ve Avrupa Birliği mevzuatına uyum sağlanması ile sıfır atık vizyonu doğrultusunda döngüsel ekonomiye geçişi desteklemeyi amaçlayan \"Tek Kullanımlık Plastiklere İlişkin Yönetmelik\" Resmi Gazete'de yayımlanarak yürürlüğe girdi. Söz konusu yönetmelikle birlikte hangi plastik ürünlerin yasaklanacağı, hangilerinin tüketiminin azaltılacağı, ayrıca ürün ve işaretleme gereklilikleri ile denetim usulleri netleştirildi. Buna karşın biyobozunur plastik ürünler ile pişirme, kaynatma veya ısıtma gibi ek hazırlık gerektiren gıdaların nakliyesinde ve saklanmasında kullanılan, soğuk zincir içindekiler dahil tek kullanımlık plastik kaplar, ambalajlar ve sargılar bu düzenlemenin dışında tutuldu.\n\nGetirilen yeni kurallara göre piyasaya arz yasakları 1 Temmuz 2028 ile 1 Temmuz 2029 tarihlerinde olmak üzere iki farklı aşamada hayata geçirilecek. İlk aşama kapsamında 1 Temmuz 2028 tarihi itibarıyla okso-bozunur plastik ürünlerin piyasaya sürülmesi yasaklanacak. Aynı tarihte ayrıca tek kullanımlık plastikten imal edilen içecek karıştırıcıları, tıbbi cihaz statüsünde bulunmayan pamuklu çubuklar, yemek çubukları ve balonların ucuna takılan çubuklar ile bu çubukların mekanizmaları da yasak kapsamına alınacak. Öte yandan balon çubuklarına getirilen bu kısıtlamanın, endüstriyel veya profesyonel amaçlarla üretilen ve son tüketicilere dağıtımı yapılmayan balonları kapsamayacağı belirtildi.\n\nİkinci aşama yasakları ise 1 Temmuz 2029 tarihinde devreye girecek. Bu tarihten itibaren plastik çatal, bıçak ve kaşıkların yanı sıra tıbbi cihaz tanımına girmeyen pipetler ve plastik tabaklar piyasadan tamamen kaldırılacak. Genleştirilmiş polistirenden üretilen, hemen tüketime hazır gıda kapları ile içecek kapları ve bardaklarının da aynı tarihte piyasaya arzı sona erdirilecek.\n\nYönetmeliğin yayım tarihinde yürürlüğe giren hükümleri çerçevesinde, kapaklar dahil olmak üzere içecek bardakları, hemen tüketime hazır gıda kapları, kargo poşetleri ve ıslak mendil tüketiminin sürdürülebilir ve kalıcı bir biçimde azaltılması hedeflendi. Bu doğrultuda otel, kafe ve restoran gibi işletmeler için çeşitli esaslar belirlendi. İşletmelerin müşterilere çok kullanımlık bardak ve gıda kabı alternatifini öncelikli olarak sunması, paket servisler haricinde bu kapların kullanımına ağırlık vermesi kararlaştırıldı. Ayrıca müşterilerin yanlarında getirdikleri kendi termos ya da çok kullanımlık bardaklarla içecek alma taleplerinin karşılanması ve bu uygulamanın teşvik edilmesi, ıslak mendillerin ise yalnızca müşteri tarafından talep edilmesi halinde verilmesi ve tüm bu uygulamaların tüketicilere duyurulması öngörüldü.\n\nKargo şirketlerinin faaliyetlerine yönelik de yeni tedbirler getirildi. Kargo firmalarının ürün ve tüketici emniyeti açısından gerekli olan aşırı hacim ve ağırlıktaki kargo poşetlerini kullanmaktan kaçınması, ambalajlama süreçlerinde yeniden kullanım veya geri dönüşüme elverişli malzemeleri seçmesi ve plastik kullanımını azaltacak önlemler alması esas kabul edildi.\n\nDüzenleme, ürün tasarımları ile ambalaj bilgilerinde de yeni standartların uygulanmasını zorunlu kıldı. 1 Temmuz 2028 tarihinden itibaren 3 litreye kadar kapasiteye sahip, plastik kapaklı içecek şişeleri ve kompozit içecek ambalajları, kullanım süreleri boyunca kapakların kaplara iliştirişmiş olarak kalması şartıyla piyasaya verilebilecek. Plastik kapaklı cam ile metal içecek kapları ve özel tıbbi amaçlı sıvı gıdalar, bebek formülleri, devam formülleri, bebek ve küçük çocuk ek gıdaları ile diyetin yerini alan gıdalar için kullanılan kaplar bu zorunluluktan muaf tutuldu.\n\nBununla birlikte 1 Ocak 2028 tarihinden itibaren filtreli veya plastik ağızlıklı tütün mamulleri, makaron ve sigara filtreleri, ıslak mendiller, hijyenik ped ve tamponlar ile içecek bardaklarının üzerinde veya ambalajlarında, ürünün plastik içerdiğine, uygun atık yönetimi alternatiflerine ve çevreye rastgele atılmasının yaratacağı olumsuz sonuçlara işaret eden silinmez etiketlerin yer alması zorunlu hale getirildi.\n\nYönetmelikte yer alan kuralların denetimi için sorumluluk paylaşımı da yapıldı. Buna göre tütün mamulleri, makaron ve sigara filtreleri ile ilgili piyasa gözetimi ve denetimi Tarım ve Orman Bakanlığı tarafından gerçekleştirilecek. Diğer tüm ürünlerin denetim yetkisi ise Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Ticaret Bakanlığına verildi. Belirlenen kurallara uymayan gerçek ve tüzel kişilere Çevre Kanunu ile Ürün Güvenliği ve Teknik Düzenlemeler Kanunu hükümleri çerçevesinde idari yaptırımlar uygulanacak.",
-      "highlights": [
-        "Tek kullanımlık plastik ürünlerin piyasaya arzı 2028 ve 2029 yıllarında kademeli olarak yasaklanacak.",
-        "Otel, kafe ve restoranlarda çok kullanımlık bardak ve gıda kabı seçeneğinin sunulması esas alındı.",
-        "Denetimler Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Ticaret Bakanlığı ile Tarım ve Orman Bakanlığı tarafından yürütülecek."
-      ],
-      "externalUrl": "https://www.cnnturk.com/turkiye/tek-kullanimlik-plastik-urunler-yasaklaniyor-takvim-belli-oldu-3502007",
-      "publishedAt": "2026-12-05T08:08:48.000Z",
-      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     }
