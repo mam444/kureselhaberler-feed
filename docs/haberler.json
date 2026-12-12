@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:04:49.637Z",
+  "generatedAt": "2026-12-12T07:14:48.386Z",
   "articles": [
     {
       "id": "https://www.milliyet.com.tr/gundem/1-metrelik-karin-ardindan-ortaya-cikti-kentte-yeni-tehlike-basladi-7720212",
@@ -145,6 +145,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+      "headline": "Hindistan Başbakanı Modi, Toronto'daki Mitingde Sih Protestocularla Karşılaştı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1710801554637-13d63806ab15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8U2lraCUyMHByb3Rlc3QlMjBUb3JvbnRvfGVufDF8MHx8fDE3OTcwNTk2NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Ramneek Singh",
+        "photographerUrl": "https://unsplash.com/@singhramneek54",
+        "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-on-the-side-of-a-road-buuFAus1s6c"
+      },
+      "videoEmbedAttemptedAt": "2026-12-12T07:14:28.567Z",
+      "timeAgo": "35 dk önce",
+      "body": "Hindistan Başbakanı Narendra Modi, Kanada'nın Toronto kentinde düzenlediği miting sırasında Sih protestocularla karşı karşıya geldi.\n\nSih ayrılıkçı aktivistler, söz konusu mitingde protesto eylemi gerçekleştirmeye çalıştı.\n\nGerçekleştirilen protesto girişimi sırasında aktivistlerin protesto etme çabaları lafa tutularak ve bağırılarak engellenmeye çalışıldı.\n\nYaşanan olaylar, Kanada'da düzenlenen bu topluluk buluşmasında protestocular ile katılımcılar arasında gerginlik yaşandığını gösterdi.\n\nOlayın ardından başka herhangi bir ayrıntı veya resmi makamlarca yapılan bir açıklama kaynak metinde yer almadı.",
+      "highlights": [
+        "Sih ayrılıkçı aktivistler Toronto mitinginde Modi'yi protesto etmeye çalıştı",
+        "Protesto girişimi sırasında aktivistler lafa tutuldu ve engellendi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+      "publishedAt": "2026-12-12T06:39:01.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.rfi.fr/en/podcasts/international-report/20261212-turkey-races-to-ditch-russian-missiles-and-resolve-impasse-over-us-fighter-jets",
       "headline": "Türkiye, Rus füzelerinden kurtulup ABD savaş uçakları krizini çözmek için yarışıyor",
       "source": "RFI English",
@@ -238,6 +262,30 @@
       "publishedAt": "2026-12-12T06:20:53.000Z",
       "category": "Sağlık",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://news.sky.com/story/blast-at-explosives-factory-causes-multiple-injuries-13622884",
+      "headline": "Belgrad yakınlarındaki patlayıcı fabrikasında patlama: Çok sayıda yaralı var",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/08/1920x1080/skynews-breakingnews-uk_7322499.jpg?20261204144551",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/blast-at-explosives-factory-causes-multiple-injuries-13622884"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Belgrad yakınlarında bulunan bir patlayıcı fabrikasında şiddetli bir patlama meydana geldi. Yaşanan bu patlama sonucunda çok sayıda kişi yaralandı. Olayın ardından çevredeki bölgede yaşayan sakinler evlerini tahliye etmek zorunda kaldı. Patlamanın çıkış nedenine veya yaralıların sağlık durumlarına ilişkin henüz ayrıntılı bir bilgi paylaşılmadı. Yetkililer olay yerindeki durumu kontrol altına almak ve güvenliği sağlamak için çalışmalarını sürdürüyor.",
+      "highlights": [
+        "Belgrad dışındaki bir patlayıcı fabrikasında patlama meydana geldi",
+        "Patlama sonucunda çok sayıda kişi yaralandı",
+        "Olay nedeniyle bölge sakinleri evlerinden tahliye edildi"
+      ],
+      "externalUrl": "https://news.sky.com/story/blast-at-explosives-factory-causes-multiple-injuries-13622884",
+      "publishedAt": "2026-12-12T06:08:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -760,6 +808,30 @@
       "publishedAt": "2026-12-11T18:22:47.000Z",
       "category": "Gündem",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.dw.com/tr/almanya-da-türkiye-kökenli-mely-kiyak-a-schiller-vakfı-ndan-onur-ödülü/a-80205096?maca=tur-rss-tur-all-1495-xml-mrss",
+      "headline": "Almanya'da Türkiye kökenli yazar Mely Kiyak'a Schiller Vakfı'ndan Onur Ödülü",
+      "source": "DW Türkçe",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
+      "imageUrl": "https://images.unsplash.com/photo-1648538874920-5deefcb65673?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8d3JpdGVyJTIwYXdhcmR8ZW58MXwwfHx8MTc5NzA1OTY4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Mirko Fabian",
+        "photographerUrl": "https://unsplash.com/@mirkofabian",
+        "unsplashUrl": "https://unsplash.com/photos/a-gold-and-silver-statue-S_oSMDZ5Kbg"
+      },
+      "timeAgo": "13 sa önce",
+      "body": "Almanya'nın Weimar kentinde gerçekleştirilen resmi bir tören vesilesiyle, Türkiye kökenli yazar ve gazeteci Mely Kiyak'a Alman Schiller Vakfı tarafından Onur Ödülü takdim edildi. Söz konusu ödül, ülkenin köklü edebiyat destek kuruluşları arasında yer alan ve 1859 yılında kurulan Deutsche Schillerstiftung von 1859 tarafından sahiplerine ulaştırıldı. Vakıf yönetimi tarafından kamuoyuyla paylaşılan açıklamada, 1976 tarihinde Almanya'nın Sulingen şehrinde dünyaya gelen Kiyak'ın edebi kimliğine vurgu yapıldı. Açıklamada, yazarın toplumsal yaşamı ve insan ilişkilerini işlerken dilsel açıdan güçlü, hassas ile mizahi bir üslup benimsediği bilgisine yer verildi.\n\nÖdülün takdim edilme gerekçesinde ise Mely Kiyak'ın kaleme aldığı metinlerin niteliğine dikkat çekildi. Gerekçede, yazarın eserlerinin sıradan güncel anları bir araya getirdiği belirtilerek, bu metinlerin okuyucuların zihninde uzun süre kalıcı olan protesto ve aşk şarkılarına dönüştüğü ifade edildi. Almanya sınırları içerisinde çağdaş dönemin önde gelen gazeteci ve yazarları arasında konumlandırılan Kiyak, köken olarak Türkiye'den göç eden Kürt-Alevi bir ailenin evladı şeklinde dünyaya geldi.\n\nBremen kenti yakınlarında bir çocukluk ve gençlik dönemi geçiren yazarın aile geçmişine dair detaylar da paylaşıldı. Buna göre Mely Kiyak'ın annesi meslek olarak temizlik işleri yürüttü, babası ise bir fabrikanın üretim bölümünde işçi statüsünde görev yaptı. Aile bireyleri içerisinde yüksekokul seviyesinde eğitim almayı başaran ilk fert unvanını taşıyan Kiyak, akademik hayatına Leipzig şehrinde devam etti. Bu süreçte tiyatro bilimi dalında öğrenim gören yazar, ardından Alman Edebiyat Enstitüsü'nden başarıyla mezun oldu.\n\nProfesyonel gazetecilik kariyeri boyunca Almanya'nın saygın medya kuruluşları bünyesinde faaliyet yürüten Mely Kiyak; Frankfurter Rundschau, Berliner Zeitung ve Die Zeit gibi önemli mecralarda çalıştı. Basın mensubiyeti ve yazarlık serüveninde göç olgusu, kimlik arayışları, demokratik değerler, kültürel çeşitlilik ve toplumsal düzende bir arada yaşam temaları üzerine odaklanan eserleriyle tanındı. Ürettiği nitelikli çalışmalar sayesinde geçmiş yıllarda da çeşitli ödüllere layık görülen Kiyak, 2011 senesinde Theodor-Wolff Gazetecilik Ödülü'nü kazandı, 2021 yılında ise Kurt Tucholsky Ödülü'nün sahibi oldu.\n\nBaşarılı yazar, kariyerindeki bu edebi ve gazetecilik başarılarına 2025 yılı içerisinde yenilerini eklemeye devam etti. Bu kapsamda Berlin Sanat Akademisi tarafından organize edilen süreç sonucunda Heinrich Mann Deneme Ödülü'ne layık bulundu. Weimar'daki törende sadece Mely Kiyak onurlandırılmadı; aynı zamanda Alman Schiller Vakfı tarafından bir destek ödülü de dağıtıldı. Bu teşvik ödülü, 1995 doğumlu genç denemeci ve şair Nea Schmidt'e, kaleme aldığı ilk kitabı olan \"Sprechen in Flechten\" adlı eseri dolayısıyla verildi.\n\nAlmanya'da vatandaşların kendi girişimleriyle organize olup kurduğu en eski edebiyat destek platformu olma özelliğini taşıyan 1859 Alman Schiller Vakfı, temel gayesi olarak yazar ve edebiyatçıları desteklemeyi benimsiyor. Söz konusu vakıf, 1995 yılından bu yana kesintisiz şekilde her sene onur ödülleri tevzi ederken, aynı zamanda düzenli aralıklarla teşvik ödülleri sunmayı sürdürüyor. Kurum, bünyesinde farklı alt vakıfları barındırması sayesinde edebiyat dünyasındaki çeşitli ödüllerin sahiplerine ulaştırılmasına da aktif bir şekilde aracılık ediyor. Weimar'daki ödül töreninde yapılan konuşmalar ve takdim edilen ödüller, kurumun edebiyat alanındaki bu geleneksel destek misyonunu bir kez daha gözler önüne serdi. Kaynaklarda yer alan bilgiler doğrultusunda, tören Alman basını ve edebiyat çevrelerinde geniş yankı uyandırdı. Yazar Mely Kiyak ve Nea Schmidt'in layık görüldüğü ödüller, ülkenin kültürel ve edebi gündemindeki önemli gelişmeler arasında kaydedildi. Vakfın geçmişten bugüne sürdürdüğü bu faaliyetler, Almanya'daki edebi üretkenliğin teşvik edilmesi açısından merkezi bir rol oynamaya devam ediyor. Bütün bu kurumsal yapılar ve ödül süreçleri, Alman edebiyatının çeşitliliğini ve göçmen kökenli yazarların Alman edebiyat sahnesindeki kalıcı yerini tescil eden unsurlar olarak öne çıkıyor. Mely Kiyak'ın bu prestijli onur ödülünü alması, yazarın otuz yılı aşkın süredir kaleme aldığı eserlerin ve gazetecilik faaliyetlerinin toplumsal ve edebi karşılığını bir kez daha somutlaştırdı. Weimar kentindeki tören, hem tecrübeli yazarların onurlandırıldığı hem de genç edebi yeteneklerin teşvik edildiği bir buluşma olarak kayıtlara geçti.",
+      "highlights": [
+        "Türkiye kökenli yazar Mely Kiyak'a Alman Schiller Vakfı'nın Onur Ödülü verildi.",
+        "Törende Schiller Vakfı'nın destek ödülü Nea Schmidt'e takdim edildi.",
+        "1859 Alman Schiller Vakfı, yazar ve edebiyatçıları desteklemeyi amaçlıyor."
+      ],
+      "externalUrl": "https://www.dw.com/tr/almanya-da-türkiye-kökenli-mely-kiyak-a-schiller-vakfı-ndan-onur-ödülü/a-80205096?maca=tur-rss-tur-all-1495-xml-mrss",
+      "publishedAt": "2026-12-11T18:15:00.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
