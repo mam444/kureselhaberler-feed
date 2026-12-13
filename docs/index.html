@@ -1374,7 +1374,10 @@ function canonicalCategory(value) {
 }
 function categoryArticles(name) {
   const wanted = canonicalCategory(name);
-  if (wanted === 'Son Dakika') return allArticles.filter(a => a.isBreaking || canonicalCategory(a.category) === wanted);
+  if (wanted === 'Son Dakika') {
+    const urgent = allArticles.filter(a => a.isBreaking || canonicalCategory(a.category) === wanted);
+    return urgent.length ? urgent : [...allArticles].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)).slice(0, 30);
+  }
   return allArticles.filter(a => canonicalCategory(a.category) === wanted);
 }
 const EXPLORE_IMAGE_TERMS = {
@@ -2047,6 +2050,9 @@ function renderCategoryPage(name) {
 
   const content = document.getElementById('content');
   let main = '';
+  if (name === 'Son Dakika' && !items.some(a => a.isBreaking || canonicalCategory(a.category) === 'Son Dakika')) {
+    main += '<p class="feed-note">Son gelişmeler · Şu anda özel son dakika etiketiyle yayımlanmış haber bulunmuyor.</p>';
+  }
   if (items.length === 0) {
     main += '<div class="empty-state"><span class="msr" style="font-size:34px;opacity:.4">inbox</span><br>Bu kategoride henüz haber yok.</div>';
   } else {
@@ -2766,10 +2772,18 @@ async function renderBellDropdown() {
   });
   const subRow = document.getElementById('bellSubscribeRow');
   if (subRow) subRow.addEventListener('click', async () => {
-    if (!window.OneSignal) return;
-    await OneSignal.Notifications.requestPermission();
-    await OneSignal.User.PushSubscription.optIn();
-    renderBellDropdown();
+    subRow.disabled = true;
+    try {
+      if (!window.OneSignal?.Notifications) throw new Error('Bildirim servisi henüz hazır değil. Lütfen yeniden deneyin.');
+      if (Notification.permission === 'denied') throw new Error('Bildirimler tarayıcı ayarlarında engellenmiş. Site izinlerinden bildirimleri açın.');
+      await OneSignal.Notifications.requestPermission();
+      if (Notification.permission !== 'granted') throw new Error('Bildirim izni verilmedi. İstediğiniz zaman tekrar açabilirsiniz.');
+      await OneSignal.User.PushSubscription.optIn();
+      await renderBellDropdown();
+    } catch (error) {
+      subRow.textContent = error.message || 'Bildirimler açılamadı. Yeniden deneyin.';
+      subRow.disabled = false;
+    }
   });
 }
 function closeBell() {
