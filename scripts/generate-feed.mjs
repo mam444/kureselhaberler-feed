@@ -4,6 +4,7 @@ import { ALL_SOURCES } from './sources.mjs';
 import { fetchAllSources, fetchPublisherArticleBody, fetchPublisherVideoAssets } from './fetch-rss.mjs';
 import { rewriteArticle } from './gemini.mjs';
 import { findPhoto } from './unsplash.mjs';
+import { relatedSources } from './related-sources.mjs';
 import { sendNewArticleNotification } from './onesignal.mjs';
 import { fcmTopicForCategory, sendAndroidPush } from './fcm.mjs';
 import { jaccardSimilarity, sourcePhraseOverlap } from './similarity.mjs';
@@ -186,7 +187,9 @@ async function loadPreviousFeed() {
 
 async function rewriteAndIllustrate(raw) {
   try {
-    const completeSummary = String(raw.body ?? '').trim();
+    const completeSummary = [String(raw.body ?? '').trim(), ...(raw.relatedSources ?? []).map(s =>
+      `Ek kaynak: ${s.source}\nBaşlık: ${s.headline}\nKaynak adresi: ${s.externalUrl}\nMetin: ${s.body}`,
+    )].join('\n\n');
     const sourceSummary = completeSummary.length <= MAX_SOURCE_SUMMARY_CHARS
       ? completeSummary
       : completeSummary.slice(0, MAX_SOURCE_SUMMARY_CHARS).replace(/\s+\S*$/, '').trim();
@@ -266,6 +269,7 @@ async function rewriteAndIllustrate(raw) {
         body: rewritten.body,
         highlights: rewritten.highlights ?? [],
         externalUrl: raw.externalUrl,
+        ...(raw.relatedSources?.length ? { additionalSources: raw.relatedSources.map(s => ({ name: s.source, url: s.externalUrl })) } : {}),
         publishedAt: raw.publishedAt,
         category,
         isBreaking: isBreakingArticle({
@@ -458,6 +462,8 @@ async function main() {
   for (const raw of brandNewRaw) {
     const videoSource = await enrichWithPublisherVideo(raw);
     const articleSource = await enrichWithPublisherBody(videoSource);
+    articleSource.relatedSources = relatedSources(articleSource, fetched)
+      .filter(s => String(s.body ?? '').trim().length >= MIN_SOURCE_SUMMARY_CHARS);
     if (
       dailyGeminiQuotaExceeded ||
       geminiRewriteCount >= MAX_GEMINI_REWRITES_PER_RUN

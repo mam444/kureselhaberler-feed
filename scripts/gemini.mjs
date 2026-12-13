@@ -50,7 +50,7 @@ DOĞRULUK KURALLARI (uzunluk veya üslup hedeflerinden önce gelir):
 3. Başlıkta haberin temel iddiasını değiştirme veya büyütme. Kaynak tümü büyük harfliyse normal
    Türkçe yazımına çevir; yeni bir iddia ekleme.
 4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 7-10 paragrafta yaklaşık
-   600-800 kelime olarak yaz; yeterli kaynak metni varsa hedef yaklaşık 700 kelimedir. Haberin
+   600-1000 kelime olarak yaz; yeterli kaynak metni varsa hedef yaklaşık 800 kelimedir. Haberin
    temel gelişmesini, kaynakta verilen nedenleri, zaman çizelgesini, tarafların açıklamalarını,
    sayıları, etkileri ve doğrulanmış arka planı ayrı paragraflarda anlaşılır biçimde aktar. Her
    paragraf farklı ve kaynakta desteklenen bir ayrıntı taşısın. RSS veya izin verilen yapılandırılmış
@@ -62,7 +62,10 @@ DOĞRULUK KURALLARI (uzunluk veya üslup hedeflerinden önce gelir):
 6. 1-3 kelimelik, İngilizce, Unsplash'ta aramaya uygun ve haber konusuna gerçekten uyan somut bir
    imageKeyword seç. Habere uygun görsel bulunamıyorsa genel veya yanıltıcı bir sahne tarif etme;
    null döndür.
-7. Kategori üretme; kategori ayrıca atanıyor.
+7. Kategori üretme; kategori ayrıca atanıyor. Ek kaynaklar verilirse önce aynı olaydan söz
+   ettiklerini kontrol et. Farklı olay ayrıntılarını birleştirme. Çelişen iddiaları kaynak adını
+   belirterek ayrı aktar; hangisinin doğru olduğunu tahmin etme. Ek kaynaklar desteklemiyorsa
+   yalnızca ana metni kullan. Kaynakta desteklenen ayrıntıları açıklayıcı paragraflarla düzenle.
 8. highlights alanında body'de açıkça bulunan en fazla 3 kısa noktayı ver. Kaynakta üç ayrı bilgi
    yoksa daha az öğe döndür; hiçbir noktayı çıkarım yoluyla ekleme.
 
