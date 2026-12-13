@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:34:35.280Z",
+  "generatedAt": "2026-12-13T16:36:20.149Z",
   "articles": [
     {
       "id": "https://www.milliyet.com.tr/gundem/kar-yagdi-inegol-domanic-karayolunda-kartpostallik-manzara-olustu-7721017",
@@ -22,6 +22,50 @@
       "externalUrl": "https://www.milliyet.com.tr/gundem/kar-yagdi-inegol-domanic-karayolunda-kartpostallik-manzara-olustu-7721017",
       "publishedAt": "2026-12-13T16:31:14.000Z",
       "category": "Yaşam",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/ingiltere-nin-nukleer-arastirma-kurumu-siber-saldiriya-ugradi--214133",
+      "headline": "İngiltere'nin nükleer araştırma kurumu siber saldırıya uğradı",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214133/1200x675ingiltere-nin-nukleer-arastirma-kurumu-siber-saldiriya-ugradi.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/ingiltere-nin-nukleer-arastirma-kurumu-siber-saldiriya-ugradi--214133"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "İngiltere'nin nükleer füzyon araştırmalarını yürüten UK Atomic Energy Authority (UKAEA), dünya genelinde devam eden siber saldırı dalgasından nasibini aldı. Yaşanan siber güvenlik olayının ardından kurum, önlem amacıyla bazı Microsoft hizmetlerini devre dışı bıraktığını duyurdu. Olayın meydana geliş nedeni ve saldırının arkasında hangi kişi ya da grupların bulunduğuna dair detaylar henüz açıklanmadı. Ancak yetkililer, kurumun tüm operasyonel faaliyetlerinin ve tesislerinin güvende olduğunu bildirdi.\n\nUKAEA tarafından cuma günü internet sitesinde yayımlanan resmi açıklamada, hafta içinde bir siber güvenlik olayı tespit edildiği doğrulandı. Yaşanan bu gelişmenin hemen ardından kurum, Microsoft'un e-posta ve Teams gibi bazı temel hizmetlerine erişimi tedbir amaçlı olarak durdurma kararı aldı. Aktarılan bilgilere göre söz konusu olay çarşamba günü başladı ve çalışanlar cumartesi günü itibarıyla bu hizmetlere hâlâ erişemiyordu.\n\nKurum, olayın kontrol altına alındığını ve müdahale çalışmalarının halihazırda sürdüğünü vurguladı. Yapılan açıklamada, \"Tüm operasyonel tesislerimiz ve faaliyetlerimiz güvenli ve emniyetli durumdadır\" ifadelerine yer verildi. Ayrıca sistemlerin güvenli bir şekilde yeniden devreye alınabilmesi amacıyla aşamalı bir kurtarma sürecinin yürütüldüğü kaydedildi. UKAEA aynı zamanda İngiltere’nin füzyon enerjisi çalışmalarını da yürüten kurum olarak biliniyor.\n\nSaldırının nasıl gerçekleştirildiği veya arkasında kimin olduğuna ilişkin henüz ayrıntılı bir bilgi paylaşılmadı. Bununla birlikte UKAEA, olayın arkasında düşman bir devletin veya organize bir suç örgütünün bulunduğuna dair ellerinde herhangi bir kanıt olmadığını belirtti. İngiltere'nin Ulusal Siber Güvenlik Merkezi (NCSC) de kurumun siber olaya müdahale çalışmalarına aktif olarak destek veriyor.\n\nUKAEA'ya yönelik bu olay, son dönemde İngiltere genelinde kamu kurumlarını ve özel şirketleri hedef alan art arda siber saldırıların yalnızca bir örneğini oluşturuyor. Özellikle yapay zeka modellerinin saldırganların sistemlerdeki güvenlik açıklarını daha kolay tespit etmesine ve saldırı düzenlemesine olanak tanıması, bu alandaki endişelerin katlanmasına neden oluyor.\n\nKasım ayının sonlarında İngiltere Çalışma ve Emeklilik Bakanlığı'nın (DWP) sistemleri de yapay zeka destekli bir siber saldırı sebebiyle çevrim dışı kalmıştı. Yaşanan bu durum, milyonlarca vatandaşın sosyal yardım ve emeklilik hizmetlerine çevrim içi olarak erişim sağlamasını aksatmıştı.\n\nSiber saldırıların hedefi olan bir diğer kuruluş ise çarşamba günü yatırım şirketi Hargreaves Lansdown oldu. Söz konusu saldırıda saldırganların bazı müşterilere ait ulusal sigorta numaralarına ve hesap bakiyelerine eriştiği bildirildi. Yaklaşık 2,2 milyon müşterisi bulunan şirket, olaydan tam olarak kaç kişinin etkilendiğini henüz kamuoyuyla paylaşmadı.\n\nAynı süreçte Boots'un Online Doctor hizmeti de cuma günü hastalarını bilgilendirerek bir uyarı yayınladı. Şirket, hastaların reçeteler ve doktor görüşmelerine ilişkin geçmiş kayıtlar dahil olmak üzere sağlık bilgilerinin ele geçirilmiş olabileceğini belirtti.\n\nBunların yanı sıra, Avrupa genelinde faaliyet gösteren Ryanair, Wizz Air ve Jet2 gibi düşük maliyetli hava yolu şirketleri de üçüncü taraf bir ödeme işlemcisini hedef alan büyük bir veri ihlalinden etkilendi. Gerçekleşen bu saldırıda 575 binden fazla yolcunun kişisel verilerinin çalındığı rapor edildi. İngiltere'deki kurumlar ve şirketler ardı ardına yaşanan bu siber güvenlik tehditleriyle mücadele etmeye devam ediyor.",
+      "highlights": [
+        "İngiltere'nin nükleer füzyon araştırmalarını yürüten UKAEA siber saldırıya uğradı.",
+        "Kurum önlem amacıyla e-posta ve Teams gibi bazı Microsoft hizmetlerini devre dışı bıraktı.",
+        "İngiltere'nin Ulusal Siber Güvenlik Merkezi (NCSC) kurumun müdahale çalışmalarına destek veriyor."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/ingiltere-nin-nukleer-arastirma-kurumu-siber-saldiriya-ugradi--214133",
+      "publishedAt": "2026-12-13T16:30:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/sariyerde-korkutan-goruntu-6-binanin-tahliye-edildigi-bolgede-tehlike-devam-ediyor-7721014",
+      "headline": "Sarıyer'de korkutan görüntü! 6 binanın tahliye edildiği bölgede tehlike devam ediyor",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b1ec32ef90bdab6f5c46082.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/sariyerde-korkutan-goruntu-6-binanin-tahliye-edildigi-bolgede-tehlike-devam-ediyor-7721014"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Olay, saat 16.00 sıralarında Ayazağa Mahallesi’nde meydana geldi. Edinilen bilgiye göre, daha önce de toprak kaymasının yaşandığı bölgede yeniden toprak kayması meydana geldi. İlginizi Çekebilir Düşen parçalar sebebiyle asfalt yolda çatlamalar oluştu. Olayda can veya mal kaybı yaşanmadı. İhbar üzerine bölgeye gelen Sarıyer Belediyesi zabıta ekipleri, çökme tehlikesi bulunan yola bariyer yerleştirerek önlem aldı. DAHA ÖNCE 6 BİNA TAHLİYE EDİLDİ Aynı bölgede 31 Mart’ta etkili olan yağışın ardından bir binanın bahçesinde toprak kayması meydana gelmiş, yaklaşık 20 metre aşağıda bulunan evlerin üzerine toprak düşmüştü. Olay yerine gelen polis, AFAD ve belediye ekiplerinin incelemelerinin ardından riskli olduğu belirlenen 6 bina tedbir amacıyla…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/sariyerde-korkutan-goruntu-6-binanin-tahliye-edildigi-bolgede-tehlike-devam-ediyor-7721014",
+      "publishedAt": "2026-12-13T16:27:58.000Z",
+      "category": "Gündem",
       "isBreaking": true,
       "lang": "tr"
     },
@@ -138,6 +182,30 @@
       "externalUrl": "https://www.haberturk.com/gundem/msb-duyurdu-dogu-akdeniz-de-fiili-silah-egitimi-yapildi-3934657",
       "publishedAt": "2026-12-13T16:11:15.000Z",
       "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+      "headline": "Gazze'de İsrail saldırıları sürerken Filistinli bir kız hayatını kaybetti",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1740220520787-92e84c27a15c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8R2F6YSUyMGNvbmZsaWN0fGVufDF8MHx8fDE3OTcxNzk3NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Mohammed Ibrahim",
+        "photographerUrl": "https://unsplash.com/@mohammed_ibrahim_mi",
+        "unsplashUrl": "https://unsplash.com/photos/a-large-fire-is-burning-in-a-city-maQyXPGLfMc"
+      },
+      "timeAgo": "28 dk önce",
+      "body": "Gazze'de İsrail saldırılarının devam ettiği bildirildi. Bir yıldan uzun süredir yürürlükte olduğu belirtilen ateşkesin varlığına rağmen sürdüğü ifade edilen saldırılar kapsamında, bir çadıra düzenlenen hava saldırısında aralarında bir kız çocuğunun da bulunduğu üç Filistinlinin yaşamını yitirdiği aktarıldı. Bölgede ölümcül saldırıların devam ettiği bilgisi paylaşıldı.",
+      "highlights": [
+        "Gazze'de İsrail saldırıları devam ediyor",
+        "Bir çadıra düzenlenen saldırıda üç Filistinli hayatını kaybetti",
+        "Saldırılar bir yıllık ateşkesin ortasında sürdü"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+      "publishedAt": "2026-12-13T16:07:42.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -301,6 +369,26 @@
       "externalUrl": "https://www.donanimhaber.com/2k-qhd-ekranli-en-iyi-laptoplar--214015",
       "publishedAt": "2026-12-13T15:30:00.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bloomberght.com/ozel-okul-sayisi-artiyor-ogrenci-azaliyor-3797559",
+      "headline": "Özel okul sayısı artıyor, öğrenci azalıyor",
+      "source": "Bloomberg HT",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
+      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/13/ver1797175717/3797559/jpg/320x180",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Bloomberg HT",
+        "sourceUrl": "https://www.bloomberght.com/ozel-okul-sayisi-artiyor-ogrenci-azaliyor-3797559"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Bloomberg HT Haberler Özel okul sayısı artıyor, öğrenci azalıyor Özel okul sayısı artıyor, öğrenci azalıyor Türkiye'de özel okul sayısı rekor seviyeye ulaşırken ekonomik koşulların gölgesinde bu okullarda eğitim gören öğrenci sayısı üç yıldır azalıyor. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 13 Aralık 2026, 19:18 Güncelleme : 13 Aralık 2026, 19:18 Olcay Büyüktaş Türkiye'de özel okul sayısı tarihi zirvesine ulaşırken, bu okullarda eğitim gören öğrenci sayısı üç yıldır geriliyor. Ailelerin çocuklarına daha iyi bir gelecek sunma arzusu ile ekonomik gerçekler arasındaki mesafe açılırken eğitim, giderek çözülmesi zor bir denkleme dönüşüyor. Devamı Bloomberg Businessweek Türkiye'de! Dünyanın en saygın ekonomi…",
+      "highlights": [],
+      "externalUrl": "https://www.bloomberght.com/ozel-okul-sayisi-artiyor-ogrenci-azaliyor-3797559",
+      "publishedAt": "2026-12-13T15:25:59.000Z",
+      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -10455,6 +10543,31 @@
       "lang": "en"
     },
     {
+      "id": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "headline": "Eisenkot İsrail'in Yeni Başbakanı Oldu, Netanyahu'nun Geleceği Ne?",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+      },
+      "videoEmbedAttemptedAt": "2026-12-13T16:36:14.229Z",
+      "timeAgo": "3 gün önce",
+      "body": "İsrail'in son başbakanı Gadi Eisenkot, eski askeri lider ve 2021‑2022 döneminde başbakanlık yapan Benjamin Netanyahu'yu devirdi. 2024’ün ilk yarısında yapılan genel seçimlerde Eisenkot’un sağ‑cizgi, ultra‑ortodoks, merkez ve sol partilerden oluşan azınlık hükümeti, Knesset’de güven oylamasında başarılı oldu. 29 Mart 2024’te yapılan oylamada 120‑109 oyla geçerek parlamentoda oturumu başlattı.\n\nEisenkot, Knesset’e hitaben yaptığı konuşmada Netanyahu hükümetinin “başarısız” olduğunu ve İsrail’in “sosyal bölünmelerini iyileştirmenin” zamanının geldiğini belirtti. Yeni başbakan, ülkenin “yolunu değiştireceğini” sözünü verdi. Bu açıklama, uzun yıllardır iktidarda kalan Netanyahu’nun son dönemini sonlandırdı.\n\nEisenkot’un hükümeti, sağ‑cizgi partilerle birlikte ultra‑ortodoks Haredi partileri, merkezci Kadima ve sol‑cizgi Labor Partisi’nden bazı grupları içeriyor. Bu geniş yelpazede oluşan koalisyon, farklı ideolojik görüşleri bir araya getirerek İsrail’in siyasi istikrarını sağlamayı hedefliyor. Koalisyonun oluşturulması sürecinde, bazı partilerin hükümete katılma şartları ve hükümetin politikaları üzerinde yoğun müzakereler yaşandı.\n\nNetanyahu’nun son döneminde, özellikle 2023’teki ekonomik kriz, COVID‑19 pandemisi ve Suriye sınırındaki güvenlik endişeleri, halkın memnuniyetsizliğini artırdı. Yeni başbakan Eisenkot, bu sorunların üstesinden gelmek için “yeniden yapılandırma” ve “ekonomik reform” planlarını gündeme getirdi. Ancak, bu planların detayları henüz kamuoyuna açıklanmadı.\n\nEisenkot’un hükümeti, uluslararası arenada da dikkat çekti. ABD, Birleşmiş Milletler ve Avrupa Birliği temsilcileri, yeni hükümetin barış sürecine ve bölgesel istikrarın sürdürülmesine katkıda bulunacağını umuyor. Özellikle Filistin ile müzakerelerin yeniden canlandırılması konusunda yeni hükümetin bir adım atması bekleniyor.\n\nNetanyahu’nun geleceği ise belirsizliğini koruyor. 2024’teki seçimlerde 12. kez başbakanlık yapan Netanyahu, siyasi kariyerinde yeni bir döneme girdi. Hükümetin devrilmesiyle birlikte, Netanyahu’nun siyasi etkisi azalacak gibi görünse de, hala Knesset’de önemli bir figür olarak kalıyor. Gelecekteki siyasi hamleleri ve potansiyel yeni ittifaklar, İsrail’in siyasi haritasını yeniden şekillendirebilir.\n\nYeni hükümetin ilk gündem maddeleri arasında, ekonomik büyüme, işsizlik oranının düşürülmesi, sağlık hizmetlerinin iyileştirilmesi ve eğitim reformu yer alıyor. Ayrıca, İsrail’in güvenlik politikalarının yeniden gözden geçirilmesi ve Suriye sınırındaki askeri varlığın yeniden düzenlenmesi planlanıyor.\n\nEisenkot’un seçilmesi, İsrail’de uzun süredir devam eden siyasi istikrarsızlık döneminin son bulmasına işaret ediyor. Ancak, koalisyonun içinde yer alan partilerin farklı ideolojileri ve politikaları, hükümetin karar alma süreçlerinde zorluklar yaratabilir. Bu nedenle, yeni hükümetin politikalarının uygulanması sürecinde dikkatli bir denge ve uzlaşı mekanizmaları gerekecek.\n\nSonuç olarak, Gadi Eisenkot’un başbakanlık görevi, İsrail’in siyasi tarihinde yeni bir dönemin başlangıcını işaret ediyor. Netanyahu’nun geleceği ise henüz netleşmemiş durumda. Yeni hükümetin politikalarının uygulanması ve uluslararası ilişkilerdeki rolü, İsrail’in geleceğini şekillendirecek önemli faktörler arasında yer alıyor.",
+      "highlights": [
+        "Gadi Eisenkot yeni başbakan oldu",
+        "Netanyahu hükümeti 120‑109 oyla devrildi",
+        "Yeni hükümet sağ‑cizgi ve sol‑cizgi partileri içeriyor"
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T22:12:55.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.cnnturk.com/video/turkiye/cevdet-yilmaz-ve-akin-gurlekten-insan-haklari-mesaji-3505182",
       "headline": "Cevdet Yılmaz ve Akın Gürlek’ten insan hakları mesajı",
       "source": "CNN Türk",
@@ -12453,6 +12566,26 @@
       "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
+      "headline": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153"
+      },
+      "timeAgo": "4 gün önce",
+      "body": "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.",
+      "highlights": [],
+      "externalUrl": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
+      "publishedAt": "2026-12-10T02:04:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066",
@@ -18859,30 +18992,6 @@
       ],
       "externalUrl": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
       "publishedAt": "2026-12-06T16:37:53.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-      "headline": "Katar Başbakanı: ABD ile ortaklık İran saldırılarını haklı çıkaramaz",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1723083639627-8b1337c0f9ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8UWF0YXIlMjBmbGFnfGVufDF8MHx8fDE3OTY1ODIwNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "monk 333",
-        "photographerUrl": "https://unsplash.com/@monk333",
-        "unsplashUrl": "https://unsplash.com/photos/a-building-with-a-flag-on-top-of-it-PL8xpcq-P94"
-      },
-      "videoEmbedAttemptedAt": "2026-12-13T12:44:17.163Z",
-      "timeAgo": "2 sa önce",
-      "body": "Katar Başbakanı ve Dışişleri Bakanı, Amerika Birleşik Devletleri ile sahip olunan ortaklığın İran saldırılarını haklı gösteremeyeceğini belirtti.\n\nYetkili, Katar'ın ABD ile olan ilişkilerinin ve iş birliğinin, ülkeye yönelik herhangi bir İran saldırısı karşısında bir gerekçe oluşturamayacağını vurguladı.\n\nSöz konusu açıklama, bölgesel güvenlik dinamikleri ve Katar ile ABD arasındaki stratejik ortaklık bağlamında gündeme geldi.\n\nKatar yönetimi, bölgesel gerilimler ve saldırılar karşısındaki tutumunu bu değerlendirmeyle açıkça ortaya koymuş oldu.\n\nBölgedeki aktörler arasındaki ilişkiler ve güvenlik endişeleri, yapılan bu üst düzey açıklamanın temel arkaplanını oluşturdu.\n\nAçıklamada, ikili ilişkilerin mahiyetine rağmen dışarıdan gelen saldırıların meşru bir temele dayandırılamayacağının altı çizildi.",
-      "highlights": [
-        "Katar Başbakanı ve Dışişleri Bakanı açıklama yaptı",
-        "ABD ile ortaklığın İran saldırılarını haklı çıkaramayacağı belirtildi"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-      "publishedAt": "2026-12-06T16:35:09.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
