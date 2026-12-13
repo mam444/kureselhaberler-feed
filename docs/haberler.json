@@ -1,6 +1,77 @@
 {
-  "generatedAt": "2026-12-12T19:24:33.370Z",
+  "generatedAt": "2026-12-13T03:02:23.271Z",
   "articles": [
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "headline": "Öldürülen Çinli Göçmen Jacky Liang İçin ABD Genelinde Binlerce Kişi Miting Düzenledi",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1591259622709-bdb033b4be2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8cHJvdGVzdCUyMHJhbGx5fGVufDF8MHx8fDE3OTcxMzA5Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Teemu Paananen",
+        "photographerUrl": "https://unsplash.com/@xteemu",
+        "unsplashUrl": "https://unsplash.com/photos/grayscale-photo-of-city-buildings-rd5uNIUJCF0"
+      },
+      "timeAgo": "46 dk önce",
+      "body": "ABD genelinde binlerce kişi, öldürülen Çinli göçmen Jacky Liang'ı anmak amacıyla mitingler düzenledi.\n\nKatılımcılar, Jacky Liang Jiecai'nin saldırganlarının sorumlu tutulmasını talep etti.\n\nMitinglerde göçmen ailelerin daha iyi korunması için reform yapılması çağrısında bulunuldu.",
+      "highlights": [
+        "Binlerce kişi Jacky Liang'ı anmak için miting düzenledi",
+        "Katılımcılar saldırganlar için hesap sorulmasını istedi",
+        "Göçmen aileleri korumak için reform talep edildi"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "publishedAt": "2026-12-13T02:15:58.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+      "headline": "İsrail hava saldırısında ölen annenin bebeği sezaryenle kurtarıldı",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-gaza-israel_7431798.jpg?20261213022710",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246"
+      },
+      "timeAgo": "49 dk önce",
+      "body": "Gazze'deki bir hastanede, gece saatlerinde düzenlenen İsrail hava saldırısında ebeveynlerinin hayatını kaybetmesinin ardından acil sezaryen operasyonu gerçekleştirildi. Doktorlar, saldırıda yaşamını yitiren annenin karnındaki bebeği bu operasyonla dünyaya getirmeyi başardı. Gerçekleştirilen acil müdahale sonucunda bebeğin kurtarıldığı bildirildi. Olay, bölgedeki hastanede gece saatlerinde yaşandı. Anne ve babanın ölümüne yol açan hava saldırısının ardından sağlık personeli operasyon için harekete geçti. Yapılan bu acil müdahale ile bebek hayata tutundu.",
+      "highlights": [
+        "Gazze'deki hastanede acil sezaryen yapıldı",
+        "Saldırıda ebeveynler yaşamını yitirdi",
+        "Bebek doktorlarca kurtarıldı"
+      ],
+      "externalUrl": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+      "publishedAt": "2026-12-13T02:13:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/arastirma-gazzedeki-gazetecilerin-yuzde-89u-israil-soykiriminda-arsivlerini-veya-ekipmanlarini-kaybetti/4157146",
+      "headline": "Araştırma: Gazze'deki gazetecilerin yüzde 89'u ekipman veya arşivlerini kaybetti",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/13/thumbs_b_c_721591299cdf2b7d8577b7f2ac326c0b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/arastirma-gazzedeki-gazetecilerin-yuzde-89u-israil-soykiriminda-arsivlerini-veya-ekipmanlarini-kaybetti/4157146"
+      },
+      "timeAgo": "4 sa önce",
+      "body": "İsrail'in Gazze'deki soykırımının medya sektöründe yol açtığı zarar ve kayıplara ilişkin yeni bir araştırma gerçekleştirildi.\n\nElde edilen sonuçlara göre, bölgede görev yapan gazetecilerin yüzde 89'u arşivlerini veya ekipmanlarını kaybetti.\n\nBu oran, İsrail'in saldırılarının medya çalışanlarının mesleki faaliyetlerini ve birikimlerini doğrudan hedef aldığını gösteriyor.\n\nAraştırma, Gazze'deki basın mensuplarının yaşadığı maddi ve manevi kayıpların boyutunu gözler önüne seriyor.",
+      "highlights": [
+        "Gazze'deki gazetecilerin yüzde 89'u arşivlerini veya ekipmanlarını kaybetti",
+        "Araştırma İsrail'in soykırımının medya sektöründeki zararlarını ortaya koydu"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/arastirma-gazzedeki-gazetecilerin-yuzde-89u-israil-soykiriminda-arsivlerini-veya-ekipmanlarini-kaybetti/4157146",
+      "publishedAt": "2026-12-12T23:08:29.000Z",
+      "category": "Bilim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
       "headline": "Gadi Eisenkot'un İsrail'in ABD Büyükelçisi Adayı Ron Prosor Kimdir?",
@@ -316,7 +387,7 @@
         "sourceName": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T18:04:19.540Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "5 dk önce",
       "body": "Sırbistan'da bir patlayıcı fabrikasında meydana gelen devasa patlama, ülkeyi sarsan büyük bir felakete yol açtı. Sırbistan başbakanının yaptığı açıklamaya göre, olay sonucunda 11 kişi hayatını kaybederken, yaklaşık bin 800 kişi de yaralandı.\n\nYaşanan trajik olayın ardından Sırbistan Başbakanı Đuro Macut, ülkede üç günlük ulusal yas ilan edildiğini duyurdu. Başbakan Macut tarafından açıklanan ulusal yas dönemi pazar günü itibarıyla başlayacak.\n\nPatlama, başkent Belgrad yakınlarında bulunan Baric kasabasındaki bir patlayıcı fabrikasında gerçekleşti. Felaketin ardından bölgede başlatılan incelemeler ve araştırmalar halen devam ediyor.\n\nPatlamanın kesin nedenine ilişkin bilgi henüz netlik kazanmadı. Yetkililer, olayın sebebinin belirlenebilmesi için soruşturmanın sürdüğünü bildirdi.\n\nFaciadan sonra bölgedeki binlerce insan evlerinden tahliye edildi. Yetkililer, olası yeni patlama risklerine karşı bölge halkından cumartesi gününden itibaren evlerinden uzak durmalarını istedi.\n\nBBC gazetecisi Slobodan Maričić, olay yerinden bildirdiği izlenimlerinde durumu neredeyse kıyamet benzeri sahneler olarak nitelendirdi. Olay yerindeki gelişmeler takip ediliyor.",
       "highlights": [
@@ -557,7 +628,7 @@
         "photographerUrl": "https://unsplash.com/@hughesy",
         "unsplashUrl": "https://unsplash.com/photos/man-in-black-zip-up-jacket--33J5V9SMjs"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T17:14:21.450Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "14 dk önce",
       "body": "Marc Lamont Hill, aktör Ben McKenzie ile bir röportaj gerçekleştirdi. Gerçekleştirilen bu söyleşide kripto para birimleri ele alındı. Görüşmede ayrıca tahmin piyasaları da masaya yatırıldı. Konuşulan başlıklar arasında siyasi etki unsurları da yer aldı. Kaynak metinde bu konuların detaylarına veya verilen yanıtların içeriğine dair başka bir bilgi yer almamaktadır.",
       "highlights": [
@@ -606,7 +677,7 @@
         "photographerUrl": "https://unsplash.com/@grab",
         "unsplashUrl": "https://unsplash.com/photos/a-man-in-a-green-jacket-riding-a-blue-motorcycle-6TSpN00ffh0"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T17:24:37.497Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "26 dk önce",
       "body": "Malezya yönetimi, ülkelerine döndüklerinde kovuşturma ve zorunlu askere alınma tehlikesiyle karşı karşıya kalma riskleri bulunmasına rağmen 1.450 Myanmar vatandaşını sınır dışı ederek ülkelerine geri gönderdi. Söz konusu Myanmar vatandaşlarının geri gönderildiği ülkedeki riskli durum, insan hakları ve uluslararası güvenlik endişelerini beraberinde getirdi.\n\nGerçekleştirilen bu sınır dışı operasyonuyla birlikte binlerce kişi, haklarında mevcut olan ciddi tehlike ihtimallerine rağmen Myanmar'a doğru yola çıkarıldı. Kaynaklar, geri gönderilen kişilerin hedef ülkeye vardıklarında yaşayabilecekleri olumsuzlukların başında kovuşturma baskısı ve orduya zorla dahil edilme riskinin geldiğini doğruladı.\n\nMalezya tarafından atılan bu adımın arka planında yer alan gerekçeler ve sürecin detaylarına dair başka bir resmî açıklama veya sayısal veri kaynak metinde yer almadı. Uygulanan prosedürlerin hukuki dayanakları ya da söz konusu kişilerin ülkedeki statüleri hakkında da herhangi bir ayrıntı paylaşılmadı.\n\nSınır dışı edilen toplam Myanmar vatandaşı sayısının 1.450 olduğu belirtilirken, bu kişilerin demografik yapısı, kimlikleri veya hangi bölgelerden geldikleri konusundaki bilgiler kaynak metinde yer almadı. Benzer şekilde, operasyonun tam olarak hangi tarihte gerçekleştirildiği veya sürecin ne kadar sürdüğü de belirtilmedi.\n\nYaşanan bu gelişme uluslararası kamuoyunda tartışma yaratabilecek nitelikte olsa da, ilgili uluslararası kuruluşların veya diğer ülkelerin bu geri gönderme işlemine yönelik herhangi bir tepki verip vermediği mevcut bilgiler arasında bulunmuyor.\n\nMyanmar içinde devam eden zorunlu askere alınma uygulamaları ve siyasi kovuşturmalar, ülkeye geri dönen siviller açısından hayati risk teşkil etmeye devam ediyor. Malezya'nın bu kişileri gönderme kararını hangi kriterlere dayanarak aldığına dair başka bir veri bulunmamaktadır.",
       "highlights": [
@@ -1185,7 +1256,7 @@
         "photographerUrl": "https://unsplash.com/@emad_el_bayed",
         "unsplashUrl": "https://unsplash.com/photos/a-pile-of-rubble-next-to-a-building-with-graffiti-on-it-5IlWW3uEqs4"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T16:04:37.324Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "1 sa önce",
       "body": "Gazze'de yaşanan olayda, hamile bir anne ve babasının hayatını kaybettiği bir İsrail saldırısının ardından Filistinli bir bebek acil sezaryen operasyonuyla dünyaya getirildi. Saldırı sonucunda anne ve baba yaşamını yitirirken, sağlık personeli acil müdahalede bulunarak bebeği kurtarmayı başardı. Olayla ilgili edinilen sınırlı bilgiler, saldırının ardından gerçekleştirilen bu tıbbi operasyonun detaylarını ortaya koyuyor. Bebeğin ve annesinin durumuna dair başka bir ayrıntı veya resmi açıklama kaynak metinde yer almamaktadır.",
       "highlights": [
@@ -2145,7 +2216,7 @@
         "photographerUrl": "https://unsplash.com/@luctheo",
         "unsplashUrl": "https://unsplash.com/photos/a-large-building-sitting-on-top-of-a-lush-green-hillside-ax4UyZBQ9MQ"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T18:54:25.929Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "35 dk önce",
       "body": "Belçika'da geçirdiği dokuz yıllık kendi kendine sürgün döneminin ardından eski Katalan lider ve ayrılıkçı Carles Puigdemont İspanya'ya iniş yaptı.\n\nEski liderin ülkeye dönüşü, uzun süren sürgün sürecinin ardından gerçekleşen önemli bir gelişme olarak kaydedildi.\n\nCarles Puigdemont'un İspanya'ya dönüşüne dair başka bir ayrıntı veya resmi açıklama kaynak metinde yer almadı.",
       "highlights": [
@@ -2357,7 +2428,7 @@
         "sourceName": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T17:44:25.051Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "11 dk önce",
       "body": "A massive explosion occurred at an explosives factory near Belgrade, Serbia, killing several people and injuring hundreds, according to local officials. The blast took place in the town of Baric, located southwest of the capital. Residents of Baric were urged to evacuate their homes because of fears that additional explosions could occur.\n\nA senior official from Serbia’s interior ministry reported that a very large part of the town was damaged following the blast. The incident has prompted authorities to call for the evacuation of thousands of residents in the area.\n\nThe explosion was described by witnesses as catastrophic, with the sound and shockwave reportedly felt across the surrounding region. Emergency services responded quickly to the scene, but the scale of the damage made it difficult to assess the full extent of the casualties.\n\nThe incident has drawn attention to the safety protocols at the factory, though no official statement has yet been released regarding the cause of the blast. Local officials are continuing to investigate the circumstances surrounding the accident.\n\nThe Serbian government has announced that it will provide assistance to the affected residents and is coordinating with emergency response teams to manage the aftermath of the disaster.\n\nThe incident has raised concerns about the storage and handling of explosives in the region, prompting discussions about potential regulatory changes.\n\nBaric’s residents are currently staying in temporary shelters while authorities work to secure the area and prevent further incidents.\n\nThe explosion has had a significant impact on the local economy, disrupting transportation and supply chains in the region.\n\nInternational observers have expressed condolences and offered support to Serbia in dealing with the aftermath of the disaster.\n\nThe incident remains under investigation, and updates will be provided as more information becomes available.",
       "highlights": [
@@ -3306,7 +3377,7 @@
         "photographerUrl": "https://unsplash.com/@mankip67",
         "unsplashUrl": "https://unsplash.com/photos/a-large-cloud-of-smoke-is-billowing-out-of-the-sky-XySaPZljJ54"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T15:14:23.388Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "26 dk önce",
       "body": "Sırbistan'ın başkenti Belgrad yakınlarındaki bir sanayi bölgesinde bulunan Prva Iskra patlayıcı fabrikasında bir dizi güçlü patlama meydana geldi. Yaşanan patlamalar, bölgedeki sanayi alanında büyük bir aydınlanmaya neden oldu. Olayla ilgili olarak kaynak metinde başka bir ayrıntı, can kaybı bilgisi, yaralı sayısı veya patlamanın nedeni yer almadı. Yetkililer tarafından olay yerine ve teknik detaylara ilişkin ek bir açıklama yapılmadı. Patlamanın ardından bölgedeki duruma dair başka bir resmi bilgi paylaşılmadı. Fabrikanın bulunduğu çevredeki güvenlik önlemleri ve hasar tespiti hakkında da kaynak metinde herhangi bir veri bulunmuyor. Haberde yalnızca patlamaların meydana geldiği ve fabrikanın adı ile konumu bilgisi aktarıldı.",
       "highlights": [
@@ -3738,7 +3809,7 @@
         "photographerUrl": "https://unsplash.com/@nimbus_vulpis",
         "unsplashUrl": "https://unsplash.com/photos/assorted-color-balloons-soNJFVhReO8"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T13:44:27.737Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "45 dk önce",
       "body": "Pilot Jonathan Trappe, 'The Challenge Cluster' adını verdiği ve evine 600'den fazla helyum balonunun bağlandığı projeyi hayata geçirdi.\n\nGerçekleştirilen bu uçuş denemesinde, popüler animasyon filmindeki evi andıran yapı gökyüzüne yükseldi.\n\nUçuşun gerçekleştirildiği bölge olarak Kaliforniya kaydedilirken, organizasyonda çok sayıda helyum balonu kullanıldı.\n\nPilot Jonathan Trappe, hazırlanan bu sıra dışı hava aracını başarıyla havalandırarak uçuşu gerçekleştirdi.\n\nSöz konusu etkinlik, havacılık ve balonculuk alanında dikkat çeken denemeler arasında yer aldı.\n\nProjede kullanılan balonların tamamı evin yapısına güvenli bir şekilde sabitlendi.\n\nUçuş sonrasında projenin detayları ve pilotun deneyimleri kamuoyuyla paylaşıldı.",
       "highlights": [
@@ -3905,7 +3976,7 @@
         "photographerUrl": "https://unsplash.com/@singhramneek54",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-on-the-side-of-a-road-buuFAus1s6c"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T13:24:25.362Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "35 dk önce",
       "body": "Hindistan Başbakanı Narendra Modi, Kanada'nın Toronto kentinde düzenlediği miting sırasında Sih protestocularla karşı karşıya geldi.\n\nSih ayrılıkçı aktivistler, söz konusu mitingde protesto eylemi gerçekleştirmeye çalıştı.\n\nGerçekleştirilen protesto girişimi sırasında aktivistlerin protesto etme çabaları lafa tutularak ve bağırılarak engellenmeye çalışıldı.\n\nYaşanan olaylar, Kanada'da düzenlenen bu topluluk buluşmasında protestocular ile katılımcılar arasında gerginlik yaşandığını gösterdi.\n\nOlayın ardından başka herhangi bir ayrıntı veya resmi makamlarca yapılan bir açıklama kaynak metinde yer almadı.",
       "highlights": [
@@ -4215,7 +4286,7 @@
         "photographerUrl": "https://unsplash.com/@thenowtime",
         "unsplashUrl": "https://unsplash.com/photos/a-newspaper-sitting-on-top-of-a-metal-dishwasher-KXUKLB-_Sb0"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T19:04:25.603Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "3 sa önce",
       "body": "ABD Başkanı Donald Trump, Rusya'nın iki tatil ateşkesini kabul ettiğini açıkladı. Yapılan bu açıklamanın ardından Ukrayna tarafı da söz konusu önerilere destek verdiğini bildirdi. Rusya ve Ukrayna arasında gündeme gelen tatil ateşkesi süreci, ABD Başkanı Donald Trump'ın arabuluculuğuyla şekillendi.\n\nABD Başkanı Trump tarafından duyurulan gelişmeye göre, Rusya tarafı tatil dönemine yönelik iki ayrı ateşkes anlaşmasına onay verdi. Konuyla ilgili olarak Ukrayna'dan da olumlu bir adım geldi ve Kiev yönetimi bu teklifleri desteklediğini kamuoyuna ilan etti. Tarafların bu hamlesi uluslararası kamuoyunda dikkat çekti.\n\nSöz konusu ateşkes teklifleri ve tarafların bunlara verdiği yanıtlar, ABD lideri Trump'ın arabuluculuk faaliyetleri çerçevesinde gelişti. Rusya'nın ateşkesleri kabul etmesi ve Ukrayna'nın da bu önerileri desteklemesiyle birlikte süreçte yeni bir aşamaya geçilmiş oldu.\n\nMevcut durumda, ABD Başkanı Donald Trump'ın aktardığı bilgiler ve Ukrayna'nın bu önerilere verdiği destek dışında resmi kaynaklarda başka bir detay yer almamaktadır. Ateşkeslerin kapsamı, uygulama takvimi veya koşullarına ilişkin ayrıntılar henüz paylaşılmadı.",
       "highlights": [
@@ -4407,7 +4478,7 @@
         "sourceName": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T14:34:27.348Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "9 sa önce",
       "body": "K-pop mega‑stars Stray Kids, all under 30, recently reflected on their nine‑year journey in the industry, expressing a sense of aging despite their youthful age. The group, which has headlined major festivals and topped the US album charts for the ninth time, announced a new global tour. In an interview with BBC Korean’s Yuna Ku, members discussed their meteoric rise, future plans, and the impending enlistment of one member for South Korea’s mandatory military service. The interview, available in a video above, highlights the group’s perspective on longevity and the pressures of staying relevant in the fast‑moving K‑pop scene.\n\nStray Kids’ members, all under 30, shared that the nine years have felt like a long time, especially given the constant touring, recording, and media commitments. They noted that the industry’s pace can make time feel accelerated, leading to a feeling of “really old” when looking back at their early days.\n\nThe group’s recent achievements include headlining major festivals and securing the top spot on the US album charts for the ninth time. These milestones underscore their sustained popularity and influence in both domestic and international markets.\n\nDuring the interview, the members also touched on what lies ahead. They hinted at new musical directions and upcoming projects, though specific details were not disclosed. The group’s continued success suggests a strong commitment to evolving their sound and engaging with a global fanbase.\n\nA significant point of discussion was the upcoming enlistment of one member for South Korea’s mandatory military service. The group expressed support for the member’s decision and acknowledged the impact this will have on their activities.\n\nStray Kids’ candid remarks about aging and the demands of the industry provide insight into the personal experiences of young artists navigating a high‑pressure entertainment environment. Their openness about the challenges of longevity in K‑pop offers a rare glimpse into the realities behind the glittering surface of the genre.\n\nThe interview, conducted by BBC Korean’s Yuna Ku, serves as a platform for the group to share their reflections and future aspirations with fans worldwide. It also highlights the broader context of K‑pop’s global reach and the personal sacrifices artists make to maintain their careers.\n\nAs Stray Kids prepare for their upcoming global tour, fans can expect a blend of familiar hits and new material, reflecting the group’s growth over the past nine years. The tour will likely showcase the members’ resilience and adaptability in an industry that constantly evolves.\n\nIn summary, Stray Kids’ comments about feeling “really old” after nine years in K‑pop, their recent chart successes, and the upcoming military enlistment of a member paint a picture of a group that has navigated the highs and lows of the industry while remaining committed to their craft and fans.\n\nThe interview underscores the personal and professional challenges faced by young artists in K‑pop, offering a candid look at the pressures of longevity and the importance of supporting each other through mandatory service and other life milestones.",
       "highlights": [
@@ -5052,7 +5123,7 @@
         "photographerUrl": "https://unsplash.com/@jhaland",
         "unsplashUrl": "https://unsplash.com/photos/donald-trump-nesting-dolls-on-red-textile-QVeRgFErOPs"
       },
-      "videoEmbedAttemptedAt": "2026-12-12T18:14:21.035Z",
+      "videoEmbedAttemptedAt": "2026-12-13T03:02:15.995Z",
       "timeAgo": "14 dk önce",
       "body": "Rusya Devlet Başkanı Putin, canlı televizyon yayınında donakaldı ve bu durum Rusya'nın ulusal marşının sözlerini unutmuş gibi görünmesine yol açtı.\n\nYaşanan bu anlar, yayın sırasında kameralara yansıdı ve ulusal marşın icrası esnasında meydana geldi.\n\nDevlet Başkanı Putin'in marş sırasında duraksadığı ve sözleri hatırlamakta zorluk çektiği izlenimi edinildi.\n\nCanlı yayında gerçekleşen bu olay kısa sürede dikkat çekti.\n\nOlayla ilgili olarak başka herhangi bir resmi açıklama veya ayrıntı kaynak metinde yer almamaktadır.",
       "highlights": [
@@ -18294,769 +18365,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/dunya/yemen-ordusu-husilere-hava-saldirilari-duzenledi-965580.html",
-      "headline": "Yemen ordusu Husilere hava saldırıları düzenledi",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2342000/yemen-2342382.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/dunya/yemen-ordusu-husilere-hava-saldirilari-duzenledi-965580.html"
-      },
-      "timeAgo": "4 sa önce",
-      "body": "Yemen ordusu tarafından yapılan açıklamaya göre, ülkenin güneybatısında yer alan Taiz ilinde Husilere yönelik askeri operasyonlar gerçekleştirildi. Düzenlenen bu operasyonlar kapsamında toplam 6 farklı bölgede saldırıların yapıldığı bildirildi.\n\nGerçekleştirilen hava saldırılarının, İran destekli Husilerin kontrolündeki mevzileri ve militanların toplandığı noktaları hedef aldığı açıklandı. Operasyonun detaylarına ilişkin ordu kaynakları tarafından başka bir bilgi paylaşılmadı.\n\nSöz konusu hava saldırılarının tarihi 6 Aralık 2026 olarak kayıtlara geçerken, operasyonun saat 06:01 itibarıyla duyurulduğu aktarıldı. Taiz ilindeki bu askeri hareketliliğin sahadaki sonuçları veya olası kayıplar hakkında kaynak metinde herhangi bir ayrıntıya yer verilmedi.",
-      "highlights": [
-        "Yemen ordusu Taiz ilinde Husilere hava saldırıları düzenledi.",
-        "Operasyonlar 6 farklı bölgedeki mevzileri ve toplanma noktalarını hedef aldı.",
-        "Saldırılar İran destekli Husilere yönelik olarak gerçekleştirildi."
-      ],
-      "externalUrl": "https://www.trthaber.com/haber/dunya/yemen-ordusu-husilere-hava-saldirilari-duzenledi-965580.html",
-      "publishedAt": "2026-12-06T03:01:00.000Z",
-      "category": "Dünya",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-      "headline": "Hegseth, Fort Hood Katliamcısının İnfazını 'Adalet' Olarak Nitelendirdi",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/flagged/photo-1562435689-46df58e2574b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8UGV0ZSUyMEhlZ3NldGh8ZW58MXwwfHx8MTc5NjUzNDY4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Josh Mackey",
-        "photographerUrl": "https://unsplash.com/@joshuaadamsmackey",
-        "unsplashUrl": "https://unsplash.com/photos/man-sitting-near-table-QOqwTctjCOo"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T18:54:25.929Z",
-      "timeAgo": "3 sa önce",
-      "body": "ABD Savunma Bakanı Pete Hegseth, Fort Hood saldırganı Nidal Hasan'ın idam mangası tarafından infaz edilmesini 'adalet' olarak nitelendirdi.\n\nSöz konusu gelişme, ABD Savunma Bakanlığı ve basına yansıyan ifadeler doğrultusunda kamuoyuna duyuruldu.\n\nBakan Hegseth'in yaptığı bu açıklama, Fort Hood'daki silahlı saldırının faili Nidal Hasan'ın cezalandırılmasıyla ilgili doğrudan değerlendirmeleri içeriyor.\n\nİdam mangasıyla gerçekleştirilen infaz, yetkililer tarafından bu şekilde rapor edilirken, olayyla ilgili başka bir ayrıntı kaynak metinde yer almadı.\n\nSavunma Bakanı'nın konuya dair başka bir açıklaması veya sürecin arka planına ilişkin ek bir bilgi paylaşılmadı.\n\nKaynak metin, Hegseth'in bu nitelendirmesiyle sınırlı olup, olayın diğer detaylarına yer vermedi.",
-      "highlights": [
-        "ABD Savunma Bakanı Pete Hegseth, Fort Hood gunman Nidal Hasan'ın idam mangasıyla infaz edilmesini 'adalet' olarak nitelendirdi."
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-      "publishedAt": "2026-12-06T02:51:02.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "headline": "BBC, Fort Hood İnfazına Tanık Olan Gazeteciyle Görüştü",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T18:54:25.929Z",
-      "timeAgo": "4 sa önce",
-      "body": "BBC, Amerika Birleşik Devletleri'nde İkinci Dünya Savaşı'ndan bu yana mangayla idam edilen ilk kişi olan Nidal Hasan'ın infazına tanıklık eden gazeteciyle özel bir söyleşi gerçekleştirdi. Bu tarihi gelişme, Fort Hood askeri üssünde gerçekleştirilen ve 13 Amerikan askeri personelinin hayatını kaybettiği silahlı saldırının üzerinden 17 yıldan fazla bir süre geçmesinin ardından yaşandı. Söz konusu infaz, Amerika Birleşik Devletleri topraklarında uzun bir aradan sonra infaz mangası yöntemiyle uygulanan ilk idam cezası olarak kayıtlara geçti.\n\nİnfaz işlemini izleyen tanık sayısı oldukça sınırlı tutuldu. Bu az sayıdaki tanık grubu arasında, 2009 yılındaki saldırıda hayatını kaybedenlerin yakınları ile hayatta kalmayı başaran mağdurlar yer aldı. İnfazın gerçekleştirildiği alanda bulunan sınırlı sayıdaki izleyici, trajik olayın üzerinden geçen yılların ardından bu tarihi ve kritik ana doğrudan şahitlik eden isimler oldu.\n\nFox News muhabiri Lucas Tomlinson, bu olağanüstü infazı gözleriyle gören ve sürece tanıklık eden iki gazeteciden biri olma özelliğini taşıdı. Tomlinson, infaz anına dair izlenimlerini ve yaşananları BBC'den Gary O'Donoghue ile paylaştığı röportajda detaylı bir şekilde aktardı. Gazetecinin yaptığı bu açıklamalar, infazın gün yüzüne çıkan nadir tanıklıklarından birini oluşturdu.\n\nOlayın arka planında ise 2009 yılında Fort Hood askeri üssünde yaşanan kanlı saldırı bulunuyor. Nidal Hasan, bu üste düzenlediği silahlı saldırı sonucunda 13 Amerikan askeri personelini öldürmüştü. Gerçekleşen bu büyük katliam, Amerikan askeri adalet sisteminde uzun süren hukuki süreçlerin ve tartışmaların önünü açmıştı.\n\nNidal Hasan'ın infazı, ülkedeki askeri hukuk ve idam cezası uygulamaları açısından da dönüm noktası niteliği taşıyor. İkinci Dünya Savaşı'ndan bu yana ABD topraklarında ilk kez bir idam mangası infazı gerçekleştirilmiş olması, konunun ulusal ve uluslararası kamuoyunda geniş yankı bulmasına neden oldu.\n\nKonuya ilişkin daha fazla detay ve haberin devamı, ilgili medya kuruluşlarının yayınlarında okuyuculara sunulmaya devam ediyor. BBC ve Fox News gibi yayın organları, olayın tanıklarıyla yapılan görüşmeleri ve sürecin yansımalarını aktarmayı sürdürüyor.",
-      "highlights": [
-        "Nidal Hasan, İkinci Dünya Savaşı'ndan bu yana ABD'de mangayla idam edilen ilk kişi oldu.",
-        "İnfaz, 13 Amerikan askeri personelinin öldürüldüğü Fort Hood saldırısından 17 yıl sonra gerçekleşti.",
-        "Fox News muhabiri Lucas Tomlinson infaza tanıklık eden iki gazeteciden biriydi."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T02:39:16.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
-      "headline": "Avustralya'da sörfçüye saldıran köpekbalığının ardından insan kalıntıları bulundu",
-      "source": "Sky News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-narooma-australia_7425764.jpg?20261206032030",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Sky News",
-        "sourceUrl": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "Avustralya'nın Yeni Güney Galler eyaletinde bir plajda sörf yaparken köpekbalığı saldırısına uğrayan bir adam hayatını kaybetti. Olay, polisin açıklamalarına göre sörf sporu sırasında meydana geldi. Yetkililer, saldırının ardından bölgede yapılan arama çalışmaları sonucunda insan kalıntılarının bulunduğunu bildirdi. Köpekbalığının saldırısına uğrayan sörfçünün kurtarılamadığı ve olay yerinde yaşamını yitirdiği belirtildi. Polis ekipleri olayla ilgili incelemelerini sürdürürken, saldırının gerçekleştiği sahil ve çevresindeki güvenlik önlemleri artırıldı. Yaşanan bu trajik olay, bölgedeki sörfçüler ve yerel halk arasında büyük üzüntüye yol açtı. Yetkililer, saldırının detaylarını ve olayla ilgili diğer bilgileri netleştirmek için çalışmalarına devam ediyor.",
-      "highlights": [
-        "Avustralya'nın Yeni Güney Galler eyaletinde sörf yapan bir adam köpekbalığı saldırısında hayatını kaybetti.",
-        "Polis açıklamasına göre saldırının ardından yapılan çalışmalarda insan kalıntıları bulundu."
-      ],
-      "externalUrl": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
-      "publishedAt": "2026-12-06T02:30:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-      "headline": "İsrailli ultra-Ortodoks liderler Eisenkot'un koalisyon teklifini görüştü",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1521618602568-18d984a3ea32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8SXNyYWVsaSUyMHBvbGl0aWNpYW5zJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk2NTM1MjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Rafael Nir",
-        "photographerUrl": "https://unsplash.com/@rafael_tc",
-        "unsplashUrl": "https://unsplash.com/photos/group-of-people-sitting-on-chairs-dtP89KBWrxE"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "İsrailli ultra-Ortodoks liderler, askeri hizmet muafiyetleri konusundaki görüşmeler sürerken Eisenkot'un koalisyon teklifini ele aldı. Gerçekleşen bu görüşmelerin arkasındaki temel dinamiklerden biri olarak, Eisenkot'un yeni bir hükümet kurma konusunda belirli bir süreyle (deadline) karşı karşıya olduğu bildirildi.\n\nMevcut süreçte, askeri hizmet muafiyetlerine ilişkin müzakerelerin devam ettiği ve taraflar arasında bu konudaki temasların sürdüğü ifade ediliyor. Konuyla ilgili başka bir ayrıntı veya resmi bir anlaşma metni kaynakta yer almamaktadır.",
-      "highlights": [
-        "İsrailli ultra-Ortodoks liderler Eisenkot'un koalisyon teklifini görüştü",
-        "Askeri hizmet muafiyetleri üzerine görüşmeler devam ediyor",
-        "Eisenkot yeni bir hükümet kurmak için süreyle karşı karşıya"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-      "publishedAt": "2026-12-06T02:28:16.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-      "headline": "Lübnan'daki Hizbullah protestolarında el bombası güvenlik güçlerini yaraladı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1671452740728-0ee6ae6595e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8cHJvdGVzdCUyMGNsYXNoZXN8ZW58MXwwfHx8MTc5NjUzNTg2OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Tom Caillarec",
-        "photographerUrl": "https://unsplash.com/@tomca_tv",
-        "unsplashUrl": "https://unsplash.com/photos/a-large-group-of-people-standing-around-a-fire-e7et_HTz8FE"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T18:54:25.929Z",
-      "timeAgo": "3 sa önce",
-      "body": "Lübnan'da gerçekleştirilen Hizbullah yanlısı protestolar sırasında çıkan çatışmalarda güvenlik güçleri ve askerler hedef alındı. Yaşanan olaylar sonucunda çok sayıda güvenlik personelinin etkilendiği bildirildi. Aktarılan resmi bilgilere göre, söz konusu protestolar sırasında yaşanan arbedede yaralanan asker ve güvenlik görevlilerinin toplam sayısı 80'i aştı. Çatışmaların detayları ve protestoların tam olarak hangi bölgede gerçekleştiğine dair kaynak metinde başka bir ayrıntı yer almadı. Olaylar sırasında bir el bombasının kullanıldığı ve bu patlayıcı madde nedeniyle güvenlik güçlerinin yaralandığı bilgisi paylaşıldı. Bölgedeki hareketlilik ve güvenlik güçlerinin müdahalesine dair ek bir açıklama veya bilanço bilgisi henüz sağlanmadı.",
-      "highlights": [
-        "Hizbullah yanlısı protestolarda çatışmalar çıktı",
-        "80'den fazla Lübnanlı asker ve güvenlik personeli yaralandı"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-      "publishedAt": "2026-12-06T02:19:56.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-      "headline": "Fransa, 2027 Yılında Rus Turist Vizelerini Yarı Yarıya Azaltacak",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1655722724447-2d2a3071e7f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8RnJlbmNoJTIwcGFzc3BvcnQlMjB2aXNhfGVufDF8MHx8fDE3OTY1NDA2NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Global Residence Index",
-        "photographerUrl": "https://unsplash.com/@globalresidenceindex",
-        "unsplashUrl": "https://unsplash.com/photos/passports-with-boarding-passes-for-travel-addEU6TScGI"
-      },
-      "timeAgo": "6 sa önce",
-      "body": "Fransa, 2027 yılı itibarıyla Rus turist vizelerinde yüzde ellilik bir kesintiye gitmeyi planlıyor. Bu karar, Rus vatandaşlarının Fransa seyahatlerini doğrudan etkileyecek önemli bir düzenleme olarak öne çıkıyor. Planlanan bu uygulamanın detayları henüz sınırlı olmakla birlikte vize sayılarını yarı yarıya düşürmeyi hedefliyor.\n\nAlınan bu yeni kararlar kapsamında yalnızca turistler değil, diplomatik temsilciler de etkilenecek. Rus diplomatların Fransa'dan diğer Schengen ülkelerine seyahat edebilmesi için önceden Fransız makamlarından onay alması zorunlu hale getirilecek. Bu kural, Fransa'da bulunan Rus diplomatik görevlilerinin hareket serbestisini kısıtlayan bir prosedür olarak uygulanacak.\n\nSöz konusu düzenlemelerle ilgili olarak kaynak metinde başka bir ek bilgi veya gerekçe yer almıyor. Fransa'nın bu adımı hangi diplomatik veya idari gelişmeler doğrultusunda attığına dair ayrıntılar kaynakta bulunmuyor. Rusya ve Fransa arasındaki bu vize ve seyahat kısıtlamaları, mevcut kaynak sınırları çerçevesinde bu bilgilerle sınırlı kalıyor.",
-      "highlights": [
-        "Fransa 2027'de Rus turist vizelerini yarı yarıya azaltacak",
-        "Rus diplomatlar diğer Schengen ülkeleri için Fransa'dan onay almak zorunda kalacak"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-      "publishedAt": "2026-12-06T01:31:54.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-      "headline": "New York'ta metro saldırısında öldürülen Çinli aşçı için protesto yürüyüşü düzenlendi",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1653866113482-89b6552879a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8c3Vid2F5JTIwcHJvdGVzdHxlbnwxfDB8fHwxNzk2NTQxMjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Hans",
-        "photographerUrl": "https://unsplash.com/@hansphoto",
-        "unsplashUrl": "https://unsplash.com/photos/a-subway-sign-sitting-on-the-side-of-a-building-fXB73N3EHjQ"
-      },
-      "timeAgo": "6 sa önce",
-      "body": "New York'ta meydana gelen metro saldırısında hayatını kaybeden Çinli aşçı Jacky Liang Jiecai'nin ölümünün ardından adalet ve sorumluluk talepleri yükseldi. Yaşanan bu ölümcül darp olayı, şehirde büyük bir yankı uyandırdı.\n\nJacky Liang Jiecai'nin trajik bir şekilde yaşamını yitirmesi, kamuoyunda güvenlik endişelerini artırırken yetkililerden hesap sorulması yönündeki çağrıları da beraberinde getirdi.\n\nDüzenlenen yürüyüşe katılanlar, maruz kalınan şiddete karşı seslerini yükselterek adalet taleplerini dile getirdiler. Olayın ardından toplumun farklı kesimleri tarafından adalet çağrıları yinelendi.",
-      "highlights": [
-        "Jacky Liang Jiecai metro saldırısında öldürüldü",
-        "Olay New York'ta adalet ve sorumluluk çağrılarına yol açtı"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-      "publishedAt": "2026-12-06T01:04:55.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "headline": "Jensen Huang'ın Senato'daki İfadesi Büyük Teknoloji Şirketleri İçin Uyarı Niteliğinde Olabilir",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "11 sa önce",
-      "body": "Nvidia yöneticisi Jensen Huang, Çin ajanı olduğu şüphesi bulunan bir kişiyle yaşadığı evlilik dışı ilişki nedeniyle ABD'li milletvekillerinden bu hafta saatlerce soru alırken, bir başka ilişkisi de gündeme geldi. Huang'ın ABD Başkanı Donald Trump ile olan bağı, bu süreçte dikkat çeken başlıca konulardan biri oldu. Beyaz Saray zirvelerinin müdavimi olan Huang'a, Nvidia'nın Trump projelerine yaptığı milyonlarca dolarlık nakit bağışlar soruldu. Huang, Başkan ile sık sık telefon ve mesaj yoluyla görüştüğünü, bu mesajları ise sık sık sildiğini açıkladı.\n\nPerşembe günü Trump ile olan görüşmelerinin genel temasını aktaran Huang, \"Başkan Nvidia için iyi olduğuma inanıyor, şirketimizle gurur duyuyor\" ifadelerini kullandı. Trump, Huang'ın bir çalışanla yaşadığı ilişkinin kamuoyuna yansımasının ve Nvidia'dan istifa etmesinin hemen ardından milyarder ismi aradı. Nvidia yönetim kurulunun sadece bir hafta önce şirkete dönmeyeceğini kesin bir dille belirtmesine rağmen Huang'ın görevine iade edilmesinde ve bu durumun teknoloji hisselerinde yarattığı yükselişte Trump açıkça pay sahibi olduğunu iddia etti.\n\nTrump'ın 2025 yılında Beyaz Saray'a dönmesinden bu yana önemli teknoloji firmalarının yöneticileri başkanlık çevresinde sürekli varlık gösterdi. Ancak kasım ayındaki ara seçimlerde Demokratlar hem Temsilciler Meclisi'nde hem de Senato'da büyük bir zafer kazandı. Bu zaferin bir kısmı veri merkezlerine, Büyük Teknoloji'nin gücüne, yapay zeka tehdidine ve teknoloji endüstrisini cezasızlıkla yönettiği düşünülen milyarderlere karşı seçmen öfkesinden kaynaklandı. Ocak ayında yasama organının kontrolünü Demokratların devralmasıyla birlikte teknoloji şirketlerinin yoğun bir denetimle karşı karşıya kalması bekleniyor.\n\nÖte yandan teknoloji şirketleri, ülkedeki tüm büyük firmaların işlerini büyütmeye ve yapay zeka büyümesinden kazanç sağlamaya çalıştığı bir dönemde Trump'ın iki yıl daha başkanlık koltuğunda oturmaya devam ettiğini biliyor. Yapay zeka politika danışmanı Chloe Autio, bu durumu şirketlerin hassas bir çizgide yürümek zorunda olduğunu ve iki efendiye hizmet ettiklerini belirterek özetliyor. Bu duruma paralel olarak bazı siyasi ve teknoloji uzmanlarına göre, yürütülecek soruşturmalar ve olası yeni düzenlemeler ışığında bazı teknoloji yöneticileri kamusal imajlarını ve işlerinin bir kısmını değiştirmeye çalışıyor.\n\nAra seçimlerin ardından gelen dikkat çekici çıkışlardan biri Palantir CEO'su Alex Karp'tan geldi. Seçim sonuçlarının ardından hayatı boyunca Demokrat olduğunu savunan Karp, 2028 başkanlık seçimlerinde bir Demokrata oy verebileceğini öne sürdü. Her ne kadar Demokrat adaylar Joe Biden ve Kamala Harris'in kampanyalarına bağış yapmış olsa da, Palantir CEO'su olarak Trump'ın balo salonu fonuna bağışta bulunmuş ve Trump'ın göçmenlik politikasını övmüştü. Benzer şekilde Elon Musk da cumhuriyetçi adayları desteklemek için tarihteki en büyük bağışı yapmasına ve Trump'ın kampanyasının en büyük bireysel bağışçısı olmasına rağmen Trump ile arasına mesafe koymaya başladı.\n\nGeçtiğimiz ay New York Times etkinliğinde konuşan Tesla ve SpaceX milyarderi, Trump'ın sağcı hareketine atıfta bulunarak \"Maga\" olmadığını ve bu ifadenin ne anlama geldiğinden emin olmadığını ifade etti. Musk şu sıralar Washington'da düzenleyici onay gerektiren Tesla ve SpaceX'i birleştirmenin yollarını arıyor. Kulis arkasında ise birçok teknoloji firması, son yıllarda Trump ile ne kadar içli dışlı olduklarını ve bunun siyasi sonuçlarının ne olabileceğini inceliyor.\n\nŞirketler, özellikle Demokratların kontrolüne girecek olan ve yöneticileri sorguya çekme, iç belge ve iletişimleri talep etme yetkisine sahip Kongre komitelerinden endişe duyuyor. BBC'ye konuşan ve adının açıklanmasını istemeyen siyasi bir danışman, şirketlerin denetime ne kadar açık olduklarını ve Trump ile ne sıklıkla kamuoyu önünde bir araya geldiklerini değerlendirdiklerini belirtti. Danışmana göre Demokratların mercek altına alacağı projelerden biri de Beyaz Saray'ın Doğu Kanadı'nın yıkılarak yerine çok daha büyük bir binanın yapıldığı Trump'ın Beyaz Saray balo salonu yenileme projesi oldu.\n\nEleştirmenler, şirketlerin yönetimle etki kazanmak amacıyla balo salonu yenilemesine bağış yaptığını savunuyor. Siyasi danışman, projeye çek kesen liderlerin en azından bir denetleme duruşmasına çağrılacağını düşünüyor. Apple, Meta, Microsoft, Google, Amazon, Nvidia ve Palantir projeye çok milyonlu meblağlar gönderen şirketler arasında yer alıyor. Bahsi geçen şirketlerin yanı sıra yorum talep edilen SpaceX, OpenAI ve Anthropic ise açıklama yapmadı.\n\nHuang, Nvidia'nın nakit bağışlarla Trump'ın gözüne girmeye çalıştığı iddialarını reddetti. Senato komitesine, Nvidia'nın balo salonu için yaptığı 25 milyon dolarlık bağışın şirketin Beyaz Saray'ın bir kısmını yenilemeye yardım etme onurunun güzel bir simgesi olduğunu söyledi. Buna rağmen Demokrat siyasetçiler, planlanan ancak henüz duyurulmamış soruşturmalarla ilgili kayıtların saklanması konusunda şirketleri uyardı.\n\nBüyük teknoloji şirketleri içinde, milletvekillerinden gelmesi beklenen kaçınılmaz sorulara nasıl yanıt verileceğinin planlandığı ve prova edildiği \"savaş odası\" oturumlarının şimdiden yapıldığı belirtiliyor. Silikon Vadisi'nde yatırımcılar ve yöneticilerle çalışan bir avukat, ara seçim sonuçlarının herkesi şoke ettiğini aktardı. Son haftalarda bir Demokrat senatörün üst düzey çalışanı, çeşitli ABD teknoloji şirketleriyle çalışan kişilerin kendilerini arayarak kahve içmek ve Trump döneminde yapmadıkları şeyleri açıklamak istediklerini bildirdi.\n\nAncak teknoloji yöneticileri, önümüzdeki iki yıl boyunca Trump yönetimini göz ardı edip tüm dikkatlerini Demokratları memnun etmeye çeviremez. Autio, Trump ile çalışırken etki sahibi olmanın yolunun doğrudan ona gitmekten geçtiğini vurguluyor. Şirketlerin savaş odalarında ise şimdiden 2028 başkanlık seçimlerinde ne olacağı tartışılmaya başlandı. Yapay zeka modellerini besleyen veri merkezleri ara seçimlerde seçmenlerin en büyük çekincelerinden biri olurken, Demokratlar bu merkezleri yavaşlatma veya durdurma vaatlerini seçim kampanyalarında kullanmıştı. Trump'ın veri merkezleri ve yapay zeka güvenliği üzerindeki vetosu devam etse de bu kontrolün net bir son tarihi bulunuyor ve bazı teknoloji şirketleri ABD dışındaki seçenekleri değerlendirmeye başladı. Bir kaynak, Meksika'nın bu seçenekler arasında hızla öne çıktığını belirtti.",
-      "highlights": [
-        "Jensen Huang, Nvidia'nın Trump projelerine yaptığı milyonlarca dolarlık bağışlar ve Trump ile görüşmeleri hakkında Senato'da sorularla karşılaştı.",
-        "Ara seçimlerde Demokratların Kongre'nin kontrolünü ele geçirmesi, büyük teknoloji şirketleri için yoğun denetim ve soruşturma endişelerini artırdı.",
-        "Teknoloji yöneticileri, olası Kongre soruşturmalarına karşı şirket içi hazırlıklara ve kamuoyundaki imajlarını gözden geçirmeye başladı."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-06T01:04:36.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-      "headline": "Portekiz'in Azor Adaları'nda şiddetli seller araçları sürükledi",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1719435478426-8cd3442d20e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8QXpvcmVzJTIwZmxvb2RzfGVufDF8MHx8fDE3OTY1NDQyNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Suzanne Rushton",
-        "photographerUrl": "https://unsplash.com/@suzanne_ella",
-        "unsplashUrl": "https://unsplash.com/photos/a-river-running-through-a-lush-green-hillside-OXLZcqmf-2g"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T18:54:25.929Z",
-      "timeAgo": "8 sa önce",
-      "body": "Portekiz'e bağlı Azor Adaları'nda etkili olan şiddetli yağışlar, Sao Miguel Adası'nda sellere yol açtı. Meydana gelen su baskınları sonucunda sel suları, sokaklardaki araçları peşine takıp sürükledi.\n\nBölgede yaşanan bu olumsuz hava koşulları ve şiddetli yağışlar doğrudan Sao Miguel Adası'nı hedef aldı. Sel sularının gücü, sokaklardaki otomobillerin yer değiştirmesine ve sürüklenmesine neden oldu. Yaşanan felaket anına dair edinilen bilgiler tamamen bu gelişmelerle sınırlı kaldı.",
-      "highlights": [
-        "Şiddetli yağışlar Azor Adaları'nı vurdu",
-        "Sao Miguel Adası'nda sokakları sel suları bastı",
-        "Sel suları araçları sürükledi"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-      "publishedAt": "2026-12-06T00:21:19.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-      "headline": "İran Savaşı Canlı: Suudi Arabistan, İran, Katar, Türkiye, Pakistan ve Mısır'dan Diplomasi Çağrısı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8ZGlwbG9tYWN5JTIwbWVldGluZ3xlbnwxfDB8fHwxNzk2NTQ0MjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Christina @ wocintechchat.com M",
-        "photographerUrl": "https://unsplash.com/@wocintechchat",
-        "unsplashUrl": "https://unsplash.com/photos/group-of-people-sitting-beside-rectangular-wooden-table-with-laptops-faEfWCdOKIg"
-      },
-      "timeAgo": "8 sa önce",
-      "body": "Riyad'ın açıklamasına göre, altı ülkenin üst düzey diplomatları Doha'da bir araya geldi. Gerilimin düşürülmesi amacıyla diplomasinin yoğunlaştırılması çağrısında bulunuldu. Toplantıya Suudi Arabistan, İran, Katar, Türkiye, Pakistan ve Mısır katıldı. Görüşmede bölgesel tansiyonun azaltılmasına yönelik diplomatik çabaların artırılması gerektiği vurgulandı.",
-      "highlights": [
-        "Altı ülkenin üst düzey diplomatları Doha'da toplandı",
-        "Gerilimin düşürülmesi için diplomasi çağrısı yapıldı",
-        "Toplantıya Suudi Arabistan, İran, Katar, Türkiye, Pakistan ve Mısır katıldı"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-      "headline": "MI6 Başkanı'ndan Seçim Yılında Yapay Zeka Destekli Rus Yalanları Uyarısı",
-      "source": "Sky News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
-      "imageUrl": "https://e3.365dm.com/25/11/1920x1080/skynews-kremlin-russia-putin_7084879.jpg?20251118110248",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Sky News",
-        "sourceUrl": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602"
-      },
-      "timeAgo": "4 sa önce",
-      "body": "İngiltere dış istihbarat teşkilatı MI6'nın başkanı, gelecek yıl gerçekleştirilecek kritik seçimler öncesinde Rusya'nın Avrupa genelindeki demokrasiyi zayıflatmak ve toplumsal bölünmeler yaratmak amacıyla silah haline getirilmiş yalan haber dalgası salmasını beklediklerini belirtti.\n\nYapılan değerlendirmelere göre, Birleşik Krallık makamları Moskova'nın bu strateji doğrultusunda yoğun bir dezenformasyon kampanyası yürütmeye hazırlanındığına işaret ediyor.\n\nİstihbarat başkanı tarafından yapılan bu uyarı, önümüzdeki dönemin seçim takvimi açısından taşıdığı riskleri gözler önüne seriyor.\n\nRusya'nın bu süreçte başvurması beklenen yöntemlerin, Avrupa'daki demokratik yapıları hedef alacağı ve ülkeler içinde kutuplaşmayı artırmayı amaçlayacağı ifade ediliyor.\n\nSöz konusu tehdidin özellikle yapay zeka teknolojileriyle destekleneceği ve dezenformasyonun etkisini artırmak için kullanılacağı yönündeki sinyaller dikkat çekiyor.\n\nİngiliz yetkililerin bu açıklaması, uluslararası alanda bilgi güvenliği ve seçim süreçlerinin korunması konusundaki endişelerin artmakta olduğunu ortaya koyuyor.",
-      "highlights": [
-        "İngiltere, Rusya'nın Avrupa'da bölünme yaratmak için yalan haberler yaymasını bekliyor",
-        "MI6 başkanı, önümüzdeki yıl kritik bir dönem olacağını belirtti",
-        "Hedefin demokrasileri zayıflatmak olduğu ifade edildi"
-      ],
-      "externalUrl": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
-      "headline": "Noktalama işareti Palestine Action eylemcisini 'terörizm' tutuklamasından kurtardı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1591824353737-61237487acf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8cHJvdGVzdCUyMHNpZ258ZW58MXwwfHx8MTc5NjU0NDg3OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Duncan Shaffer",
-        "photographerUrl": "https://unsplash.com/@duncan_shaffer",
-        "unsplashUrl": "https://unsplash.com/photos/people-standing-on-street-during-daytime-vyQiV31lq1Q"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T18:54:25.929Z",
-      "timeAgo": "8 sa önce",
-      "body": "Birleşik Krallık'ta görev yapan bir polis memuru, bir göstericiye Palestine Action pankartına nokta koymasının tutuklanmayı önleyeceğini söyledi. Yaşanan bu olay, polisin göstericilere yönelik yaklaşımı ve pankart içerisindeki ifadelerin hukuki sonuçları bağlamında dikkat çekti. Kaynak metinde aktarılan bilgilere göre, polisin bu yönlendirmesi eylem alanındaki diyaloglar sırasında gerçekleşti.\n\nEylem sırasında polisin müdahale gerekçesi ve yönlendirmesi, pankartta yer alan ifadelerin hukuki değerlendirmesiyle ilgili oldu. Yetkililer, pankarttaki ifadelere eklenecek bir noktalama işaretinin suç teşkil edebilecek bir durumu ortadan kaldırabileceğini belirtti. Bu durum, göstericiler ile güvenlik güçleri arasındaki müzakerelerin ne kadar hassas yürütüldüğünü ortaya koydu.\n\nPalestine Action eylemleri ve bu eylemlere yönelik polis müdahaleleri son dönemde sıkça gündeme gelmektedir. Polis memurunun bu spesifik uyarısı, gösteri hakkı ile terörizmle mücadele yasaları arasındaki ince çizgiyi gözler önüne serdi. Göstericinin pankartında yaptığı değişiklik, olası bir gözaltı işlemini anında engellemiş oldu.\n\nOlayın ardından konuya ilişkin başka bir ayrıntı veya resmi makamlardan kapsamlı bir açıklama kaynak metinde yer almadı. Benzer eylemlerde polisin tutumu ve benzer hukuki uyarıların sıklığı hakkında başka bir bilgi de paylaşılmadı. Kaynak metin yalnızca bu diyalogla sınırlı kalmıştır.\n\nBirleşik Krallık'taki protesto yasaları ve polisin yetkileri, son zamanlarda eylemciler ve sivil toplum kuruluşları tarafından yakından takip edilmektedir. Bu olay, sokaktaki uygulamalar ile yasal düzenlemeler arasındaki pratik çözümlerden biri olarak kayıtlara geçti. Göstericinin pankartında yaptığı küçük değişiklikle tutuklanmaktan kurtulması, eylem sahasındaki anlık gelişmelere örnek teşkil etti.\n\nEylemin detayları ve polisin uyarı yapmasına neden olan pankartın tam içeriği hakkında kaynakta ek bir bilgi bulunmamaktadır. Haber metni, sadece polis memurunun söz konusu yönlendirmesini aktarmakla yetinmiştir. Bu nedenle olayla ilgili bilinenler, sağlanan bu kısa açıklamayla sınırlı bulunmaktadır.",
-      "highlights": [
-        "Bir Birleşik Krallık polis memuru bir göstericiye uyardı",
-        "Palestine Action tabelasına nokta eklemek tutuklanmayı önleyecekti",
-        "Olay polisin göstericilerle diyaloğu sırasında gerçekleşti"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
-      "publishedAt": "2026-12-05T23:47:47.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
-      "headline": "Beytullahim'de Noel Ağacı Işıklandırıldı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1670699102626-67f6f738b877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8QmV0aGxlaGVtJTIwQ2hyaXN0bWFzJTIwdHJlZXxlbnwxfDB8fHwxNzk2NTQ1NDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Elijah Pilchard",
-        "photographerUrl": "https://unsplash.com/@elijahp",
-        "unsplashUrl": "https://unsplash.com/photos/a-christmas-ornament-hanging-from-a-christmas-tree-CNLp6SUS_U8"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T18:54:25.929Z",
-      "timeAgo": "9 sa önce",
-      "body": "Beytullahim şehri, Gazze savaşı nedeniyle kutlamaların askıya alınmasının ardından geçen yılın ardından ikinci kez Manger Square'deki Noel ağacını ışıklandırarak aydınlattı. Gerilimli ve zorlu geçen dönemin gölgesinde gerçekleştirilen bu etkinlik, bölgedeki mevcut duruma rağmen Noel geleneğinin sürdürülmesini sağladı. Kutlamaların daha önce askıya alınmasına yol açan Gazze savaşının yarattığı zorluklar ve belirsizlikler, bölgedeki atmosferi etkilemeye devam ediyor. Manger Square'de kurulan ağacın ışıklandırılması, zor zamanlardan geçen kentte dikkat çeken bir gelişme olarak kaydedildi. Haber kaynağında yer alan sınırlı bilgiler doğrultusunda, törenin detayları veya katılımcılara ilişkin başka herhangi bir resmi açıklama veya sayısal veri paylaşılmadı. Bölgedeki mevcut durumun aidiyetleri ve kutlama dinamikleri üzerindeki etkileri sürerken, ağacın aydınlatılmasıyla ilgili olgular kaynak metinde belirtilenlerle sınırlı kaldı.",
-      "highlights": [
-        "Beytullahim, Gazze savaşı nedeniyle kutlamaları askıya almasının ardından ikinci kez Noel ağacını ışıklandırıldı.",
-        "Ağaç Manger Square'de aydınlatıldı."
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
-      "publishedAt": "2026-12-05T23:39:45.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/meteoroloji-pazar-gununden-itibaren-sicakliklarin-dusecegini-ve-firtina-beklendigini-duyurdu-3932644",
-      "headline": "İstanbul'da kar kapıda",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/05/ver1796496453/3932644/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/meteoroloji-pazar-gununden-itibaren-sicakliklarin-dusecegini-ve-firtina-beklendigini-duyurdu-3932644"
-      },
-      "timeAgo": "4 sa önce",
-      "body": "Meteoroloji Genel Müdürlüğü, İstanbul genelinin 6 Aralık Pazar gününden itibaren soğuk ve yağışlı havanın etkisi altına gireceğini duyurdu. Yapılan son değerlendirmelere göre, pazar sabah saatlerinden itibaren kentte etkili olması beklenen yağışların yer yer kuvvetli yağmur ve sağanak şeklinde görüleceği tahmin ediliyor. Meteoroloji, bu yağışların metrekare başına 15 ila 30 kilogram arasında olabileceğini öngörüyor. Öğle saatlerinden itibaren ise hava sıcaklıklarının hızla düşmesiyle birlikte, özellikle yüksek kesimler başta olmak üzere kentin kuzeyinde karla karışık yağmur ve yer yer kar yağışı bekleniyor.\n\nSoğuk ve yağışlı hava dalgasının 7 Aralık Pazartesi günü de etkisini sürdürmesi öngörülüyor. Pazartesi günü yağışların ağırlıklı olarak karla karışık yağmur, yüksek kesimlerde ise doğrudan kar şeklinde görülmesi bekleniyor. Meteorolojik tahminlere göre, bu olumsuz hava koşullarının 8 Aralık Salı günü öğle saatlerine kadar aralıklarla devam etmesi bekleniyor.\n\nBu süreçte hava sıcaklıklarının İstanbul genelinde 0 ila 6 derece arasında seyredeceği tahmin ediliyor. Gece ve sabah saatlerinde ise sıcaklıkların bazı bölgelerde sıfırın altında 1 dereceye kadar düşmesi bekleniyor. Sıcaklık düşüşünün yanı sıra rüzgarın kuzey ve kuzeydoğu yönlerinden kuvvetli, zaman zaman ise saatte 50 ila 70 kilometre hızla fırtına şeklinde eseceği bildirildi.\n\nMeteoroloji Genel Müdürlüğü; kuvvetli yağış, rüzgar ve yüksek kesimlerde beklenen kar yağışı nedeniyle yaşanabilecek sel, su baskını, tipi, ulaşımda aksamalar, buzlanma ve don olaylarına karşı vatandaşları dikkatli ve tedbirli olmaları konusunda uyardı. Özellikle sürücülere kış şartlarına uygun tedbirleri almaları, zorunlu olmadıkça olumsuz hava koşullarında trafiğe çıkmamaları ve yetkili kurumların uyarılarını yakından takip etmeleri çağrısında bulunuldu.\n\nİstanbul Valisi Davut Gül, bir televizyon kanalına yaptığı açıklamada olası risklere değinerek, zorunlu olmadıkça trafiğe çıkılmamasını önerdi ve su baskını riskine karşı önlemlerin alındığını belirtti. Okulların tatil olup olmayacağı konusuna da değinen Vali Gül, kar yağma ihtimali olduğunda tatili düşüneceklerini ifade etti. Gül, İstanbul'da yağan 5-10 santimlik karın Anadolu'da hiçbir şeyi değiştirmeyeceğini ancak İstanbul'da 5 santimlik karın bile trafiğin aksamasına yol açtığını belirterek, çocukların sıkıntı çekmemesi için tatil durumunun gündemlerine gelebileceğini ancak şu an için alınmış öyle bir karar bulunmadığını dile getirdi.\n\nÖte yandan Meteoroloji'nin uyarılarının ardından İstanbul'un yüksek bölgelerinde gecenin ilerleyen saatlerinde kar yağışı fiilen başladı. Sarıyer'de etkili olan kar yağışı neticesinde sokaklar beyaza büründü. Yağışın ardından yolları kullanan bazı sürücülerin araçlarıyla ilerlemekte zorlandıkları gözlemlendi.",
-      "highlights": [
-        "İstanbul 6 Aralık Pazar gününden itibaren soğuk ve yağışlı havanın etkisine giriyor.",
-        "Sarıyer başta olmak üzere yüksek kesimlerde kar yağışı başladı.",
-        "Vali Gül, okulların tatil durumunun gündeme gelebileceğini belirtti."
-      ],
-      "externalUrl": "https://www.haberturk.com/meteoroloji-pazar-gununden-itibaren-sicakliklarin-dusecegini-ve-firtina-beklendigini-duyurdu-3932644",
-      "publishedAt": "2026-12-05T23:39:16.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-      "headline": "Hürmüz Boğazı'nda Beş Petrol Tankeri Alev Aldı, İran Açıkladı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1708300251110-0f0affccb436?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8b2lsJTIwdGFua2VyJTIwZmlyZXxlbnwxfDB8fHwxNzk2NTQ2MDgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Chris LeBoutillier",
-        "photographerUrl": "https://unsplash.com/@chrisleboutillier",
-        "unsplashUrl": "https://unsplash.com/photos/a-large-factory-with-a-lot-of-smoke-coming-out-of-it-p0_PBYu2Gtk"
-      },
-      "timeAgo": "9 sa önce",
-      "body": "İran Devrim Muhafızları Ordusu (IRGC) deniz kuvvetleri, Hürmüz Boğazı'nda beş petrol tankerinin alev aldığını bildirdi. Yapılan açıklamada, bu gemilerin ham petrolü yasadışı yollarla taşıdığı ifade edildi. Açıklamada ayrıca söz konusu tankerlerin yetkisiz rotalar kullandığı bilgisine yer verildi. Olayla ilgili olarak kaynaklarda başka bir detay veya can kaybı bilgisi paylaşılmadı. Olayın ardından bölgedeki hareketlilik ve gelişmeler hakkındaki resmi açıklamaların sınırlı kaldığı görüldü.",
-      "highlights": [
-        "IRGC deniz kuvvetleri beş petrol tankerinin alev aldığını duyurdu",
-        "Gemilerin ham petrolü yasadışı taşıdığı belirtildi",
-        "Tankerlerin yetkisiz rotalar kullandığı ifade edildi"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-      "publishedAt": "2026-12-05T23:34:18.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/gundem/zonguldak-ve-kahramanmarasta-kar-yagisi-etkili-oldu/4149244",
-      "headline": "Zonguldak ve Kahramanmaraş'ta kar yağışı etkili oldu",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_713802ef78824366e88f3dec53387e6b.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/gundem/zonguldak-ve-kahramanmarasta-kar-yagisi-etkili-oldu/4149244"
-      },
-      "timeAgo": "6 sa önce",
-      "body": "Zonguldak'ın yüksek kesimlerinde kar yağışının etkili olduğu bildirildi.\n\nKahramanmaraş'ın Göksun ilçesinde de kar yağışı görüldü.\n\nKar yağışı Göksun ilçesinin hem merkezinde hem de yüksek kesimlerinde etkisini gösterdi.",
-      "highlights": [
-        "Zonguldak'ın yüksek kesimlerinde kar yağışı etkili oldu",
-        "Kahramanmaraş'ın Göksun ilçesinin merkezinde ve yüksek kesimlerinde kar yağışı görüldü"
-      ],
-      "externalUrl": "https://www.aa.com.tr/tr/gundem/zonguldak-ve-kahramanmarasta-kar-yagisi-etkili-oldu/4149244",
-      "publishedAt": "2026-12-05T23:24:40.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-      "headline": "The Pakistani dramas winning fans in India – despite the divide",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/213e/live/a73c4f80-ef91-11f1-8334-f50350eb67fe.png",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "13 sa önce",
-      "body": "Image source, ARY Digital Image caption, Dar-e-Nijaat is among the most popular dramas in India By Nikita Yadav and Vandna BBC News, Delhi Published 5 December 2026 \"Do you watch it too?\" That was the question a server at a coffee shop in the Indian city of Hyderabad asked 27-year-old content creator Saumya Sakshi after noticing a Pakistani drama playing on her phone. They soon bonded over its male lead and whether he really was the \"green flag\" fans made him out to be. \"We spoke for several minutes,\" Sakshi recalls. \"It felt as though we already knew each other.\" The show was Dar-e-Nijaat (Path to Salvation), a Pakistani family drama about betrayal, grief, faith and forgiveness. Since its launch earlier this year, it has attracted a loyal…",
-      "highlights": [],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T23:02:49.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-06-aralik-2026-1754129",
-      "headline": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 06 Aralık 2026",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "NTV",
-        "sourceUrl": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-06-aralik-2026-1754129"
-      },
-      "timeAgo": "13 dk önce",
-      "body": "Türkiye genelinde vatandaşlar tarafından son dakika deprem olup olmadığı, az önce nerede sarsıntı meydana geldiği ve sarsıntının büyüklüğü yoğun bir şekilde araştırılmaya devam ediyor. 06 Aralık 2026 tarihinde yaşanan gelişmelere ilişkin en güncel son dakika deprem haberleri, arama motorlarında ve ilgili kurumların veri tabanlarında yakından takip ediliyor.\n\nVatandaşlar arama motorlarında en çok artçı deprem olup olmadığını, son depremin büyüklüğünün ne kadar ölçüldüğünü ve yakın çevrelerinde herhangi bir sarsıntı kaydedilip kaydedilmediğini sorguluyor. Anlık deprem durumunu öğrenmek isteyenler, Türkiye canlı deprem haritası üzerinden son bilgileri incelemeye çalışıyor.\n\nYaşanan sarsıntıların ardından resmi kurumlar olan Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü ile Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) tarafından paylaşılan son deprem haberleri ve listeleri yakından izleniyor. Deprem verilerine anında ulaşmak isteyenler bu kurumların son dakika açıklamalarına odaklanıyor.\n\nÖzellikle büyük şehirlerde yaşayan vatandaşlar İstanbul'da deprem olup olmadığını, Ankara'da herhangi bir sarsıntı hissedilip hissedilmediğini ve İzmir'de son durumun ne olduğunu öğrenmek için internet üzerinden detayları araştırıyor. Hangi illerde deprem meydana geldiği ve bu sarsıntıların nerelerde hissedildiği merak konusu olmaya devam ediyor.\n\nBugün gün içerisinde bir deprem olup olmadığı sorusu da arama trendleri arasında yer alıyor. Sarsıntının tam olarak ne zaman gerçekleştiği ve kaç şiddetinde ölçüldüğü gibi teknik detaylar, vatandaşların en çok yanıt aradığı konular arasında bulunuyor.\n\nEn son hangi bölgede deprem meydana geldiği bilgisi, vatandaşların hem kendi güvenlikleri hem de genel durumu öğrenmeleri açısından takip ediliyor. Ülke genelindeki sarsıntılara dair merak edilen tüm bu soruların yanıtları, anlık olarak güncellenen listeler üzerinden sorgulanıyor.\n\n06 Aralık 2026 tarihli son dakika AFAD son depremler listesi ile Kandilli Rasathanesi'nin paylaştığı son dakika deprem listesi, bölgede yaşanan hareketliliği takip etmek isteyenler için temel başvuru kaynağı olmaya devam ediyor. Güncel verilere ulaşmak isteyenler resmi kurumların duyurularını takip ediyor.",
-      "highlights": [
-        "06 Aralık 2026 tarihli son dakika deprem bilgileri araştırılıyor",
-        "AFAD ve Kandilli Rasathanesi son deprem listeleri takip ediliyor",
-        "İstanbul, Ankara ve İzmir gibi illerde deprem olup olmadığı sorgulanıyor"
-      ],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-06-aralik-2026-1754129",
-      "publishedAt": "2026-12-05T23:00:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "headline": "Pakistan'daki Maden Saldırısında Bilinenler",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T19:04:25.603Z",
-      "timeAgo": "7 sa önce",
-      "body": "Pakistan'ın Belucistan bölgesindeki bir maden projesine düzenlenen militan saldırısında üçü yabancı uyruklu olmak üzere toplam sekiz kişi hayatını kaybetti. Hükümet yetkilileri tarafından yapılan açıklamalara göre, saldırı sonucunda aralarında yabancıların da bulunduğu çok sayıda kayıp ve yaralı olduğu bildirildi.\n\nPakistan Dışişleri Bakanlığı, hayatını kaybeden yabancı uyruklu kişilerden birinin Avustralya, ikisinin ise Güney Afrika vatandaşı olduğunu duyurdu. Yetkililer, saldırıda yaşamını yitirenlerin kimlik bilgilerinin henüz paylaşılmadığını belirtti.\n\nSaldırı sırasında bazı kişilerin militanlar tarafından rehin alındığı resmi yetkililer tarafından açıklandı. Rehin alma durumunun yanı sıra, olayda 14 kişinin de çeşitli yaralar aldığı ve tedavi altına alındığı kaydedildi.\n\nKrizin ardından güvenlik güçleri tarafından bir rehin kurtarma operasyonu gerçekleştirildi. Hükümet açıklamasına göre, bu operasyon sırasında saldırıyı düzenleyen yedi militan öldürüldü.\n\nOlay, BBC'nin Pakistan muhabiri Carrie Davies tarafından ele alındı ve şu ana kadar elde edilen bilgiler derlenerek kamuoyuyla paylaşıldı. Haber, Asya bölgesindeki gelişmeler arasında alt başlık olarak yayımlandı.\n\nSaldırının gerçekleştiği Belucistan bölgesi ve maden projesi hakkındaki detaylar sınırlı tutulurken, resmi makamların olayla ilgili incelemeleri ve bilgilendirmeleri devam ediyor.\n\nDünya genelinde yankı uyandıran bu saldırı, Pakistan'daki güvenlik önlemlerini ve yabancı çalışanların güvenliğine yönelik endişeleri bir kez daha gündeme taşıdı. Olayla ilgili resmi kurumların yapacağı yeni açıklamalar bekleniyor.",
-      "highlights": [
-        "Pakistan'ın Belucistan bölgesindeki maden projesine saldırı düzenlendi.",
-        "Saldırıda bir Avustralyalı ve iki Güney Afrikalı dahil sekiz kişi hayatını kaybetti.",
-        "Operasyonda yedi saldırgan öldürüldü, 14 kişi yaralandı ve rehineler alındı."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T22:59:01.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-      "headline": "Nijeryalı Gençler Sosyal Medya İçin Üniversiteyi Bırakıyor",
-      "source": "NPR",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
-      "imageUrl": "https://images.unsplash.com/photo-1739301674132-8521915d153b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8Y29udGVudCUyMGNyZWF0b3IlMjBuaWdlcmlhfGVufDF8MHx8fDE3OTY1MzY0NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Ninthgrid",
-        "photographerUrl": "https://unsplash.com/@ninthgrid_",
-        "unsplashUrl": "https://unsplash.com/photos/a-man-sitting-on-a-chair-with-a-laptop-5L6MAeWGK74"
-      },
-      "timeAgo": "7 sa önce",
-      "body": "Nijerya'nın içerik üretici ekonomisinin büyümesiyle birlikte daha fazla genç, şöhret ve servet peşinde koşmak için üniversiteyi bırakarak sosyal medyaya yöneliyor ve bu durum eğitimin geleceği hakkında sert bir tartışmanın fitilini ateşliyor. Nijerya, kıta genelinde 3 milyar dolardan fazla değer biçilen Afrika'nın en büyük sosyal medya içerik üretimi pazarlarından birine ev sahipliği yapıyor. Sektör hızla gelişirken, hızlı para ve çevrim içi şöhret beklentisinin gençleri örgün eğitimden uzaklaştırdığına dair endişeler dile getiriliyor. Bu tartışma, Yoruba dilinde 'aptalların yükselişi' anlamına gelen serbest bir ifadeyle 'Olodo ayaklanması' olarak adlandırılıyor.\n\nLagos'taki geniş bir otoparkta, Eddie Cruz olarak bilinen 23 yaşındaki Edwin Didia, en son skeçlerinden birini kaydediyor. Didia ve kendisi gibi içerik üreticisi olan en iyi arkadaşı, diğer insanlarla birlikte video çekmek için haftada birkaç kez buraya geliyor. İki yıl önce koleji bırakıp içerik üreticiliğini sürdürmek için Lagos'a taşınan Didia, ailesinin Lagos'a gelmesini veya kendilerinden uzaklaşmasını hiçbir zaman istemediğini belirtiyor. Ailesinden gördüğü muhalefet ve Lagos'a gelirken karşılaştığı zorluklar, bugün kaydettiği skeçlerin konuları arasında yer alıyor.\n\nNesiller boyunca bir üniversite diploması, birçok Nijeryalı aile tarafından başarıya giden en kesin yol olarak görüldü. Ancak bu inanış artık sorgulanıyor. Yapılan araştırmalar, bazı Nijeryalı öğrencilerin bir gelir kaynağı olarak içerik üretimi dahil dijital çalışmaları keşfettiğini gösteriyor. Didia gibi bazı gençlerin tercihi ise bu alanda tam zamanlı ilerlemek için okulu tamamen bırakmak oldu.\n\nÇevrim içi olarak Rankstone adıyla tanınan 25 yaşındaki Charles Donkoh da bir otoparkta çekim yapan bir diğer içerik üreticisi olarak dikkat çekiyor. Sosyal medyada şaka ve sokak röportajı videoları çeken Donkoh, tıpkı Didia gibi içerik üreticiliğine devam edebilmek için üniversiteyi bıraktığını ifade ediyor. Donkoh, TikTok'un her ayın 15'inde ödeme yaptığını vurgulayarak hangi işin her ayın 15'inde ödeme yapacağını sorguluyor.\n\nÇevrim içi içerik üreticilerinin artan popülaritesi, Nijeryalıların eğitime verdiği değer ve başarılı olmak için ne gerektiği konusunda daha geniş çaplı bir tartışmayı da beraberinde getirdi. Bu tartışma, Nijeryalı müzisyen Ycee'nin bir podcaste katılması ve Nijerya'daki Yoruba dilinde 'aptalların yükselişi' anlamına gelen bir 'Olodo ayaklanması' gördüğünü ifade etmesinin ardından ivme kazandı. Ycee, eğer bu kişileri ödüllendirmeye devam ederlerse ve insanlar sadece tıklama ve sayı almak için her şeyi yapmaları gerektiğini görürlerse, etkilenmeye açık diğer gençlere ne mesaj verilmiş olacağını sorguluyor.\n\nNijerya'daki River State Üniversitesi'nde stratejik ve kurumsal iletişim dersleri veren Profesör Harcourt White ise konuya farklı bir perspektiften yaklaşıyor. Profesör White, gençlerin sınıf dışına yönelmeye başlamasından duyduğu endişeyi dile getiriyor. Gençlerin tam zamanlı içerik üreticisi olmak için acele ederken, denetlemedikleri platformlarda geçim kaynağı kurmanın risklerini göz ardı edebileceğine dikkat çekiyor.\n\nBirçok içerik üreticisinin yurt dışında sahip olunan ve kontrol edilen platformlara bağımlı olduğunu belirten White, bu algoritmaların bir gecede değişebileceğini ifade ediyor. Profesör, gençlerin ne olursa olsun eğitime ihtiyaçları olduğunu anlamaları gerektiğini savunuyor. Didia ve Rankstone gibi isimler için ise sınıf artık başarılı bir geleceğe giden tek yol olmaktan çıkmış durumda. Bu gençler, çevrim içi bir kitlenin kağıt üzerindeki bir nitelikten daha değerli olabileceğine bahse giriyorlar ancak bu bahsin karşılık bulup bulmayacağı henüz bilinmiyor.",
-      "highlights": [
-        "Nijeryalı gençlerin bir kısmı şöhret ve gelir elde etmek amacıyla üniversiteyi bırakarak sosyal medyaya yöneliyor.",
-        "Yaşanan bu süreç, toplumda eğitimin değeri üzerine 'Olodo ayaklanması' olarak adlandırılan bir tartışmaya yol açtı.",
-        "Uzmanlar, gençlerin kontrol edemedikleri dış platformlardaki algoritmik değişim risklerini göz ardı edebileceği konusunda uyarıyor."
-      ],
-      "externalUrl": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-      "publishedAt": "2026-12-05T22:48:43.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-      "headline": "Google Haritalar Filistinlilere Nasıl Başarısız Oluyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1694813646391-4c505039c2ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8R29vZ2xlJTIwTWFwc3xlbnwxfDB8fHwxNzk2NTEyMzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Priscilla Du Preez 🇨🇦",
-        "photographerUrl": "https://unsplash.com/@priscilladupreez",
-        "unsplashUrl": "https://unsplash.com/photos/a-person-using-a-cell-phone-while-driving-a-car-OG__S66O778"
-      },
-      "videoEmbedAttemptedAt": "2026-12-12T19:04:25.603Z",
-      "timeAgo": "35 dk önce",
-      "body": "Al Jazeera'den Leila Warah, Google'ın haritalandırma sisteminin İsrail'in işgalini normalleştirmeye nasıl yardımcı olduğunu açıkladı. Haberde, harita sistemlerinin bu süreçteki rolüne dikkat çekildi. Leila Warah'ın değerlendirmelerine göre, söz konusu durum Filistinliler için çeşitli zorluklar doğuruyor. Google Maps'in işleyiş biçimi ve harita politikaları bu bağlamda ele alındı. Konuyla ilgili detaylar Al Jazeera yayınında aktarıldı. Haberin temel odağında haritalandırma teknolojilerinin jeopolitik etkileri yer aldı.",
-      "highlights": [
-        "Al Jazeera'den Leila Warah Google Haritalar'ın rolünü açıkladı",
-        "Sistem İsrail'in işgalini normalleştirmeye yardımcı oluyor"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-      "publishedAt": "2026-12-05T22:38:26.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
-      "headline": "Pakistan'daki Reko Diq Madenine Düzenlenen Ayrılıkçı Saldırıda Üçü Yabancı Sekiz Kişi Yaşamını Yitirdi",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/58f1bb32-f0f7-11f1-aae1-bb901a9e300d/w:1024/p:16x9/EN-20261205-213719-213906-CS.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/DB1C6DD7-6530-4204-A2D4-8137304182F8",
-      "videoEmbedAttemptedAt": "2026-12-06T12:04:40.271Z",
-      "timeAgo": "14 sa önce",
-      "body": "Pakistan'ın Chagai bölgesinde bulunan Reko Diq maden sahasına yönelik ayrılıkçı bir saldırı gerçekleştirildi. Yaşanan bu şiddetli olay sonucunda, aralarında yabancı uyruklu çalışanların da yer aldığı sekiz kişi hayatını kaybetti.\n\nSaldırı sonrasında militanların kampta bulunan kişileri rehin alması üzerine bölgede bir kurtarma operasyonu başlatıldı. Bu operasyon sırasında yedi saldırganın tamamı ile bir Pakistanlı askerin de yaşamını yitirdiği bildirildi.\n\nYetkililerin aktardığı bilgilere göre, kampı hedef alan militanlar arasında iki Güney Afrikalı ve iki Avustralyalı çalışanın da bulunduğu kamp sakinlerini rehin aldı.\n\nGerçekleştirilen kurtarma operasyonu ve yaşanan çatışmalar neticesinde, hayatını kaybeden rehineler arasında beş Pakistanlı sivilin de olduğu açıklandı.\n\nSaldırının gerçekleştiği Reko Diq maden projesinin bulunduğu Chagai bölgesinde güvenlik güçleri tarafından operasyon yürütüldüğü kaydedildi.\n\nOlayın ardından bölgedeki gelişmeler ve operasyonun detayları uluslararası haber ajansları ve yayın kuruluşları tarafından takip edilerek kamuoyuyla paylaşıldı.\n\nSaldırı, ayrılıkçı grupların bölgedeki faaliyetleri ve maden sahalarının güvenliği konusunu yeniden gündeme taşıdı.\n\nYetkililer tarafından yapılan açıklamalarla birlikte ölü sayısı ve operasyonun sonuçları netlik kazandı.",
-      "highlights": [
-        "Pakistan'ın Reko Diq madenine düzenlenen saldırıda üçü yabancı sekiz kişi öldü.",
-        "Rehin alma eyleminin ardından başlatılan kurtarma operasyonunda yedi saldırgan ve bir Pakistanlı asker yaşamını yitirdi.",
-        "Hayatını kaybedenler arasında iki Güney Afrikalı, iki Avustralyalı ve beş Pakistanlı sivil yer alıyor."
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
-      "publishedAt": "2026-12-05T22:02:53.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
-      "headline": "ABD Ordusu, Fort Hood Saldırganı Nidal Hasan'ı İnfaz Etti",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/745d5c68-f161-11f1-b9f7-7347ce762d59/w:1024/p:16x9/2026-12-04T233547Z-1144516800-RC2B1PA982YF-RTRMADP-3-USA-MILITARY-EXECUTION.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/564E6786-CA64-484E-9427-3B2AAA5E04BC",
-      "videoEmbedAttemptedAt": "2026-12-06T12:14:43.686Z",
-      "timeAgo": "14 sa önce",
-      "body": "ABD ordusuna bağlı bir idam mangası, 2009 yılında Fort Hood askeri üssünde gerçekleştirdiği terör saldırısında 13 kişiyi öldüren eski ordu psikiyatristi Nidal Hasan'ı cumartesi günü idam etti.\n\nGerçekleştirilen bu infazın Teksas eyaletinde yapıldığı bildirilirken, söz konusu gelişmenin 1961 yılından bu yana ABD ordusu tarafından gerçekleştirilen ilk askeri infaz olduğu bilgisi paylaşıldı.\n\nOlayın geçmişine dair kaynakta yer alan bilgilere göre Nidal Hasan, 2009 yılında Fort Hood askeri üssünde bir terör saldırısı düzenlemiş ve bu saldırı sonucunda 13 kişi hayatını kaybetmişti.\n\nİdam cezası, askeri bir manganın katılımıyla cumartesi günü Teksas'ta infaz edildi ve bu durum ABD askeri adalet sistemi tarihinde uzun bir aradan sonra bir ilk olarak kayıtlara geçti.\n\nFRANCE 24'ün Los Angeles muhabiri Loïc Pialat, konuya ilişkin ayrıntıları ve analizleri aktarırken, infazın gerçekleştiği tarih olarak 05/12/2026 ile 06/12/2026 tarihleri arasındaki zaman dilimi paylaşıldı.\n\nBu infaz, ABD'de askeri makamlar tarafından 1961 yılından bu yana uygulanan ilk ölüm cezası olma özelliğini taşırken, kamuoyunda geniş yankı uyandıran Fort Hood saldırısının faili üzerindeki hukuki süreç böylece tamamlanmış oldu.\n\nKaynak metinde sunulan diğer güncel başlıklar arasında Trump'ın Waltz'ı basın sözcülüğü için seçmesi, John Bolton'ın hapis cezası alması ve Nvidia skoru gibi farklı konular yer alsa da, ana haber konusunu Nidal Hasan'ın idamı oluşturmaktadır.",
-      "highlights": [
-        "ABD ordu idam mangası Nidal Hasan'ı idam etti.",
-        "İnfaz cumartesi günü Teksas'ta gerçekleştirildi.",
-        "Bu olay 1961'den beri ABD ordusunun yaptığı ilk infaz oldu."
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
-      "publishedAt": "2026-12-05T21:56:42.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "headline": "US military executes Fort Hood attacker by firing squad",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "8 sa önce",
-      "body": "Image source, Reuters Image caption, Thirteen unarmed soldiers were killed and more than 30 others were injured in the 2009 attack By Gary O'Donoghue , Reporting from Fort Hood, Texas , Max Matza and Grace Eliza Goodwin Published 5 December 2026 A US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in Texas in 2009. Hasan, a former army psychiatrist who also injured more than 30 others in the attack, is the first person to be executed by the US military since 1961. His execution had been the subject of a years-long legal battle which nearly reached the Supreme Court this week, where his lawyers unsuccessfully appealed for it to be postponed. The Trump administration…",
-      "highlights": [],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T21:48:29.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108",
-      "headline": "ABD Büyükelçiliği, Guatemala City'de Şiddet Yanlısı Çete Tarafından Planlanan Saldırılara Karşı Uyarıda Bulundu",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1693763027066-da6b6e132884?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8R3VhdGVtYWxhJTIwQ2l0eSUyMGVtYmFzc3l8ZW58MXwwfHx8MTc5NjUxMjM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Manuel González Asturias, SJ",
-        "photographerUrl": "https://unsplash.com/@manuel_asturias",
-        "unsplashUrl": "https://unsplash.com/photos/a-large-building-sitting-on-the-side-of-a-road-aOSLrM6doeU"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "ABD Büyükelçiliği, Cumartesi günü yaptığı açıklamada, şiddet yanlısı bir çetenin Guatemala City'nin belirli bölgelerindeki bar ve gece kulüplerine yönelik saldırılar planladığına dair spesifik ve güvenilir bilgiler aldığını duyurdu. Yapılan resmi uyarı, ülkenin başkentindeki güvenliğe yönelik potansiyel tehditlere dikkat çekti.\n\nBüyükelçilik tarafından yapılan açıklamada, söz konusu saldırıların MS-13 çetesi tarafından organize edildiği belirtildi. Planlanan saldırıların Guatemala'nın başkentindeki popüler turistik alanları hedef alacağı ifade edildi.\n\nUyarıda hedef alınabilecek bölgeler arasında Zones 4, 9, 10 ve 16'nın bulunduğu aktarıldı. Bu bölgelerden Zone 9'un La Aurora uluslararası havalimanına yakın bir konumda yer aldığı bilgisi paylaşıldı.\n\nZone 10 ve Zone 16 bölgelerinin ise şehirdeki tanınmış lüks ve üst gelir gruplarının bulunduğu alanlar olduğu kaydedildi.\n\nMetinde yer alan bilgilere göre MS-13, kökeni Los Angeles'a dayanan Mara Salvatrucha çetesini ifade ediyor. Bu çetenin Orta Amerika genelinde ve hatta Avrupa'da kolları bulunduğu belirtiliyor.\n\nKaynak metinde ayrıca ABD'nin Şubat 2025'te MS-13'ü yabancı bir terör örgütü olarak tanımladığı hatırlatıldı.\n\nBunun yanı sıra, geçtiğimiz ay Guatemala Devlet Başkanı Bernardo Arévalo'nun uyuşturucu bağlantılı şiddeti frenlemek amacıyla 30 günlük bir olağanüstü hal ilan ettiği bilgisi de aktarıldı. Ülkenin özellikle doğu kesiminin son aylarda bu şiddet olaylarından olumsuz etkilendiği ifade edildi.",
-      "highlights": [
-        "ABD Büyükelçiliği Guatemala City'de çete saldırısı uyarısında bulundu.",
-        "Saldırıların MS-13 çetesi tarafından planlandığı açıklandı.",
-        "Guatemala'da uyuşturucu şiddeti nedeniyle 30 günlük olağanüstü hal ilan edilmişti."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108",
-      "publishedAt": "2026-12-05T21:17:30.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "headline": "Luigi Mangione'nin avukatları en fazla 25 yıl hapis cezası talep etti",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "9 sa önce",
-      "body": "Luigi Mangione'nin avukatları, UnitedHealthcare CEO'su Brian Thompson'ın 2024 yılındaki cinayeti nedeniyle müvekkillerinin en fazla 25 yıl hapis cezasına çarptırılmasını talep etti. Cumartesi günü sunulan mahkeme dosyasında, avukatlar cinayetin kasıtlı ve planlı olduğunu kabul etmekle birlikte, bunun asla değişemeyecek ya da hayatının geri kalanını hapishanede geçirmeyi hak eden zalim ve şiddet yanlısı bir genç adamın tablosunu yansıtmadığını savundu.\n\nSeksen bir sayfalık belgede, yirmi sekiz yaşındaki Mangione'nin kronik ağrı ve akıl hastalığıyla verdiği mücadeleler ayrıntılı olarak ele alındı ve dosyada sevdiklerinin kaleme aldığı mektuplara yer verildi. Ayrı eyalet cinayeti suçlamalarıyla da karşı karşıya olan Mangione, ağustos ayında ölümle sonuçlenen iki federal takip suçlamasını kabul etmişti.\n\nDosyadaki bilgilere göre avukatları, Mangione'nin şiddetli sırt ağrısı ve ağır depresyon geçirdikten sonra sağlık sistemine karşı bir saplantı geliştirdiğini öne sürdü. Metinde, Thompson'a saldırarak CEO'yu Midtown Manhattan'da bir konferansa girerken öldürdüğü olaydan önceki yıllarda sanığın zayıflatıcı beyin sisi, zayıf bilişsel işlev, hafıza sorunları ve diğer açıklanamayan semptomlar yaşadığı ifade edildi.\n\nAvukatları, ABD Bölge Yargıcı Margaret Garnett'ten Mangione'nin genel iyi karakterini ve pişmanlığını ceza verirken göz önünde bulundurmasını istedi. Savcı Jamie McDonald hükümetin müebbet hapis cezası talep edeceğini belirtirken, sanık şartlı tahliye olmaksızın ömür boyu hapis cezası tehlikesiyle karşı bulunuyor.\n\nOlayın ardından idam cezası ilk başta masadaydı, ancak ocak ayında bir federal yargıç bu cezayı içeren suçlamayı düşürmüştü. Ceza duruşmasının 18 Aralık tarihinde yapılması planlanıyor.\n\nDosyada, Mangione'nin arkadaşlarının ve ailesinin karakterini doğrulayan kırktan fazla mektup yer aldı. Annesi Kathleen, hakime yazdığı mektupta luigi'nin içinde hâlâ toplumda olumlu bir etki yaratabilecek canlı bir insan olduğunu dikkate almasını rica etti.\n\nBabası Louis ise oğlunun karanlık bir izolasyon, acı, depresyon ve kayıp tüneline düşüşünün dengesiz zihinsel durumunu yanlış yönde tetiklemiş gibi göründüğünü ifade etti. Baba Louis, Luigi'nin kalbinde hiçbir zaman kötü niyet olmadığını vurgulayarak hem oğlu hem de Thompson'ın ailesi için her gün dua ettiğini belirtti.\n\nDosyada ayrıca Mangione'nin Thompson ailesinden özür dilediği ve cinayeti öven destekçilerini eleştirdiği bir mektubu da bulunuyor. Sanık mektubunda kesinlikle bir kahraman olmadığını, kendisine yöneltilen hayranlığın hem yersiz hem de yanlış olduğunu yazdı.\n\nAğustos ayında Mangione suçunu kabul ettikten sonra Thompson ailesi bir açıklama yayımlamıştı. Aile, federal adalet sisteminin bu korkunç eylemin sorumlusunu sorumlu tutmasından minnettar olduklarını belirterek mahkemenin cezanın suçun ciddiyetini yansıtmasını sağlayacağını umduklarını ifade etmişti.",
-      "highlights": [
-        "Luigi Mangione'nin avukatları en fazla 25 yıl hapis cezası istedi.",
-        "Sanık ağustos ayında iki federal takip suçlamasını kabul etmişti.",
-        "Ceza duruşmasının 18 Aralık'ta yapılması planlanıyor."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T20:46:13.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "headline": "Yunanistan, siber saldırı nedeniyle vergi portalını geçici olarak çevrimdışı duruma getirdi",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "10 sa önce",
-      "body": "Yunanistan, hükümetin temel dijital sistemini hedef alan bir siber saldırıya müdahale etmek amacıyla vergi portalını geçici olarak erişime kapattı. Ülke genelinde vatandaşların vergi ödemelerini yönetmek için kullandığı internet sitesi, Cumartesi öğleden sonra yaklaşık üç saat boyunca çevrimdışı tutuldu. Bu işlemin, sistemlerin hedef alındığının açıklanmasından bir gün sonra, bir güncelleme yapılmasına imkan tanımak amacıyla gerçekleştirildiği bildirildi.\n\nYunan medyasında yer alan haberlere göre yetkililer, saldırının Kuzey Kore ile bağlantılı olup olmadığını araştırdı. Bununla birlikte, birtakım medya kuruluşları mevcut kanıt eksikliği nedeniyle yetkililerin bu ihtimali göz ardı ettiğini aktardı. Söz konusu olay, dünya genelindeki devlet kurumlarına yönelik artan siber saldırılar zincirinin son halkası olarak kaydedildi.\n\nYetkililer bu saldırıda yapay zekanın kullanılıp kullanılmadığına dair henüz bir açıklamada bulunmadı. Ancak bu tür saldırıların, BT sistemlerindeki zayıflıkları tespit edip istismar edebilen yapay zekanın yaygınlaşmasıyla birlikte daha yaygın hale geldiği ifade ediliyor. Yunanistan Dijital Yönetişim Bakanlığı, Cuma günü yaptığı açıklamada siber saldırının boyutlarının incelendiğini duyurdu.\n\nSiber güvenlik ajansları, hackerların sistemlere daha fazla erişim sağlamasını engellemek için çalışmalarını sürdürüyor. Saldırının Perşembe veya Cuma günü tespit edilmesine rağmen, hackerların hükümet sistemlerine birkaç gün önce girmeyi başardığı bildirildi. Bu durum, söz konusu zaman zarfında hangi bilgilere erişilmiş olabileceği konusunda soru işaretleri yarattı.\n\nPire Üniversitesi'nden siber güvenlik profesörü Christos Xenakis, devlet yayın kuruluşu ERT'ye yaptığı açıklamada, vergi portalının büyük hacimli hassas verileri yönettiğini ve diğer birçok devlet hizmetine bağlı olduğunu belirtti. Yunan makamları olası kökenleri araştırmaya devam ederken, hackleme sonucunda hassas kişisel bilgilerin ifşa edildiğine dair henüz bir bulgu bulunmuyor.\n\nHelen Avrupa ve Dış Politikası Vakfı'ndan güvenlik araştırmacısı Sofia Clement Mavroudi, ERT'ye yaptığı açıklamada siber saldırıların giderek melez savaş adı verilen kavramın bir parçası haline geldiğini söyledi. Melez savaş, devlet aktörlerinin baskı uygulamak ve bir rakibi istikrarsızlaştırmak için askeri olmayan yöntemleri kullanmasını tanımlamakta kullanılan geniş kapsamlı bir terim olarak biliniyor.\n\nBu son saldırı, Yunanistan'ın dışişleri ve adalet bakanlığı web sitelerine yönelik bir başka siber saldırıdan sadece birkaç gün sonra gerçekleşti. Reuters'a konuşan ve adı açıklanmayan bir kaynak, bu hafta başında gerçekleşen o saldırının arkasında Çinli hackerların olduğundan şüphelenildiğini ifade etti.\n\nSon dönemde dünya genelinde diğer birçok hükümet de benzer siber saldırılara maruz kaldı. Kanada hükümeti bu hafta başında, bir ihracat kontrol sistemindeki yüz binlerce belgenin hackerlar tarafından ele geçirilmesinin ardından halka açık bazı web sayfalarının çevrimdışı kalabileceği konusunda uyarıda bulundu.\n\nBu gelişme, Birleşik Krallık Çalışma ve Emeklilik Bakanlığı'nın bir siber saldırının ardından birden fazla siteyi kapatmasının hemen ardından yaşandı. Ayrıca hackerlar son zamanlarda Ukrayna'nın hava saldırısı erken uyarı uygulamasına ve ABD'deki Federal Soruşturma Bürosu (FBI) veritabanlarına karşı da başarılı saldırılar düzenledi.",
-      "highlights": [
-        "Yunanistan siber saldırı üzerine vergi portalını üç saatliğine kapattı.",
-        "Yetkililer hassas kişisel bilgilerin sızdırıldığına dair bir bulgu olmadığını belirtti.",
-        "Saldırı, bakanlık sitelerine düzenlenen diğer siber olayların ardından gerçekleşti."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-05T20:16:36.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-xml-mrss",
-      "headline": "Pakistan'da Maden Saldırısında 3'ü Yabancı Uyruklu 8 Kişi Yaşamını Yitirdi",
-      "source": "DW English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
-      "imageUrl": "https://images.unsplash.com/photo-1633100291356-19e4e0dcb98f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8cGFraXN0YW4lMjBtaW5lJTIwYXR0YWNrfGVufDF8MHx8fDE3OTY1NDEyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Burhan Ahmad",
-        "photographerUrl": "https://unsplash.com/@burhanahmad_18",
-        "unsplashUrl": "https://unsplash.com/photos/a-pakistan-flag-flying-in-front-of-a-mountain-range-f3YSRl-O_rw"
-      },
-      "timeAgo": "11 sa önce",
-      "body": "Pakistan'ın güneybatısındaki maden sahasında düzenlenen saldırıda sekiz kişi hayatını kaybetti. Olay, ülkenin mineral zengini Belucistan eyaletinde meydana geldi.\n\nSaldırının hedefi olan kampın, Kanadalı bir şirket tarafından yürütülen madencilik projesiyle bağlantılı olduğu bildirildi. Pakistan Dışişleri Bakanlığı, hayatını kaybedenler arasında bir Avustralya ve iki Güney Afrika vatandaşının bulunduğunu, diğer beş kişinin ise Pakistan vatandaşı olduğunu teyit etti.\n\nYetkililerin aktardığı bilgilere göre, silahlı saldırganlar kampta bulunan yaklaşık iki düzine kişiyi rehin aldı. Militanların, sekiz kişiyi öldürmeden önce kamp alanında propaganda videoları kaydettiği belirtildi.\n\nPakistan hükümeti tarafından yapılan açıklamada, propaganda videolarının çekilmesinin ardından üç yabancı çalışan ile beş masum Pakistanlının soğukkanlılıkla ve aceleyle katledildiği ifade edildi.\n\nGüvenlik güçlerinin saldırıya hızla müdahale ettiği ve çatışma sonucunda yedi saldırganın tamamının öldürüldüğü kaydedildi. Hükümet açıklamasında, operasyon sırasında bir Pakistan askerinin de çatışmada yaşamını yitirdiği bilgisi paylaşıldı.\n\nBelucistan Başbakanı Sarfraz Bugti, aralarında yabancı uyrukluların da bulunduğu 950'den fazla kişinin güvenli bir şekilde kurtarıldığını açıkladı. Toronto merkezli dev madencilik şirketi Barrick, Reko Diq bakır ve altın madenciliği projesindeki saldırıyı doğrulayarak yerel yetkililerle koordinasyon içinde çalıştıklarını bildirdi.\n\nSaldırıyı Belucistan Kurtuluş Cephesi (BLF) üstlendi. Bölgesel hükümet ilk aşamada saldırıdan Belucistan Kurtuluş Ordusu'nu (BLA) sorumlu tutmuştu.\n\nPakistan Başbakanı Şahbaz Şerif, cumartesi günü erken saatlerde yaptığı açıklamada, hükümetinin güvenlik güçlerinin rehinelerin güvenli bir şekilde kurtarılmasını sağlayacağına dair tam güvene sahip olduğunu ifade etmişti. Başbakan Şerif ayrıca Avustralya, Güney Afrika ve hayatını kaybedenlerin yaslı ailelerine başsağlığı diledi.\n\nİçişleri Bakanı Mohsin Naqvi, rehinelerin emniyetinin en öncelikli konu olduğunu belirterek bakanlığın rehin alınan vatandaşların ülkeleriyle iletişim halinde olduğunu ifade etti. BLF tarafından yayımlanan görüntülerde, aralarında yabancıların da olduğu çok sayıda rehine yer aldı.\n\nAvustralya Dışişleri Bakanlığı sözcüsü, en az iki rehinenin Avustralya vatandaşı olduğunu doğrulayarak Avustralya hükümetinin olayın koşullarını acilen netleştirmeye çalıştığını kaydetti. Videodaki diğer iki rehinenin ise Güney Afrika aksanıyla konuştuğu görüldü.\n\nDoğal gaz, altın ve bakır rezervlerine ev sahipliği yapan Belucistan eyaleti, ekonomik olarak az gelişmiş yapısını korumaktadır. Bölgede yaşayan etnik Beluc azınlık, İslamabad'daki merkezi hükümet tarafından ayrımcılığa ve sömürüye maruz kaldıklarını dile getirmektedir.\n\nBu gerilimler, Belucistan için daha fazla özerklik veya bağımsızlık ile doğal kaynaklardan daha büyük bir pay talep eden ayrılıkçı bir ayaklanmayı beslemektedir. Yetkililer, bu tür talepleri onlarca yıldır şiddet yöntemleriyle bastırmaktadır.",
-      "highlights": [
-        "Pakistan'da maden sahasına düzenlenen saldırıda 8 kişi öldü.",
-        "Hayatını kaybedenler arasında 1 Avustralya ve 2 Güney Afrika vatandaşı yer aldı.",
-        "Saldırıyı Belucistan Kurtuluş Cephesi üstlendi ve güvenlik güçleri 7 saldırganı öldürdü."
-      ],
-      "externalUrl": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-xml-mrss",
-      "publishedAt": "2026-12-05T20:01:00.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
-      "headline": "Venezuela'da Koromoto Meryem Ana'sı için düzenlenen ayin siyasi sloganlarla bölündü, piskopos seçim çağrısı yaptı",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1474814947326-d835369963a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8Y2h1cmNoJTIwbWFzc3xlbnwxfDB8fHwxNzk2NTQxODgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Josh Applegate",
-        "photographerUrl": "https://unsplash.com/@joshapplegate",
-        "unsplashUrl": "https://unsplash.com/photos/people-sitting-on-chair-in-church-ToKSfdmznKg"
-      },
-      "timeAgo": "11 sa önce",
-      "body": "Venezuela'nın koruyucu azizesini onurlandırmak amacıyla düzenlenen Katolik ayini, hükümet ve muhalefet destekçilerinin Guanare'deki bazilikayı doldurarak töreni sloganlarla kesmesiyle siyasi bir boyut kazandı. Associated Press'in aktardığına göre, Portekiz eyaletindeki Our Lady of Coromoto Ulusal Tapınağı'nda gerçekleşen törende vaaz, özgür ve adil seçimler yapılması yönünde bir çağrıyı da içerdi.\n\nBazilikayı dolduran kalabalık arasında yer alan bir grup hükümet yanlısı, ayin boyunca sığınak bölgesinde durarak kilisedekilerle alay etti ve vekil başkanlık görevini yürüten Delcy Rodríguez'e atıfta bulunarak, \"Delcy, ilerlemeye devam et, güvenimiz seninle\" sloganları attı. Muhalefet destekçileri ise kendi imzaları niteliğindeki \"Özgürlük! Özgürlük!\" sloganlarıyla karşılık verdi.\n\nİktidar partisine sadakatiyle bilinen Portuguesa Valisi Primitivo Cedeño, muhalefet lideri ve Nobel Barış Ödülü sahibi María Corina Machado ile Venezuela'nın son başkanlık seçiminin kazananı olarak geniş çapta tanınan emekli büyükelçi Edmundo González ile birlikte ayine katıldı. Machado, destekçilerini Guanare'deki tapınağa yapılacak hac ziyaretine katılmaya çağırmıştı.\n\nGuanare Piskoposu Monsenyör Owaldo Araque, vaazının kesilmesi üzerine kalabalığa seslenerek, \"Lütfen dinleyelim. Lütfen birbirimizi dinleyelim\" dedi ve ekledi: \"Bizi bu tapınağa getiren gerçekliği gizleyemeyiz veya şekerle kaplayamayız. Gücün bir kez daha adalet kökenli soylu ve şeffaf bir hizmet haline geldiği bir gerçeklik değişimini özlüyoruz.\"\n\nAraque ayin sırasında ayrıca tüm siyasi mahkumların serbest bırakılması, aşırı yoksulluğun sona ermesi ve özgür ile adil seçimler yapılması için dua etti. Piskopos, \"Barış ve uzlaşmaya doğru yürürken, ülkemize uygulanan tüm yaptırımların kaldırılması için de Tanrı'ya yakarıyoruz\" ifadelerini kullandı.\n\nAmerika Birleşik Devletleri hükümeti, demokratik ve insan hakları endişeleri nedeniyle Venezuela'ya on yıldan uzun süre önce ekonomik yaptırımlar uygulamıştı. Venezuela hükümeti uzun süredir ekonominin kalbi olan petrol endüstrisini sekteye uğrattığı gerekçesiyle yaptırımları suçlamaktadır.\n\nAyin sırasında Machado'nun yanında oturan González, acımasız bir hükümet baskı kampanyası sırasında tutuklanmaktan kaçınmak için sorunlu ülkeden ayrılmasından iki yıldan fazla bir süre sonra Perşembe günü sürgünden döndü. González, iktidar partisi yanlılarının Machado'nun Temmuz 2024 başkanlık seçim pusulasında yer almasını yasaklamasının ardından Nicolas Maduro'ya karşı yarışmıştı.\n\nVenezuela muhalefeti, ilk kez aday olan González'in Nicolás Maduro'yu büyük bir farkla yendiğini gösteren güvenilir kanıtları internette derleyip yayınladı. Seçim yetkilileri Maduro'yu kazanan ilan ederken, ABD ve diğer ülkeler González'i kazanan olarak tanımıştı. Sonuçların yayınlanmasının ardından Venezuela makamları González hakkında tutuklama emri çıkarrmıştı.\n\nMaduro, Ocak 2025'te üçüncü altı yıllık dönemi için yemin etmiş, bir yıl sonra ise ABD kuvvetleri onu Caracas'taki evinde yakalamıştı. Trump yönetimi daha sonra Machado'yu kenara iterek bir Maduro müttefiki olan ve geçici başkanlık yapan Rodríguez ile çalışmayı seçmişti. Rodríguez'in mahkeme onaylı görevi Temmuz ayında sona ermişti ancak kendisi Venezuela'nın devlet başkanı olarak görev yapmaya devam etmektedir.\n\nMachado, tutuklanmaktan kaçınmak için 2025 yılında Venezuela'da 11 ay boyunca saklanmış, Norveç'teki Nobel Barış Ödülü töreni öncesinde Aralık ayında ülkeden kaçmış ve 25 Ekim'de Venezuela'ya geri dönmüştü. Machado, yetkililerin 2027'de yapılacak bir başkanlık seçimi için tarih belirlemesini talep etmektedir.",
-      "highlights": [
-        "Venezuela'da Koromoto Meryem Ana'sı için düzenlenen Katolik ayini, hükümet ve muhalefet destekçilerinin sloganlarıyla bölündü.",
-        "Guanare Piskoposu Monsenyör Owaldo Araque vaazında özgür ve adil seçimler yapılması çağrısında bulundu.",
-        "Törene muhalefet lideri María Corina Machado ve Edmundo González de katıldı."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
-      "publishedAt": "2026-12-05T19:56:33.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-      "headline": "Food fighters & the French feast police",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/0a61bf5c-f0df-11f1-a37c-6f4f4903fd92/w:1024/p:16x9/DLS-PHOTO-SPLEET-POLICE-VANNES-V2-0-00-00-00.png",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police"
-      },
-      "timeAgo": "12 sa önce",
-      "body": "Fransa'da binlerce kişiye yönelik bölgesel yemekli etkinlikler düzenleyen gezici ziyafet şirketi Canon Francais, son dönemde protestoların hedefi haline geldi. \"Fransa'yı Dans Ettiren Dev Ziyafet\" sloganıyla faaliyet gösteren ve katılımcıların uzun masalarda bölgesel yemekler paylaşıp bere takarak eski şansonlar söylediği bu etkinliklerin biletleri sürekli olarak tükeniyor. Ancak şirket, art arda iki hafta sonu boyunca sol görüşlü protestocuların hedefi oldu.\n\nProtestocular, bu ziyafetlerin aşırı sağ ideolojiyi yayma çabalarını gizleyen bir Truva atı olduğunu iddia ediyor. Yaşanan bu gerilimler ve protesto iddiaları üzerine yetkililer güvenlik önlemlerini artırdı. Vannes kentinde düzenlenen son ziyafet için yüzlerce çevik kuvvet polisi görevlendirildi.\n\nOlaylar ve güvenlik önlemleri kapsamında, gazeteci Gavin Lee Vannes'ta Canon Francais'in kurucu ortağı Pierre Alexandre de Boisse ile görüştü. Yapılan açıklamalarda ve yaşanan gelişmelerde şirketin hedef alındığı vurgulandı.\n\nŞirket yönetimi ise yöneltilen suçlamaları ve protestoları reddederek kendilerinin bir \"terörist azınlığın\" kurbanı olduğunu savundu. Şirket ile protestocular arasındaki bu anlaşmazlık ve güvenlik güçlerinin müdahalesi kamuoyunun gündeminde yer almaya devam ediyor.\n\nEtkinliklerin yayınlanan video içeriği ve program detayları kapsamında France 24 ekranlarında izleyiciyle buluştuğu belirtildi. Gösterilen video içeriğinin görüntülenmesi için kullanıcıların reklam takibi ve kitle ölçümüne onay vermesi gerektiği, ayrıca tarayıcı uzantılarının video oynatıcıyı engelleyebileceği bilgisi paylaşıldı.\n\nKapak görselinde \"FOOD FIGHTERS AND THE FEAST POLICE\" ibaresine yer verilen programın France 24 tarafından yayımlandığı, yayım tarihinin 05/12/2026 olduğu ve saat 20:27'de paylaşıldığı belirtildi. Programın süresinin 11 dakika 57 saniye olduğu ifade edildi.\n\nHaberin künyesinde yer alan bilgilere göre içerik Théophile Vareille ve Elisa Amiri imzasını taşıyor. Ayrıca haberle ilişkilendirilen anahtar kelimeler arasında \"police\" ve \"protest\" ifadeleri yer alıyor. Gavin Lee'nin Vannes'taki röportajı ve bölgedeki polis varlığı haberin ana unsurlarını oluşturuyor.",
-      "highlights": [
-        "Canon Francais adlı gezici ziyafet şirketinin düzenlediği etkinlikler sol görüşlü protestocuların hedefi oldu.",
-        "Protestocular, ziyafetlerin aşırı sağ ideolojiyi yaymaya çalışan bir Truva atı olduğunu iddia ediyor.",
-        "Yüzlerce çevik kuvvet polisi Vannes kentindeki ziyafeti korumak için görevlendirildi."
-      ],
-      "externalUrl": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-      "publishedAt": "2026-12-05T19:27:20.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
-      "headline": "Hizbullah liderinden Lübnan hükümetine karşı 'süresiz' protesto taahhüdü ve artan çatışmalar",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/e3251594-f0e1-11f1-8cd7-7347ce762d59/w:1024/p:16x9/be6ac67ceb0c309991edd30a71cbc70586254ff4.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares"
-      },
-      "timeAgo": "12 sa önce",
-      "body": "Hizbullah lideri Naim Kasım, Cumartesi günü yaptığı açıklamada, grubun varlığına tehdit oluşturmakla suçladığı Lübnan hükümetine karşı protesto kampanyasını ve sivil eylemleri süresiz olarak sürdüreceklerini duyurdu. İran destekli grubun liderinin bu açıklamaları, başkent Beyrut başta olmak üzere ülkede şiddet olaylarının tırmandığı ve güvenlik güçleri ile destekçiler arasında çatışmaların yaşandığı bir döneme denk geldi.\n\nYaşanan gelişmelerin ardından bir basın toplantısı düzenleyen Başbakan Nevaf Selam, Salı gününden bu yana devam eden olaylarda 80'den fazla asker ve güvenlik görevlisinin yaralandığını açıkladı. Başbakan Selam, bazı protestocuların patlayıcı attığını, yolları kapattığını, ateş açtığını, molotofkokteyli fırlattığını ve çivi dolgulu havai fişekler kullandığını belirterek bu eylemlerin barışçıl protesto hakkı olmaktan çıkıp savaşa dönüştüğünü ifade etti.\n\nProtestolar, hükümetin Hizbullah'a ait ele geçirilen patlayıcılara ilişkin bir dosyayı üst bir yargı organına sevk etme kararını aldığı Salı gününden bu yana beşinci gününde de devam etti. Televizyondan yayımlanan bir konuşma yapan Naim Kasım, grubun varlığının savunma pozisyonunda olduğunu öne sürerek hükümete karşı her türlü barışçıl, siyasi ve popüler yöntemi kullanmaya devam edeceklerinin sözünü verdi.\n\nBaşkent Beyrut'ta AFP fotoğrafçısının aktardığına göre, düzinelerce erkek ana yolları kapatarak lastik yaktı; Lübnan ordusu bölgede yoğun güvenlik önlemleri aldı ve asker sevk etti. Yerel medya tarafından yayımlanan görüntülerde, protestocuların Beyrut uluslararası havalimanına giden bir yolu yanan lastiklerle kapattığı, askerlere havai fişek fırlattığı ve arka planda aralıklarla silah seslerinin duyulduğu görüldü.\n\nResmi ulusal ajans NNA, hem havalimanı yolu üzerindeki hem de merkezi Beyrut'taki çatışmaların tırmanması sonucunda askerlerin ve protestocuların yaralandığını bildirdi. Ajans, ordunun hükümet binası yakınındaki ve yoldaki protestoculara göz yaşartıcı gaz ve plastik mermi atarak karşılık verdiğini aktardı. Başbakan Selam, bu tür kargaşaların son bulması gerektiğini ve barışçıl eylem sınırlarının dışına çıkan olaylara izin veremeyeceklerini vurguladı.\n\nNNA'nın raporlarına göre, Hizbullah destekçileri motosikletlerle sokaklara dökülerek ülkenin güneyindeki ve doğusundaki bazı bölgelerde de yolları kapattı. Lider Naim Kasım, patlayıcı davasının yargıya sevk edilmesinin İsrail'in çıkarlarına hizmet ettiğini iddia ederek bu hamlenin ülkeyi bilinmezliğe sürükleyen siyasi ve adli bir düşmanlık olduğunu savundu. Kasım ayrıca, Lübnan ordusuyla çatışma niyetinde olmadıklarını, ancak alınacak kararların sonuçlarından yetkililerin sorumlu olacağını belirtti.\n\nUzun süredir Lübnan'da baskın askeri ve siyasi bir güç olan Hizbullah, 2023 yılından bu yana İsrail ile arka arkaya yaşanan iki savaşın ardından zayıflamış bir şekilde çıkmıştı ve Lübnan hükümeti grubu silahsızlandırma planını onaylamıştı. Söz konusu patlayıcı davası, grubun doğu Lübnan'dan Beyrut'a taşıdığı sırada Ekim ayında ele geçirilen ve mühimmat yüklü bir kamyonu kapsıyor. Lübnanlı savcılar bu olayla ilgili olarak, patlayıcıları taşıyan iki kişi dahil olmak üzere 13 kişiyi suçladı.\nTansiyonun yüksek olduğu bu süreçte ordu Cuma günü yaptığı açıklamada, komutanın Hizbullah milletvekili Hasan Fadlallah ile bir araya geldiğini duyurdu. Görüşmede protestoların barışçıl doğasının korunması ve güvenlik güçlerine saldırılmaktan kaçınılması gerekliliğinin ele alındığı ifade edildi.",
-      "highlights": [
-        "Hizbullah lideri Naim Kasım, Lübnan hükümetine karşı protestoları süresiz sürdüreceklerini açıkladı.",
-        "Başbakan Nevaf Selam, Salı gününden bu yana süren çatışmalarda 80'den fazla asker ve güvenlik görevlisinin yaralandığını belirtti.",
-        "Hükümet, Hizbullah'a ait ele geçirilen patlayıcılarla ilgili dosyayı üst bir yargı organına sevk etme kararı almıştı."
-      ],
-      "externalUrl": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
-      "publishedAt": "2026-12-05T19:27:20.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
