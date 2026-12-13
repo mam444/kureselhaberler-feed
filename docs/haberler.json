@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-13T10:04:51.560Z",
+  "generatedAt": "2026-12-13T10:15:15.486Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/teknoloji/populer-bilim/italya-ayda-kurulacak-yasam-alani-icin-nasaya-yardim-edecek-7720800",
+      "headline": "İtalya, Ay'da kurulacak yaşam alanı için NASA'ya yardım edecek",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/5d3acb7855428118285be1e2.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/teknoloji/populer-bilim/italya-ayda-kurulacak-yasam-alani-icin-nasaya-yardim-edecek-7720800"
+      },
+      "timeAgo": "10 dk önce",
+      "body": "İnsanlığın yeniden Ay'a taşınmasını planlayan NASA, bu kez geçici ziyaretlerin ötesinde Dünya'nın uydusunda kalıcı bir yerleşim yeri kurma amacıyla çalışmalar yürütüyor. Bu kapsamda, Washington şehrinde bir araya gelen NASA Başkanı Jared Isaacman ile İtalya Uzay Ajansı Özel Komiseri Mario Cospito stratejik bir işbirliği protokolü imzaladı. İmzalanan anlaşmaya göre, Fransa ve İtalya ortaklığındaki havacılık şirketi Thales Alenia Space, Ay yüzeyinde görev yapacak Çok Amaçlı Yaşam Modülü'nün tasarımını, imalatını ve test çalışmalarını gerçekleştirecek.\n\nİtalya'da imal edilecek olan söz konusu basınçlı modül, astronotların Ay yüzeyinde uzun süreli kalışlarını mümkün kılmak üzere tasarlandı. Bu özel yaşam alanının içerisinde personelin dinlenmesi için uyku bölümleri, yemek hazırlığı için mutfak ve özel hijyen üniteleri yer alacak. Üssün yalnızca temel ihtiyaçları gidermekle kalmayıp aynı zamanda kapsamlı bilimsel araştırmalara ev sahipliği yapacak bir laboratuvar işlevi göreceği belirtildi.\n\nKurulacak tesisin donanımları arasında çevresel kontrol birimleri ve hayati destek sistemleri de bulunacak. İtalya tarafından geliştirilip testleri tamamlanan modülün Ay'a nakliyesi ve yüzeye yerleştirilmesi operasyonları doğrudan NASA tarafından yürütülecek. Yapılan anlaşmanın detaylarına göre, İtalyan astronotlara ilerleyen dönemde gerçekleştirilmesi planlanan Ay yüzeyi görevlerinde yer alabilmeleri için iki ayrı imkan sağlanacak.\n\nNASA, Ay'ın güney kutbu yakınlarına kurulması öngörülen üssün inşa faaliyetlerinin 2030 ila 2032 yılları arasında bitirilmesini planlıyor. Nükleer enerji kaynakları ve güneş panelleriyle elektrik ihtiyacının karşılanması öngörülen tesisin toplam maliyetinin yaklaşık 20 milyar doları bulabileceği tahmin ediliyor. NASA, Artemis programı çerçevesinde 2028'de insanları tekrar Ay yüzeyine ulaştırmayı hedefliyor.\n\nBu hedefin başarıyla sonuçlanması durumunda, 1972 yılındaki Apollo 17 seferinden bu yana ilk defa insanlar Ay yüzeyine ayak basmış olacak. Öte yandan NASA, Artemis projeleriyle birlikte SpaceX şirketinin de ABD'nin uzaydaki istihbarat kapasitesini artırma çalışmalarına katkı sağladığını aktarıyor.\n\nGeçmişteki Apollo seferlerinden farklı olarak NASA'nın bu defa temel gayesi, insanlığın farklı bir gök cisminde uzun süreler boyunca yaşayabileceği, mesai harcayabileceği ve bilimsel incelemeler yürütebileceği kalıcı bir altyapı inşa etmek olarak öne çıkıyor.\n\nİtalya Başbakanı Giorgia Meloni ise imzalanan bu anlaşmayı ülkesinin uzay ekonomisindeki konumunu ve Ay araştırmalarındaki etkinliğini artıran mühim bir başarı şeklinde değerlendirdi.",
+      "highlights": [
+        "NASA Başkanı Jared Isaacman ile İtalya Uzay Ajansı Özel Komiseri Mario Cospito Washington'da işbirliği anlaşması imzaladı.",
+        "Thales Alenia Space, Ay yüzeyinde kullanılacak Çok Amaçlı Yaşam Modülü'nün tasarım, üretim ve testlerini üstlenecek.",
+        "Ay'ın güney kutbunda kurulması planlanan üssün inşaatının 2030-2032 arasında tamamlanması ve yaklaşık 20 milyar dolara mal olması öngörülüyor."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/teknoloji/populer-bilim/italya-ayda-kurulacak-yasam-alani-icin-nasaya-yardim-edecek-7720800",
+      "publishedAt": "2026-12-13T10:04:57.000Z",
+      "category": "Bilim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.france24.com/en/video/20261213-m%C3%A9lenchon-and-le-pen-focus-on-overseas-territories-ahead-of-2027",
       "headline": "Mélenchon ve Le Pen 2027 Seçimleri Öncesinde Denizaşırı Topraklara Odaklanıyor",
@@ -22,6 +46,30 @@
       ],
       "externalUrl": "https://www.france24.com/en/video/20261213-m%C3%A9lenchon-and-le-pen-focus-on-overseas-territories-ahead-of-2027",
       "publishedAt": "2026-12-13T10:02:46.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "headline": "Hindistan'ın güneyindeki Kerala eyaletinde yaşayan Sister Ranit, bir piskoposu tecavüzle suçlamasının ardından yaşadığı zorlu süreci ve hayatını kurma çabasını paylaştı.",
+      "source": "NPR",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
+      "imageUrl": "https://images.unsplash.com/photo-1596939097613-733faff08908?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8bnVuJTIwc2V3aW5nfGVufDF8MHx8fDE3OTcxNTY4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Marília Castelli",
+        "photographerUrl": "https://unsplash.com/@liacastelli",
+        "unsplashUrl": "https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-sewing-m-Yko_dziqo"
+      },
+      "timeAgo": "15 dk önce",
+      "body": "Hindistan'ın güneyindeki Kerala eyaletinde yaşayan Sister Ranit, bir piskoposu tecavüzle suçlamasının ardından yaşadığı zorlu süreci ve hayatını kurma çabasını paylaştı. 51 yaşındaki rahibe, Kochi kentindeki bir etkinlikte sergilenen ve el emeği kıyafetlerin yer aldığı \"Stand By Me\" adlı giyim markasını yönetiyor. Bu girişim, yaşadığı zor günlerde kendisine dayanışma gösteren destekçilerinin yardımıyla hayata geçirildi.\n\nOlaylar, Sister Ranit'in 2018 yılında polise başvurarak küçük tarikatının başındaki Piskopos Franco Mulakkal tarafından manastırda iki yıl boyunca yaklaşık bir düzine kez tecavüze uğradığını bildirmesiyle başladı. Sister Ranit, polise gitmeden önce kilise büyüklerini uyardığını ancak hiçbir şey yapılmadığını belirtti. Şikayetin ardından polisin koruma tahsis ettiği rahibe, basının yoğun ilgisiyle karşılaştı ve kendisini odasına kapatarak utanç hissettiğini ifade etti.\n\nOlayın basına sızması Kerala eyaletinde büyük yankı uyandırdı. Missionaries of Jesus adlı tarikat o dönemde yaptığı açıklamada Piskopos Mulakkal'ın masum olduğunu savunarak suçlamada bulunan üyeleri eleştirdi. Ocak 2022'de Hindistan'daki bir ceza mahkemesi Piskopos Mulakkal'ı beraat ettirdi. Piskopos suçlamaları geçmişte reddetmişti; Sister Ranit ise beraat kararına itiraz etti ve ilkbaharda mahkeme tarihi bekliyor.\n\nBasının ve kamunun baskısı altında olduğu dönemde, Sister Ranit'in yanına beş rahibe koşarak geldi. Bu rahibeler, üstlerinin kendi manastırlarına dönme emirlerini reddederek Sister Ranit ile birlikte dua etti ve onu gazetecilerden korudu. St. Francis Mission Home manastırında kalan rahibelerden biri olan ve aynı zamanda Sister Ranit'in kardeşi olan 44 yaşındaki Sister Alfy, manastırın destekçiler ve piskopos yanlıları olarak ikiye bölündüğünü belirtti.\n\nYaşanan ayrışmanın ardından rahibelere eski yaşlılar evinde çalışma yasağı getirildi. Zamanla bu rahibelerden üçü sivil hayata dönerken, Sister Alfy ve Sister Ancita adındaki iki rahibe Sister Ranit ile birlikte manastırda kalmaya devam etti. Sister Alfy bu süreçte İbrani İncili'ndeki \"İyi Samiriyeli\" ilkesiyle hareket ettiklerini belirtti. Sister Ancita ise gerçeği savunmak adına bu durumun katlanılabilir olduğunu ifade etti.\n\nSüreçte feminist teolog Kochurani Abraham ve Rahip Augustine Vattoly gibi isimler de Sister Ranit'e destek oldu. Abraham, Hristiyan feministleri organize ederek manastırı ziyaret etti ve rahibeler için bağış topladı. Rahip Vattoly ise 2018'deki suç duyurusunun ardından iki haftalık bir oturma eylemi düzenledi. Bu destekçiler aynı zamanda polise soruşturması ve dava sürecinde rahibelerin ellerini meşgul etmek için çevrim içi kurslar finanse etti.\n\nSister Ranit, elleriyle yapabileceği bir şey aradığı için dikiş dikmeyi öğrendiğini belirtti. Beraat kararının ardından tarikatın, Sister Ranit ve diğer iki rahibeye ödediği aylık 50 dolar civarındaki ödenekleri durdurduğu bildirildi. 2023 yılında emekli olan Mulakkal'ın ardından manastırın işlerini yönetmek üzere görevlendirilen Piskopos Agnelo Rufino Gracias ise NPR'a yaptığı açıklamada rahibelerin olabildiğince rahat etmesini sağlamaya çalıştığını ifade etti.",
+      "highlights": [
+        "Sister Ranit, 2018 yılında bir piskoposu tecavüzle suçladığını polise bildirdi.",
+        "Hindistan mahkemesi Ocak 2022'de piskoposu beraat ettirdi ve Sister Ranit kararı temyize taşıdı.",
+        "Destekçilerinin yardımıyla rahibe \"Stand By Me\" adlı giyim markasını kurdu."
+      ],
+      "externalUrl": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "publishedAt": "2026-12-13T10:00:00.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -192,6 +240,29 @@
       "externalUrl": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
       "publishedAt": "2026-12-13T09:25:52.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+      "headline": "Fotoğraflar: Kuraklık ve Savaş Darfur'u Hayatta Kalma Mücadelesine İtiyor",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1553045365-405d75c53dd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3MTU2OTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Rafael Leão",
+        "photographerUrl": "https://unsplash.com/@raflfc",
+        "unsplashUrl": "https://unsplash.com/photos/high-rise-buildings-2eGEdSt5waA"
+      },
+      "timeAgo": "53 dk önce",
+      "body": "Sudan'ın batı bölgesinde milyonlarca insan, açlık ve aralıksız şiddetten kaçmak zorunda kalarak kamplara sığınmaya zorlanıyor. Bölgedeki bu zorla yerinden edilme durumu, kuraklık ve savaşın yıkıcı etkilerini gözler önüne seriyor. Sudan'ın batısındaki Darfur'da yaşayan milyonlarca kişi, süregelen çatışmalar ve şiddet olayları nedeniyle evlerini terk etmek durumunda kaldı. Yaşanan şiddetin yanı sıra bölgedeki kuraklık sorunu da durumu daha da ağırlaştıran etkenler arasında yer alıyor. Açlık ve şiddet kıskacında kalan halk, hayatta kalabilmek için kurulan kamplarda yaşam mücadelesi veriyor. Kaynaklarda yer alan bilgilere göre bölgedeki insani kriz derinleşmeye devam ediyor. Milyonlarca insan, güvenliklerini sağlamak ve açlıkla mücadele etmek amacıyla bu kamplara sığınmış durumda. Batı Sudan'daki bu kriz, hem çatışmaların hem de çevresel faktörlerin insan yaşamı üzerindeki ağır faturasını gözler önüne seriyor. Darfur halkı, yaşanan bu zorlu koşullar altında hayatta kalma mücadelesini sürdürüyor.",
+      "highlights": [
+        "Sudan'ın batı bölgesinde milyonlarca insan kamplara sığınmaya zorlanıyor",
+        "İnsanlar açlık ve aralıksız şiddetten kaçmaya çalışıyor"
+      ],
+      "externalUrl": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+      "publishedAt": "2026-12-13T09:22:37.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -18499,74 +18570,6 @@
       ],
       "externalUrl": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
       "publishedAt": "2026-12-06T10:16:44.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
-      "headline": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/e183d3d0-f15c-11f1-b8d9-6f4f4903fd92/w:1024/p:16x9/2026-12-06T100213Z-575360585-RC2A2PACYDA7-RTRMADP-3-AUSTRALIA-CRIME-BONDI.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
-      },
-      "timeAgo": "22 dk önce",
-      "body": "Advertising Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack Crowds gathered at Bondi Beach in Sydney on Sunday during the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there that left 16 people dead and dozens injured. Police said a 32-year-old man was arrested hours before the event, without providing further details. Add France 24 to your favorites on Google to see France 24 content appear first in your search results. Issued on: 06/12/2026 - 11:12 3 min Reading time Share By: FRANCE 24 People attend an event marking the first anniversary of the deadly Bondi Beach shooting in Sydney, on December 6, 2026. © Hollie Adams, Reuters Australian police said they had…",
-      "highlights": [],
-      "externalUrl": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
-      "publishedAt": "2026-12-06T10:12:51.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.diken.com.tr/kahramanmarastaki-okul-saldirisi-emekli-polise-sorusturma/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kahramanmarastaki-okul-saldirisi-emekli-polise-sorusturma",
-      "headline": "Kahramanmaraş'taki okul saldırısı: Emekli polise soruşturma",
-      "source": "Diken",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8c3R1ZGVudHMlMjB1bml2ZXJzaXR5fGVufDF8MHx8fDE3OTY1NTIwNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Brooke Cagle",
-        "photographerUrl": "https://unsplash.com/@brookecagle",
-        "unsplashUrl": "https://unsplash.com/photos/a-group-of-friends-at-a-coffee-shop--uHVRvDr7pg"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "Kahramanmaraş'ta 10 kişinin yaşamını yitirdiği silahlı okul saldırısıyla ilgili olarak emekli polis M.Y. hakkında soruşturma izni verildiği bildirildi. 06 Aralık 2026 tarihinde paylaşılan bilgilere göre, Kahramanmaraş başsavcılığının yürüttüğü soruşturma sürecinde yeni adımlar atıldı.\n\nSöz konusu olay, 15 Nisan 2026 tarihinde Ayser Çalık Ortaokulu'nda meydana gelmişti. Okulun öğrencilerinden 14 yaşındaki İsa Aras Mersinli tarafından düzenlenen silahlı saldırı sonucunda öğretmen Ayla Kara ile sekiz öğrenci hayatını kaybetmişti.\n\nSaldırıyı gerçekleştiren 14 yaşındaki İsa Aras Mersinli de olay sırasında ölmüş, ancak ölümünün nasıl gerçekleştiği resmi merciler tarafından açıklanmamıştı. Olayın ardından saldırganın babası Uğur Mersinli ile annesi Peyman Pınar Mersinli tutuklanarak cezaevine gönderilmişti.\n\nMilli Eğitim Bakanlığı, 25 Kasım tarihinde İsa Aras Mersinli'ye ait otopsi raporunu yetersiz bulmuş ve raporun yeniden incelenmesini talep etmişti. Bu gelişmenin ardından adli ve idari süreçler derinleştirildi.\n\nKahramanmaraş başsavcılığının yürüttüğü soruşturma kapsamında, gelen şikayetler üzerine emniyet müdürlüğünde görevli sivil memurlar, kurum hekimi G.İ., psikologlar D.Ö. ve Y.G. ile emekli polis M.Y. hakkında ön inceleme gerçekleştirildi.\n\nValiliğin yaptığı değerlendirmeler sonucunda, emekli polis M.Y. için soruşturma izni verilmesi kararlaştırıldı. Buna karşın, aynı ön inceleme kapsamında yer alan kurum hekimi ile psikologlar hakkında soruşturma izni verilmediği ifade edildi.\n\nHazırlanan ön inceleme raporunda, emekli polis M.Y.'nin olay tarihinde İl Emniyet Müdürlüğü Eğitim Şube Müdürlüğü'nde çalıştığı ve atış poligonunda görev yaptığı bilgisine yer verildi. Raporda, M.Y.'nin İsa Aras Mersinli'nin atış yapmasını engellemek yerine, güvenli atış yapmasına yardımcı olduğu iddia edildi.\n\nEmekli polisin bu eylemlerinin 'görevi kötüye kullanma' suçunu oluşturduğu kanaatine varılarak hakkında soruşturma izni çıkarıldığı kaydedildi. Olayla ilgili hukuki süreç ve incelemeler devam ediyor.",
-      "highlights": [
-        "Kahramanmaraş'ta 10 kişinin ölümüne yol açan okul saldırısıyla ilgili emekli polis M.Y. hakkında soruşturma izni verildi.",
-        "Emekli polisin, saldırgan 14 yaşındaki İsa Aras Mersinli'nin atış yapmasını engellemediği ve güvenli atış yapmasına yardımcı olduğu öne sürüldü.",
-        "Kurum hekimi G.İ. ile psikologlar D.Ö. ve Y.G. hakkında ise soruşturma izni verilmedi."
-      ],
-      "externalUrl": "https://www.diken.com.tr/kahramanmarastaki-okul-saldirisi-emekli-polise-sorusturma/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kahramanmarastaki-okul-saldirisi-emekli-polise-sorusturma",
-      "publishedAt": "2026-12-06T10:11:45.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116",
-      "headline": "Güneydoğu Avustralya'da Şüpheli Köpekbalığı Saldırısında Bir Sörfçü Hayatını Kaybetti",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1636043395899-4f974d79098d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8c2hhcmslMjBhdHRhY2slMjBzdXJmZXJ8ZW58MXwwfHx8MTc5NjU1MjcwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Michela Serventi",
-        "photographerUrl": "https://unsplash.com/@michela_serventi",
-        "unsplashUrl": "https://unsplash.com/photos/a-man-riding-a-surfboard-on-top-of-a-wave-in-the-ocean-XwgiPSKKr2U"
-      },
-      "timeAgo": "20 dk önce",
-      "body": "Avustralya'nın güneydoğusunda yaşanan olayda, bir sörfçünün şüpheli bir köpekbalığı saldırısı sonucunda yaşamını yitirdiği polis yetkilileri tarafından açıklandı. Associated Press tarafından aktarılan bilgilere göre olay, 6 Aralık 2026 tarihinde sabah saatlerinde meydana geldi.\n\nNew South Wales eyaletinde bulunan Narooma'daki Handkerchief Beach sahilinde bir köpekbalığı saldırısı ihbarının alınmasının ardından acil durum servisleri hızla olay yerine sevk edildi ve bölgede arama çalışmaları başlatıldı.\n\nGüney Sahili polis bölgesi vekil müfettişi Clinton Oxenbridge, ekiplerin ihbar üzerine derhal harekete geçtiğini ve sahilde arama faaliyetlerinin yürütüldüğünü bildirdi.\n\nYürütülen arama çalışmaları sırasında, yerel medyanın aktardığı bilgilere göre kayıp sörfçüye ait olduğu düşünülen bir sörf tahtasının parçası ile birlikte bazı insan kalıntılarına ulaşıldı.\n\nOlayın ardından sahil güvenliğin sağlanması amacıyla plaj kapatıldı ve vekil müfettiş Oxenbridge, pazar günü arama çalışmalarının devam edeceğini ifade etti.\n\nAvustralya Shark Incident Database verilerine göre, 2000 yılından bu yana ülkede yılda ortalama iki ila üç ölümcül köpekbalığı saldırısı yaşandığı kaydediliyor. Bu veri tabanı, Taronga Conservation Society Australia, Flinders University ve New South Wales eyalet hükümetinin ortaklığıyla yürütülüyor.\n\nBu olayla birlikte Avustralya'da bu yıl içinde gerçekleşen ölümcül köpekbalığı saldırısı sayısı beşinciye ulaştı.\n\nDaha önceki olaylarda, mayıs ve haziran ayları içerisindeki dört haftalık süre zarfında üç zıpkınla balık avlayan dalgıç Avustralya kı Açıklarında köpekbalıkları tarafından öldürülmüştü. Ayrıca ocak ayında Sidney Limanı'nda boğa köpekbalığının saldırısına uğrayan 12 yaşındaki bir çocuk, hastaneye kaldırıldıktan günler sonra yaşamını yitirmişti.",
-      "highlights": [
-        "Avustralya'nın güneydoğusundaki sahilde şüpheli köpekbalığı saldırısında bir sörfçü öldü.",
-        "Arama çalışmaları sırasında kayıp sörfçüye ait olduğu düşünülen tahta parçası ve insan kalıntıları bulundu.",
-        "Avustralya'da bu yıl yaşanan ölümcül köpekbalığı saldırısı sayısı beşe ulaştı."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116",
-      "publishedAt": "2026-12-06T10:05:00.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
