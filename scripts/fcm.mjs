@@ -50,7 +50,14 @@ export async function sendAndroidPush(article, accessToken, projectId, topic = T
       // headline if a device reconnects after being offline for a long time.
       android: {
         priority: 'HIGH', ttl: '86400s',
-        notification: { channel_id: 'general_news', ...(imageUrl ? { image: imageUrl } : {}) },
+        notification: {
+          channel_id: article.isBreaking || article.category === 'Son Dakika' ? 'breaking_news' : 'general_news',
+          title: article.isBreaking || article.category === 'Son Dakika' ? 'Son Dakika · Küresel Haberler' : 'Haberler · Küresel Haberler',
+          icon: 'ic_stat_news',
+          tag: String(article.id),
+          sticky: true,
+          ...(imageUrl ? { image: imageUrl } : {}),
+        },
       },
     },
   });
