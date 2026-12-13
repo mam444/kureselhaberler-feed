@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-13T13:24:47.822Z",
+  "generatedAt": "2026-12-13T13:34:34.499Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor--214143",
+      "headline": "Galaxios, Samsung akıllı saatlere iPhone desteği getiriyor",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214143/1200x675galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor--214143"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Samsung'un akıllı saatlerini Wear OS işletim sistemine geçirmesiyle birlikte iPhone desteği ortadan kalkmıştı. Şirketin eski modelleri olan Galaxy Watch 3 ve bazı önceki versiyonları resmi olarak iPhone cihazları destekliyordu. Ancak yeni nesil Galaxy Watch modelleri yalnızca Android telefonlarla eşleştirilerek kullanılabiliyordu. Bu durum, iPhone kullanıcılarının Samsung akıllı saatleri tercih etmesini engelliyordu ve bu kısıtlama önemli bir sınırlama olarak dikkat çekiyordu.\n\nSöz konusu kısıtlamayı aşmak amacıyla geliştirilen Galaxios adlı uygulama, kullanıcılara alternatif bir çözüm sunuyor. Ücretsiz ve açık kaynaklı bir proje olarak yayınlanan bu uygulama, geliştirici tarafından daha önceki WatchBridge çalışmasına dayandırılarak hazırlandı. Tamamen ücretsiz olarak indirilebilen Galaxios, Galaxy Watch 7 gibi akıllı saatlerin iPhone ile eşleştirilmesine imkan tanıyor ve iki cihaz arasında çeşitli özelliklerin kullanılmasını sağlıyor.\n\nAkıllı saate yüklendikten sonra Galaxios, kullanıcılara çeşitli temel işlevleri kazandırıyor. Bu özellikler arasında iPhone bildirimlerini almak, gelen aramaları yanıtlamak, müzik çalmayı kontrol etmek ve iPhone kamerasını uzaktan açmak yer alıyor. Ayrıca uygulama, tek dokunuşla Android ve iOS sistemleri arasında geçiş yapılmasına da olanak tanıyor.\n\nİsteğe bağlı olarak sunulan iPhone uygulamasının yüklenmesiyle birlikte çok daha fazla özelliğin kilidi açılıyor. Bu kapsamda Galaxy Watch, toplanan aktivite ve uyku verilerini Apple Sağlık uygulamasına aktarabiliyor. Kullanıcılar ayrıca GPS destekli antrenmanlarını kaydedebiliyor ve kalp atış hızı grafikleri dahil olmak üzere performans verilerini iPhone tarafına aktarabiliyor.\n\nDesteklenen diğer işlevler arasında hava durumu tahminleri, takvim girişleri, hatırlatıcılar ve saatin pil seviyesi ile egzersiz bilgilerini gösteren araç takımları bulunuyor. Galaxios, kullanıcıların Siri'den sesli komutla Galaxy Watch'larını bulmasını istemesine bile olanak tanıyor. Ancak tüm bu özelliklere rağmen sunulan bu çözüm, saati doğrudan bir Android telefonla eşleştirmekle tamamen aynı deneyimi sağlamıyor.\n\nUygulamanın bazı belirgin sınırlamaları bulunuyor. Kullanıcılar gelen mesajlara bu yöntemle yanıt veremiyor. Bunun yanı sıra EKG, tansiyon takibi, kan oksijen ölçümleri ve ayrıntılı uyku evresi verileri gibi sağlık odaklı özelliklere bu çözüm üzerinden erişilemiyor.\n\nGalaxios resmi bir Samsung uygulaması olmadığından, standart uygulama mağazaları üzerinden erişilebilir durumda değil. Kurulum süreci ayrıca bir Android telefon ve bilgisayar gerektiriyor. Öte yandan, isteğe bağlı olarak yüklenen iPhone uygulamasının çalışabilmesi için iOS 17 veya daha yeni bir işletim sistemi sürümü gerekiyor.\n\nÜcretsiz Apple geliştirici hesaplarına sahip kullanıcılar için ek bir kısıtlama da mevcut. Uygulamanın kesintisiz bir şekilde çalışmaya devam edebilmesi için her yedi günde bir yenilenmesi gerekiyor. Galaxios, resmi iPhone desteğini doğrudan geri getirmese de, mevcut telefonundan vazgeçmeden yeni nesil Galaxy Watch kullanmak isteyen kullanıcılar için pratik bir alternatif oluşturuyor.",
+      "highlights": [
+        "Galaxios adlı ücretsiz ve açık kaynaklı uygulama, Galaxy Watch 7'yi iPhone ile eşleştirmenize olanak tanıyor.",
+        "Uygulama sayesinde bildirim alma, aramaları yanıtlama ve aktivite verilerini Apple Sağlık'a gönderme gibi özellikler kullanılabiliyor.",
+        "Mesajlara yanıt verememe, EKG ve tansiyon takibi gibi bazı sağlık özelliklerine erişilememe gibi sınırlamalar bulunuyor."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor--214143",
+      "publishedAt": "2026-12-13T13:30:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://tr.euronews.com/2026/12/13/g20de-trump-erdogan-gorusmesi-turkiye-ile-abd-arasinda-hangi-konular-ele-alinacak",
       "headline": "G20'de Trump-Erdoğan görüşmesi: Türkiye ile ABD arasında hangi konular ele alınacak?",
@@ -1242,6 +1266,29 @@
       "lang": "tr"
     },
     {
+      "id": "https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285",
+      "headline": "Eski Katalan lider yıllar süren sürgünün ardından İspanya'ya döndü",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-puigdemont-catalonia_7431901.jpg?20261213113033",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285"
+      },
+      "timeAgo": "4 sa önce",
+      "body": "Katalonya'nın eski ayrılıkçı lideri Carles Puigdemont, dokuz yıllık sürgün hayatının ardından İspanya'ya geri döndü.\n\nSöz konusu geri dönüşün ardından Puigdemont, bölgenin ülkeden ayrılması yönündeki çağrılarını tazeledi.\n\nEski liderin ülkeye dönüşü, Katalonya'nın bağımsızlık hareketinde yeni bir hareketliliğe neden oldu.\n\nPuigdemont'un bölgenin ayrılmasına ilişkin daha önce sürgündeyken yürüttüğü çabalar, bu yeni çağrılarla birlikte yeniden gündeme geldi.\n\nİspanya'ya dönüş zamanlaması ve sonrasındaki açıklamaları, bölgedeki siyasi dengeler ve ayrılıkçı dinamikler açısından takip ediliyor.\n\nKaynak metinde, Puigdemont'un dönüşünün ardından İspanyol makamlarının veya merkezi hükümetin atacağı adımlara ilişkin herhangi bir ayrıntı yer almıyor.\n\nYaşanan bu gelişme, Katalonya'nın geleceği ve İspanya'dan ayrılma hedefleri doğrultusunda atılan adımların sürdüğünü gösteriyor.",
+      "highlights": [
+        "Carles Puigdemont dokuz yıllık sürgünün ardından İspanya'ya döndü",
+        "Eski Katalan lider bölgenin ülkeden ayrılması için çağrılarını yeniledi"
+      ],
+      "externalUrl": "https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285",
+      "publishedAt": "2026-12-13T09:45:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.yenisafak.com/video/gundem/rizede-kereste-fabrikasi-bomba-gibi-patladi-dehset-anlari-arac-kamerasina-saniye-saniye-yansidi-4882572",
       "headline": "Rize’de Kereste Fabrikasında Patlama: 1 Ölü, Maddi Hasar Var",
       "source": "Yeni Şafak",
@@ -2221,7 +2268,7 @@
         "photographerUrl": "https://unsplash.com/@c7arb",
         "unsplashUrl": "https://unsplash.com/photos/pope-francis-speaking-to-a-crowd-on-a-large-screen-n8eSUP949OA"
       },
-      "videoEmbedAttemptedAt": "2026-12-13T07:34:25.191Z",
+      "videoEmbedAttemptedAt": "2026-12-13T13:34:25.346Z",
       "timeAgo": "1 sa önce",
       "body": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
       "highlights": [],
@@ -18697,30 +18744,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
-      "headline": "Tottenham Hotspur - Arsenal Premier Lig Maçı Güncellemeleri",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1434648957308-5e6a859697e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8Zm9vdGJhbGwlMjBzdGFkaXVtfGVufDF8MHx8fDE3OTY1NjUyODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Fancy Crave",
-        "photographerUrl": "https://unsplash.com/@fancycrave",
-        "unsplashUrl": "https://unsplash.com/photos/people-watching-soccer-arena-qowyMze7jqg"
-      },
-      "timeAgo": "25 dk önce",
-      "body": "Tottenham Hotspur ile Arsenal arasındaki Kuzey Londra derbisine ilişkin gelişmeler takip ediliyor. Karşılaşma öncesindeki hazırlık süreci, maç analizleri ve canlı metin anlatımı futbol severlere aktarılıyor. Kuzey Londra'nın iki ezeli rakibinin mücadelesi kapsamında yaşanan tüm gelişmeler güncellenerek okuyuculara sunuluyor. Karşılaşmanın oynandığı güne dair canlı anlatım akışı derbinin seyrini takip etme imkanı sağlıyor. Maçın önemi ve takımların hazırlıkları hakkındaki detaylar güncel akış içinde yer alıyor. Derbi mücadelesi boyunca sahada yaşananlar ve taktiksel analizler paylaşılıyor. Maçın gidişatına dair anlık bilgiler futbol kamuoyuyla paylaşılıyor.",
-      "highlights": [
-        "Tottenham Hotspur ile Arsenal arasındaki Kuzey Londra derbisi takip ediliyor",
-        "Maç öncesi hazırlık süreci ve analizler sunuluyor",
-        "Canlı metin yorumları ile karşılaşma aktarılıyor"
-      ],
-      "externalUrl": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
-      "publishedAt": "2026-12-06T13:30:00.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -19098,6 +19121,7 @@
     "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
     "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-    "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss"
+    "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss"
   ]
 }
