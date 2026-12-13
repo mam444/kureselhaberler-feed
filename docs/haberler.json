@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:54:43.856Z",
+  "generatedAt": "2026-12-13T17:04:57.852Z",
   "articles": [
     {
       "id": "https://tr.euronews.com/2026/12/13/ispanyol-ekip-cocuklarda-kemik-kanseri-kemoterapi-direncini-deneysel-modellerde-tersine-ce",
@@ -22,6 +22,30 @@
       "externalUrl": "https://tr.euronews.com/2026/12/13/ispanyol-ekip-cocuklarda-kemik-kanseri-kemoterapi-direncini-deneysel-modellerde-tersine-ce",
       "publishedAt": "2026-12-13T16:49:01.000Z",
       "category": "Sağlık",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+      "headline": "Fransa'da Yeşiller Partisi Melenchon'u destekleme kararı aldı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1586448911804-9fc613f60e15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8RnJhbmNlJTIwcG9saXRpY3N8ZW58MXwwfHx8MTc5NzE4MTQ2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "KOBU Agency",
+        "photographerUrl": "https://unsplash.com/@kobuagency",
+        "unsplashUrl": "https://unsplash.com/photos/blue-and-white-abstract-painting-_nrSIAptXrU"
+      },
+      "timeAgo": "17 dk önce",
+      "body": "Fransa'da Yeşiller Partisi lideri Marine Tondelier, cumhurbaşkanlığı yarışından çekildiğini açıkladı.\n\nTondelier, aşırı sağın mağlup edilmesi amacıyla desteğini Melenchon'dan yana kullanacağını duyurdu.\n\nAlınan bu karar doğrultusunda Yeşiller Partisi, cumhurbaşkanlığı seçimlerinde Melenchon'u desteklemek üzere oy kullandı.",
+      "highlights": [
+        "Yeşiller lideri Marine Tondelier yarıştan çekildi",
+        "Destek Melenchon'a verildi",
+        "Amaç aşırı sağı yenmek"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+      "publishedAt": "2026-12-13T16:47:06.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -112,6 +136,51 @@
       "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+      "headline": "İran Dışişleri Bakanı Araghchi'den Libya'ya tarihi ziyaret",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1544674928-660901a64e77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8QWJiYXMlMjBBcmFnaGNoaSUyMExpYnlhfGVufDF8MHx8fDE3OTcxODE0OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "M.T ElGassier",
+        "photographerUrl": "https://unsplash.com/@elgassier",
+        "unsplashUrl": "https://unsplash.com/photos/person-in-black-shirt-xuEr99by-1E"
+      },
+      "videoEmbedAttemptedAt": "2026-12-13T17:04:54.943Z",
+      "timeAgo": "24 dk önce",
+      "body": "İran Dışişleri Bakanı Abbas Araghchi, Afrika ülkeleriyle ilişkileri güçlendirme hamlesi kapsamında Libya'yı ziyaret ediyor.\n\nSöz konusu ziyaret, Tahran yönetiminin ABD donanma ablukası altında yeni pazarlar arayışı çerçevesinde gerçekleştiriliyor.\n\nİran Dışişleri Bakanı Abbas Araghchi'nin temasları kapsamında Libya'nın yanı sıra Nijer'i de ziyaret edeceği belirtiliyor.",
+      "highlights": [
+        "İran Dışişleri Bakanı Abbas Araghchi Libya'yı ziyaret ediyor.",
+        "Ziyaret Tahran'ın ABD ablukası altında yeni pazar arayışıyla gerçekleşiyor.",
+        "Araghchi'nin seyahat rotasında Nijer de yer alıyor."
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+      "publishedAt": "2026-12-13T16:41:14.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+      "headline": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1710070213761-acefc882bba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3MTgxNDk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Tim  Dennert",
+        "photographerUrl": "https://unsplash.com/@tim_denn",
+        "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
+      },
+      "timeAgo": "26 dk önce",
+      "body": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
+      "highlights": [],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+      "publishedAt": "2026-12-13T16:39:22.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.milliyet.com.tr/gundem/kar-yagdi-inegol-domanic-karayolunda-kartpostallik-manzara-olustu-7721017",
@@ -826,6 +895,30 @@
       "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
       "publishedAt": "2026-12-13T14:41:10.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bloomberght.com/ticaret-bakanligi-ve-tmo-dan-13-bin-ton-bugday-aciklamasi-3797556",
+      "headline": "Ticaret Bakanlığı ve TMO'dan 13 bin ton buğday açıklaması",
+      "source": "Bloomberg HT",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
+      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/13/ver1797172559/3797556/jpg/320x180",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Bloomberg HT",
+        "sourceUrl": "https://www.bloomberght.com/ticaret-bakanligi-ve-tmo-dan-13-bin-ton-bugday-aciklamasi-3797556"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "Ticaret Bakanlığı ile Toprak Mahsulleri Ofisi, Muş'un Bulanık ilçesinde faaliyet gösteren Şevginler Tarım Ürünleri Lisanslı Depoculuk A.Ş.'ye ait tesiste ortaya çıkan ürün eksikliğine dair resmi açıklamalarda bulundu. Yapılan paylaşımlarda, depoda tespit edilen eksik buğday miktarına, yürütülen idari ve adli süreçlere, denetimlerin geçmişine ve lisanslı depoculuk sisteminin işleyişine ilişkin detaylar kamuoyuyla paylaşıldı.\n\nToprak Mahsulleri Ofisi tarafından yapılan bilgilendirmede, Muş'taki özel depoda kurum adına bulunan 13 bin 65 ton ürünün eksik olduğu durumunun kesinleştiği aktarıldı. Ticaret Bakanlığı ise söz konusu depodaki toplam ürün eksikliğini 13 bin 100 ton olarak açıkladı. Yaşanan gelişmelerin ardından şirket yetkililerinin tutuklandığı, adli ve idari soruşturmaların koordinasyon içinde yürütüldüğü ve ortaya çıkan maddi zararın giderilmesi adına gereken işlemlerin sürdürüldüğü bildirildi.\n\nTMO, Türkiye'deki lisanslı depoculuk sisteminin Ticaret Bakanlığı'nın yasal sorumluluğu ve gözetim yetkisi altında yürütüldüğünü hatırlattı. Kurum, Bakanlık tarafından denetlenen, gerekli finansal ve teknik altyapı kıstaslarını karşılayan ve faaliyet izni bulunan lisanslı depolar üzerinden Elektronik Ürün Senedi aracılığıyla alım gerçekleştirdiğini belirtti. TMO, muhafaza ettiği ürünler karşılığında ilgili depolara hizmet ücreti ödediğini ve sistem içerisinde tüzel kişiliğe sahip bir mudi konumunda bulunduğunu vurguladı.\n\nBazı sosyal medya platformlarında yer alan iddiaların gerçeği yansıtmadığı belirtilerek, lisanslı depoların doğrudan TMO'ya bağlı olmadığı ifade edildi. Muş'un Bulanık ilçesindeki söz konusu özel lisanslı depoda TMO'ya ait 40 bin ton ürün bulunduğu, bu ürünlerin satış suretiyle tasfiye edildiği kaydedildi. Ürün tasfiye işlemlerinin 24 Kasım 2026 tarihinde tamamlanmasıyla birlikte depoda 13 bin 65 tonluk eksikliğin kesinleştiği ve konunun derhal Ticaret Bakanlığı ile savcılığa bildirildiği aktarıldı.\n\nAçıklamalarda, lisanslı depolarda muhafaza edilen ürünlerin Ticaret Bakanlığı Tazmin Fonu'nun güvencesi altında bulunduğu özellikle vurgulandı. Ticaret Bakanlığı ise 11 Aralık 2026 tarihinde bir internet sitesinde yayımlanan \"TMO'nun 13 bin 400 ton buğdayı çalındı!\" başlıklı haberin ardından tesiste yapılan denetim ve sayım faaliyetlerine açıklık getirdi.\n\nBakanlık, lisanslı depoların denetimlerinin daha etkin ve güvenilir kılınması amacıyla Türkiye Ürün İhtisas Borsası ve TMO ortaklığında merkezi bir radar seviye ölçüm ve takip sisteminin geliştirilerek uygulama aşamasına getirildiğini bildirdi. Güncel ölçümlerin ise fiziki olarak mesafe ile hacim hesabına dayanan lazer metreler vasıtasıyla gerçekleştirildiği ifade edildi.\n\nBu çerçevede, Şevginler Tarım Ürünleri Lisanslı Depoculuk A.Ş.'ye ait 43 bin 300 ton kapasiteli betonarme yatay depo tesisinde, Ticaret Bakanlığı ve TMO personelinin katılımıyla ortak denetimler yapıldığı kaydedildi. Yapılan incelemelerde tesiste çeşitli teknik noksanlıklar saptandığı, ürünlerin uygun olmayan şartlarda saklandığı ve depo içindeki perde duvar seviyesini aşacak biçimde istiflendiği tespit edildi.\n\nTespit edilen aksaklıklar neticesinde 11 Mart 2026 tarihinde tesis hakkında askıya alma tedbirinin uygulandığı bilgisi verildi. Şirketin teknik eksiklikleri kısa süre içerisinde gidereceğini beyan etmesi ve tesiste doğru ölçüm yapılmasını engelleyen balık sırtı ürün yığılmasının azaltılması üzerine, 26 Mart 2026 tarihinde söz konusu askı işleminin kaldırıldığı belirtildi.\n\nLisanslı depolardaki tam askı işleminin, Merkezi Kayıt Kuruluşu kayıtlarında depoya yeni ürün giriş ve çıkış işlemlerinin yapılmasını engelleyen idari bir tedbir olduğu hatırlatıldı. Temmuz ayında tesiste rutin olarak sürdürülen ölçümlerde 5 bin 200 ton buğdayın eksik olduğunun saptanması üzerine, şirketin lisansının 16 Temmuz 2026 tarihinde Ticaret Bakanlığı tarafından tekrar askıya alındığı kaydedildi.\n\nDepodaki ürünlerin TMO tarafından güvenli şekilde tahliye edilebilmesi amacıyla 7 Ağustos 2026 tarihinde tam askı uygulamasından kısmi askı uygulamasına geçildiği ifade edildi. Bu sayede depoya yeni ürün girişine kesinlikle izin verilmezken, mevcut ürünlerin kontrollü bir şekilde dışarı çıkarılması sağlandı.\n\nBakanlık, TMO'nun depodaki ürünleri tahliye etmeye başlamasından sonra, ürünlerin altına strafor köpükler yerleştirilmek suretiyle bir düzenek kurulduğunu ve bu sayede doğru ölçüm yapılmasının engellendiğini belirtti. Bu manipülasyon nedeniyle gerçek ürün eksikliğinin önceki ölçümlerde tam olarak tespit edilemediği anlaşıldı.\n\nYaşanan bu durumun derhal Bulanık Cumhuriyet Başsavcılığına ve Ticaret Bakanlığı Rehberlik ve Teftiş Başkanlığına bildirildiği vurgulandı. Şirket yetkililerinin tutuklandığı, savcılık ile bakanlık müfettişlerinin ortaklaşa yürüttüğü soruşturmanın bütün boyutlarıyla devam ettiği kaydedildi. Ticaret Bakanlığı müfettişleri ve TMO yetkililerinin denetiminde tamamlanan tahliye çalışmaları sonucunda, şirketin Muş'un Bulanık şubesinde toplam 13 bin 100 ton ürün eksikliği kesin olarak saptandı.",
+      "highlights": [
+        "Muş'un Bulanık ilçesindeki lisanslı depoda 13 bin 100 ton ürün eksikliği tespit edildi.",
+        "TMO, kendisine ait 13 bin 65 ton ürünün eksik olduğunu ve konunun Tazmin Fonu güvencesinde olduğunu bildirdi.",
+        "Şirket yetkilileri tutuklanırken, adli ve idari soruşturmaların sürdüğü açıklandı."
+      ],
+      "externalUrl": "https://www.bloomberght.com/ticaret-bakanligi-ve-tmo-dan-13-bin-ton-bugday-aciklamasi-3797556",
+      "publishedAt": "2026-12-13T14:33:22.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3580,6 +3673,26 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
+    },
+    {
+      "id": "https://www.webtekno.com/nissan-qashqai-aile-icin-iyi-bir-suv-mu-bagaj-koltuklar-guvenlik-ve-uzun-yol-konforu-h229912.html",
+      "headline": "Nissan Qashqai Aile İçin İyi mi? Bagaj, Koltuk, Güvenlik, Uzun Yol",
+      "source": "Webtekno",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=webtekno.com",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/699779/699779-640xauto.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Webtekno",
+        "sourceUrl": "https://www.webtekno.com/nissan-qashqai-aile-icin-iyi-bir-suv-mu-bagaj-koltuklar-guvenlik-ve-uzun-yol-konforu-h229912.html"
+      },
+      "timeAgo": "11 sa önce",
+      "body": "Son Güncelleme: 3 Aralık 2026 Evet, Nissan Qashqai 4-5 kişilik bir aile için iyi bir SUV. motor ve donanım seçeneğine bağlı olarak 504 litreye kadar çıkan bagaj, 85° açılan arka kapılar, tüm paketlerde ISOFIX ve en temel paketten itibaren standart gelen yaya-bisikletli algılamalı Akıllı Çarpışma Önleme Sistemi aileye günlük hayatta ve tatil yolunda işe yarıyor. Uzun yol konforunda ise Skypack ve üzerindeki ProPILOT Asistanı, panoramik cam tavan ve arka yolcular için 2 adet USB-C girişi öne çıkıyor. Aile için SUV alırken bagajın ölçülerine, arka koltuk erişimine, standart güvenlik donanımına ve uzun yolda sürücüyü rahatlatan asistanlara bakmak gerekiyor; Qashqai'de bunların hangisinin hangi pakette olduğunu bilmek doğru seçimi…",
+      "highlights": [],
+      "externalUrl": "https://www.webtekno.com/nissan-qashqai-aile-icin-iyi-bir-suv-mu-bagaj-koltuklar-guvenlik-ve-uzun-yol-konforu-h229912.html",
+      "publishedAt": "2026-12-13T06:30:02.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://www.milliyet.com.tr/dunya/okullari-tatil-ettiren-firar-son-buldu-55-kamerayla-izlenen-bengal-kaplani-yakalandi-7720654",
@@ -7346,6 +7459,26 @@
       "externalUrl": "https://www.milliyet.com.tr/dunya/son-dakika-sirbistanda-siddetli-patlama-cok-sayida-yarali-var-sicak-goruntu-7720197",
       "publishedAt": "2026-12-12T10:11:17.000Z",
       "category": "Sağlık",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ekonomidunya.com/yatirim-fonlarinda-haftanin-en-buyuk-kaybi-yuzde-81i-asti/116291",
+      "headline": "Yatırım Fonlarında Haftanın En Büyük Kaybı Yüzde 81’i Aştı",
+      "source": "Ekonomi Dünya",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ekonomidunya.com",
+      "imageUrl": "https://images.ekonomidunya.com/media/2026/12/post116291_6b1d1c4b4549b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Ekonomi Dünya",
+        "sourceUrl": "https://www.ekonomidunya.com/yatirim-fonlarinda-haftanin-en-buyuk-kaybi-yuzde-81i-asti/116291"
+      },
+      "timeAgo": "1 gün önce",
+      "body": "Yatırımcı rehberi (5) Bu hafta en fazla kaybettiren yatırım fonu, yüzde 81,48 düşüşle MT Portföy İkinci Hisse Senedi Serbest Fon (Hisse Senedi Yoğun Fon) oldu. Anadolu Hayat Emeklilik AŞ İş Bankası İştirak Endeksi Emeklilik Yatırım Fonu, yüzde 4,02 azalışla haftanın en fazla kaybettiren emeklilik fonu olarak belirlendi . Yatırım ve emeklilik fonları içinde haftanın en fazla kaybettiren 10 fonu şöyle: Fon Adı Fon Fiyatı Getiri (%) Yatırım Fonu Haftalık Kaybettirenler MT PORTFÖY İKİNCİ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON) 0,000225 -81,48 BULLS PORTFÖY BANKACILIK SEKTÖRÜ DIŞI ŞİRKETLER HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON) 0,000869 -60,37 TRİVE PORTFÖY İSTATİSTİKSEL ARBİTRAJ HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ…",
+      "highlights": [],
+      "externalUrl": "https://www.ekonomidunya.com/yatirim-fonlarinda-haftanin-en-buyuk-kaybi-yuzde-81i-asti/116291",
+      "publishedAt": "2026-12-12T10:06:57.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -18995,77 +19128,6 @@
       "externalUrl": "https://www.france24.com/en/video/20261206-replay-rapha%C3%ABl-glucksmann-holds-major-rally-in-paris-full-speech",
       "publishedAt": "2026-12-06T17:08:22.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/galaxy-s27-ultra-ekran-parlakliginda-onemli-bir-artis-sunabilir--213831",
-      "headline": "Galaxy S27 Ultra, Ekran Parlaklığında Önemli Bir Artış Sunabilir",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/213831/1200x675galaxy-s27-ultra-ekran-parlakliginda-onemli-bir-artis-sunabilir.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/galaxy-s27-ultra-ekran-parlakliginda-onemli-bir-artis-sunabilir--213831"
-      },
-      "timeAgo": "25 dk önce",
-      "body": "Samsung'un gelecekteki amiral gemisi akıllı telefon ailesi olan Galaxy S27 serisine yönelik yeni ekran teknolojisi detayları gün yüzüne çıktı. Son dönemdeki sızıntılara göre, serinin en üst düzey modeli konumundaki Galaxy S27 Ultra, 3.000 nit seviyesindeki tepe parlaklığına erişebilen gelişmiş bir OLED ekranla teknoloji severlerin karşısına çıkmaya hazırlanıyor. Bu donanımsal hamle, Samsung'un ana Galaxy S serisinde üç nesil boyunca sabit tuttuğu maksimum parlaklık sınırının ardından atılan mühim bir adım olarak değerlendiriliyor.\n\nGüney Kore merkezli teknoloji devi, standart amiral gemisi telefonlarında uzun süredir 2.600 nit değerindeki azami ekran parlaklığını muhafaza ediyordu. Daha önceki Galaxy S26 serisinde de korunan bu standart, şirketin katlanabilir ekranlı cihazlarında gerçekleştirdiği son yeniliklerle geride kalmıştı. Özellikle katlanabilir formattaki Galaxy Z Fold 8 ile Galaxy Z Fold 8 Ultra modellerinin iç ekranlarında 3.000 nit tepe parlaklık değerine ulaşıldı. Bu gelişme, benzer bir ekran teknolojisinin gelecek nesil Galaxy S27 serisine de uyarlanabileceği yönündeki beklentileri ve tahminleri fazlasıyla güçlendirdi.\n\nGüncel sızıntılar, bahsi geçen parlaklık artışının en azından Ultra modelinde kesinleşebileceğine işaret ediyor. Galaxy S27 Ultra modelinin önceki nesil selefine kıyasla 400 nit daha fazla tepe parlaklığı barındırması, yaklaşık yüzde 15,4 oranında bir artışa denk geliyor. Söz konusu parlaklık farkının, katlanabilir yapidaki Galaxy Z Fold 7 ile Galaxy Z Fold 8 cihazları arasındaki artış oranıyla da birebir örtüştüğü görülüyor. Elde edilen bu daha yüksek parlaklık kapasitesi, özellikle güneş ışığı altında cihaz ekranının okunabilirliğini artırırken yüksek dinamik aralıklı (HDR) içeriklerdeki parlak sahnelerin çok daha net izlenmesine katkı sunabilir.\n\nBununla birlikte, sunulan tepe parlaklığının ekranın tamamında sürekli olarak ulaşılabilecek sabit bir değer olmadığını ve anlık kullanım senaryolarına bağlı olarak değişiklik gösterebileceğini akılda tutmak gerekiyor. Mevcut sızıntı metninde yalnızca Galaxy S27 Ultra modelinin ismi geçse de, üreticinin seride yer alan diğer cihazlarda da benzer iyileştirmeler yapabileceği ihtimaller arasında yer alıyor. Serinin diğer üyeleri olan Galaxy S27, Galaxy S27+ ve Galaxy S27 Pro modellerinde daha güncel OLED hammadde ve bileşenlerinin kullanılacağına dair daha önceki iddialar da bu senaryoyu destekliyor.\n\nBuna karşın, OLED malzeme yapısındaki her değişiklik bütün modellerin birebir aynı maksimum parlaklık düzeyine erişeceğini garanti etmiyor. Şirketin ekran teknik özelliklerini ürün gamı içerisindeki hiyerarşik konuma göre farklılaştırması da kuvvetli olasılıklar arasında bulunuyor. Sektördeki iddialara göre Samsung, standart Galaxy S27 ve Galaxy S27+ versiyonlarında M14 OLED malzemesini tercih ederken; Galaxy S27 Pro ve en üst düzeydeki Galaxy S27 Ultra varyantlarında M16 OLED bileşenlerine geçiş yapmayı planlıyor.\n\nDikkat çeken bir diğer ayrıntı ise Galaxy Z Fold 8 ve Galaxy Z Fold 8 Ultra modellerinin 3.000 nit parlaklık seviyesini yakalamalarına rağmen, Galaxy S26 ve Galaxy S26+ ile aynı M13 OLED malzemesini kullanmaya devam etmesi oluyor. Bu durum, ekran parlaklığındaki artışın salt olarak kullanılan organik malzemenin nesline bağlı olmadığını açıkça ortaya koyuyor. Panel tasarım mimarisi ve ekranın çalışma koşulları ile yazılımsal optimizasyonlar da ulaşılabilir maksimum parlaklık seviyesinin şekillenmesinde doğrudan rol oynuyor.\n\nÜst düzey M16 OLED malzemesine geçiş yapılmasının, özellikle enerji tasarrufu ve ekran panelinin kullanım ömrü açısından önemli avantajlar getireceği değerlendiriliyor. OLED ekran teknolojisinde piksellerin kendi ışığını bizzat üretmesi sebebiyle, tercih edilen organik bileşenlerin verimlilik düzeyi cihazın doğrudan güç tüketimini etkiliyor. Daha yüksek verimliliğe sahip malzemeler, aynı parlaklık performansına daha az elektrik enerjisi harcayarak ulaşılmasına ve zamanla panelde oluşabilecek yıpranma payının sınırlandırılmasına yardımcı olabiliyor. Ancak yeni M16 panellerinin sağlayacağı bu somut iyileştirmelerin boyutu hakkında henüz resmi olarak doğrulanmış sayısal bir veri bulunmuyor.",
-      "highlights": [
-        "Galaxy S27 Ultra, 3.000 nit tepe parlaklığı sunan OLED ekranla gelebilir.",
-        "Yeni oran, selefine kıyasla yaklaşık yüzde 15,4'lük bir artış anlamına geliyor.",
-        "M16 OLED malzemesine geçiş enerji verimliliği ve panel ömrü sağlayabilir."
-      ],
-      "externalUrl": "https://www.donanimhaber.com/galaxy-s27-ultra-ekran-parlakliginda-onemli-bir-artis-sunabilir--213831",
-      "publishedAt": "2026-12-06T17:00:00.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.sabah.com.tr/yasam/sakaryada-kar-tatili-karari-tasimali-egitime-bir-gunluk-ara-verildi-7716754",
-      "headline": "Sakarya'da taşımalı eğitime olumsuz hava koşulları nedeniyle bir gün ara verildi",
-      "source": "Sabah",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sabah.com.tr",
-      "imageUrl": "https://iasbh.tmgrup.com.tr/7945e2/1200/675/0/0/1280/720?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/sakaryada-tasimali-egitime-1-gun-ara-verildi-1796576120106.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Sabah",
-        "sourceUrl": "https://www.sabah.com.tr/yasam/sakaryada-kar-tatili-karari-tasimali-egitime-bir-gunluk-ara-verildi-7716754"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Sakarya Valiliği tarafından yapılan açıklamada, bölgede etkili olan olumsuz hava koşulları sebebiyle eğitime yönelik yeni bir karar alındığı bildirildi. Alınan karar doğrultusunda, il genelinde taşımalı eğitim veren okullarda eğitime bir günlük ara verildiği duyuruldu. Yetkililer, hava muhalefetinin oluşturabileceği olumsuzlukların önüne geçmek amacıyla bu tedbirin hayata geçirildiğini belirtti. Valilik tarafından yapılan bilgilendirmede, ara verilen sürenin sadece taşımalı eğitimi kapsadığına dikkat çekildi. Olumsuz hava şartlarının seyrine göre ilerleyen saatlerde veya günlerde yeni bir açıklama yapılıp yapılmayacağı konusunda ise metinde başka bir ayrıntıya yer verilmedi.",
-      "highlights": [
-        "Sakarya Valiliği olumsuz hava koşulları nedeniyle karar aldı",
-        "Taşımalı eğitime bir günlük ara verildi"
-      ],
-      "externalUrl": "https://www.sabah.com.tr/yasam/sakaryada-kar-tatili-karari-tasimali-egitime-bir-gunluk-ara-verildi-7716754",
-      "publishedAt": "2026-12-06T16:57:18.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.rfi.fr/en/africa/20261206-mauritius-looks-to-migrants-to-fill-jobs-as-concerns-grow-over-workers-rights",
-      "headline": "Mauritius, Göçmen İşgücüne Yönelirken Çalışan Hakları Üzerinde Artan Endişeler",
-      "source": "RFI English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
-      "imageUrl": "https://s.rfi.fr/media/display/0511097a-3c07-11ef-8c06-005056a97e36/w:1024/p:16x9/Manif%20Port-Louis.JPG",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "RFI English",
-        "sourceUrl": "https://www.rfi.fr/en/africa/20261206-mauritius-looks-to-migrants-to-fill-jobs-as-concerns-grow-over-workers-rights"
-      },
-      "timeAgo": "9 dk önce",
-      "body": "Mauritius, nüfusunun yaşlanması, düşük doğum oranları ve göç nedeniyle yerli işgücünün yetersiz kalmasıyla karşı karşıya. Bu durum, özellikle düşük cazibe gösteren sektörlerde işgücü bulmayı zorlaştırıyor. Sonuç olarak, ülke yabancı işçi talebini artırıyor. 2023 sonu itibarıyla 38.000 civarında yabancı çalışma izni sahibi bulunurken, 2026 yılında bu sayı 51.000’in üzerine çıkmış. Diğer izin türlerini de eklediğimizde toplam yabancı işçi sayısı yaklaşık 65.000 olarak kaydediliyor. Bu işçilerin %95’i Hindistan, Nepal, Bangladeş ve Madagaskar’dan geliyor ve %80’i üretim ile inşaat sektörlerinde çalışıyor.\n\nYabancı işgücüne duyulan ihtiyaç, yerli işgücünün üretkenliğinin düşük olduğu bazı firmalar tarafından da destekleniyor. Endüstriyelist ve eski Mauritius İşverenler Federasyonu başkanı François de Grivel, “Yabancı işgücü, ekonomimizin ihtiyaçlarını karşılamada, biraz daha zorlayıcı bir iş piyasasına uyum sağlamada ve kalkınmamızı sürdürmede kritik.” diyerek bu yaklaşımı savunuyor. Ancak, bu durum aynı zamanda çalışan hakları konusunda yeni sorunları da beraberinde getiriyor.\n\nÇalışan haklarıyla ilgili en çarpıcı olay, 4 Kasım’da Plaine-des-Papayes’deki Shafick Aluminium fabrikasında meydana gelen bir kaza. Üç Bangladeşli işçi, bir cam panel kutusunun düşmesiyle hayatını kaybetti. Bu işçiler, ülkeye üç aylık çalışma izniyle geldiği halde, sadece altı ay önce işyerine katılmışlardı. Polis ve Çalışma Bakanlığı ayrı ayrı soruşturma başlattı. Şirket, kayıt dışı bir atölye işletmesi olduğu ve çalışanların geçerli izinleri olmadan konaklatıldığı tespit edildi. Çalışma Bakanı Reza Uteem, parlamentoya “Bakanlık, firmayı yargılamaya yönelik adımlar atmaya başladı” açıklamasında bulundu.\n\nKaza mağdurlarının ailelerine 835.000 Mauritian rupisi (yaklaşık 16.300 €) tazminat ödenmesi söz konusu. Şirket, her aileye 30.000 rupiyi (yaklaşık 585 €) cenaze giderleri için ve vücutların Bangladesh’e iade maliyetini karşılamıştı. İşçi sendikacısı Fayzal Ally Beegun, “Yabancı işçilerin maruz kaldığı sömürü hâlâ devam ediyor. Bazı firmalar pasaportlarını elinde tutarak işçilerin iş değiştirmesini engelliyor.” dedi.\n\nABD Dışişleri Bakanlığı’nın 2025 insan kaçakçılığı raporu, Mauritius’un küçük ve orta ölçekli işletmelerde, özellikle aracılar aracılığıyla işe alım yapan firmalarda insan kaçakçılığının daha yaygın olduğunu belirtiyor. 2025 yılında 24 insan kaçakçılığı vakası tespit edildi; bunlardan sekiz tanesi iş sömürüsüyle ilgiliydi. Göçmen işçi denetim birimi, 137 denetim gerçekleştirdi ve 13 şüpheli kaçakçılık vakasını polisle paylaşmıştı. Pasaport elinde tutma ve işe alım ücretleri alma yasaklanmış, bu kuralları çiğneyenler beş yıla kadar hapis cezasıyla karşı karşıya kalıyor.\n\n2024’te Port Louis’de işçi ve sendika liderleri, yabancı işçi alımını sınırlayan kotaların kaldırılmasına karşı protesto düzenledi. Yeni sistemde, işverenlerin önce yerli işçilere iş teklif etmeleri ve uygun aday bulamazlarsa yabancı işçi alım izni almaları gerekiyor. Bu düzenleme, yerli işçilerin iş piyasasındaki yerini korumayı hedeflese de, bazı işverenlerin düşük ücretli yabancı işçiyle yerli ücretleri düşürme çabalarını da beraberinde getiriyor.\n\nAdilla Diouman-Mosafeer, Mauritius’ta faaliyet gösteren Talent Lab’ın yöneticisi, “Yabancı işgücü, inşaat, üretim, tarım ve konaklama gibi kritik sektörleri çalışır durumda tutuyor. Ancak bu işgücü, yerli işgücünü tamamlamalı, yerine geçmemeli.” diyerek sektör bazlı planlı işe alımın önemini vurguluyor. Diouman-Mosafeer, yabancı işçilerin yerli çalışanlara becerilerini aktarmalarını ve uzun vadede yerli işgücünün güçlenmesini bekliyor.\n\nSon olarak, Mauritius hükümeti, Nepal, Bangladeş, Madagaskar ve diğer ülkelerle, işçilerin yalnızca yetkili ajanslar aracılığıyla işe alınmasını sağlayacak anlaşmalar müzakere ediyor. Bu adım, işçilerin yasal statülerini korumak ve sömürü riskini azaltmak amacıyla atılıyor.\n\nBu gelişmeler, Mauritius’un ekonomik ihtiyaçları ile çalışan hakları arasında ince bir denge kurma çabalarını gösteriyor. Yabancı işgücüne duyulan talep artarken, işçilerin haklarının korunması ve çalışma koşullarının iyileştirilmesi için daha fazla denetim ve yasal düzenleme gerekliliği ortaya çıkıyor.",
-      "highlights": [
-        "Yabancı işçi sayısı 2026’da 51.000’e yükseldi",
-        "Shafick Aluminium’de üç Bangladeşli işçi hayatını kaybetti",
-        "İnsan kaçakçılığı raporu, küçük işletmelerde daha yaygın"
-      ],
-      "externalUrl": "https://www.rfi.fr/en/africa/20261206-mauritius-looks-to-migrants-to-fill-jobs-as-concerns-grow-over-workers-rights",
-      "publishedAt": "2026-12-06T16:55:23.000Z",
-      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     }
