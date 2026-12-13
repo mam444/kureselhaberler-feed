@@ -457,7 +457,7 @@ async function main() {
   // isteklerle takılmamak için.
   const rewritten = [];
   const permanentlyRejected = [];
-  let dailyGeminiQuotaExceeded = !GEMINI_API_KEY && !AGNES_API_KEY && !process.env.GROQ_API_KEY;
+  let dailyGeminiQuotaExceeded = !GEMINI_API_KEY && !AGNES_API_KEY && !process.env.GROQ_API_KEY && !process.env.CEREBRAS_API_KEY;
   let geminiRewriteCount = 0;
   for (const raw of brandNewRaw) {
     const videoSource = await enrichWithPublisherVideo(raw);

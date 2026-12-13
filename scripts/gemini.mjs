@@ -239,6 +239,26 @@ async function generateGroqContent(payload, apiKey) {
   return response;
 }
 
+async function generateCerebrasContent(payload, apiKey) {
+  const messages = [
+    { role: 'system', content: payload.systemInstruction.parts.map(p => p.text).join('\n') },
+    ...payload.contents.map(item => ({ role: item.role, content: item.parts.map(p => p.text).join('\n') })),
+  ];
+  const response = await fetch('https://api.cerebras.ai/v1/chat/completions', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ model: process.env.CEREBRAS_MODEL || 'gpt-oss-120b', messages,
+      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
+      response_format: GROQ_ARTICLE_RESPONSE_FORMAT }),
+    signal: AbortSignal.timeout(90000),
+  });
+  if (!response.ok) {
+    // Never print provider response bodies which may echo request metadata.
+    throw new Error(`Cerebras API ${response.status}`);
+  }
+  return response;
+}
+
 export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 5) {
   const groqCallsAtStart = groqCallsThisProcess;
   const userContent = [
@@ -262,6 +282,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
 
   const agnesApiKey = process.env.AGNES_API_KEY;
   const groqApiKey = process.env.GROQ_API_KEY;
+  const cerebrasApiKey = process.env.CEREBRAS_API_KEY;
   const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
     const raw = provider === 'Gemini'
@@ -295,7 +316,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         geminiError = error;
-        if (!agnesApiKey && !groqApiKey) throw error;
+        if (!agnesApiKey && !groqApiKey && !cerebrasApiKey) throw error;
         console.warn(`[model] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
       }
     }
@@ -309,6 +330,13 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
       } catch (error) {
         agnesError = error;
         console.warn(`[agnes] yedek üretim başarısız: ${error.message}`);
+      }
+    }
+    if (cerebrasApiKey) {
+      try {
+        return { article: await parseResponse(await generateCerebrasContent(requestPayload, cerebrasApiKey), 'Cerebras'), provider: 'Cerebras' };
+      } catch (error) {
+        console.warn(`[cerebras] Yedek üretim başarısız: ${error.message}`);
       }
     }
     if (groqApiKey) {
