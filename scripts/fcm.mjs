@@ -28,8 +28,11 @@ export async function sendAndroidPush(article, accessToken, projectId, topic = T
   const payload = JSON.stringify({
     message: {
       topic,
-      // Send data-only so Flutter's background handler can save the item
-      // in the in-app notification center before showing the OS alert.
+      // Android displays this itself when the Flutter process is not running.
+      notification: {
+        title: 'Küresel Haberler',
+        body: String(article.headline || ''),
+      },
       data: {
         articleId: String(article.id),
         // The notification is branded as our app. The article ID still
@@ -45,7 +48,10 @@ export async function sendAndroidPush(article, accessToken, projectId, topic = T
       },
       // Wake a backgrounded Android app promptly, but don't show yesterday's
       // headline if a device reconnects after being offline for a long time.
-      android: { priority: 'HIGH', ttl: '86400s' },
+      android: {
+        priority: 'HIGH', ttl: '86400s',
+        notification: { channel_id: 'general_news', ...(imageUrl ? { image: imageUrl } : {}) },
+      },
     },
   });
 
