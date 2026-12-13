@@ -1140,7 +1140,7 @@
 <script>
   window.OneSignalDeferred = window.OneSignalDeferred || [];
   OneSignalDeferred.push(async function (OneSignal) {
-    await OneSignal.init({ appId: '5b263376-383f-4a88-adf1-30a5080e27cb', notifyButton: { enable: false } });
+    await OneSignal.init({ appId: '5b263376-383f-4a88-adf1-30a5080e27cb', notifyButton: { enable: false }, serviceWorkerPath: '/kureselhaberler-feed/OneSignalSDKWorker.js', serviceWorkerParam: { scope: '/kureselhaberler-feed/' } });
   });
 </script>
 </head>

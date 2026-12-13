@@ -38,7 +38,7 @@ export async function sendNewArticleNotification(article, { appId, restApiKey, i
       isAnyWeb: true,
       headings: { tr: heading, en: heading },
       contents: { tr: article.headline, en: article.headline },
-      url: article.externalUrl ?? undefined,
+      url: `https://mam444.github.io/kureselhaberler-feed/#${encodeURIComponent(article.id)}`,
       // Use the credited cover URL chosen by the feed. This can be a stock
       // image or the cover explicitly supplied in the publisher's RSS item.
       big_picture: article.imageUrl ?? undefined,
