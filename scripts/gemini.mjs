@@ -50,7 +50,7 @@ DOĞRULUK KURALLARI (uzunluk veya üslup hedeflerinden önce gelir):
 3. Başlıkta haberin temel iddiasını değiştirme veya büyütme. Kaynak tümü büyük harfliyse normal
    Türkçe yazımına çevir; yeni bir iddia ekleme.
 4. Body'yi kaynakta bulunan ayrıntı miktarına göre, doğal haber diliyle 7-10 paragrafta yaklaşık
-   600-1000 kelime olarak yaz; yeterli kaynak metni varsa hedef yaklaşık 800 kelimedir. Haberin
+   1000-1500 kelime olarak yaz; kapsamlı ve birden fazla kaynak varsa 1500-2000 kelimeye çıkabilirsin. Haberin
    temel gelişmesini, kaynakta verilen nedenleri, zaman çizelgesini, tarafların açıklamalarını,
    sayıları, etkileri ve doğrulanmış arka planı ayrı paragraflarda anlaşılır biçimde aktar. Her
    paragraf farklı ve kaynakta desteklenen bir ayrıntı taşısın. RSS veya izin verilen yapılandırılmış
@@ -192,7 +192,7 @@ async function generateAgnesContent(payload, apiKey) {
     body: JSON.stringify({
       model: AGNES_MODEL,
       messages,
-      max_tokens: payload.generationConfig?.maxOutputTokens ?? 3000,
+      max_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
     }),
     signal: AbortSignal.timeout(90_000),
   });
@@ -225,7 +225,7 @@ async function generateGroqContent(payload, apiKey) {
     body: JSON.stringify({
       model: GROQ_MODEL,
       messages,
-      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 3000,
+      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
       reasoning_effort: 'low',
       response_format: GROQ_ARTICLE_RESPONSE_FORMAT,
       temperature: 0.2,
@@ -255,7 +255,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     contents: [{ role: 'user', parts: [{ text: userContent }] }],
     generationConfig: {
       temperature: 0.2,
-      maxOutputTokens: 3000,
+      maxOutputTokens: 6500,
       responseMimeType: 'application/json',
     },
   };
@@ -330,8 +330,9 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const firstResult = await requestArticle(payload);
   const first = firstResult.article;
   const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
+  const targetWords = sourceWordCount >= 1500 ? 1500 : sourceWordCount >= 800 ? 1000 : 600;
   const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
-  if (sourceWordCount < MIN_SOURCE_WORDS_FOR_LONG_FORM || firstWordCount >= 600) return first;
+  if (sourceWordCount < MIN_SOURCE_WORDS_FOR_LONG_FORM || firstWordCount >= targetWords) return first;
 
   // Ask for one fuller pass only when the publisher supplied substantial
   // source material. Keep the first verified rewrite if a retry fails or
@@ -340,7 +341,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
       ...payload,
       contents: [{
         role: 'user',
-        parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan 600-800 kelimelik, özgün ve 7-10 paragraflı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
+        parts: [{ text: `${userContent}\n\nÖnceki taslak ${firstWordCount} kelimeyle fazla kısa kaldı. Kaynakta bulunan farklı ayrıntıları atlamadan ${targetWords}-${targetWords + 300} kelimelik, özgün ve ayrıntılı bir haber yaz. Kaynak bunu desteklemiyorsa uzatma; hiçbir bilgiyi tekrar ederek veya uydurarak uzunluk doldurma.` }],
       }],
   };
   let best = first;
@@ -360,7 +361,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
 
   // A short Gemini response can be content-safe but still too condensed.
   // Let Agnes attempt one source-bounded expansion, while retaining the longest draft.
-  if (bestWordCount < 600 && agnesApiKey
+  if (bestWordCount < targetWords && agnesApiKey
       && firstResult.provider !== 'Agnes' && fullerProvider !== 'Agnes') {
     try {
       const agnesDraft = await parseResponse(await generateAgnesContent(fullerPayload, agnesApiKey), 'Agnes');
@@ -378,12 +379,12 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   // A source close to or above the requested article length can support one
   // final careful pass when Gemini's first expansion is still too condensed.
   // Do not spend another call on short briefs or pad them with speculation.
-  if (bestWordCount < 600 && sourceWordCount >= MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION) {
+  if (bestWordCount < targetWords && sourceWordCount >= MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION) {
     const finalPayload = {
       ...payload,
       contents: [{
         role: 'user',
-        parts: [{ text: `${userContent}\n\nÖnceki en ayrıntılı taslak ${bestWordCount} kelime oldu. Kaynak metin ${sourceWordCount} kelime. Kaynaktaki farklı ve somut bilgileri atlamadan, tekrar etmeden, 7-10 paragraflı yaklaşık 600 kelimelik bir haber oluştur. Yalnızca kaynakta açıkça bulunan bilgileri kullan; bu uzunluk kaynaktan çıkarılamıyorsa daha kısa kal.` }],
+        parts: [{ text: `${userContent}\n\nÖnceki en ayrıntılı taslak ${bestWordCount} kelime oldu. Kaynak metin ${sourceWordCount} kelime. Kaynaktaki farklı ve somut bilgileri atlamadan, tekrar etmeden, ayrıntılı, yaklaşık ${targetWords} kelimelik bir haber oluştur. Yalnızca kaynakta açıkça bulunan bilgileri kullan; bu uzunluk kaynaktan çıkarılamıyorsa daha kısa kal.` }],
       }],
     };
     try {
@@ -405,7 +406,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   // If Gemini and Agnes still return a condensed draft despite a substantial
   // source, use the configured Groq key for one source-bounded expansion. The
   // per-process cap also keeps the scheduled feed's fallback usage bounded.
-  if (bestWordCount < 600
+  if (bestWordCount < targetWords
       && sourceWordCount >= MIN_SOURCE_WORDS_FOR_LONG_FORM
       && groqApiKey
       && groqCallsThisProcess === groqCallsAtStart) {

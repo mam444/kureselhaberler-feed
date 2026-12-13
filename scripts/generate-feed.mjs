@@ -28,7 +28,7 @@ const MAX_TOTAL_ARTICLES = 1_000;
 // current news in the app or on the website.
 const MAX_ARTICLE_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 const MAX_REJECTED_IDS = 2_000;
-const MAX_SOURCE_SUMMARY_CHARS = 8000;
+const MAX_SOURCE_SUMMARY_CHARS = 18000;
 // Headlines alone do not contain enough evidence for a reliable article.
 const MIN_SOURCE_SUMMARY_CHARS = 100;
 // Yüksek kelime benzerliği, uzun ortak ifadelerle birlikteyse yeniden yazım
@@ -218,7 +218,7 @@ async function rewriteAndIllustrate(raw) {
           headline: raw.headline,
           body: sourceSummary,
           category: raw.category,
-          editorialNote: 'Önceki taslak kaynakla fazla benzeşti. Aynı olguları, kişi adlarını ve sayıları koru; cümle kuruluşlarını ve anlatım sırasını özgün biçimde değiştir. Kaynak cümlelerinden uzun kelime dizilerini kopyalama. Kaynak yeterliyse 600-800 kelime ve 7-10 paragraf hedefle; yeni bilgi veya dolgu ekleme.',
+          editorialNote: 'Önceki taslak kaynakla fazla benzeşti. Aynı olguları, kişi adlarını ve sayıları koru; cümle kuruluşlarını ve anlatım sırasını özgün biçimde değiştir. Kaynak cümlelerinden uzun kelime dizilerini kopyalama. Kaynak yeterliyse 1000-1500 kelime hedefle; yeni bilgi veya dolgu ekleme.',
         }, GEMINI_API_KEY);
         const paraphraseSimilarity = jaccardSimilarity(
           sourceText,
