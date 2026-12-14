@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-14T19:06:15.224Z",
+  "generatedAt": "2026-12-14T19:16:37.932Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/suno-nun-rakibi-ace-music-v1-artik-yerel-olarak-da-calisabiliyor--214178",
+      "headline": "Müzik üretiminde Suno'yu geride bırakan ACE Music v1, artık yerel olarak çalıştırılabiliyor",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214178/1200x675suno-nun-rakibi-ace-music-v1-artik-yerel-olarak-da-calisabiliyor.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/suno-nun-rakibi-ace-music-v1-artik-yerel-olarak-da-calisabiliyor--214178"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Yapay zekâ ile müzik üretimi alanında Suno ve Eleven Music gibi popüler platformlara güçlü bir rakip olarak geliştirilen ACE Music v1, performans testlerinde elde ettiği sonuçlarla dikkat çekmeye devam ediyor. Daha önce ACE Studio tarafından geliştirilen ACE Music v1'in performans testlerinde Suno v6'yı geride bırakarak ilk sırayı aldığı paylaşılmıştı. Geliştirici şirket, o dönemde ACE Music v1 Flash adı verilen daha hafif sürümün açık kaynaklı olarak yayımlanacağını duyurmuştu ve beklenen bu sürüm geçtiğimiz hafta kullanıcılarla buluştu.\n\nACE Music v1 Flash, kullanıcıların güçlü bulut sunucularına herhangi bir bağımlılık duymadan, doğrudan kendi kişisel bilgisayarlarında tam uzunlukta şarkılar üretebilmesine olanak tanıyor. Üstelik geliştirilen bu model, müzik üretim işlemlerini gerçek zamanlı akıştan çok daha hızlı bir şekilde gerçekleştirebiliyor. Sürümün en çarpıcı yönlerinden biri, üretim hızını ciddi oranlarda artırırken ortaya çıkan şarkıların ses ve müzik kalitesinden ödün vermemesi olarak öne çıkıyor.\n\nGeliştirici ekibin WildSongBench platformu üzerinden gerçekleştirdiği karşılaştırma testlerine göre model; genel performans, müzikal kalite ve verilen komutlara bağlılık gibi kriterlerde test edilen açık ağırlıklı müzik üretim modelleri arasında zirvede yer alıyor. Hız testlerinde de oldukça iddialı sonuçlar sergileyen sistem, NVIDIA RTX 5090 ekran kartı üzerinde ilk ses çıktısını 4,4 saniyede sunabilirken, Apple M5 Max işlemcili cihazlarda bu süre 10,7 saniye olarak ölçülüyor. Yaklaşık 3 dakika 40 saniye uzunluğundaki tam bir şarkı, bu donanımlarda ortalama 55 saniyede tamamlanabiliyor.\n\nGeliştiriciler tarafından test edilen donanım birimlerinin tamamında müzik üretim süresinin, üretilen şarkının toplam çalınma süresinden daha kısa sürdüğü belirtiliyor. Bu hız avantajı, güçlü bir bileşen olan RTX 5090 üzerinde şarkının çalınma süresine kıyasla sekiz kata kadar çıkabiliyor. 16 GB kapasiteli Radeon ekran kartlarında ise bu oran 1,2 kat seviyesinde kalıyor. Modelin bu geniş donanım yelpazesinde çalışabilmesi, yerel müzik üretimi için önemli bir esneklik sunuyor.\n\nKullanım kolaylığı açısından ACE Music v1 Flash, kullanıcıların yalnızca şarkının türünü, ruh halini ve nasıl duyulmasını istediklerini betimleyen komutlar girmesiyle çalışabiliyor. İsteyen kullanıcılar kendi yazdıkları şarkı sözlerini de sisteme dahil edebiliyor. Model, 30 farklı dilde vokalli müzik üretebilme yeteneğine sahip olduğu gibi enstrümantal parçaları da destekliyor. Ayrıca 10 dakikaya kadar uzayan uzun soluklu şarkılar oluşturulmasına imkân tanıyor.\n\nÖnceki sürümde olduğu gibi bu versiyonda da ABC notasyonu kullanılarak melodi ve akorları hassas bir şekilde düzenleme seçeneği sunuluyor. Kullanıcılar ayrıca halihazırda var olan bir şarkı dosyasını modele yükleyerek yeniden yorumlatabiliyor. Bu özellikler, müzik üreticilerine ve meraklılarına geniş bir yaratıcı özgürlük alanı tanıyor.\n\nACE Music v1 Flash modelinin bu denli yüksek bir hıza ulaşmasının temelinde yenilikçi bir mimari yatıyor. Modelin temelini 2 milyar parametreli Qwen3.5 2B dil modeli oluşturuyor. Ancak geliştiriciler bu modeli doğrudan kullanmak yerine katmanların tekrar tekrar çalıştırıldığı özel bir yapıya dönüştürmüş durumda. Looped Transformer adı verilen bu yaklaşım sayesinde model, daha büyük bir yapay zekânın hesaplama derinliğine yaklaşırken daha küçük bir modelin gereksinim duyduğu bellek miktarını koruyabiliyor.\n\nBu mimari tasarımdaki temel mantık, modelin belirli katmanlarının aynı veri kümesi üzerinde birden fazla kez işlenmesini sağlamaya dayanıyor. ACE Music v1 Flash mimarisi; sekiz katmanlı bir başlangıç bölümü yani prelude, sekiz katmanlı tekrarlayan bir recurrent blok ve sekiz katmanlı bir bitiş bölümü olan coda kısımlarından meydana geliyor. Böylece Qwen3.5 2B modelinin sahip olduğu toplam 24 katman, çalışma anında 32 katmanlı bir yapı gibi işlev görebiliyor.\n\nSistemin ortasında yer alan sekiz katman, varsayılan ayar olarak iki kez çalıştırılıyor. İkinci geçiş aşamasında model, ilk geçişte elde ettiği verileri yeniden işleyerek nihai çıktısını iyileştirebiliyor. Üstelik bu geçiş sayısı kullanıcılar tarafından bir, iki veya üç olarak ayarlanabiliyor. Geliştiricilerin yaptığı testlerde, geçiş sayısı birden üçe çıkarıldığında ortalama SongBench puanının 6,463'ten 6,509 seviyesine yükseldiği görülüyor.\n\nACE Music v1 Flash yalnızca tek bir dil modelinden ibaret olmayıp, şarkı oluşturma sürecinde üç farklı yapay zekâ modelinin birbiriyle koordine bir şekilde çalışmasını sağlıyor. İlk aşamada Qwen3.5 2B tabanlı dil modeli devreye girerek kullanıcının metin açıklamasını ve varsa şarkı sözlerini işliyor ve parçanın genel iskeletini hazırlıyor. İstenirse bu aşamada ABC notasyonu yardımıyla melodi ve akorlar da çıkarılıyor ve model saniyede 25 müzik token'ı üreterek müzikal yapıyı oluşturuyor.\n\nİkinci aşamada DSpark adı verilen yardımcı model devreye giriyor. Bu model, bir seferde birden fazla token önerisinde bulunarak ana modelin üretim sürecini hızlandırıyor. Ana model ise kendi üretim akışında oluşturacağı token'larla uyuşan önerileri kabul ediyor. Bu sayede her bir token'ın sıfırdan tek tek üretilmesi beklenmeden birden fazla olasılık aynı anda değerlendirilebiliyor.\n\nÜçüncü ve son aşamada ise 2 milyar parametreli bir Diffusion Transformer (DiT) modeli ve evrişimsel bir ses çözücü yani convolutional decoder ortaklaşa çalışarak üretilen müzik token'larını gerçek ses çıktısına dönüştürüyor. Bu işlem bütün şarkıyı tek bir seferde oluşturmak yerine 30,72 saniyelik pencereler halinde gerçekleştiriliyor. Oluşturulan pencerelerin birbirleriyle örtüşecek şekilde işlenmesi, müzik akışının kesintiye uğramadan devam etmesini sağlıyor.\n\nBu yöntem sayesinde kullanıcılar, şarkının tamamlanmasını uzun süre beklemek zorunda kalmadan parçanın ilk bölümlerini hemen dinlemeye başlayabiliyor. Sistem; NVIDIA ve AMD ekran kartlarının yanı sıra Apple Silicon işlemcilerde, Vulkan destekli sistemlerde ve hatta doğrudan CPU üzerinde çalışabiliyor. Geliştiriciler, yalnızca 8 GB ekran kartı belleğine sahip sistemlerin dahi desteklendiğini özellikle vurguluyor.\n\nYerel kurulum için yaklaşık 13 GB boyutunda bir disk alanı yeterli oluyor. Windows, macOS ve işletim sistemleri için hazır sürümleri sunulan yazılım, ilk kez çalıştırıldığı sırada bilgisayarın donanım özelliklerine uygun olan modelleri otomatik olarak indirip yapılandırabiliyor. Açık kaynaklı bir proje olarak yayımlanan ACE Music v1 Flash; masaüstü uygulaması ve web arayüzünün yanı sıra komut satırı üzerinden ya da HTTP API aracılığıyla da rahatlıkla kullanılabiliyor.\n\nSon olarak, sistem üzerinden üretilen şarkıların FLAC, MP3 ve WAV formatlarında harici olarak dışa aktarılması mümkün kılınıyor. Kullanıcılar bir parçanın belirli bir bölümünden sonrasını yeniden oluşturabiliyor veya farklı model seçenekleri arasında geçiş yapabiliyor. Tüm bu teknik detaylar ve esnek çalışma imkânları, yerel yapay zekâ tabanlı müzik üretiminde önemli bir dönüm noktası oluşturuyor.",
+      "highlights": [
+        "ACE Music v1 Flash, güçlü bulut sunucularına gerek duyulmadan kullanıcının kendi bilgisayarında yerel olarak çalıştırılabiliyor.",
+        "Model, Qwen3.5 2B tabanlı Looped Transformer mimarisi sayesinde küçük bellek gereksinimleriyle yüksek müzik kalitesi sunuyor.",
+        "Yazılım; Windows, macOS ve Linux üzerinde komut satırı, API, masaüstü ve web arayüzü ile FLAC, MP3 ve WAV format desteği sağlıyor."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/suno-nun-rakibi-ace-music-v1-artik-yerel-olarak-da-calisabiliyor--214178",
+      "publishedAt": "2026-12-14T19:11:00.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-thomas-reisten-fenerbahce-maci-sonrasi-taraftarlarina-mesaj-434799",
+      "headline": "Thomas Reis'ten taraftarına mesaj",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/thomas-reis-194886.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-thomas-reisten-fenerbahce-maci-sonrasi-taraftarlarina-mesaj-434799"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Trabzonspor Teknik Direktörü Thomas Reis, Fenerbahçe karşısında 3-1 yenildikleri ve 9 maçlık galibiyet serilerinin sona erdiği müsabakanın ardından taraftarlara seslendi. Alman teknik adam Thomas Reis, sosyal medya hesabından yaptığı paylaşımda alınan mağlubiyetin üzüntüsünü dile getirerek yeni bir galibiyet serisi başlatmak istediklerini vurguladı. Karşılaşmanın gidişatını değerlendiren Reis, şu ifadeleri kullandı: \"Yenilgiler her zaman acıtır. Maça iyi başladık, öne geçtik ve oyunun birçok yönünü kontrol ediyorduk. Sonra iki gol her şeyi değiştirdi ve oyuna geri dönemedik. Kabul etmemiz gereken bir mağlubiyet. Serimiz sona erdi. Şimdi yeniden bir seriye başlama ve başımızı dik tutma zamanı.\" Taraftarlara da ayrı bir parantez açan Reis,…",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-thomas-reisten-fenerbahce-maci-sonrasi-taraftarlarina-mesaj-434799",
+      "publishedAt": "2026-12-14T19:10:07.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/dunya/modiden-g20de-kuresel-guney-icin-cagri-insan-odakli-buyume-ve-somut-reform-7721739",
+      "headline": "Modi'den G20'de Küresel Güney için çağrı: İnsan odaklı büyüme ve somut reform",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b203e1d1f0ca03add048ec9.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/dunya/modiden-g20de-kuresel-guney-icin-cagri-insan-odakli-buyume-ve-somut-reform-7721739"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Modi, ABD'nin Miami kentinde düzenlenen G20 Liderler Zirvesi'nin açılış oturumunda, uluslararası durum ve ekonomik düzene ilişkin konuştu. İlginizi Çekebilir Geçmiş yıllarda G20'nin Gayri Safi Yurt İçi Hasıla (GSYH) büyümesine odaklandığını hatırlatan Modi, gelecek yıllarda bu kavramın \"insanlara fayda sağlayan büyüme\" anlayışıyla yeni bir yola rehberlik edebileceğini ve gelecek yıllarda tüm çabalarda insan odaklı bir yaklaşımın benimsenmesi gerektiğini belirtti. Modi, zirvede özellikle Küresel Güney üzerinde olumlu etki yaratacak temel başlıklarda somut öneriler sunmak istediğini kaydederek, reformlar için \"Girişimcilik ve Refah İçin G20 Deregülasyon Değişimi\" (G20 DEEP), uygun maliyetli finansman için \"G20 Adil ve Hesap Verebilir…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/dunya/modiden-g20de-kuresel-guney-icin-cagri-insan-odakli-buyume-ve-somut-reform-7721739",
+      "publishedAt": "2026-12-14T19:09:39.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+      "headline": "Brezilya'nın Amazon mücadelesiyle tanınan yerli lideri Kabile Şefi Raoni 94 yaşında hayatını kaybetti",
+      "source": "NPR",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
+      "imageUrl": "https://images.unsplash.com/photo-1657124158347-20a36abc20f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8aW5kaWdlbm91cyUyMGxlYWRlciUyMGJyYXppbHxlbnwxfDB8fHwxNzk3Mjc1NzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Tiago Ribeiro",
+        "photographerUrl": "https://unsplash.com/@titi_ribs",
+        "unsplashUrl": "https://unsplash.com/photos/a-person-wearing-a-mask-1-qNr-ws694"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Brezilya'nın en etkili yerli liderlerinden biri olan ve Amazon yağmur ormanlarının korunması ile yerli hakları için yürüttüğü küresel mücadeleyle tanınan Kabile Şefi Raoni Metuktire, tahmini 94 yaşında vefat etti. Kayapó veya diğer adıyla Mẽbêngôkre halkının haklarını savunmak için onlarca yıl boyunca mücadele veren Raoni, ömrünü yağmur ormanlarının ve yerli halkların savunuculuğuna adamıştı. Geleneksel ahşap dudak tabağı olan botoque'u ve sarı tüylerden oluşan başlığıyla dikkat çeken görünümü, onu yerli direnişinin ve yağmur ormanlarının korunmasının simgesi haline getirmişti.\n\nRaoni, 1930'larda Brezilya'nın Mato Grosso eyaletindeki Xingu Nehri havzasında yer alan bir Kayapó köyünde dünyaya geldi; ancak kesin doğum yılı bilinmiyor. Yerli olmayan kişilerle ilk teması, efsanevi Villas-Bôas kardeşler tarafından yönetilen bir keşif gezisinin Xingu bölgesine ulaşmasından yaklaşık yirmi yıl sonra gerçekleşti. Kardeşler, orta Brezilya'nın büyük ölçüde keşfedilmemiş bölgelerini haritalandırmakla görevlendirilmişti ve bu keşif gezisi onları nehir boyunca yaşayan yerli uluslarla temasa geçirdi. Raoni bu dönemde Portekizce öğrendi, Brezilyalı liderlerle ilişkiler kurdu ve mirasını tanımlayacak olan yaşam boyu sürecek kampanyasını başlattı.\n\nUluslararası alanda ilk kez Jean-Pierre Dutilleux ve Luiz Carlos Saldanha tarafından yönetilen 1978 yapımı \"Raoni\" adlı belgesel sayesinde tanındı. Aktör Marlon Brando'nun seslendirdiği İngilizce versiyonu Oscar'a aday gösterildi ve küresel izleyicileri Kayapó halkıyla, atalarının topraklarını toprak gaspçılarına, kaçak avcılığa ve yasa dışı ağaç kesimine karşı savundukları mücadeleyle tanıştırdı. Uluslararası profili, müzisyen Sting'in 1987 yılında Xingu Yerli Parkı'na yaptığı ziyaret sırasında kendisiyle tanışmasının ardından daha da büyüdü.\n\nBu karşılaşma, ikilinin 1989 yılında bir düzineden fazla ülkeyi ziyaret etmesini sağlayan küresel bir kampanyaya ilham oldu. Ziyaretler sırasında dünya liderleriyle görüşen Raoni ve Sting, Amazon'un tahribatına uluslararası dikkat çekti. Britanyalı müzisyen Sting o dönemde yaptığı açıklamada, Raoni'nin kendi çocukları ve torunları için de bir savaş verdiğini belirterek ormanın yok olması durumunda her şeyin domino taşı gibi yıkılacağını ifade etmişti. Bu kampanya, 1990'lar boyunca Kayapó topraklarının geniş alanları için yasal koruma sağlanmasına yardımcı oldu.\n\nRaoni'nin aktivizmi, Brezilya'daki onlarca yıllık siyasi değişim sürecinde de devam etti. Belo Monte hidroelektrik barajının inşasına kesin bir şekilde karşı çıktı ve yerli toplulukları ile yağmur ormanlarını tehdit ettiğine inandığı politikaları sıklıkla eleştirdi. Eski Brezilya Devlet Başkanı Jair Bolsonaro, Birleşmiş Milletler Genel Kurulu'ndaki ilk konuşmasında Raoni'yi kamuoyuna açık bir şekilde hedef alarak yabancı çıkarların bir piyonu olmakla suçladı. Raoni ise Brezilya Kongresi'ndeki görünümü sırasında destekçilerinin \"Raoni'ye evet, Bolsonaro'ya hayır!\" sloganları eşliğinde bu suçlamaya yanıt vererek Bolsonaro'nun asıl lider olmadığını savundu.\n\nİlerleyen yaşına rağmen uluslararası seyahatlerine devam eden Raoni, ormansızlaşmaya karşı daha güçlü adımlar atılması çağrısında bulunmak üzere Papa Francis ve Fransa Cumhurbaşkanı Emmanuel Macron dahil olmak üzere dünya liderleriyle bir araya geldi. Onlarca yıllık savunuculuk çalışmaları geniş çaplı takdir topladı. 2020 yılında yerli topraklarını savunma ve Amazon'u koruma çabalarından ötürü Nobel Barış Ödülü'ne aday gösterildi.\n\nLuiz Inácio Lula da Silva'nın 2023 yılında Brezilya'da yeniden devlet başkanı olmasının ardından Raoni, Brasília'daki göreve başlama töreninde Lula'nın yanında yer aldı. Ancak hükümete yerli toprakları için yasal korumaları genişletmesi yönündeki baskısını sürdürdü. Sosyal medyada geniş yankı uyandıran bir mesajında devlete seslenerek toprağın sınırlandırılmasını talep etti. Aynı yıl ilerleyen dönemde NPR'ye yaptığı açıklamada, yerli toplulukları etkileyen yasalardan duyduğu derin endişeyi dile getirerek yasa koyucuların yerli halklar aleyhine çok sayıda kötü yasa çıkardığını belirtti.\n\nKendi yolculuğunun sonuna yaklaşırken bile mirasını devredecek gençlere olan inancını koruyan Raoni, mücadelesini gençlerin sürdürmesi gerektiğini ifade etti. Bütün yerli halklara öncülük ettiğini, diğer kabilelerin şefleriyle konuştuğunu ve sözlerinin kendilerine koruma sağladığını belirttiğini aktardı. Hayatı boyunca yerli haklarının savunulması için verdiği küresel mücadele ve kararlılığıyla hafızalarda yer bıraktı.",
+      "highlights": [
+        "Brezilya'nın en etkili yerli liderlerinden Kabile Şefi Raoni Metuktire 94 yaşında vefat etti.",
+        "Raoni, Amazon yağmur ormanlarının korunması ve yerli hakları mücadelesiyle uluslararası alanda tanınıyordu.",
+        "2020 yılında Amazon'u koruma çabalarından dolayı Nobel Barış Ödülü'ne aday gösterilmişti."
+      ],
+      "externalUrl": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+      "publishedAt": "2026-12-14T19:04:49.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ntvspor.net/futbol/galeri-bayern-munih-60-milyon-euroyu-gozden-cikardi-osimhen-derken-surpriz-hamle-geliyor-434795",
       "headline": "Bayern Münih 60 milyon euroyu gözden çıkardı! Osimhen derken sürpriz hamle geliyor",
@@ -3312,6 +3400,26 @@
       "externalUrl": "https://abcnews.com/International/wireStory/bank-japan-finds-tankan-report-businesses-optimistic-economy-138895198",
       "publishedAt": "2026-12-14T10:42:13.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/festive-kayakers-light-copenhagen-canals-annual-st-lucia-138899169",
+      "headline": "Festive kayakers light up Copenhagen canals for annual St. Lucia parade",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1766488373347-03f1b547792a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8RmVzdGl2ZSUyMGtheWFrZXJzJTIwbGlnaHQlMjB1cCUyMENvcGVuaGFnZW4lMjBjYW5hbHMlMjBmb3IlMjBhbm51YWwlMjBTdC4lMjBMdWNpYSUyMHBhcmFkZXxlbnwxfDB8fHwxNzk3Mjc1Nzk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Danny Chen",
+        "photographerUrl": "https://unsplash.com/@danny_chen_",
+        "unsplashUrl": "https://unsplash.com/photos/sailboats-decorated-with-christmas-lights-at-night-6NHrJS9C5_w"
+      },
+      "timeAgo": "9 sa önce",
+      "body": "Festive kayakers light up Copenhagen canals for annual St. Lucia parade Hundreds of kayakers light up Copenhagen’s canals for an alternative St. Lucia parade, bringing brightness as days shorten and temperatures drop By JAMES BROOKS Associated Press December 14, 2026, 4:46 AM Share COPENHAGEN, Denmark -- Hundreds of kayakers lit up Copenhagen’s canals on Sunday evening for an alternative take on the traditional St. Lucia parade, bringing light into darkness as the days grow shorter and temperatures plummet. Some kayakers wore Christmas hats, while others covered their watercraft with decorations and lights, as they paddled through Copenhagen’s 17th-century waterways singing carols. Lucia Day, celebrated annually on Dec. 13, honors St.…",
+      "highlights": [],
+      "externalUrl": "https://abcnews.com/International/wireStory/festive-kayakers-light-copenhagen-canals-annual-st-lucia-138899169",
+      "publishedAt": "2026-12-14T10:34:25.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
     },
@@ -22526,6 +22634,7 @@
     "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
   ]
 }
