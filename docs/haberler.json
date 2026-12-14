@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-14T19:44:35.608Z",
+  "generatedAt": "2026-12-14T19:54:50.769Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/google-antigravity-ssd-lerin-omrunu-tuketiyor-olabilir--214182",
+      "headline": "Google'ın yapay zeka aracı Antigravity, SSD'lerin ömrünü tüketiyor olabilir",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214182/1200x675google-antigravity-ssd-lerin-omrunu-tuketiyor-olabilir.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/google-antigravity-ssd-lerin-omrunu-tuketiyor-olabilir--214182"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Google'ın yapay zeka tabanlı kodlama aracı Antigravity, depolama birimlerine aşırı veri yazdığı yönündeki iddialarla teknoloji gündeminde yer buldu. Çeşitli işletim sistemlerinde tespit edildiği öne sürülen bu durumun, bazı kullanıcıların katı hal sürücülerinin (SSD) dayanıklılığını kısa süre içinde ciddi oranda azalttığı ifade ediliyor.\n\nSorunu ilk olarak gündeme taşıyan geliştiricilerden biri, Google AI Developers Forum platformunda paylaştığı analizde, uygulamanın log (günlük) dosyalarını kaydetme mekanizmasında büyük bir verimsizlik bulunduğunu kaydetti. İddiaya göre yazılım, yeni bilgileri mevcut dosyanın sonuna eklemek yerine dosyanın tamamını baştan yazıyor. Günlük dosyalarının boyutu arttıkça, bu yöntem nedeniyle oluşan gereksiz disk yazma miktarının da hızla yükseldiği belirtiliyor.\n\nİlgili incelemeyi yapan geliştiricinin 46 saatten uzun süre çalışan bir arka plan görevi sonucunda yaklaşık 1,71 GB büyüklüğünde bir günlük dosyası elde ettiği aktarıldı. Dosyaya sadece birkaç baytlık yeni veri eklendiği durumlarda bile Antigravity'nin dosyanın tamamını yeniden kaydettiği iddialar arasında yer alıyor.\n\nmacOS işletim sisteminde yapılan 10 dakikalık bir izleme sürecinde, uygulamanın yazma miktarının 1,01 TB seviyesine ulaştığı ölçüldü. Bu veri, saniyede yaklaşık 1,69 GB veri yazıldığına işaret ediyor. Yazılımın farklı süreçleri hesaplandığında toplam yazma miktarının yaklaşık 210 TB düzeyine ulaştığı bildirildi.\n\nSöz konusu problemin sadece macOS ile sınırlı kalmadığı da ifade ediliyor. Başka bir geliştirici, Linux komut satırı ortamında benzer bir uygulama davranışını bağımsız olarak yeniden gözlemledi. Yaklaşık 4 MB boyutundaki bir günlük dosyasına saniyede yalnızca iki baytlık yeni veri ilave edilmesine rağmen, programın her saniye yaklaşık 4 MB yazma faaliyeti gerçekleştirdiği tespit edildi.\n\nWindows 11 platformunda ise geçtiğimiz ekim ayında yayımlanan farklı bir inceleme, uygulamanın sohbet verilerini kaydetme süreçlerinde de benzer verimsizlikler barındırdığını göstermişti. O dönem yapılan incelemede, yazılımın günde yaklaşık 30 GB büyüklüğünde dosya yazma talebi oluşturduğu dile getirilmişti.\n\nAntigravity, son dönemde aşırı SSD yazma faaliyetleriyle anılan tek yazılım konumunda değil. Daha önce NVIDIA ve AMD ekran kartı sürücüleri, Razer markasının ses yardımcı programı ve Lenovo Legion Space yazılımı da benzer iddialar nedeniyle inceleme altına alınmıştı.\n\nKatı hal sürücüleri, klasik mekanik sabit disklerden farklı olarak NAND flash bellek teknolojisini kullanıyor. Bu bellek hücrelerinin sınırlı sayıda programlama ve silme döngüleri bulunması nedeniyle, gereksiz yazma işlemleri zamanla donanımın yıpranma sürecini hızlandırabiliyor.\n\nBununla birlikte, işletim sistemleri ya da izleme yazılımları tarafından rapor edilen yazma verilerinin tamamının doğrudan fiziksel NAND belleğe yazılan verileri ifade etmediği biliniyor. SSD denetleyicisinin uyguladığı önbellekleme, veri birleştirme ve aşınma dengeleme gibi teknolojiler sayesinde yazılım katmanındaki yazma hacmi ile fiziksel bellek yazma hacmi birbirinden farklı olabiliyor.\n\nMevcut bellek piyasasında SSD fiyatlarının yüksek seyretmesi, bu tür donanım aşınma sorunlarını kullanıcılar açısından daha da kritik hale getiriyor. Antigravity yazılımını kullanan geliştiricilerin katı hal sürücülerinin sağlık durumlarını yakından izlemeleri ve yoğun yazma yapan arka plan görevlerini kontrolsüz biçimde çalıştırmaktan kaçınmaları tavsiye ediliyor.",
+      "highlights": [
+        "Antigravity'nin günlük dosyalarını kaydederken dosyanın tamamını yeniden yazdığı öne sürüldü.",
+        "macOS üzerinde yapılan izlemede toplam yazma miktarının yaklaşık 210 TB'a ulaştığı bildirildi.",
+        "Benzer sorunların Linux ve Windows 11 platformlarında da görüldüğü ifade edildi."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/google-antigravity-ssd-lerin-omrunu-tuketiyor-olabilir--214182",
+      "publishedAt": "2026-12-14T19:53:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/turkiye/baraj-doluluk-oranlari-14-aralik-istanbul-ankara-izmir-bursa-barajlarinda-son-durum-ne-omerli-elmali-darlik-baraji-doluluk-oranlari-2026-3506991",
       "headline": "BARAJ DOLULUK ORANLARI 14 ARALIK: İstanbul, Ankara, İzmir, Bursa Barajlarında Son Durum Ne? Ömerli, Elmalı, Darlık Barajı Doluluk Oranları 2026",
@@ -22,6 +46,46 @@
       "externalUrl": "https://www.cnnturk.com/turkiye/baraj-doluluk-oranlari-14-aralik-istanbul-ankara-izmir-bursa-barajlarinda-son-durum-ne-omerli-elmali-darlik-baraji-doluluk-oranlari-2026-3506991",
       "publishedAt": "2026-12-14T19:46:15.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/dunya/son-dakika-cumhurbaskani-erdogan-g-20-zirvesi-nde-konusuyor-3934963",
+      "headline": "Cumhurbaşkanı Erdoğan G-20 Zirvesi'nde konuştu",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/14/ver1797277457/3934963/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/dunya/son-dakika-cumhurbaskani-erdogan-g-20-zirvesi-nde-konusuyor-3934963"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Haberler Dünya Cumhurbaşkanı Erdoğan: Korumacı tutumlar küresel dengesizlikleri derinleştiriyor Cumhurbaşkanı Erdoğan: Korumacı tutumlar küresel dengesizlikleri derinleştiriyor Cumhurbaşkanı Recep Tayyip Erdoğan, Miami'de düzenlenen G20 Liderler Zirvesi'nde küresel ekonomi, ticaret ve büyümeye ilişkin önemli mesajlar verdi. Korumacı politikaların uzun vadede küresel dengesizlikleri derinleştireceğini vurgulayan Cumhurbaşkanı Erdoğan, Türkiye ekonomisinin son 25 çeyrektir büyümesini sürdürdüğünü belirtti. Cumhurbaşkanı Erdoğan, Avrupa Birliği'nin \"Made in EU\" yaklaşımına da değindi Habertürk Giriş: 14 Aralık 2026 - 22:29 Güncelleme: 14 Aralık 2026 - 22:47 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/dunya/son-dakika-cumhurbaskani-erdogan-g-20-zirvesi-nde-konusuyor-3934963",
+      "publishedAt": "2026-12-14T19:43:45.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-dusan-vlahovic-saniye-dusunmedi-transfer-sorusuna-jet-yanit-geldi-434802",
+      "headline": "Dusan Vlahovic saniye düşünmedi: Transfer sorusuna jet yanıt geldi",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/CardDestop__Left__615x345-Recovered-625506.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-dusan-vlahovic-saniye-dusunmedi-transfer-sorusuna-jet-yanit-geldi-434802"
+      },
+      "timeAgo": "13 dk önce",
+      "body": "Beşiktaş, Süper Lig'de 15. haftanın kapanış maçında Gaziantep FK'ya konuk oldu. Maça sonradan dahil olan Oh'un kısa sürede bulduğu iki golle Beşiktaş maçı 3-1 kazandı. Maçın ardından Beşiktaş oyuncuları mücadeleyi değerlendirdi. Galibiyette büyük rol oynayan Oh; “Son maç kötü bir galibiyet aldık, üzgündük ama bugün iyi oynadık. Hak ettiğimiz bir galibiyet. Gollerim için mutluyum. Türkçe öğrenmeye çalışıyorum, benim için keyif verici. Emirhan bana hep kötü kelimeler öğretiyor. Türkçeyi güzel konuşabilmek istiyorum.” dedi. Beşiktaş forveti açıklamasında; “Her zaman hazır olmam gerekiyor. Beşiktaş için gol atmam gerekiyor. Bu sene geçtiğimiz sezondan çok daha farklı olacak. İyiyiz ve daha iyiye gidiyoruz.” ifadelerini kullandı. VLAHOVIC'TEN…",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-dusan-vlahovic-saniye-dusunmedi-transfer-sorusuna-jet-yanit-geldi-434802",
+      "publishedAt": "2026-12-14T19:41:37.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3810,6 +3874,46 @@
       "highlights": [],
       "externalUrl": "https://abcnews.com/International/wireStory/former-canadian-prime-minister-paul-martin-dies-88-138891988",
       "publishedAt": "2026-12-14T08:50:14.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "headline": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8dae/live/eba34030-f78d-11f1-9763-ff4dc6fa8c92.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "12 sa önce",
+      "body": "Image source, Getty Images Image caption, IndiGo said its systems had been restored and it was working to stabilise operations By Cherylann Mollan Reporting from Mumbai Published 14 December 2026, 07:54 GMT More than 280 flights operated by India's largest airline IndiGo have been cancelled after an outage affected Microsoft's cloud computing platform, Azure. Passengers across India have been affected with those in capital Delhi and financial hub Mumbai being the worst hit. The disruption comes during the busy year-end holiday season which sees high traffic. India's civil aviation ministry said around 12% of IndiGo's scheduled flights for Monday had been cancelled and it was working with the airline and airports to minimise disruptions.…",
+      "highlights": [],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T07:54:07.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.rfi.fr/en/france/20261214-macron-returns-to-saint-martin-nine-years-after-devastation-of-hurricane-irma",
+      "headline": "Macron returns to Saint-Martin nine years after devastation of Hurricane Irma",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/02db7724-f791-11f1-8f12-2733bb4eb9ba/w:1024/p:16x9/AFP-20261213-E2EF39W-v2-HighRes-FrancePoliticsSaintMartinMacron.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/france/20261214-macron-returns-to-saint-martin-nine-years-after-devastation-of-hurricane-irma"
+      },
+      "timeAgo": "12 sa önce",
+      "body": "FRENCH OVERSEAS TERRITORIES Macron returns to Saint-Martin nine years after devastation of Hurricane Irma French President Emmanuel Macron wrapped up his farewell tour of the French Caribbean on Sunday with a visit to Saint-Martin, inaugurating a new secondary school that stands as a symbol of the island’s recovery nine years after the devastation wrought by Hurricane Irma. Add RFI to your favorites on Google to see RFI content appear first in your search results. Issued on: 14/12/2026 - 08:53 2 min Reading time France's President Emmanuel Macron waves as he gets into his vehicle after touring the town of Marigot in Saint-Martin on 13 December 2026. AFP - LUDOVIC MARIN By: RFI Advertising Read more Macron officially inaugurated the…",
+      "highlights": [],
+      "externalUrl": "https://www.rfi.fr/en/france/20261214-macron-returns-to-saint-martin-nine-years-after-devastation-of-hurricane-irma",
+      "publishedAt": "2026-12-14T07:53:27.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
@@ -23007,6 +23111,7 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-    "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss"
+    "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss"
   ]
 }
