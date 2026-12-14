@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-14T17:07:05.062Z",
+  "generatedAt": "2026-12-14T17:14:50.503Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/ekonomi/son-dakika-bakan-kurum-acikladi-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor-7721719",
+      "headline": "Bakan Kurum açıkladı: Deprem bölgesinde indirimli ödeme için süre uzatılıyor",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b202307f90bdab6f5c46702.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/ekonomi/son-dakika-bakan-kurum-acikladi-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor-7721719"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, TBMM Genel Kurulu'nda gerçekleştirilen 2027 Bütçe Görüşmeleri sırasında deprem bölgesindeki ödemelere ilişkin açıklamalarda bulundu.\n\nBakan Kurum, Genel Kurul'da yaptığı konuşmada, afetzede vatandaşlardan gelen talepler doğrultusunda hareket ettiklerini belirtti.\n\nAfetzede vatandaşların isteği üzerine indirimli ödeme süresinin uzatılması amacıyla bir çalışma gerçekleştirdiklerini ifade eden Kurum, konuyla ilgili hazırlanan kanun maddesinin Meclis'e gönderildiğini bildirdi.\n\nKurum, hazırlanan düzenlemenin parlamentonun desteğiyle hayata geçirileceğini kaydetti.",
+      "highlights": [
+        "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum indirimli ödeme süresinin uzatılacağını açıkladı.",
+        "Afetzede vatandaşların talebi doğrultusunda hazırlanan kanun maddesi Meclis'e gönderildi.",
+        "Açıklama 2027 Bütçe Görüşmeleri kapsamında TBMM Genel Kurulu'nda yapıldı."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/ekonomi/son-dakika-bakan-kurum-acikladi-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor-7721719",
+      "additionalSources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-kurum-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor-966530.html"
+        }
+      ],
+      "publishedAt": "2026-12-14T17:10:51.000Z",
+      "category": "Ekonomi",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-ile-rafineriler-konusunda-calismayi-dort-gozle-bekliyoruz/4158676",
+      "headline": "ABD Başkanı Trump: Çin ile rafineriler konusunda çalışmayı dört gözle bekliyoruz",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/14/thumbs_b_c_a05f9623a9616f7666e41bbcb673eec3.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-ile-rafineriler-konusunda-calismayi-dort-gozle-bekliyoruz/4158676"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "ABD Başkanı Donald Trump, Çin ile petrol rafinerileri konusunda işbirliği yapmayı hedeflediklerini ve ABD petrolünün Çin’e gönderilerek burada rafine edilmesine yönelik bir anlaşma üzerinde çalıştıklarını açıkladı.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-ile-rafineriler-konusunda-calismayi-dort-gozle-bekliyoruz/4158676",
+      "publishedAt": "2026-12-14T17:07:26.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/denizlerde-firtina-uyarisi-meteoroloji-saat-verdi-7721718",
       "headline": "Meteoroloji'den denizler için fırtına uyarısı: Saat verilerek duyuruldu",
@@ -64,6 +114,30 @@
       "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/japans-defense-chief-opens-probe-army-officers-death-138909093",
+      "headline": "Japan's Defense Minister Opens Probe Into Army Lieutenant’s Death After Suspected Hazing",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1588450248442-1c8357368dba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8bWlsaXRhcnklMjB0cmFpbmluZ3xlbnwxfDB8fHwxNzk3MjY4NDg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Simon Infanger",
+        "photographerUrl": "https://unsplash.com/@photosimon",
+        "unsplashUrl": "https://unsplash.com/photos/man-in-green-and-brown-camouflage-uniform-holding-black-rifle--_02VOYclsY"
+      },
+      "timeAgo": "17 dk önce",
+      "body": "Tokyo – Japan’s defense minister, Shinjiro Koizumi, announced on Monday that an independent investigation will be launched into the death of an army lieutenant who participated in an unofficial off‑base training exercise that may have involved hazing. The lieutenant died two days after a training session that took place from September 19 to 22 in the mountains of Matsumoto, a city in central Japan.\n\nAccording to the defense ministry, the training was organized by a former member of the Self‑Defense Forces. Several service members attended the exercise, which was held outside the official military base. The incident was reported to Koizumi and the army chief on September 25, the day after the lieutenant’s death, but it was not made public until media outlets reported it earlier this month.\n\nKoizumi said the delay in disclosure was intended to avoid interfering with a police investigation and to show consideration for the family. The postponed announcement sparked speculation of a cover‑up, a claim the minister denied. He emphasized that the investigation would seek to determine whether anyone else is being forced to participate in similar training or is suffering abuse without being able to speak up.\n\nThe lieutenant’s family met with Koizumi on Friday and requested a full investigation to ascertain if other soldiers are experiencing abuse and to prevent further loss of life. The family expressed that the lieutenant had participated in similar trainings several times in the past and had suffered a fracture last year.\n\nJapanese media, citing authorities, reported that the former service member and several other soldiers acted as instructors during the training. They allegedly assaulted the lieutenant with bamboo swords and whips, leaving his body covered with bruises and cuts. The lieutenant reportedly told other participants that he was unwell, but he was not taken to a hospital. He died after returning to Aomori, according to media reports.\n\nThe investigation comes four years after a ministry‑wide inquiry launched in response to a high‑profile sexual harassment case that uncovered widespread cover‑ups and a reluctance among supervisors to address such incidents. In the 2023 results, about 80 % of more than 1,300 reported cases involved abuse of power.\n\nKoizumi addressed service members on Monday, stating, “My heart is torn by the loss of a young service member with an aspiration to defend the country. I shared the family's concern with the maximum sense of crisis.” He reiterated that the independent probe is effective immediately and aims to get to the bottom of the case.\n\nThe incident is a blow to Japan’s understaffed military, which is actively seeking to attract new recruits as the country accelerates its military buildup amid growing regional tensions. The alleged brutality highlights the challenges the Self‑Defense Forces face in maintaining discipline and protecting the welfare of its personnel.\n\nThe defense ministry has not yet released details about the scope of the investigation or whether any personnel will be charged. Koizumi’s announcement signals a renewed focus on addressing hazing and abuse within the ranks, a concern that has resurfaced in recent years.\n\nThe lieutenant’s death and the subsequent investigation underscore the need for transparent oversight and robust mechanisms to prevent abuse in the military. The defense ministry’s commitment to an independent probe reflects an effort to restore confidence among service members and the public.\n\nAs the investigation unfolds, the Japanese government will likely review its training protocols and disciplinary procedures to ensure that such incidents do not recur. The outcome of the probe may also influence future policies on recruitment and retention within the Self‑Defense Forces.\n\nThe incident has drawn international attention, with observers noting that Japan’s military reforms and increased defense spending are occurring alongside concerns about the treatment of soldiers. The defense minister’s decision to open an independent inquiry may be seen as a step toward aligning Japan’s military practices with international standards of conduct and human rights.\n\nThe investigation will also examine whether the training was authorized by higher command and whether the instructors had the authority to conduct such exercises. The defense ministry has pledged to cooperate fully with the police investigation and to provide any necessary information.\n\nThe lieutenant’s family has expressed hope that the investigation will bring closure and prevent future tragedies. They have called for a thorough review of training practices and for stronger safeguards against hazing and abuse.\n\nThe defense ministry’s announcement comes at a time when Japan is facing increasing security challenges in the region. Ensuring the safety and well-being of its soldiers is essential for maintaining morale and operational effectiveness.\n\nThe investigation’s findings will likely be closely monitored by both domestic and international observers, as they may have implications for Japan’s military reputation and its commitment to upholding the rights and dignity of its service members.\n\nThe defense ministry’s decision to launch an independent probe reflects a broader trend of increased scrutiny of military conduct in Japan, following several high‑profile incidents in recent years. The outcome of this investigation may set a precedent for how similar cases are handled in the future.\n\nThe lieutenant’s death and the subsequent investigation serve as a stark reminder of the importance of safeguarding the welfare of soldiers and ensuring that training practices do not compromise their health and safety.\n\nThe defense ministry’s commitment to transparency and accountability will be crucial in restoring trust among service members and the public as Japan continues to navigate its evolving security landscape.",
+      "highlights": [
+        "Defense Minister Shinjiro Koizumi announced an investigation into the death of an army lieutenant after suspected hazing during an unofficial training exercise.",
+        "The lieutenant died two days after a training session in Matsumoto’s mountains, where he was reportedly assaulted with bamboo swords and whips.",
+        "The investigation is part of a broader effort to address abuse of power within Japan’s Self‑Defense Forces, following a 2023 inquiry that found widespread misconduct."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/japans-defense-chief-opens-probe-army-officers-death-138909093",
+      "publishedAt": "2026-12-14T16:57:15.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.yenisafak.com/gundem/amasyada-tavuk-doner-kabusu-10-lise-ogrencisi-hastanelik-oldu-4882915",
@@ -212,6 +286,26 @@
       "externalUrl": "https://www.aa.com.tr/tr/kultur/anadolunun-kadim-mutfak-kulturu-kapsamli-bir-calismayla-ele-alindi/4158630",
       "publishedAt": "2026-12-14T16:31:24.000Z",
       "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bloomberght.com/abd-de-2-milyon-cocuga-spacex-hisse-bagisi-3797661",
+      "headline": "ABD'de 2 milyon çocuğa SpaceX hisse bağışı",
+      "source": "Bloomberg HT",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
+      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/14/ver1797265910/3797661/jpg/320x180",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Bloomberg HT",
+        "sourceUrl": "https://www.bloomberght.com/abd-de-2-milyon-cocuga-spacex-hisse-bagisi-3797661"
+      },
+      "timeAgo": "44 dk önce",
+      "body": "Bloomberg HT Haberler ABD'de 2 milyon çocuğa SpaceX hisse bağışı ABD'de 2 milyon çocuğa SpaceX hisse bağışı SpaceX Başkanı Gwynne Shotwell ve eşi Robert Shotwell'in bağışladığı SpaceX hisseleri, ABD'de yaklaşık 2 milyon çocuğun Trump Hesapları'na yatırıldı. Bağış, ortalama hane halkı gelirinin altında gelire sahip bölgelerde yaşayan 11-17 yaşlarındaki çocukları kapsıyor. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 14 Aralık 2026, 19:32 Güncelleme : 14 Aralık 2026, 19:32 ABD'de yaklaşık 2 milyon çocuğun \"Trump Hesapları\"na, SpaceX Başkanı ve Operasyonlardan Sorumlu Üst Yöneticisi Gwynne Shotwell ile eşi Robert Shotwell'in bağışladığı SpaceX hisseleri aktarıldı. ABD Hazine Bakanlığı, Shotwell çiftinin bağışladığı…",
+      "highlights": [],
+      "externalUrl": "https://www.bloomberght.com/abd-de-2-milyon-cocuga-spacex-hisse-bagisi-3797661",
+      "publishedAt": "2026-12-14T16:31:05.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -1189,6 +1283,28 @@
       "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
+      "headline": "War in Ukraine: The underground battle inside abandoned gas pipelines",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/4136451c-f7cd-11f1-813b-2733bb4eb9ba/w:1024/p:16x9/EN-20261214-140620-140852-CS-01.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines"
+      },
+      "videoEmbedUrl": "https://embed.france24.com/en/video/EDD8954F-E2CB-4277-BEE3-9DE1630EFDAE",
+      "videoEmbedAttemptedAt": "2026-12-14T17:14:49.336Z",
+      "timeAgo": "2 sa önce",
+      "body": "To display this content from YouTube, you must enable advertisement tracking and audience measurement. Accept Manage my choices One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site. Try again Cover image: © France 24 02:31 Video content Video War in Ukraine: The underground battle inside abandoned gas pipelines Issued on: 14/12/2026 - 15:52 Share As drone warfare makes movement above ground increasingly dangerous, Ukrainian and Russian forces are fighting deep underground in abandoned gas pipelines near the eastern city of Kupiansk. Ukrainian soldiers describe spending weeks crawling through the narrow tunnels, facing harsh conditions and the…",
+      "highlights": [],
+      "externalUrl": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
+      "publishedAt": "2026-12-14T14:52:15.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://medyascope.tv/2026/12/14/kadir-inanir-yesilcamin-otesinde-bir-hayat-filmleri-fikirleri-ve-mucadelesi/",
@@ -21125,77 +21241,6 @@
       "category": "Gündem",
       "isBreaking": true,
       "lang": "tr"
-    },
-    {
-      "id": "https://shiftdelete.net/porsche-geri-cagirma-panamera-911-hava-yastigi",
-      "headline": "Porsche 14 bin aracı geri çağırıyor",
-      "source": "ShiftDelete",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
-      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/07/porsche-panamera-geri-cagirma-kapak-0712.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "ShiftDelete",
-        "sourceUrl": "https://shiftdelete.net/porsche-geri-cagirma-panamera-911-hava-yastigi"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "Porsche, direksiyonu hatalı monte edilen Panamera ve 911 modellerini kapsayan bir geri çağırma kararı aldı.\n\nAlınan bu kararın temelinde, araçlarda sıkışan bir kablonun yer aldığı belirtiliyor.\n\nSöz konusu kablo arızasının, sürücü hava yastığının herhangi bir kaza meydana gelmeden açılmasına yol açabileceği ifade edildi.",
-      "highlights": [
-        "Direksiyonu hatalı monte edilen Panamera ve 911 modelleri geri çağrılıyor",
-        "Sıkışan bir kablo sürücü hava yastığının kaza olmadan açılmasına neden olabiliyor"
-      ],
-      "externalUrl": "https://shiftdelete.net/porsche-geri-cagirma-panamera-911-hava-yastigi",
-      "publishedAt": "2026-12-07T17:11:48.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "17 dk önce",
-      "body": "Belgium’s high‑tech Haren prison, located on the outskirts of Brussels, witnessed a dramatic escape this Sunday when convicted murderer Jessica Lancini slipped out of custody by swapping clothes with her teenage daughter during a visit.\n\nLancini, a former psychiatrist, was serving a 30‑year sentence for the 2019 murder of her ex‑husband. She was visited by her partner and two daughters at the facility, which is known for its advanced security measures. According to reports, the visit was unsupervised, allowing Lancini to exchange her prison uniform with that of her eldest daughter, who was 15 at the time.\n\nAfter the clothing swap, Lancini walked out of the prison with other family members, leaving her daughter behind. The 15‑year‑old is now being questioned by authorities over her mother’s escape. Lancini remains at large, and if apprehended she could face an additional three‑year sentence for the offence of escape, a charge that was added to the Belgian penal code earlier this year.\n\nA spokesperson for Belgium’s prison service described the escape as “meticulously planned” and noted that the prisoner and her child “looked very similar.” The statement also implied that the lack of adequate supervision during the visit contributed to the breach.\n\nLast week, Lancini’s appeal against her murder conviction was rejected, reaffirming her 30‑year sentence. Earlier this year, she was convicted for the fatal stabbing of her ex‑husband in 2019. Reports also mention that Lancini’s mother, Élisabeth Simaz, had lured the victim into a trap and received a 14‑year sentence for manslaughter.\n\nThe prison staff union has criticized the incident, claiming that the escape would not have occurred if there had been more personnel on duty and less reliance on automation. The union’s remarks highlight concerns about the balance between technological security and human oversight in modern correctional facilities.\n\nIn response, Belgium’s Justice Ministry has ordered an investigation into the circumstances surrounding the escape. Officials are examining the protocols for family visits, the level of supervision, and the role of automated systems in preventing such incidents.\n\nThe incident has drawn international attention to the challenges of securing high‑tech prisons while maintaining humane visitation policies. Experts argue that while technology can enhance safety, it must be complemented by adequate staffing and rigorous procedural checks.\n\nLancini’s escape also raises questions about the legal framework for escape offenses in Belgium. The new penalty of up to three years for escape reflects a legislative effort to deter such breaches, but its effectiveness remains to be seen.\n\nAs the investigation proceeds, authorities are also monitoring the 15‑year‑old daughter, who is now a suspect in the escape. The case underscores the complex interplay between familial bonds, legal obligations, and prison security in contemporary criminal justice systems.",
-      "highlights": [
-        "Jessica Lancini swapped clothes with her daughter to escape from Haren prison",
-        "The escape was described as “meticulously planned” by prison officials",
-        "Lancini faces an additional three‑year sentence if caught for the escape"
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T17:08:23.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "headline": "Eski Güney Afrika Futbol Yıldızı Johannesburg’da Katledildi",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d63/live/99961960-f25c-11f1-96a0-edd3735fea89.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "Güney Afrika’nın ulusal futbol takımı Bafana Bafana’nın eski orta saha oyuncusu Thando Mngomeni, 44 yaşında, Johannesburg’da katledildi. Yerel polis, Mngomeni’nin Pazartesi öğleden sonra bir sokakta çıplak ve bıçak yaralarıyla bulunduğunu bildirdi. Olay, Mngomeni’nin Pazar gecesi evini terk edip bir arkadaşını ziyaret etmek üzere yola çıkıp geri dönmemesi üzerine, eşinin ulaşamadığı için alarm vermesiyle ortaya çıktı.\n\nPolis, olayla ilgili soruşturmanın devam ettiğini ve kimliğinin belirlenmesiyle birlikte olayın çevresini ortaya çıkarmaya çalıştığını açıkladı. Henüz tutuklama yapılmadı. Güney Afrika, dünya genelinde en yüksek cinayet oranlarından birine sahip; son istatistiklere göre günlük yaklaşık 60 cinayet rapor ediliyor.\n\nMngomeni, Bafana Bafana’da orta saha olarak görev yaptıktan sonra Mamelodi Sundowns ve Bidvest Wits gibi yerel kulüplerde de forma giydi. Polis açıklamasında, “Olayın çevresi ve sorumluların kimliği araştırılıyor” ifadeleri yer aldı.\n\nBu ölüm, iki yıl önce futbol dünyasında yaşanan bir başka yüksek profilli cinayetin ardından geldi. 2024 yılında Kaizer Chiefs oyuncusu Luke Fleurs, Johannesburg’da bir araç kaçırma sırasında silahlı saldırganlar tarafından vurularak öldürüldü. Fleurs, araçtan çıkması için zorlandığında üst göğüs bölgesine ateş edildi. Olayla ilgili altı kişi tutuklandı.\n\n2014 yılında ise Bafana Bafana kaptanı Senzo Meyiwa, Johannesburg’ın güneyinde, Vosloorus bölgesinde bir evdeki soygun sırasında vurularak hayatını kaybetti.\n\nGüney Afrika’da kadınlara yönelik şiddetin azaltılması için çalışan erkeklerin de rolü olduğu vurgulanırken, Uganda’da bir futbol kaptanının sokak çetesi saldırısında öldürülmesi gibi olaylar da gündeme geldi.\n\nBBC Afrika’nın haber portalı, bu tür olayların ardından güvenlik ve toplumsal sorumluluk konularında farkındalık yaratmayı amaçlıyor. Sosyal medya üzerinden takipçilerine güncel haberleri sunmaya devam ediyor.\n\nBu olay, Güney Afrika’nın yüksek suç oranları ve sporcuların güvenliği konusundaki endişeleri yeniden gündeme taşıdı.",
-      "highlights": [
-        "Thando Mngomeni, 44, Johannesburg’da bıçak yaralarıyla bulundu",
-        "Polis soruşturma devam ediyor, tutuklama yapılmadı",
-        "Güney Afrika’da günlük yaklaşık 60 cinayet rapor ediliyor"
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T17:06:58.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -21589,6 +21634,7 @@
     "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
     "https://www.aa.com.tr/tr/gundem/meteorolojiden-denizlerde-firtina-uyarisi/4158660",
-    "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss"
+    "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss"
   ]
 }
