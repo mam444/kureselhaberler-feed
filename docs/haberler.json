@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-14T16:54:48.832Z",
+  "generatedAt": "2026-12-14T17:07:05.062Z",
   "articles": [
+    {
+      "id": "https://www.milliyet.com.tr/gundem/denizlerde-firtina-uyarisi-meteoroloji-saat-verdi-7721718",
+      "headline": "Meteoroloji'den denizler için fırtına uyarısı: Saat verilerek duyuruldu",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b20212b1f0ca03add048e4a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/denizlerde-firtina-uyarisi-meteoroloji-saat-verdi-7721718"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Meteoroloji Genel Müdürlüğü tarafından yapılan son değerlendirmelere göre, denizlerde fırtına bekleniyor. Yapılan resmi açıklamada, yurdun çeşitli deniz bölgelerinde etkili olması öngörülen olumsuz hava koşullarına karşı uyarıda bulunuldu.\n\nKuzey Ege bölgesi için paylaşılan bilgilere göre, rüzgarın yarın öğle saatlerinden itibaren kuzey ve kuzeydoğu yönlerden esmeye başlayacağı tahmin ediliyor. Bu bölgede fırtınanın 6 ila 8 kuvvetinde olacağı öngörülüyor.\n\nKuzey Ege'deki bu fırtınanın etkisini ne zaman kaybedeceğine dair de saat verildi. Açıklamaya göre olumsuz hava şartlarının çarşamba günü öğle saatlerinde sona ermesi bekleniyor.\n\nGüney Ege'nin kuzey kesimleri de fırtına uyarıları yapılan alanlar arasında yer aldı. Bu kesimde rüzgarın yarın akşam saatlerinden itibaren kuzey ve kuzeydoğu yönlerden 6 ila 8 kuvvetinde fırtına şeklinde eseceği tahmin ediliyor.\n\nGüney Ege'nin kuzeyinde görülecek fırtınanın bitiş zamanı olarak çarşamba günü gece saatleri işaret edildi. Meteorolojik tahminlere göre fırtına bu saatlerde etkisini yitirecek.\n\nDoğu Akdeniz'de de rüzgarın fırtına seviyesine çıkması bekleniyor. Bölgede rüzgarın yarın öğle saatlerinden itibaren doğu ve güneydoğu yönlerden, batı kesimlerinde ise kuzeydoğu yönlerden 6 ila 8 kuvvetinde eseceği tahmin ediliyor.\n\nDoğu Akdeniz'deki fırtınanın diğer bölgelere kıyasla daha kısa sürmesi öngörülüyor. Yapılan açıklamaya göre bu alandaki fırtınanın aynı günün gece saatlerinde etkisini kaybetmesi bekleniyor.",
+      "highlights": [
+        "Kuzey Ege'de yarın öğleden sonra fırtına bekleniyor ve çarşamba öğle saatlerinde etkisini kaybetmesi öngörülüyor.",
+        "Güney Ege'nin kuzeyinde rüzgar yarın akşam saatlerinden itibaren fırtınaya dönüşecek ve çarşamba gecesi bitecek.",
+        "Doğu Akdeniz'de yarın öğle saatlerinde başlayacak fırtınanın aynı gün gece saatlerinde etkisini yitirmesi bekleniyor."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/denizlerde-firtina-uyarisi-meteoroloji-saat-verdi-7721718",
+      "publishedAt": "2026-12-14T17:02:51.000Z",
+      "category": "Yaşam",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://shiftdelete.net/openai-yapay-zeka-cihazi-ozellikleri-sizdi",
+      "headline": "OpenAI yapay zeka cihazının özellikleri sızdı",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/14/openai-yapay-zeka-cihazi-kapak-1412.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/openai-yapay-zeka-cihazi-ozellikleri-sizdi"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Sızan listeye göre OpenAI'ın ilk cihazı kameralı, ekransız ve halka biçimli bir akıllı hoparlör. Şirket ise cihazın ilk tanıtımını 2027'ye bıraktı.",
+      "highlights": [],
+      "externalUrl": "https://shiftdelete.net/openai-yapay-zeka-cihazi-ozellikleri-sizdi",
+      "publishedAt": "2026-12-14T17:02:19.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://tr.euronews.com/2026/12/14/anthropic-openai-ve-xai-legislatureiqya-gore-parlamentolarda-en-cok-anilan-yapay-zeka-sirk",
+      "headline": "Anthropic, OpenAI ve xAI: LegislatureIQ'ya göre parlamentolarda en çok anılan yapay zeka şirketleri",
+      "source": "Euronews",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
+      "imageUrl": "https://images.unsplash.com/photo-1562408590-e32931084e23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8dGVjaG5vbG9neSUyMGNvbXB1dGVyJTIwY2hpcHxlbnwxfDB8fHwxNzk3MjY4MDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Umberto",
+        "photographerUrl": "https://unsplash.com/@umby",
+        "unsplashUrl": "https://unsplash.com/photos/blue-circuit-board-jXd2FSvcRr8"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "By&nbsp Servet Yanatma Yayınlanma Tarihi 14 Aralık 2026 - 18:00 GMT+1 Paylaş Facebook Twitter Flipboard Linkedin Send Bluesky Telegram Threads Whatsapp Bir yıllık parlamento tutanakları, milletvekillerinin aynı yapay zeka şirketlerinden söz etmediğini gösteriyor. Her meclisin referans şirketi var ve bu şirkete dair anlatı başkentten başkente değişiyor. Milletvekilleri yapay zeka şirketlerini tartıştığında, üç ABD şirketi öne çıkıyor. LegislatureIQ'nun analizine göre Anthropic, OpenAI ve Elon Musk'ın xAI şirketi, Avrupa'daki ve ötesindeki parlamentolarda yapay zeka şirketlerine yapılan atıfların çoğunu oluşturuyor. REKLAM REKLAM Ancak her parlamentonun odağı farklı. İrlanda'da tartışmalar neredeyse tamamen xAI'nin sohbet botu Grok etrafında…",
+      "highlights": [],
+      "externalUrl": "https://tr.euronews.com/2026/12/14/anthropic-openai-ve-xai-legislatureiqya-gore-parlamentolarda-en-cok-anilan-yapay-zeka-sirk",
+      "publishedAt": "2026-12-14T17:00:12.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.yenisafak.com/gundem/amasyada-tavuk-doner-kabusu-10-lise-ogrencisi-hastanelik-oldu-4882915",
       "headline": "Amasya'da tavuk döner kabusu: 10 lise öğrencisi hastanelik oldu",
@@ -1907,6 +1971,73 @@
       "highlights": [],
       "externalUrl": "https://www.rfi.fr/en/france/20261214-new-caledonia-s-independence-movement-backs-m%C3%A9lenchon-for-president-2027",
       "publishedAt": "2026-12-14T12:11:07.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.rfi.fr/en/sports/20261214-sundowns-boss-cardoso-calls-on-squad-to-relish-psg-test-at-intercontinental-cup-south-africa-qatar-football",
+      "headline": "Mamelodi Sundowns başkanı Miguel Cardoso, Qatar’da düzenlenecek Fifa Intercontinental Cup finalinde Paris Saint‑Germain (PSG) ile karşılaşacak kadrosuna, ‘inferiority…",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/840a0f7e-f7b2-11f1-bb79-2733bb4eb9ba/w:1024/p:16x9/miguel-cardoso.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/sports/20261214-sundowns-boss-cardoso-calls-on-squad-to-relish-psg-test-at-intercontinental-cup-south-africa-qatar-football"
+      },
+      "timeAgo": "5 sa önce",
+      "body": "Mamelodi Sundowns başkanı Miguel Cardoso, Qatar’da düzenlenecek Fifa Intercontinental Cup finalinde Paris Saint‑Germain (PSG) ile karşılaşacak kadrosuna, ‘inferiority complex’’leri bir kenara bırakıp Avrupa şampiyonunu karşılamanın zorluğunu kucaklamalarını istedi. Cardoso, 54 yaşında, 2024 yılının Aralık ayında Süper Lig takımıyla birlikte beş kupa kazanan bir yönetici olarak, bu geceki maçta takımının ilk Afrika takımı olarak turnuvayı kazanma şansını değerlendirmesi gerektiğini belirtti.\n\nCardoso, “Oyunla alçakgönüllülükle yaklaşacağız” diyerek, Sundowns’un PSG’yi yenme hedefinin aynı zamanda adil bir mücadeleyle her bir metreyi savunmak olduğunu vurguladı. Takım, bu hafta sonu Palmeiras’ı penaltı atışlarıyla yendi ve Fifa Challenger Cup’ı kazandı. PSG ise 2025 yılının Kasım ayında Flamengo’yu penaltı atışlarıyla mağlup ederek Intercontinental Cup’ı kazandı. PSG’nin kalecisi Matvey Safonov, penaltı atışlarında dört şut kurtararak takımını zaferle çıkardı.\n\nSundowns, Afrika‑Asya‑Pasifik Kupası ve Amerika Kupası şampiyonlarının karşılaşmasıyla oluşturulan Fifa Challenger Cup’ı kazanarak, 2026 Fifa Challenger Cup’ı da elde etti. Aynı yıl içinde MTN8 kupasını ve CAF Şampiyonlar Ligi şampiyonluğunu da kazanan takım, Cardoso’nun önderliğinde “gerçekleşmesi için yıllar gerekebilir” dedi. Oyuncuların öz güveni, kararlılığı, disiplinleri ve zekâları için takdirini dile getirerek, “Bu oyunlar ince farklarla belirlenir” diyerek takımının potansiyeline inandığını gösterdi.\n\nPSG’nin başkanı Luis Enrique, 2023 yılının Temmuz ayında Christophe Galtier’i devraldıktan sonra 12 finalden 10’unda zafer elde etti. 2025 ve 2026 yıllarında Şampiyonlar Ligi finalinde de galip gelen ekip, 2024’te yeniden yapılandırılan Intercontinental Cup’ı korumak için mücadele edecek. Enrique, “Bu turnuvada sadece sınırlı sayıda kez oynayabilirsiniz çünkü Şampiyonlar Ligi’ni kazanmanız gerekir” diyerek, PSG’nin bu geceki maçını planlamasında önemli bir faktör olduğunu belirtti.\n\nPSG’nin 2-0 galibiyeti, Vitinha’nın penaltıdan golü ve Quentin Ndjantou’nun ikinci golüyle geldi. Bu zafer, Paris FC ile oynanan Ligue 1 maçında 11 puan farkla üst sıraları korumasına yardımcı oldu. Aynı gün Marseille, Lyon’u 2-1 yenerek 34 maçlık sezonunda 8 puan farkla ikinci sıraya yükseldi. PSG, 2026 sezonunda altıncı ardışık şampiyonluk ve 15. genel şampiyonluk hedefiyle 3 Ocak’ta Lens’e karşı oynayacak.\n\nSundowns, Ahmet bin Ali Stadyumu’nda PSG ile karşılaşacak. Cardoso, “Sundowns’un bu geceki performansı, Afrika futbolunun uluslararası arenada ne kadar rekabetçi olduğunu gösterecek” diyerek, takımının bu zorlu mücadelede en iyi performansını sergilemesini bekledi.\n\nCardoso’nun sözleri, Sundowns’un PSG’yi yenme hedefiyle birleşerek, takımın hem teknik hem de psikolojik olarak hazır olduğunu gösteriyor. PSG’nin kalecisi Safonov’un penaltı atışlarındaki performansı ve Enrique’nin taktiksel planlaması, bu geceki karşılaşmayı heyecan verici kılıyor. Sundowns’un, Afrika futbolunun uluslararası arenada rekabetçi olabileceğini kanıtlamaya yönelik bu çabası, hem takım hem de taraftarlar için büyük bir motivasyon kaynağı.\n\nBu karşılaşma, hem Sundowns hem de PSG için önemli bir dönüm noktası olacak. Cardoso’nun taktiksel ve motivasyonel yaklaşımı, Sundowns’un PSG’yi yenme şansını artırırken, Enrique’nin deneyimi ve taktiksel zekâsı PSG’yi zaferle çıkarmak için kritik rol oynayacak. Her iki takım da bu geceki performanslarıyla futbol tarihine yeni bir sayfa eklemeyi hedefliyor.",
+      "highlights": [
+        "Miguel Cardoso urged Sundowns to embrace PSG challenge",
+        "PSG’s goalkeeper Matvey Safonov saved four shots in penalties",
+        "Luis Enrique’s PSG aims to retain Intercontinental Cup"
+      ],
+      "externalUrl": "https://www.rfi.fr/en/sports/20261214-sundowns-boss-cardoso-calls-on-squad-to-relish-psg-test-at-intercontinental-cup-south-africa-qatar-football",
+      "publishedAt": "2026-12-14T11:55:15.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://news.sky.com/story/british-tourist-shot-in-krakow-reveals-he-still-has-bullet-fragments-in-chest-13623701",
+      "headline": "Krakow'da Vurulan İngiliz Turist Göğsünde Kurşun Parçaları Olduğunu Açıkladı",
+      "source": "Sky News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=skynews.com",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-harry-marchant-oland_7432834.jpg?20261214110801",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sky News",
+        "sourceUrl": "https://news.sky.com/story/british-tourist-shot-in-krakow-reveals-he-still-has-bullet-fragments-in-chest-13623701"
+      },
+      "timeAgo": "6 sa önce",
+      "body": "Krakow şehrinde silahlı saldırıya uğrayan bir İngiliz vatandaşı, vücudunda yaşanan olayla ilgili dikkat çekici bir gerçeği kamuoyuyla paylaştı. Mağdur olan İngiliz turist, geçirdiği silahlı saldırı sonucunda göğsünde hâlâ kurşun parçaları bulunduğunu açıkladı. Yaşanan bu durum, Krakow'da meydana gelen olayla ilgili detayları yeniden gündeme getirdi. İngiliz turistin yaptığı bu açıklama, olayın etkilerinin hâlâ sürdüğünü ortaya koydu. Kaynaklarda yer alan bilgilere göre, turistin göğsünde kalan kurşun parçalarına dair başka bir ayrıntıya yer verilmedi.",
+      "highlights": [
+        "Krakow'da bir İngiliz turist vuruldu.",
+        "Turist, göğsünde hâlâ kurşun parçaları olduğunu açıkladı."
+      ],
+      "externalUrl": "https://news.sky.com/story/british-tourist-shot-in-krakow-reveals-he-still-has-bullet-fragments-in-chest-13623701",
+      "publishedAt": "2026-12-14T11:01:00.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "headline": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "6 sa önce",
+      "body": "Image source, Bloomberg via Getty Images Image caption, Gadi Eisenkot was appointed Israel's latest prime minister on Thursday By Basma El Atti Published 6 hours ago Morocco's King Mohammed VI has welcomed the appointment of Israel's new Prime Minister Gadi Eisenkot, noting his family's Moroccan Jewish roots. The monarch expressed hope that Eisenkot would break with his predecessor's hardline policies, which he said had \"tarnished Israel's image\", and provide a chance to ease tensions with Israel's Arab neighbours. Eisenkot has pledged to restore Israel's international standing and reaffirmed his commitment to a US-led peace plan for Gaza, although his coalition's manifesto makes no mention of a Palestinian state. The 66-year-old's parents…",
+      "highlights": [],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T10:55:44.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
@@ -21063,53 +21194,6 @@
       "externalUrl": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-07T17:06:58.000Z",
       "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
-      "headline": "Romanya, Rusya'nın Doğu Avrupa'daki NATO birliklerinin çekilmesi yönündeki taleplerini reddetti",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1553272337-6e81a51e7177?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8TkFUTyUyMHRyb29wcyUyMFJvbWFuaWF8ZW58MXwwfHx8MTc5NjY2NDMzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Daniel Balaure",
-        "photographerUrl": "https://unsplash.com/@danielbalaure",
-        "unsplashUrl": "https://unsplash.com/photos/soldiers-walking-near-trees-uqzFxklZcE4"
-      },
-      "timeAgo": "22 dk önce",
-      "body": "Romanya, Rusya'nın Doğu Avrupa'daki NATO askerlerinin çekilmesine yönelik taleplerini kabul etmediğini duyurdu. Moskova yönetimi, Ukrayna'daki savaşa ilişkin ABD aracılığıyla yürütülen müzakerelerin kapsamına daha geniş Avrupa güvenlik mimarisini de dahil etmeyi umuyor. Bu çerçevede Rusya tarafı, Doğu Avrupa'daki askeri yapılanmaya dair beklentilerini dile getirdi. Ancak Romanya cephesinden bu taleplere olumsuz yanıt geldi. Gelişmeler, Ukrayna'daki çatışmaların ardından bölgedeki güvenlik ve savunma politikaları etrafında süren diplomatik ve stratejik tartışmaların bir parçası olarak öne çıkıyor. Taraflar arasındaki bu diplomatik temaslar, Avrupa genelindeki güvenlik dengelerini ve gelecekteki müzakere süreçlerini etkileyebilecek başlıklar arasında yer alıyor.",
-      "highlights": [
-        "Romanya Rusya'nın Doğu Avrupa'daki NATO birliklerinin çekilmesi yönündeki taleplerini reddetti",
-        "Moskova Avrupa güvenlik çerçevesini ABD arabuluculuğundaki Ukrayna savaşı görüşmelerine dahil etmeyi umuyor"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
-      "publishedAt": "2026-12-07T17:03:30.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss",
-      "headline": "Tesla ve SpaceX Birleşme Görüşmeleri Değerleme Engeline Takıldı",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1782189752772-ee357d43bfad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8VGVzbGElMjBTcGFjZVglMjBtZXJnZXJ8ZW58MXwwfHx8MTc5NjY2NDkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Brecht Corbeel",
-        "photographerUrl": "https://unsplash.com/@brechtcorbeel",
-        "unsplashUrl": "https://unsplash.com/photos/white-bust-facing-screen-with-tesla-spacex-and-neuralink-text-DQhA0dIxGv0"
-      },
-      "timeAgo": "32 dk önce",
-      "body": "Tesla ile uzay taşımacılığı şirketi SpaceX arasındaki olası birleşme görüşmelerinin, değerleme konusunda yaşanan anlaşmazlıklar nedeniyle başarısızlıkla sonuçlandığı bildirildi. Bu durum, iki şirket arasında yürütülen müzakerelerin sona ermesine yol açtı.\n\nSöz konusu duyurunun ardından piyasalarda yatırımcılar arasında endişe ve sarsıntı yaşandığı ifade edildi. Yapılan açıklamalar ve gelişen süreç, piyasa oyuncularının tepkisine neden oldu.\n\nBirleşme görüşmelerinin sona erdiğinin açıklanması hisse senetlerine de yansıdı. Bu gelişmenin ardından elektrikli araç üreticisi Tesla'nın hisselerinde yüzde 12 oranında sert bir düşüş görüldü.\n\nBenzer şekilde SpaceX tarafında da değer kayıpları yaşandı. Görüşmelerin başarısızlıkla sonuçlanmasının ardından SpaceX'in değerinde de yüzde 4'e yakın bir gerileme kaydedildi.\n\nOrtaya çıkan bu tablo, iki büyük şirketin birleşme ihtimalinin ortadan kalkmasıyla birlikte piyasalardaki ilk hissedilebilir ekonomik etkileri, paylaşılan oranlar doğrultusunda gözler önüne serdi.",
-      "highlights": [
-        "Tesla ile SpaceX arasındaki birleşme görüşmeleri sona erdi",
-        "Gelişme sonrasında Tesla hisseleri yüzde 12 düştü",
-        "SpaceX hisseleri ise yaklaşık yüzde 4 değer kaybetti"
-      ],
-      "externalUrl": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss",
-      "publishedAt": "2026-12-07T17:02:49.000Z",
-      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     }
