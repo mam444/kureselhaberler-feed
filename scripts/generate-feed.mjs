@@ -7,6 +7,7 @@ import { findPhoto } from './unsplash.mjs';
 import { relatedSources } from './related-sources.mjs';
 import { sendNewArticleNotification } from './onesignal.mjs';
 import { fcmTopicForCategory, sendAndroidPush } from './fcm.mjs';
+import { notificationDeliveryWindow } from './notification-freshness.mjs';
 import { jaccardSimilarity, sourcePhraseOverlap } from './similarity.mjs';
 import { decodeHtmlEntities } from './html-text.mjs';
 import { classifyArticleCategory, isBreakingArticle } from './category.mjs';
@@ -629,7 +630,9 @@ async function main() {
     // The mobile push topics are shared across locale settings. Send only
     // Turkish output there, so an untranslated English RSS fallback never
     // appears as a Turkish notification on the default app audience.
-    const notificationArticles = rewritten.filter((article) => article.lang === 'tr');
+    const notificationArticles = rewritten.filter((article) =>
+      article.lang === 'tr' && notificationDeliveryWindow(article));
+    console.log(`[push] ${notificationArticles.length} güncel haber; ${rewritten.length - notificationArticles.length} eski veya diğer dilde haber bildirimsiz kaydedildi.`);
     const androidPushes = [
       // One global-topic alert per story. Readers who follow categories are
       // unsubscribed from the global topic by the app and receive only the

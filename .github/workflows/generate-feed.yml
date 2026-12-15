@@ -44,6 +44,9 @@ jobs:
 
       - run: npm ci
 
+      - name: Verify notification freshness and provider payloads
+        run: node --test scripts/notification-freshness.test.mjs
+
       - run: npm run generate
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -1,4 +1,5 @@
 import { notificationBodyExcerpt } from './notification-text.mjs';
+import { notificationDeliveryWindow } from './notification-freshness.mjs';
 
 const TOPIC = 'kuresel_haberler';
 const CATEGORY_TOPICS = new Map([
@@ -20,12 +21,13 @@ export function fcmTopicForCategory(category) {
 
 /** Sends one Android push to the app's FCM topic. */
 export async function sendAndroidPush(article, accessToken, projectId, topic = TOPIC) {
+  if (!notificationDeliveryWindow(article)) return;
   if (!accessToken || !projectId) {
     throw new Error('[fcm] GitHub OIDC FCM erişim belirteci yok; Android bildirimi gönderilemedi.');
   }
   const imageUrl = article.imageUrl || undefined;
   const url = `https://fcm.googleapis.com/v1/projects/${encodeURIComponent(projectId)}/messages:send`;
-  const payload = JSON.stringify({
+  const payload = {
     message: {
       topic,
       // Android displays this itself when the Flutter process is not running.
@@ -43,13 +45,14 @@ export async function sendAndroidPush(article, accessToken, projectId, topic = T
         originalSource: String(article.source || ''),
         category: String(article.category || ''),
         publishedAt: String(article.publishedAt || ''),
+        isBreaking: String(article.isBreaking === true || article.category === 'Son Dakika'),
         ...(article.externalUrl ? { externalUrl: String(article.externalUrl) } : {}),
         ...(imageUrl ? { imageUrl: String(imageUrl) } : {}),
       },
       // Wake a backgrounded Android app promptly, but don't show yesterday's
       // headline if a device reconnects after being offline for a long time.
       android: {
-        priority: 'HIGH', ttl: '86400s',
+        priority: 'HIGH',
         notification: {
           channel_id: article.isBreaking || article.category === 'Son Dakika' ? 'breaking_news' : 'general_news',
           title: article.isBreaking || article.category === 'Son Dakika' ? 'Son Dakika · Küresel Haberler' : 'Haberler · Küresel Haberler',
@@ -60,9 +63,15 @@ export async function sendAndroidPush(article, accessToken, projectId, topic = T
         },
       },
     },
-  });
+  };
 
   for (let attempt = 1; attempt <= 3; attempt++) {
+    // Recompute after backoff too: a retry must not revive an expired alert.
+    const delivery = notificationDeliveryWindow(article);
+    if (!delivery) return;
+    payload.message.android.ttl = `${delivery.ttlSeconds}s`;
+    payload.message.data.sentAt = new Date().toISOString();
+    payload.message.data.expiresAt = delivery.expiresAt;
     try {
       const response = await fetch(url, {
         method: 'POST',
@@ -70,7 +79,7 @@ export async function sendAndroidPush(article, accessToken, projectId, topic = T
           Authorization: `Bearer ${accessToken}`,
           'Content-Type': 'application/json',
         },
-        body: payload,
+        body: JSON.stringify(payload),
         signal: AbortSignal.timeout(15_000),
       });
       const body = await response.json();
