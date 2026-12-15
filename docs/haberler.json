@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-15T18:25:12.208Z",
+  "generatedAt": "2026-12-15T18:34:47.426Z",
   "articles": [
+    {
+      "id": "https://www.haberturk.com/gundem/siper-urun-2-ilk-atista-hedefi-imha-etti-3935245",
+      "headline": "İlk atışta hedefi imha etti",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797358956/3935245/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/gundem/siper-urun-2-ilk-atista-hedefi-imha-etti-3935245"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Savunma Sanayii Başkanı Haluk Görgün, yerli ve milli hava ve füze savunma sistemi SİPER Ürün-2'nin monoblok yapısıyla gerçekleştirdiği ilk dikey atışta hedefini imha ettiğini duyurdu. Görgün, sosyal medya hesabından yaptığı açıklamada, sistemin savunma sanayiinde bir ilke imza attığını bildirdi.\n\nSİPER Ürün-2 füzemizin, ilk hedefine doğru ilerlerken gerçekleştirdiği manevrayla kendisine atanan yeni hedefe yöneldiği ve bu hedefi doğrudan vuruşla önleme kabiliyetini başarıyla kanıtladığı ifade edildi.\n\nHaluk Görgün, bu gelişmeyle hava ve füze savunmasında önemli bir aşamanın daha geride bırakıldığını belirterek, Çelik Kubbe'nin uzun menzilli katmanının güçlendirildiğini ve değişken tehditlere karşı reaksiyon kapasitesinin artırıldığını kaydetti.\n\nAçıklamada, bu başarıda emeği geçen ROKETSAN, ASELSAN ve TÜBİTAK SAGE başta olmak üzere projede görev alan 1000'den fazla alt yüklenici firmanın, mühendislerin ve teknisyenlerin tebrik edildiği aktarıldı. Cumhurbaşkanı Recep Tayyip Erdoğan'ın ortaya koyduğu vizyon doğrultusunda tam bağımsız savunma sanayii hedefine yönelik çalışmaların sürdürüleceği vurgulandı.",
+      "highlights": [
+        "SİPER Ürün-2, monoblok yapısıyla gerçekleştirdiği ilk dikey atışta hedefini imha etti.",
+        "Füze, ilerlerken yaptığı manevrayla yeni hedefe yöneldi ve doğrudan vuruşla önleme kabiliyetini kanıtladı.",
+        "Gelişmeyle Çelik Kubbe'nin uzun menzilli katmanı güçlendirilerek reaksiyon kapasitesi artırıldı."
+      ],
+      "externalUrl": "https://www.haberturk.com/gundem/siper-urun-2-ilk-atista-hedefi-imha-etti-3935245",
+      "publishedAt": "2026-12-15T18:23:16.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/bakan-osman-askin-bak-burs-ve-ogrenim-kredisi-rakamlarinda-artis-yapilacak-7722489",
+      "headline": "Bakan Osman Aşkın Bak: Burs ve öğrenim kredisi rakamlarında artış yapılacak",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2184961f0ca03add04935a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/bakan-osman-askin-bak-burs-ve-ogrenim-kredisi-rakamlarinda-artis-yapilacak-7722489"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "Bakan Bak, TBMM Genel Kurulu'nda Gençlik ve Spor Bakanlığının 2027 yılı bütçesinin sunumunu yaptı. İlginizi Çekebilir Dijital Yetkinlikler ve Yapay Zeka Atölyeleri'nde 3 bin 679 faaliyet gerçekleştirdiklerini ve 72 bin 665 gencimize ulaştıklarını anlatan Bak, 2030 yılına kadar 100 bin gence ulaşmayı hedeflediklerini bildirdi. Sanayi ve Teknoloji Bakanlığıyla yürüttükleri Çalışan ve Üreten Gençler Programının ilk iki etabında, 4 milyar 381 milyon eş finansman bütçesiyle 138 projeyi desteklediklerini söyleyen Bak, bu kapsamda 20 binin üzerinde gence istihdam imkanı sağladıklarını kaydetti. Bakan Bak, gençleri İstanbul 2027 Avrupa Oyunları için gönüllülük başvurusunda bulunmaya davet etti. Gençlik merkezlerinde, yurtlarda ve sporcu yetiştirme…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/bakan-osman-askin-bak-burs-ve-ogrenim-kredisi-rakamlarinda-artis-yapilacak-7722489",
+      "publishedAt": "2026-12-15T18:21:12.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ntv.com.tr/turkiye/antalyada-yangin-faciasi-iki-cocuk-hayatini-kaybetti-1755695",
       "headline": "Antalya'da yangın faciası. İki çocuk hayatını kaybetti",
@@ -18,6 +62,26 @@
       "externalUrl": "https://www.ntv.com.tr/turkiye/antalyada-yangin-faciasi-iki-cocuk-hayatini-kaybetti-1755695",
       "publishedAt": "2026-12-15T18:16:58.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/cin-de-dunyanin-en-yuksek-baraji-hizmete-girdi--214237",
+      "headline": "Çin'de dünyanın en yüksek barajı hizmete girdi: 315 metre yüksekliğinde!",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214237/1200x675cin-de-dunyanin-en-yuksek-baraji-hizmete-girdi.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/cin-de-dunyanin-en-yuksek-baraji-hizmete-girdi--214237"
+      },
+      "timeAgo": "20 dk önce",
+      "body": "Yapay Zeka Özeti: Oynat 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Çin, 315 metreyle dünyanın en yüksek barajı olan Shuangjiangkou'da tam kapasite üretime başladı. Dadu Nehri üzerinde kurulan dev tesis, 2 gigavatlık kurulu gücüyle yılda 7,7 milyar kilovatsaat temiz elektrik üretecek. Yılda 7 milyon tondan fazla karbondioksit emisyonunu engelleyecek baraj, 5G destekli otonom araçlar ve ileri mühendislik çözümleriyle zorlu coğrafyada tamamlandı. Dev proje, alt havzadaki 20 farklı santralin de üretimini artıracak. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler yapay zeka ile oluşturulmuştur. a').click();…",
+      "highlights": [],
+      "externalUrl": "https://www.donanimhaber.com/cin-de-dunyanin-en-yuksek-baraji-hizmete-girdi--214237",
+      "publishedAt": "2026-12-15T18:15:00.000Z",
+      "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -3383,6 +3447,50 @@
       "highlights": [],
       "externalUrl": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T08:47:52.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+      "headline": "Sahte iş ilanı genç çifti Güneydoğu Asya'daki dolandırıcılık kampına sürükledi",
+      "source": "NPR",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=npr.org",
+      "imageUrl": "https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8QSUyMGZha2UlMjBqb2IlMjBvZmZlciUyMGxlZCUyMGElMjBjb3VwbGUlMjBpbnRvJTIwdGhlJTIwd29ybGQlMjBvZiUyMFNvdXRoZWFzdCUyMEFzaWElMjdzJTIwc2NhbSUyMGNvbXBvdW5kc3xlbnwxfDB8fHwxNzk3MzU5Njg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Z",
+        "photographerUrl": "https://unsplash.com/@dead____artist",
+        "unsplashUrl": "https://unsplash.com/photos/world-map-with-pins-TrhLCn1abMU"
+      },
+      "timeAgo": "10 sa önce",
+      "body": "Sosyal medya sayfalarını yönetmek için uzaktan çalışma imkanı sunan sıradan görünümlü bir iş ilanı, işsiz bir Taylandlı çiftin Güneydoğu Asya'daki dolandırıcılık kampına düşmesine yol açtı. 23 yaşındaki eski bir baristayla 27 kurye şoförü erkek arkadaşı, aylık 390 dolara kadar maaş vadeden bu ilanı Facebook iş arama grubunda buldu. İşe alım görevlileri çifte banka hesapları açmalarını ve ardından Bangkok'taki bir otobüs istasyonunda üç günlük eğitim için buluşmalarını söyledi. Ancak süreç şehir dışındaki bir ofis parkında gerçekleşmedi; çift, ormanın derinliklerine götürülerek Kamboçya'ya doğru uluslararası bir sınırda yürümeye zorlandı.\n\nTayland'ın Federal Soruşturma Bürosu (FBI) equivalenti olan Özel Soruşturma Departmanı'nın Bangkok merkezinde NPR'a yaşadıklarını anlatan çift, suç çetesinin misillemelerinden korktukları için kimliklerinin gizli tutulmasını istedi. Kamboçya'daki hedeflerine ulaştıktan sonra yaklaşık 10 Taylandlı ile birlikte yedi gün boyunca korumalı bir odada tutuldular. Yeni işverenleri konumundaki kişiler çiftin telefon şifrelerini, banka şifrelerini ele geçirdi ve Tayland bankalarının büyük transferler için talep ettiği kimlik kontrollerini karşılamak üzere yüz taramaları yaptı.\n\nGenç kadın ve erkek arkadaşı, çevrimiçi dolandırıcılık yoluyla çalınan fonları kendi banka hesaplarına açmaya zorlandı. Böylece çift, çoğunlukla Çinli sendikalar tarafından yönetilen, insanları Güneydoğu Asya'daki kamplara kaçırıp dünya genelindeki mağdurları dolandırmaya zorlayan devasa bir suç ağının istem dışı katılımcıları haline geldi. İnsan ticareti üzerine kurulan bu küresel dolandırıcılık endüstrisi milyarlarca dolarlık bir büyüklüğe ulaşarak ABD'deki mağdurları da giderek daha fazla hedef almaya başladı.\n\nİsviçre merkezli Transnasyonal Organize Suçlara Karşı Küresel Girişim'den uzman Jason Tower, mayıs ayında Kongre'ye yaptığı açıklamada, Çinli sendikaların bu uygulamaya \"yabancı kesimi\" adını verdiğini ve özellikle Çin'in rakipleri olarak görülen ülkelerdeki kişileri hedef aldıklarını belirtti. Çoğu dolandırıcılık, kurbanlarla ilişki kurularak sahte finansal fırsatlara yatırım yapmaya ikna edilmesiyle başlıyor ve genellikle tasarrufların doğrudan çalınmasıyla sonuçlanıyor. ABD Dışişleri Bakanlığı, Amerikalıların Güneydoğu Asya merkezli bu dolandırıcılık merkezleri nedeniyle 2024 yılında 10 milyar dolar, 2025 yılında ise 18,2 milyar dolar kaybettiğini tahmin ediyor. BM Uyuşturucu ve Suç Ofisi'nin (UNODC) 2026 Küresel İnsan Ticareti Raporu'na göre en az 80 ülkeden on binlerce insan kandırılarak dolandırıcılık kamplarına sürüklendi.\n\nDolandırıcılığa katılmayı reddeden veya hedefleri tutturamayan işçiler; darp, elektrik çarpması, hapsedilme ve diğer istismar biçimleriyle karşılaşabiliyor. İnsan hakları kuruluşlarının belgelendirdiği hayatta kalanların anlatımlarına göre bazı kişiler öldürüldü. ABD makamları, bu ağlara karşı yanıtı güçlendirmek amacıyla kasım 2025'te Dolandırıcılık Merkezi Görev Gücü'nü kurdu. Bu görev gücü kapsamında FBI ajanları çalınan fonlara el koymak ve elebaşlarını kovuşturmak üzere Tayland'a gönderildi. 19 Kasım'da ABD, Kamboçya ve Myanmar'daki siber dolandırıcılıkla bağlantılı beş kişi ve kuruluşa yaptırım uyguladı.\n\nTaylandlı insan ticaretiyle mücadele kuruluşu Immanuel Foundation'ın kurucu ortağı Jaruwat Jinmonca, sahte iş teklifleriyle kandırılarak dolandırıcılık kampına düşen Taylandlı sayısının 10 binden fazla olduğunu ifade etti. Jinmonca, kurbanların Afrika, Latin Amerika, İsrail, Mısır ve Belçika gibi çok daha uzak yerlerden de geldiğini, işe alım görevlilerinin bu kişileri Myanmar ve Kamboçya'ya kaçırmadan önce Tayland'daki işler yoluyla çektiğini belirtti.\n\nDenizaşırı kolluk kuvvetlerinin artan baskısı sayesinde operatörlerin kampları sınır bölgelerinden uzaklaştırarak tespiti daha zor bölgelere taşıdığını aktaran Jinmonca, Myanmar'daki iç savaşın kurtarma operasyonlarını olağanüstü zorlaştırdığını söyledi. Onlarca etnik grup, dil ve milisin bulunduğu Myanmar'da askeri cunta 2025 sonu ile 2026 ortası arasında bazı dolandırıcılık kampı binalarına baskın düzenleyip yıkmış olsa da, kampları koruyan milislerin orduyla müttefik olduğu ve araştırmacılara göre dolandırıcılık endüstrisinden elde edilen paranın cunta kontrolündeki hükümet yetkililerine ulaştığı belirtiliyor.\n\nKamboçya'daki esaretleri süresince başkalarını dolandırmayı reddettiklerini belirten genç çift, odalarında muhafızların uyuduğunu ve üzerlerinde darp tehdidi olduğunu ancak fiziksel saldırıya uğramadıklarını kaydetti. Genç kadın her gün ağladığını ifade ederken, bir haftanın sonunda çift sınırdaki ormana geri götürülerek telefonları olmadan terk edildi. Odada tanıştıkları beş kişiyle birlikte Tayland'a geri dönmeyi başaran erkek arkadaşı durumla ilgili olarak \"İnsanların insanlara gerçekten her şeyi yapabileceğini gördüm, insanlar gerçekten korkunç\" dedi.",
+      "highlights": [
+        "Sahte bir sosyal medya iş ilanıyla kandırılan Taylandlı bir çift, Kamboçya'daki dolandırıcılık kampına götürüldü.",
+        "Çiftin telefon ve banka şifreleri ele geçirilerek çevrimiçi dolandırıcılık fonları için hesapları kullanılmaya zorlandı.",
+        "Kamp işletmecileri uluslararası baskılar nedeniyle kampları sınır bölgelerinden tespiti zor iç kesimlere taşıyor."
+      ],
+      "externalUrl": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+      "publishedAt": "2026-12-15T08:21:29.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "headline": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2ba/live/c1821410-f847-11f1-ac72-554f3b5b645a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "11 sa önce",
+      "body": "Image source, Getty Images Image caption, Several African countries have cracked down on LGBT rights in recent years By Thomas Naadi , BBC Africa , Reporting from Accra and Wycliffe Muia Published 15 December 2026, 07:34 GMT Updated 07:53 GMT Ghana's parliament has for a third time passed a controversial bill that would impose some of the toughest restrictions on LGBT rights in Africa. The legislation, which was approved on Monday, follows the reversal in November of an earlier vote after inconsistencies were discovered in the final text. The bill will now be sent to President John Mahama, who has previously pledged to sign it into law. Supporters of the bill say it will help preserve Ghanaian culture and traditional family values, but…",
+      "highlights": [],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T07:53:08.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
@@ -22813,122 +22921,6 @@
       "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-      "headline": "Nobel Ödüllü Navi Pillay, İsrailli Liderlerin Gazze Nedeniyle Yargılanacağına 'Neredeyse Kesin' Gözüyle Bakıyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1701374776933-5c5554203a99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8Tm9iZWwlMjBsYXVyZWF0ZSUyMCVFMiU4MCU5OGFsbW9zdCVFMiU4MCU5OSUyMGNlcnRhaW4lMjBJc3JhZWxpJTIwbGVhZGVycyUyMHdpbGwlMjBmYWNlJTIwdHJpYWwlMjBvdmVyJTIwR2F6YXxlbnwxfDB8fHwxNzk2ODQzMDcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Emad El Byed",
-        "photographerUrl": "https://unsplash.com/@emad_el_bayed",
-        "unsplashUrl": "https://unsplash.com/photos/a-couple-of-people-walking-down-a-dirt-road-1kJZm6qV8bE"
-      },
-      "timeAgo": "30 dk önce",
-      "body": "BM'nin Gazze soruşturmasına başkanlık eden Navi Pillay, üst düzey sorumluların soykırım suçundan adalet önüne çıkarılacağından 'neredeyse emin' olduğunu belirtti. Pillay, bu kişilerin yaptıklarının hesabını vereceğini ifade etti. Açıklamada, sürecin işleyişine dair başka bir ayrıntı verilmedi. Nobel ödüllü ismin değerlendirmesi, uluslararası alandaki soruşturma ve incelemelere dayandırıldı. Soruşturma komisyonunun bulguları doğrultusunda sorumluların yargılanacağı inancı dile getirildi.",
-      "highlights": [
-        "Navi Pillay, İsrailli liderlerin Gazze nedeniyle yargılanacağına 'neredeyse kesin' bakıyor.",
-        "Yüksek düzeyli faillerin soykırım suçundan adalet önüne çıkarılacağı belirtildi."
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-      "publishedAt": "2026-12-09T18:34:55.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966010.html",
-      "headline": "Birçok ilde eğitime kar molası",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/duzce-tatil-a-2330048.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966010.html"
-      },
-      "timeAgo": "15 dk önce",
-      "body": "Türkiye genelinde etkisini sürdüren yoğun kar yağışı ve beraberinde getirdiği buzlanma riski, eğitim hayatını olumsuz etkilemeye devam ediyor. Olumsuz hava koşullarının günlük yaşamı ve ulaşımı zorlaştırması üzerine yetkililer harekete geçti. Alınan son kararlar doğrultusunda, yurdun birçok ilinde okullarda eğitime bir gün süreyle ara verilmesi kararlaştırıldı. Öğrencilerin ve öğretmenlerin güvenliğini sağlamak amacıyla duyurulan bu tatil kararı, kış şartlarının en sert hissedildiği bölgelerde uygulamaya konuldu. Meteorolojik uyarılar ve sahadan gelen raporlar dikkate alınarak verilen bu kararla, olası kazaların ve mağduriyetlerin önüne geçilmesi hedeflendi. Kar tatili haberini alan öğrenciler ve veliler, il genelindeki eğitim kurumlarının durumunu yakından takip etmeye başladı. Konuya ilişkin güncel açıklamalar ve tatil ilan edilen illerin listesi, ilgili resmi makamlar tarafından kamuoyu ile paylaşıldı. Yetkililer, vatandaşları ve sürücüleri buzlanma ile don olaylarına karşı dikkatli olmaları konusunda uyardı. Kötü hava şartlarının seyrine göre ilerleyen günlerde yeni kararların alınıp alınmayacağı, yapılacak değerlendirmelerin ardından netleşecek.",
-      "highlights": [
-        "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi."
-      ],
-      "externalUrl": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966010.html",
-      "publishedAt": "2026-12-09T18:30:00.000Z",
-      "category": "Eğitim",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.dw.com/tr/savaşlar-ve-krizler-turizmi-de-etkiledi-tui-nin-kârı-yüzde-10-azaldı/a-80183801?maca=tur-rss-tur-all-1495-xml-mrss",
-      "headline": "Savaşlar ve krizler turizmi de etkiledi: TUI'nin kârı yüzde 10 azaldı",
-      "source": "DW Türkçe",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
-      "imageUrl": "https://images.unsplash.com/photo-1767868277599-a0d0576addd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8dHJhdmVsJTIwY29tcGFueSUyMGFpcnBsYW5lfGVufDF8MHx8fDE3OTY4NDEyNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Sevcan Alkan",
-        "photographerUrl": "https://unsplash.com/@sevcanalkan",
-        "unsplashUrl": "https://unsplash.com/photos/airplane-ascending-against-a-soft-hazy-sky-l8kznXv875E"
-      },
-      "timeAgo": "20 dk önce",
-      "body": "Dünya genelinde yaşanan savaşlar, jeopolitik krizler ve ekonomik zorluklar, turizm sektörünün dev isimlerinden biri olan TUI'yi de olumsuz yönde etkiledi. Almanya merkezli turizm devi, sona eren mali yıla ilişkin finansal sonuçlarını kamuoyuyla paylaşarak ciro ve kâr rakamlarında düşüş yaşandığını duyurdu. Şirket tarafından yapılan açıklamada, son dönemdeki küresel gelişmelerin operasyonel sonuçlara doğrudan yansıdığı vurgulandı.\n\nAlmanya merkezli seyahat grubu, yaptığı resmi duyuruda cirosunun sona eren mali yılda yüzde 3 oranında bir gerileme kaydederek 23 milyar 500 milyon euronun altına indiğini bildirdi. Cirodaki bu azalışın yanı sıra şirketin kârlılık oranlarında da belirgin bir daralma görüldü. TUI, mali yıl içerisindeki zorlu piyasa koşulları sebebiyle finansal hedeflerinde revizyona gitmek zorunda kalmıştı.\n\nŞirketin açıkladığı verilere göre, düzeltilmiş faaliyet kârı yaklaşık yüzde 10 oranında düşüş göstererek 1 milyar 300 milyon euronun altına geriledi. Bu düşüşün arkasındaki en önemli etkenler arasında, uçak yakıtı maliyetlerinde görülen belirgin artışlar ile iki kruvaziyer gemisinin savaş bölgesinde haftalarca mahsur kalması yer aldı.\n\nTUI CEO'su Sebastian Ebel, mevcut döneme ilişkin değerlendirmelerinde seyahat sektörünün içinden geçtiği zorlu sürece dikkat çekti. 2026 yılına jeopolitik çalkantılar ve ekonomik zorlukların damga vurduğunu belirten Ebel, bu yılın seyahat sektörü açısından normal bir yıl olarak değerlendirilemeyeceğini ifade etti.\n\nİran savaşı, zorlu jeopolitik ortam ve yüksek enflasyon gibi faktörlerin insanların tüketim davranışlarını ve tatil yapma kararlarını doğrudan etkilediğini dile getiren Ebel, tüketicilerin seyahat etmek istediğini ancak rezervasyonlarını çok kısa süreler öncesinde gerçekleştirdiğini aktardı. Bu durumun piyasa koşullarını son derece zorlu hale getirdiğini vurguladı.\n\nŞubat ayında başlayan İran savaşı ve Ortadoğu'da tırmanan gerilimler, TUI'nin kâr tahminini yıl içinde iki kez düşürmesine neden oldu. Yolcu gemilerinin savaş sebebiyle Hürmüz Boğazı'nda mahsur kalması ve bölgedeki tatillerin yarıda kesilmesi, şirkete tek başına 40 milyon euroya mal oldu.\n\nTüm bu olumsuzluklara rağmen şirket, yıl boyunca yaklaşık 34 milyon 800 bin müşteriye hizmet vermeyi başardı. Bu müşteri sayısının geçen yılla yaklaşık olarak aynı düzeyde kaldığı belirtilirken, CEO Ebel Avrupa'nın en büyük seyahat grubunun bu krizi yine de iyi atlattığına inandığını belirtti.\n\nŞirketin alt birimleri incelendiğinde, seyahat ve uçuş satışlarındaki kârın keskin biçimde düştüğü ve kâr marjının yalnızca yüzde 0,2 olduğu görüldü. Buna karşılık oteller ve tatil köyleri kayıpları sınırlamayı başardı. Ortadoğu'daki olumsuz gelişmelere rağmen kruvaziyerler ise istikrarlı fiyatlar ve filoya katılan yeni bir gemi sayesinde güçlü bir büyüme kaydetti.\n\nÖte yandan şirket, geçen yaz Avrupa'da etkili olan rekor sıcak hava dalgalarından kaçmak isteyen tatilcilerin İskandinav ülkelerine ve Kanada'nın kuzeyine yöneldiğini, bu bölgelerde rezervasyon sayılarında hafif bir artış gözlendiğini açıkladı.\n\nTUI, yaşanan zorluklara rağmen gelecek döneme dair umutlu bir tablo çizdi. Şirket, 2026-2027 mali yılında gelirlerinde hafif bir artış ve faaliyet kârında 1 milyar 300 milyon ile 1 milyar 500 milyon euro aralığında bir yükseliş beklediğini duyurarak gelecek yıl için toparlanma öngörüsünde bulundu.",
-      "highlights": [
-        "TUI'nin cirosu yüzde 3 düşerek 23 milyar 500 milyon euronun altına indi.",
-        "Düzeltilmiş faaliyet kârı uçak yakıtı maliyetleri ve mahsur kalan gemiler nedeniyle yaklaşık yüzde 10 azalarak 1 milyar 300 milyon euronun altına geriledi.",
-        "Şubat ayındaki İran savaşı ve Ortadoğu'daki gerilimler şirkete 40 milyon euroya mal oldu."
-      ],
-      "externalUrl": "https://www.dw.com/tr/savaşlar-ve-krizler-turizmi-de-etkiledi-tui-nin-kârı-yüzde-10-azaldı/a-80183801?maca=tur-rss-tur-all-1495-xml-mrss",
-      "publishedAt": "2026-12-09T18:15:00.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "headline": "Galler Prensesi Diana'nın ikonik \"intikam elbisesi\", New York'taki Sotheby's müzayede evinde düzenlenen açık artırmada toplam 5,8 milyon dolara (4,5 milyon sterlin) alıcı buldu.",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/264d/live/b596e8b0-f3f1-11f1-a11e-7d1d67700488.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "36 dk önce",
-      "body": "Galler Prensesi Diana'nın ikonik \"intikam elbisesi\", New York'taki Sotheby's müzayede evinde düzenlenen açık artırmada toplam 5,8 milyon dolara (4,5 milyon sterlin) alıcı buldu. Sotheby's, bu satışın \"herhangi bir moda giysisi için dünya açık artırma rekorunu\" kırdığını açıkladı. Omuzları açıkta bırakan bu akşamlık elbise, merhum prenses tarafından 1994 yılında bir akşam yemeğinde giyilmişti. Bu giysi, dönemin Prens Charles'ının evlilikleri sırasında bir ilişki yaşadığını kamuoyuna itiraf etmesinden saatler sonra ilk kez giyilmiş olmasıyla dikkat çekiyordu. Açık artırma öncesinde elbisenin 300.000 dolara kadar alıcı bulması bekleniyordu. Sotheby's tarafından eklenen \"alıcı primi\" ile birlikte nihai maliyet 7,2 milyon dolara yükseldi.\n\nDiana'ya duyulan kalıcı hayranlık, yaklaşık 20 dakika süren ve genellikle izleyicilerden şaşkınlık nidasalığı yükselmesine neden olan çekişmeli teklif yarışı sayesinde elbiseye astronomik bir rakam kazandırdı. Sotheby's, açık artırmada 10 teklif sahibinin yer aldığını ve kazananın, bu parçanın \"tarihi mirasını koruyacak\" bir kurum olduğunu bildirdi. Otuz yıldan uzun bir süre önce fotoğrafçılar, Prenses Diana'yı omuzlarına yapışan ve arkasından sarkan kuyruğuyla gala yemeğine yürürken adım adım kaydetmişti. Çarşamba günü ise teklifler sadece 150.000 dolardan başlarken elbise basit bir manken üzerinde sergileniyordu.\n\nTasarım kıyafetler giymiş Sotheby's personeli telefonlarına sarılırken, zengin teklif sahipleri astronomik rakamlar sundu ve her teklifle fiyat yüzbinlerce dolar arttı. İzleyicilerin bakışları, yoğun bir Wimbledon finali izleriyormuş gibi iki teklif galerisi arasında gidip geldi. Fiyat yükselmeye devam ederken kalabalık bir anda kahkahalara boğuldu ve müzayedeci \"Hepimizin öğle yemeğine ihtiyacı var\" esprisini yaptı. \"İntikam elbisesi\", şu anki Kral Charles ile Diana arasındaki evliliğin sancılı sonunun simgesi haline gelmiş, saraylar ve magazin basını arasında kıyasıya bir mücadele yaşanmıştı.\n\nBu elbise aynı zamanda popüler kültürün bir parçası haline gelerek hemen tanınır duruma geldi ve kraliyet ailesinin doğrudan kelimelerle ifade edemedikleri görsel mesajları kıyafetler aracılığıyla nasıl ilettiğinin bir göstergesi oldu. Zor sorular sorulduğunda ise desen ve tasarımların tamamen tesadüf olduğu söylenebiliyordu. Bunlar arasında en akılda kalıcı olanlardan biri, merhum Kraliçe II. Elizabeth'in Brexit oylamasının ardından yaşanan çalkantılar ortasında, 2017 yılında Parlamento'yu açarken AB bayrağına benzeyen bir şapka takmasıydı. Şapkacısı Angela Kelly, bu benzerliğin kasıtsız olduğunu belirtmişti. II. Elizabeth ayrıca, 2012'deki Rusya'nın Ukrayna'yı işgalinden kısa bir süre sonra, Kanada başbakanı ile birlikte Ukrayna'nın mavi ve sarı renklerindeki çiçeklerin yanında fotoğraflandığında da spekülasyonlara yol açmıştı.\n\nSotheby's katalogunda elbise, Christina Strambolian tasarımı olarak tanımlanırken; \"çapraz plseli korsajlı ve omuz dekolteli siyah ipek krep, çapraz drapeli figürü saran şifon etek ve yanlardan yayılan tren\" detaylarına yer verildi. Ölçülerinin ise göğüs 78 cm (31 inç), bel 74 cm (29 inç), kalça 82 cm (32 inç) ve uzunluk 77 cm (30 inç) olduğu açıklandı. Prenses Diana elbiseyi Londra'daki Serpentine Gallery'deki bir etkinlikte giymişti, ancak Sotheby's potansiyel alıcılara elbisenin çok daha önce, 1991 yılında Stambolian Diana ile tanıştıktan ve \"çok özel bir şey\" yaratması istendikten sonra sipariş edildiğini hatırlattı.\n\nKraliyet yorumcusu Jack Royston, BBC'ye yaptığı açıklamada, Buckingham Sarayı'nın gelecek yaz Diana'nın ölümünün 30. yıl dönümü öncesinde bu satışa dikkat etmesi gerektiğini söyledi. Royston, \"Bu satış bir göstergeyse, kendisi hâlâ kesinlikle bir ikon, halk tarafından çok seviliyor ve büyük bir saygı görebiliyor\" dedi. O kader gününde Diana elbiseyi siyah bir portföy çanta, siyah topuklu ayakkabılar ve dikkat çekici gerdanlık kolyeyle kombinlemişti. Tatler dergisi, kolyenin merkezindeki safirin Kraliçe Ana tarafından Diana'ya düğün hediyesi olarak verildiğini yazdı.\n\nDünya bu gerdanlığı, Diana'nın 1985 yılında Başkan Ronald Reagan ev sahipliğindeki Beyaz Saray yemeğinde koyu mavi bir elbiseyle eşleştirdiği ve John Travolta ile dans ederken fotoğraflandığı sırada görmüştü. Vanity Fair dahil raporlara göre, o tarihten bu yana halk içinde görülmeyen kolye, Diana'nın ölümünden sonra oğullarından birine kaldığına inanılıyor. Ayakkabıların ve çantanın şu an nerede olduğu ise bilinmiyor.\n\nÜnlü elbisenin halka açık olarak son satışı, Diana'nın ölümünden sadece iki ay önce, hayır kurumlarına bağış toplamak amacıyla 79 elbiseden oluşan bir koleksiyonun parçası olarak kendisinin açık artırmaya çıkardığı 1997 yılında gerçekleşmişti. Glasgow'dan Briege Mackenzie, eşi Graeme ile birlikte elbiseyi 39.098 sterline satın almıştı. Çarşamba günkü müzayede öncesinde yayınlanan bir basın bülteninde Mackenzie, çiftin \"bu elbisenin çok özel bir şey olduğunu bildiğini\" ve \"açık artırmada teklif verip kazanmanın birlikte geçirdikleri hayatın en büyük günlerinden biri olduğunu\" ifade etti.\n\nÇarşamba günkü açık artırmanın gelirlerinin bir kısmı, geçen yıl hayatını kaybeden eşine bakan Royal Edinburgh Hastanesi adına NHS Lothian Charity'ye bağışlanacak. Mackenzie, \"Prenses Diana hayatının en kötü gecesine doğru yürüyordu ve ona bakarak bunu asla anlayamazdınız\" dedi ve ekledi: \"Onu fotoğraflamak için geçen sürede kokteyl elbisesinden bir ifadeye dönüştü.\"",
-      "highlights": [
-        "The iconic 'revenge dress' worn by Princess Diana sold for $5.8m at Sotheby's in New York.",
-        "The final cost rose to $7.2m after the addition of a buyer's premium following 20 minutes of bidding.",
-        "Part of the auction proceeds will be donated to NHS Lothian Charity on behalf of the Royal Edinburgh Hospital."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T18:09:28.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suriye-ozgurluk-gununun-2-yil-donumu-dolayisiyla-suriye-cumhurbaskani-sarayi-tebrik-etti/4153548",
-      "headline": "ABD Başkanı Trump'tan Suriye Cumhurbaşkanı Şara'ya tebrik mesajı",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/09/thumbs_b_c_3e03fed71b9206d6c3ba05842dad16ec.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suriye-ozgurluk-gununun-2-yil-donumu-dolayisiyla-suriye-cumhurbaskani-sarayi-tebrik-etti/4153548"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "ABD Başkanı Donald Trump, 8 Aralık Suriye Özgürlük Günü'nün ikinci yıl dönümü dolayısıyla Suriye Cumhurbaşkanı Ahmed Şara'ya bir tebrik mesajı gönderdi. Gönderilen mesajda, günün yıl dönümüne ilişkin kutlama ve tebrik ifadelerine yer verildi. İki lider ve iki ülke arasındaki bu diplomatik temas, Suriye Özgürlük Günü vesilesiyle gerçekleştirildi. Kaynak metinde aktarılan bilgiler bu kutlama mesajı ve tarih detayından ibarettir.",
-      "highlights": [
-        "ABD Başkanı Trump, Suriye Cumhurbaşkanı Şara'yı tebrik etti",
-        "Tebrik mesajı 8 Aralık Suriye Özgürlük Günü'nün 2. yıl dönümü dolayısıyla gönderildi"
-      ],
-      "externalUrl": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suriye-ozgurluk-gununun-2-yil-donumu-dolayisiyla-suriye-cumhurbaskani-sarayi-tebrik-etti/4153548",
-      "publishedAt": "2026-12-09T18:09:10.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -23338,6 +23330,7 @@
     "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss"
   ]
 }
