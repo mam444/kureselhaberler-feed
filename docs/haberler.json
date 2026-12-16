@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-16T18:44:48.406Z",
+  "generatedAt": "2026-12-16T18:54:28.617Z",
   "articles": [
+    {
+      "id": "https://tr.euronews.com/2026/12/16/pekinden-arkeologlar-cin-seddinin-kayip-bolumunu-buldu",
+      "headline": "Pekin'den arkeologlar, Çin Seddi'nin kayıp bölümünü buldu",
+      "source": "Euronews",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
+      "imageUrl": "https://images.unsplash.com/photo-1606206873764-fd15e242df52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8c2NpZW5jZSUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NzQ0NzI2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Testalize.me",
+        "photographerUrl": "https://unsplash.com/@testalizeme",
+        "unsplashUrl": "https://unsplash.com/photos/industrial-robotic-arm-in-blue-lit-factory-9xHsWmh3m_4"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "By&nbsp Cagla Uren Yayınlanma Tarihi 16 Aralık 2026 - 19:43 GMT+1 Paylaş Facebook Twitter Flipboard Linkedin Send Bluesky Telegram Threads Whatsapp Arkeolojik araştırmalar, Çin Seddi'nin aslında tek bir yapıdan ibaret olmadığını, yüzyıllar boyunca yeniden kullanılan ve genişletilen surlar, gözetleme kuleleri, yollar ve askeri garnizonlardan oluşan bir savunma ağı olduğunu gösteriyor. Çin'in başkenti Pekin'de arkeologlar, yaklaşık 1.800 yıllık üç ahşap tekne batığı ve Çin Seddi'nin Sui Hanedanlığı dönemine ait, daha önce bilinmeyen bir bölümünü ortaya çıkardı. REKLAM REKLAM Pekin Arkeoloji Enstitüsü tarafından duyurulan keşifler, bölgenin antik dönemdeki ulaşım ağlarına ve askeri savunma sistemlerine ilişkin yeni bilgiler sunuyor. Özellikle…",
+      "highlights": [],
+      "externalUrl": "https://tr.euronews.com/2026/12/16/pekinden-arkeologlar-cin-seddinin-kayip-bolumunu-buldu",
+      "publishedAt": "2026-12-16T18:43:15.000Z",
+      "category": "Bilim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.aa.com.tr/tr/gundem/ak-parti-grup-baskanvekili-gul-kanit-isimli-calismasindan-dolayi-anadolu-ajansini-tebrik-ediyorum/4161883",
       "headline": "AK Parti Grup Başkanvekili Gül'den Anadolu Ajansına Tebrik",
@@ -45,6 +65,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.ntvspor.net/futbol/galeri-cristiano-ronaldo-hedefine-adim-adim-yaklasiyor-son-9-gol-434905",
+      "headline": "Cristiano Ronaldo geri sayıma geçti",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/cristianoronaldo-917256.JPG",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-cristiano-ronaldo-hedefine-adim-adim-yaklasiyor-son-9-gol-434905"
+      },
+      "timeAgo": "20 dk önce",
+      "body": "Trend: # Transfer # Süper Lig # Futbol Galatasaray | Fenerbahçe | Beşiktaş Cristiano Ronaldo hedefine adım adım yaklaşıyor: Son 9 gol 16.12.2026 21:00 NTVSpor Haber Merkezi Paylaş Al-Nassr'ın Al-Fahya'yı deplasmanda 4-2 mağlup ettiği maçta iki gol atan Cristiano Ronaldo, 1000 gol hedefine iyice yaklaştı. 16.12.2026 21:00 Reuters Suudi Arabistan Pro Lig'in 16. haftasında Al-Fahya ile Al-Nassr, Al-Majma'ah Sports City Stadyumu'nda karşı karşıya geldi. Al-Nassr, deplasmanda oynadığı maçı 4-2'lik skorla kazandı. Reuters SON 9 GOL Al-Nassr'ın dünyaca ünlü yıldızı Cristiano Ronaldo, Al-Fahya filelerine iki gol gönderdi. 41 yaşındaki Portekizli, kariyerindeki toplam gol sayısını 991'e yükseltti ve 1000 gol hedefine iyice yaklaştı. FIFA…",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-cristiano-ronaldo-hedefine-adim-adim-yaklasiyor-son-9-gol-434905",
+      "publishedAt": "2026-12-16T18:34:30.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.cnnturk.com/turkiye/emine-erdogandan-g20-paylasimi-dunya-barisina-hizmet-etmesini-temenni-ediyorum-3508092",
       "headline": "Emine Erdoğan'dan G20 paylaşımı: \"Dünya barışına hizmet etmesini temenni ediyorum\"",
       "source": "CNN Türk",
@@ -61,6 +101,30 @@
       "externalUrl": "https://www.cnnturk.com/turkiye/emine-erdogandan-g20-paylasimi-dunya-barisina-hizmet-etmesini-temenni-ediyorum-3508092",
       "publishedAt": "2026-12-16T18:33:35.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+      "headline": "Pentagon, Guantanamo Körfezi'nde asker yığınağı iddialarını yalanlamaktan kaçındı",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1627856905289-241d258ab2fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3MzU3ODc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Xavier Li",
+        "photographerUrl": "https://unsplash.com/@xlnyc",
+        "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
+      },
+      "timeAgo": "24 dk önce",
+      "body": "Trump yönetiminin, Küba'ya 'tatbikatlar' amacıyla daha fazla ABD askeri personeli gönderebilecek bir hamleyi değerlendirdiği bildirildi.\n\nSöz konusu gelişme, Pentagon'un birlik takviyesi iddialarını kesin bir dille reddetmekten kaçınmasıyla dikkat çekti.\n\nPlanlanan hareketin kapsamı ve zaman çizelgesine ilişkin ayrıntılar henüz resmiyet kazanmadı.\n\nYetkililer tarafından operasyonun niteliği hakkında başka bir resmi açıklama yapılmadı.",
+      "highlights": [
+        "Trump yönetimi Küba'ya daha fazla ABD askeri göndermeyi değerlendiriyor",
+        "Askeri sevkiyatın 'tatbikatlar' amacıyla yapılacağı belirtiliyor",
+        "Pentagon iddiaları yalanlamaktan kaçındı"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+      "publishedAt": "2026-12-16T18:30:20.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -107,6 +171,26 @@
       "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+      "headline": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8Zm9vdGJhbGwlMjBzdGFkaXVtfGVufDF8MHx8fDE3OTc0NDcyNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Mario Klassen",
+        "photographerUrl": "https://unsplash.com/@marioklassen",
+        "unsplashUrl": "https://unsplash.com/photos/high-angel-photography-of-football-stadium-70YxSTWa2Zw"
+      },
+      "timeAgo": "31 dk önce",
+      "body": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
+      "highlights": [],
+      "externalUrl": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+      "publishedAt": "2026-12-16T18:23:42.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskanvekili-aladan-cumhurbaskani-erdoganin-g20-temaslarina-iliskin-paylasim/4161860",
@@ -191,6 +275,26 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/sporarena/besiktas-fenerbahceye-rakip-oldu-sart-25-milyon-euro-43416710",
+      "headline": "Beşiktaş, Fenerbahçe'ye rakip oldu! Şart: 25 milyon Euro",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b22d2c5052c311acfb5e2d5.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/sporarena/besiktas-fenerbahceye-rakip-oldu-sart-25-milyon-euro-43416710"
+      },
+      "timeAgo": "48 dk önce",
+      "body": "Ara transfer dönemi öncesinde orta saha kurgusunu güçlendirmek isteyen Fenerbahçe ve Beşiktaş'ın transfer gündemindeki Danilo dos Santos de Oliveira cephesinde sıcak bir gelişme yaşandı. PALMEIRAS'IN DANILO TEKLİFİ YETERSİZ KALDI Brezilya basınından Globo Esporte'nin (ge) aktardığı bilgilere göre; 25 yaşındaki orta saha oyuncusunu kadrosuna katmak isteyen Palmeiras, Botafogo'nun kapısını 15 milyon euro bonservis bedeli ve takasta bir futbolcu içeren resmi bir teklifle çaldı. BOTAFOGO'NUN DANILO İÇİN İSTEDİĞİ BONSERVİS Ancak Botafogo yönetimi, yıldız oyuncusu için belirlediği minimum 25 milyon euroluk bonservis beklentisinden geri adım atmadı. İstenen rakamı kulüp bütçesi açısından yüksek bulan Palmeiras cephesinin, mevcut şartlarda bu…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/sporarena/besiktas-fenerbahceye-rakip-oldu-sart-25-milyon-euro-43416710",
+      "publishedAt": "2026-12-16T18:06:03.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://www.haberturk.com/magazin/foto/zehra-cilingiroglu-nun-ehliyetine-el-konuldu-3935495",
@@ -3203,6 +3307,26 @@
       "highlights": [],
       "externalUrl": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
       "publishedAt": "2026-12-16T11:30:16.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/netherlands-find-christmas-cheer-deep-underground-138964802",
+      "headline": "In the Netherlands, you can find Christmas cheer deep underground",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1709734745542-78e1f50dd056?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8SW4lMjB0aGUlMjBOZXRoZXJsYW5kcyUyQyUyMHlvdSUyMGNhbiUyMGZpbmQlMjBDaHJpc3RtYXMlMjBjaGVlciUyMGRlZXAlMjB1bmRlcmdyb3VuZHxlbnwxfDB8fHwxNzk3NDQ3MjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Casper Menting",
+        "photographerUrl": "https://unsplash.com/@98menting",
+        "unsplashUrl": "https://unsplash.com/photos/a-christmas-tree-is-in-the-middle-of-a-town-square-dmcSgBylO7M"
+      },
+      "timeAgo": "8 sa önce",
+      "body": "In the Netherlands, you can find Christmas cheer deep underground The Gemeentegrot in Valkenburg, Netherlands, hosts Europe's largest underground Christmas market By MOLLY QUELL Associated Press December 15, 2026, 8:38 AM VALKENBURG, Netherlands -- A lord in the Middle Ages used stone from the quarry to build his castle. Town residents spent weeks in the subterranean cold to stay safe from German bombing during World War II. Today, the limestone walls of this Dutch cave are festooned with festive lights for Europe’s largest underground Christmas market. Located in the southern tip of the Netherlands , the Gemeentegrot, or municipal cave, in Valkenburg is a consistent 13 degrees Celsius (55 degrees Fahrenheit), so the former quarry’s…",
+      "highlights": [],
+      "externalUrl": "https://abcnews.com/International/wireStory/netherlands-find-christmas-cheer-deep-underground-138964802",
+      "publishedAt": "2026-12-16T11:22:22.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
@@ -22338,149 +22462,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://tr.euronews.com/2026/12/12/laurene-powell-jobstan-iklim-eylemine-3-milyar-avro-arastirmacilara-gore-hala-yetersiz",
-      "headline": "Laurene Powell Jobs'tan iklim eylemine 3 milyar avro: Araştırmacılara göre hâlâ yetersiz",
-      "source": "Euronews",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": "https://images.unsplash.com/photo-1569163139394-de4e5f43e5ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8Y2xpbWF0ZSUyMHByb3Rlc3QlMjBmaW5hbmNlfGVufDF8MHx8fDE3OTcwNTU0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Markus Spiske",
-        "photographerUrl": "https://unsplash.com/@markusspiske",
-        "unsplashUrl": "https://unsplash.com/photos/person-holding-the-climate-is-changing-signage-RN14PbITnnM"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "Apple kurucu ortağı Steve Jobs'un dul eşi Laurene Powell Jobs, önümüzdeki on yıllık süreçte küresel ısınmayla mücadele amacıyla 3 milyar avrodan fazla harcama gerçekleştirmeyi planlıyor. 7 Aralık Pazartesi günü yapılan açıklamaya göre bu mali kaynak, yerel toplulukların temiz enerji sistemlerine geçişine katkı sunan, sürdürülebilir tarım tekniklerinin benimsenmesini destekleyen ve doğal çevreyi korumayı hedefleyen çeşitli projelere aktarılacak. The New York Times gazetesinin aktardığı bilgilere göre, söz konusu fonlar halihazırda onun kurduğu Waverley Street Foundation bünyesinde bulunuyor. Vakıf, faaliyet göstermeye başladığı 2021 yılından bu yana yaklaşık 1 milyar avro dağıttı. Ayrıca nisan ayından itibaren bu vakfın liderliğini, Apple bünyesinde geçmişte üst düzey sorumluluklar üstlenen ve Barack Obama'nın başkanlık döneminde ABD Çevre Koruma Ajansı'nın (EPA) yöneticiliğini yapan Lisa Jackson devralacak.\n\nDünya genelinde sıcaklıklar artış gösterirken emisyonları azaltmayı ve toplulukların iklim krizine uyum sağlamasını amaçlayan projelere duyulan ihtiyaç her zamankinden daha acil bir hal alıyor. Son 12 yıllık dönemin kayıtlara geçen en sıcak 12 yıl olması muhtemel görünürken, önümüzdeki dönemde sıcaklıkların daha da yükseleceği öngörülüyor. Avrupa Birliği'nin iklim izleme servisi Copernicus'un verilerine göre, 2026 yılının kasım ayı, küresel sıcaklıkların sanayi öncesi döneme kıyasla 2 derece üzerinde gerçekleştiği ilk ay olarak kayıtlara geçti. İklim risklerinin göz ardı edilemeyecek boyutlara ulaşması, dünyanın en varlıklı insanlarından bazılarının servetlerinin bir kısmını bu alana yöneltmesine zemin hazırladı.\n\nAvrupa kıtasında da benzer hayırseverlik adımları atılıyor. İngiliz hedge fon yöneticisi Chris Hohn'un kurduğu Children's Investment Fund Foundation geçtiğimiz yıl iklim odaklı hibe programları çerçevesinde yaklaşık 163 milyon avro dağıttı. Merhum Alman lojistik patronu Klaus-Michael Kühne'nin desteğiyle kurulan vakıf ise bu yıl iklim projeleri için yaklaşık 22 milyon avroluk bütçe ayırdı. Buna rağmen bu bağışlar, söz konusu kişilerin elinde bulundurduğu devasa servetlerin yalnızca çok küçük bir bölümüne karşılık geliyor. Benzer şekilde Amazon kurucusu Jeff Bezos, 2020 yılında servetinin 10 milyar dolarını yani yaklaşık 9 milyar avrosunu 2030'a kadar iklim değişikliğiyle mücadele ve doğanın korunması için harcayacağını taahhüt etmişti. Güncel serveti 346 milyar avro olarak hesaplanan Bezos'un vakfı Bezos Earth Fund, bugüne kadar bu taahhüt ettiği tutarın yaklaşık yüzde 24'ünü hibe olarak verdi.\n\nHayırseverlik faaliyetlerinde rekor seviyelere ulaşıldığı ifade edilse de küresel iklim finansmanında trilyonlarca avroluk bir açığın kapatılamadığı ve en ön saflardaki ülkelerin gereken destekten yoksun kaldığı belirtiliyor. 2024 yılında hayır işleri için ayrılan toplam fonun yalnızca yüzde 2,1'lik kısmı iklim değişikliğini sınırlandırma çalışmalarına yönlendirildi. Bu sınırlı havuz içerisindeki en büyük payı Avrupa ve ABD topladı; vakıfların ulusal veya bölgesel iklim girişimlerine bağışladığı finansmanın yüzde 70'inden fazlası bu iki bölgeye aktarıldı. Birleşmiş Milletler Çevre Programı (UNEP) geçen ay yaptığı bir uyarıda, 2035 yılına kadar iklim uyumuna yönelik uluslararası kamu finansmanının üç katına çıkarılmasının bile gelişmekte olan ülkelerin gereksinimlerinin üçte birinden daha azını karşılayacağını, kalan büyük açığın ise özel kaynaklarla kapatılması gerekeceğini bildirdi.\n\nİklim projeleri kronik bir biçimde yetersiz finansmanla yürütülürken, Avrupa'nın en zengin kesiminin servetleri artmaya devam ediyor. Batı Avrupa bölgesi son bir yıl içinde 74 yeni milyarder kazanarak toplam milyarder sayısını 621'e çıkardı. Bu grubun toplam serveti yüzde 23,2 oranında bir artışla yaklaşık 3,3 trilyon avro seviyesine ulaştı. Bununla birlikte Avrupa'nın en varlıklı isimleri karbon emisyonlarından orantısız biçimde sorumlu tutuluyor. 1990 ile 2022 yılları arasında Avrupa Birliği nüfusunun en yoksul yarısı karbon emisyonlarını yüzde 27 oranında azaltmayı başarırken, en zengin yüzde 0,1'lik kesimin emisyonları yüzde 14 artış gösterdi.\n\nOxfam tarafından paylaşılan verilere göre, Avrupa Birliği'nin en zengin yüzde 0,1'lik diliminde yer alan bir birey, en yoksul kesimdeki bir kişinin bir yılda ürettiği karbon emisyonunu yalnızca bir haftada salıyor. Laurene Powell Jobs'un yaptığı 3 milyar avroluk taahhüdü gerçekçi bir bağlama oturmak gerekirse, Institute for Climate Economics verilerine göre yalnızca Avrupa Birliği'nin yıllık iklim yatırımlarında 344 milyar avroluk devasa bir açık bulunuyor. Öte yandan Laurene Powell Jobs, The New York Times'a yaptığı açıklamalarda diğer bazı hayırseverlerin iklim eylemini desteklemekten geri çekilme eğiliminden duyduğu endişeyi dile getirdi ve bu kişilerin kararlarını yeniden gözden geçirmesini umduğunu ifade etti.",
-      "highlights": [
-        "Laurene Powell Jobs, önümüzdeki on yıl içinde küresel ısınmayla mücadele için 3 milyar avrodan fazla harcama yapmayı planlıyor.",
-        "Avrupa Birliği 344 milyar avroluk yıllık iklim finansmanı açığıyla karşı karşıya bulunuyor.",
-        "AB'nin en zengin yüzde 0,1'lik kesimindeki bir kişi, bir haftada en yoksul yarıdan bir kişinin bir yılda ürettiği kadar emisyon salıyor."
-      ],
-      "externalUrl": "https://tr.euronews.com/2026/12/12/laurene-powell-jobstan-iklim-eylemine-3-milyar-avro-arastirmacilara-gore-hala-yetersiz",
-      "publishedAt": "2026-12-12T06:02:03.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/1450-myanmar-nationals-arrive-malaysia-2nd-sea-based-138866198",
-      "headline": "Güvenlik Endişelerine Rağmen Malezya'dan Myanmar'a 1.450 Kişinin Deniz Yoluyla İkinci Geri Gönderimi Gerçekleştirildi",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1781449688084-d4fa9c3584de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8cG9ydCUyMHNoaXAlMjBjcm93ZHxlbnwxfDB8fHwxNzk3MDU1NTAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Merve Bayat",
-        "photographerUrl": "https://unsplash.com/@mervebayat19",
-        "unsplashUrl": "https://unsplash.com/photos/people-boarding-a-ship-at-sunset-on-a-dock-bFVKUBPmLec"
-      },
-      "timeAgo": "36 dk önce",
-      "body": "Malezya'dan sınır dışı edilen 1.450 Myanmar vatandaşından oluşan bir grup, iki ülke arasındaki büyük ölçekli ikinci deniz yoluyla geri gönderme operasyonunun devamı kapsamında Cumartesi günü sabah saatlerinde ülkenin en büyük kenti olan Yangon'a ulaştı. Associated Press'in aktardığına göre, bu sevkiyat, iki ülke arasında son üç ay içinde gerçekleştirilen ikinci deniz tabanlı geri gönderme operasyonu olma özelliğini taşıyor.\n\nSöz konusu geri gönderme programı, Birleşmiş Milletler mülteci ajansı ve insan hakları grupları tarafından sert bir şekilde eleştirildi. Bu kuruluşlar, Myanmar'daki koşulların güvenli olmaya devam ettiğini, geri dönen kişilerin aktif bir savaş bölgesinde zulüm ve zorunlu askerlik gibi ciddi risklerle karşı karşıya kalabileceği konusunda uyarılarda bulundu. Myanmar, askeri güçlerin Aung San Suu Kyi'nin seçilmiş hükümetini Şubat 2021'de devirmesinden bu yana ülke genelinde çatışmalar ve yaygın muhalefetle boğuşuyor.\n\nMedyaya konuşma yetkisi olmadığı için ismini vermeyen bir donanma yetkilisi, Pazartesi günü Malezya'dan iki donanma gemisi ve bir hastane gemisiyle yola çıkan grubun Cumartesi günü saat 07.00 civarında güney Yangon'daki bir limana ulaştığını belirtti. Myanmar devlet medyası raporlarına göre, geri gönderilen bu kişilerin Malezya'da ülkede yasadışı kalmak ve diğer göç ihlalleri nedeniyle suçlu bulunduğu bildirildi.\n\nBir AP gazetecisi, limanın giriş kapısından geçen ve geri dönenleri taşıyan en az 15 otobüsü gördü. Bu sırada yüzlerce insan, Malezya'daki gözaltı sürelerinin ardından dönen akraba ve arkadaşlarını görebilmek umuduyla limanın dışında toplandı. Geri dönenler arasında, devam eden çatışmaların seyahat etmeyi zorlaştırdığı batıdaki Rakhine eyaletinden gelen düzinelerce kişi de yer aldı.\n\nLiman yetkilileri, kalabalığa yaptığı duyuruda, kara yolu erişimi nispeten kolay olan bölgelerden gelen geri dönenlerin aynı gün içinde kendi memleketlerine nakledileceğini açıkladı. Kuzeybatı Yangon'daki Shwepyitha kasabasından gelen Kyin Maung, Malezya'ya düzensiz bir rotayla gittikten bir ay sonra tutuklanan ve ardından dokuz ay hapis cezasına çarptırılan yeğenini karşılamaya geldiğini söyledi. Yeğeninin aynı gün Rakhine'deki evine dönüp dönemeyeceğinden hâlâ emin olmadığını dile getiren Maung, eve geldiği için mutlu olduğunu ancak karmaşık duygular yaşadığını ifade etti.\n\nMalezya içişleri bakanlığının sağladığı verilere göre, Cumartesi günkü grup 1.265 erkek, 152 kadın ile 13 ila 17 yaşları arasında 26 erkek ve 7 kız çocuğundan oluştu. Bakanlık, geri gönderme programının yabancı uyrukluların uzun süreli gözaltı durumunu ele almayı, göçmen tesislerindeki kalabalığı hafifletmeyi ve hükümetin mali yükünü azaltmayı amaçladığını açıkladı.\n\nMalezya Başbakanı Anwar Ibrahim geçtiğimiz ay parlamentoda yaptığı açıklamada, ülkenin Aralık ayı boyunca yaklaşık 1.500'ü deniz yoluyla ve geri kalan 5.303'ü hava yoluyla olmak üzere toplam 6.803 Myanmar vatandaşını geri göndermeyi planladığını belirtmiş ve nakliye masraflarının Myanmar hükümeti tarafından karşılanacağını kaydetmişti. Malezya hükümeti geri gönderilen kişileri mülteci veya sığınmacı değil, belgeli olmayan göçmenler olarak tanımlıyor.\n\nSon grupta herhangi bir azınlık Rohingya Müslümanının yer alıp almadığı belirsizliğini koruyor. Birleşmiş Milletler'in en yüksek mahkemesi, Kasım ayında Myanmar'ın 2017 yılındaki askeri operasyonunda Rohingya halkına karşı soykırım işlediğine hükmetmişti. Malezya, aralarında Güneydoğu Asya'nın en büyük mülteci topluluklarından birini oluşturan yaklaşık 126.000 Rohingya'nın da bulunduğu, UNHCR'ye kayıtlı yaklaşık 215.600 mülteci ve sığınmacıya ev sahipliği yapıyor. Ancak Malezya, BM Mülteci Sözleşmesi'ne taraf değil ve bu kişileri belgeli olmayan göçmenler olarak değerlendiriyor.\n\nMyanmar dışişleri bakanlığı Perşembe günü yayınladığı bir açıklamada, 2026 yılı boyunca Malezya dahil Asya ve Orta Doğu ülkelerinde zorluklarla karşılaşan 14.516 Myanmar vatandaşının deniz ve hava yoluyla ülkeye geri getirildiğini bildirdi.",
-      "highlights": [
-        "1.450 Myanmar vatandaşı Malezya'dan deniz yoluyla Yangon'a geldi.",
-        "BM ve insan hakları grupları Myanmar'daki güvenlik endişeleri nedeniyle operasyonu eleştirdi.",
-        "Malezya aralık ayında toplam 6.803 Myanmar vatandaşını göndermeyi planlıyor."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/1450-myanmar-nationals-arrive-malaysia-2nd-sea-based-138866198",
-      "publishedAt": "2026-12-12T05:28:53.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://abcnews.com/International/wireStory/former-inmate-returns-syrias-notorious-prison-reliving-torture-138866591",
-      "headline": "Eski Mahkum Suriye'nin Kötü Ünüyle Bilinen Sednaya Hapishanesine Geri Döndü",
-      "source": "ABC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
-      "imageUrl": "https://images.unsplash.com/photo-1710070213761-acefc882bba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk2OTIzNDc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Tim  Dennert",
-        "photographerUrl": "https://unsplash.com/@tim_denn",
-        "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
-      },
-      "timeAgo": "46 dk önce",
-      "body": "Suriye insan hakları aktivisti Omar Alshogre, Avrupa'ya kaçışından bu yana ilk kez ülkesine geri dönerek, bir zamanlar tutulduğu ve işkence gördüğü kötü şöhretli Sednaya Hapishanesi'ni ziyaret etti. Sednaya, bir dönem işkence ve kötü muameleyle anılırken, birçok mahkum buradan sağ çıkamamıştı. Alshogre, Haziran 2015'te kendisine infaz edileceğinin söylendiğini ancak ailesinin ödediği rüşvet sayesinde ani bir şekilde hapishane duvarlarının dışındaki hayata döndüğünü belirtti. Hapishaneden çıktıktan kısa süre sonra Suriye'den kaçan Alshogre, eski Devlet Başkanı Beşar Esad'ın devrilmesinin ikinci yıl dönümünü vesilesiyle bu hafta ülkesine geri döndü. Alshogre, hapishaneye şu anda bünyesinde çalıştığı ABD merkezli bir savunma grubu olan Suriye Acil Durum Görev Gücü'nden bir heyetle birlikte girdi.\n\nEsad'ı deviren saldırı sırasında, Şam'a ilerleyen muhalif savaşçılar Sednaya'ya girerek içeride kalan mahkumları serbest bırakmıştı. O tarihten bu yana, Alshogre gibi birçok eski tutuklu, karanlık hatıralarıyla yüzleşmek ve kapanış hissi bulmak amacıyla artık kapalı olan Sednayaleşleşkesini ziyaret ediyor. Alshogre, hükümet karşıtı protestolara katıldığı gerekçesiyle 17 yaşındayken tutuklanmış ve üç yıl boyunca gözaltında tutulmuştu. Çeşitli güvenlik birimleri arasında nakledildikten sonra Ağustos 2014'te Sednaya'ya varmıştı. Serbest bırakılıp Suriye'den kaçtıktan sonra, Esad hanedanlığının gözaltı merkezlerinde işlenen suçlar hakkında uluslararası kurumlar önünde tanıklık eden en belirgin isimlerden biri haline geldi.\n\nUluslararası Af Örgütü, 2017 yılında Sednaya'da 10.000 ila 20.000 kişinin tutulduğunu tahmin etmişti. Örgüt, binlerce kişinin sık sık düzenlenen toplu infazlarda öldürüldüğünü, mahkumların sürekli işkenceye, şiddetli darplara ve tecavüze maruz kaldığını bildirmişti. Birçok eski mahkumun akıbeti hâlâ bilinmiyor ve aileleri, yeni hükümetin geçiş adaletini ve kayıpların aranmasını daha hızlı bir şekilde ele almasını talep ediyor. Hapishanedeki boş bir koridorda duran Alshogre, korkudan mı, heyecandan mı yoksa soğuktan mı titrediğini bilmediğini ifade etti.\n\nBir el fenerinin ışığıyla, bir zamanlar tutulduğu ve 27 numaralı hücre olan yeraltı hücresine doğru ilerledi. Hücrenin iki kişi için ancak yeterli büyüklükte olduğunu, buna rağmen on bir mahkumu barındırdığını belirtti. Mahkumların çömelmiş, birbirine sokulmuş bir pozisyonda uyumaya zorlandığını, günlerce su bulamayarak nefes almakta bile zorlandıklarını ve susuzluk çektiğini aktardı. İlk tutulduğu bu hücredeki mahkumlardan birkaçı hayatını kaybetmişti. Alshogre, ortamın tamamen karanlık olduğunu, etraftakilerin kim olduğunu bilmediğini ve tek bekledikleri şeyin ölüm, işkence, açlık ya da nakledilmek olduğunu dile getirdi.\n\nBirkaç gün sonra, üçüncü kattaki başka bir hücreye nakledildi ve hapis cezahasının geri kalanını diğer 35 erkekle birlikte burada geçirdi. Hareket alanı son derece kısıtlıydı ve bu alanın dışına çıkma girişimleri cezalandırılıyordu. Hücresi duş alanına yakın olduğu için banyoya yürürken sıklıkla karşılaşılan dayak çilesinden kurtulmuştu. En korkunç anlar ise hapishanenin ağır demir kapılarının açılıp kapanma sesleriydi; çünkü bu sesler, yaklaşan işkenceye veya bir mahkumun sonuna işaret ediyordu. Muhafızların ölü mahkumlardan birer hayvan leşi gibi bahsettiğini duyduğunu hatırladı.\n\nZiyareti sırasında Omar, 27 numaralı hücreden hatıra olarak bir parça taş ve metal yemek taslarından birini yanına aldı. Serbest bırakıldığı günü hatırlayarak, alıştığı taş yüzeylerin aksine altındaki toprağı ve çimleri hissettiğini belirtti. Gözlerini açıp başını kaldırmaya çalıştığında -ki bu daha önce yasaklanmıştı- parlak güneş ışığı yüzünü korumaya zorlamıştı. Gözleri uyum sağladığında gözaltı merkezinin dışındaki çoğunlukla çorak araziyi fark etmeye başladı ve yıllar sonra ilk kez bir ağaç gördü.\n\nOn yıldan uzun bir süre sonra aynı noktada dururken, renkleri gördüğünü ve bunun şok edici olduğunu anlatan Alshogre, sesinin titrediğini kaydetti. Gördüklerinin güzel ama aynı zamanda korkutucu olduğunu, çünkü ne olduğunu bilemediğini ifade ederken sesi kırıldı ve gözyaşlarını gizlemek için başka tarafa döndü. Sednaya Hapishanesi'ni ziyareti, geçmişte yaşanan ağır insan hakları ihlallerini ve eski mahkumların bu acılarla yüzleşme çabalarını gözler önüne seriyor.",
-      "highlights": [
-        "Omar Alshogre, yedi yıl sonra ilk kez Sednaya Hapishanesi'ne geri döndü.",
-        "Alshogre, 17 yaşında protestolara katıldığı için tutuklanmış ve üç yıl hapis yatmıştı.",
-        "Uluslararası Af Örgütü, 2017'de hapishanede binlerce kişinin öldürüldüğünü bildirmişti."
-      ],
-      "externalUrl": "https://abcnews.com/International/wireStory/former-inmate-returns-syrias-notorious-prison-reliving-torture-138866591",
-      "publishedAt": "2026-12-12T05:28:50.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-      "headline": "İsrail'in UNRWA Okullarını Kapatma Kararı BM Taleplerine Rağmen Devam Ediyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1613896527026-f195d5c818ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8c2Nob29sJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NzA1NjY2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Wander Fleur",
-        "photographerUrl": "https://unsplash.com/@wanderfleur",
-        "unsplashUrl": "https://unsplash.com/photos/brown-concrete-building-under-blue-sky-during-daytime-1lmGTHdQdjM"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Birleşmiş Milletler (BM) tarafından alınan bir karar, İsrail'in UNRWA'ya yönelik kısıtlamaları kaldırmasını talep etmektedir.\n\nAncak bu çağrılara ve taleplere rağmen, işgal altındaki Doğu Kudüs'te bulunan altı okul kapalı kalmaya devam etmektedir.\n\nYaşanan bu durum, BM'nin kısıtlamaların kaldırılması yönündeki ısrarlı çağrılarına rağmen sahada herhangi bir değişiklik olmadığını ortaya koymaktadır.\n\nOkulların kapalı kalma durumu, bölgedeki UNRWA faaliyetleri ve eğitim hizmetleri üzerindeki kısıtlamaların sürdüğünü göstermektedir.\n\nMevcut gelişmeler, BM kararları ile sahadaki uygulamalar arasındaki anlaşmazlığın devam ettiğini doğrulamaktadır.",
-      "highlights": [
-        "BM kararı İsrail'in UNRWA kısıtlamalarını kaldırmasını talep ediyor",
-        "İşgal altındaki Doğu Kudüs'teki altı okul kapalı kalmaya devam ediyor"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-      "publishedAt": "2026-12-12T04:48:51.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-      "headline": "Rusya ve Ukrayna, Trump'ın arabuluculuğundaki tatil ateşkeslerini kabul etti",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1730992907035-65ec4eaea035?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8RG9uYWxkJTIwVHJ1bXB8ZW58MXwwfHx8MTc5NzA1Nzg4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "The Now Time",
-        "photographerUrl": "https://unsplash.com/@thenowtime",
-        "unsplashUrl": "https://unsplash.com/photos/a-newspaper-sitting-on-top-of-a-metal-dishwasher-KXUKLB-_Sb0"
-      },
-      "videoEmbedAttemptedAt": "2026-12-16T14:35:40.051Z",
-      "timeAgo": "3 sa önce",
-      "body": "ABD Başkanı Donald Trump, Rusya'nın iki tatil ateşkesini kabul ettiğini açıkladı. Yapılan bu açıklamanın ardından Ukrayna tarafı da söz konusu önerilere destek verdiğini bildirdi. Rusya ve Ukrayna arasında gündeme gelen tatil ateşkesi süreci, ABD Başkanı Donald Trump'ın arabuluculuğuyla şekillendi.\n\nABD Başkanı Trump tarafından duyurulan gelişmeye göre, Rusya tarafı tatil dönemine yönelik iki ayrı ateşkes anlaşmasına onay verdi. Konuyla ilgili olarak Ukrayna'dan da olumlu bir adım geldi ve Kiev yönetimi bu teklifleri desteklediğini kamuoyuna ilan etti. Tarafların bu hamlesi uluslararası kamuoyunda dikkat çekti.\n\nSöz konusu ateşkes teklifleri ve tarafların bunlara verdiği yanıtlar, ABD lideri Trump'ın arabuluculuk faaliyetleri çerçevesinde gelişti. Rusya'nın ateşkesleri kabul etmesi ve Ukrayna'nın da bu önerileri desteklemesiyle birlikte süreçte yeni bir aşamaya geçilmiş oldu.\n\nMevcut durumda, ABD Başkanı Donald Trump'ın aktardığı bilgiler ve Ukrayna'nın bu önerilere verdiği destek dışında resmi kaynaklarda başka bir detay yer almamaktadır. Ateşkeslerin kapsamı, uygulama takvimi veya koşullarına ilişkin ayrıntılar henüz paylaşılmadı.",
-      "highlights": [
-        "ABD Başkanı Donald Trump, Rusya'nın iki tatil ateşkesini kabul ettiğini söyledi.",
-        "Ukrayna, Trump'ın sunduğu ateşkes tekliflerine destek verdi."
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-      "publishedAt": "2026-12-12T04:05:40.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "headline": "Senate passes funding bill to avert US government shutdown",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "The United States Senate approved a spending package on Friday, averting a potential government shutdown that would have occurred at midnight on December 31. In an 82‑14 vote, senators passed legislation that had already been approved by the House of Representatives. The package provides funding for most federal agencies through March 19, giving lawmakers additional time to negotiate a longer‑term budget.\n\nPresident Donald Trump is expected to sign the bill into law. The measure keeps the federal government operational until the end of the fiscal year, while also extending funding for veterans’ affairs programs, military construction projects and the legislative branch through September 30.\n\nThe bill does not impose any restrictions on the United States’ military engagement with Iran. Senate Democrats had previously attempted to bar Pentagon funding from being used for strikes against the Islamic Republic, but that provision was not included in the final package.\n\nDemocratic Senator Adam Schiff praised the passage as a way to avoid a shutdown and to prepare for the January 3 transition of power. He said that the bill allows Democrats to “insist on its priorities in the upcoming budget due in March.” Schiff also expressed disappointment that the legislation does not contain a vote to end the war with Iran.\n\nBefore the vote, Republican leadership in both chambers had been divided over the scope of the spending package. House leaders had pushed through a narrower bill, while Senate Republicans had hoped to pass a “mega bill” that would fund the government and include several policy priorities. When the mega bill failed a procedural vote on Thursday, Senate Majority Leader John Thune shifted to the House measure to prevent a shutdown.\n\nThune highlighted the additional items that Senate Republicans had wanted in the package, including a farm bill addressing agriculture policy, increased funding for the Federal Aviation Administration (FAA) and an extension of the FISA surveillance program. He said, “I am disappointed that we’re not doing more today.”\n\nSenators plan to address some of these priorities next week before the holiday break, but the legislative agenda is extensive and time is limited. When the current legislation expires in March, Democrats—who will control both chambers of Congress—will need to negotiate a longer‑term funding agreement with the White House.\n\nThe passage of the bill is a significant development ahead of the holiday season, ensuring that federal services remain available and that the government does not shut down. It also sets the stage for future budget negotiations that will shape the country’s fiscal policy for the coming year.\n\nThe Senate’s decision to approve the House’s package, rather than pursuing a more expansive proposal, reflects the urgency of avoiding a shutdown and the political compromises required to keep the federal government functioning.\n\nThe funding package’s expiration in March will prompt a new round of negotiations, during which Democrats will have the opportunity to push for policy changes and priorities that were not included in the interim measure.\n\nOverall, the Senate’s vote demonstrates the importance of bipartisan cooperation in maintaining government operations and preparing for the next phase of congressional budgeting.",
-      "highlights": [
-        "Senate approves spending package to avoid shutdown",
-        "Bill funds agencies until March 19 and extends veterans and military programs",
-        "Democrats plan to negotiate longer‑term budget after March"
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-12T03:54:14.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
     }
   ],
   "rejectedIds": [
