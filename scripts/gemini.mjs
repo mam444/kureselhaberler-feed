@@ -388,7 +388,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const firstResult = await requestArticle(payload);
   const first = firstResult.article;
   const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
-  const targetWords = sourceWordCount >= 1500 ? 1500 : sourceWordCount >= 800 ? 1000 : 600;
+  const targetWords = sourceWordCount >= 2200 ? 1800 : sourceWordCount >= 1500 ? 1500 : sourceWordCount >= 800 ? 1000 : 600;
   const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
   if (sourceWordCount < MIN_SOURCE_WORDS_FOR_LONG_FORM || firstWordCount >= targetWords) return first;
 
