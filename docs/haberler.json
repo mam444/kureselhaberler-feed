@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-18T18:05:16.763Z",
+  "generatedAt": "2026-12-18T18:13:01.766Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/dunya/rihannanin-evine-saldirida-yeni-gelisme-amerikan-basini-duyurdu-3509016",
+      "headline": "Rihanna'nın Evine Saldırıda Yeni Gelişme: Amerikan Basını, Saldırganın ChatGPT'ye Danıştığını İddia Etti",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b254c987c5d4a2d17adfe5f.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/dunya/rihannanin-evine-saldirida-yeni-gelisme-amerikan-basini-duyurdu-3509016"
+      },
+      "timeAgo": "şimdi",
+      "body": "Dünya çapında ünlü pop yıldızı Rihanna’nın California eyaletinde, Beverly Hills bölgesinde bulunan evine yönelik silahlı saldırı, 18 Aralık 2026 tarihinde Amerikan basını tarafından yeni ayrıntılarla gündeme getirildi. Olay, 8 Mart tarihinde gerçekleşti ve saldırıda ölen ya da yaralanan bulunmadığı bildirildi. Polis ekipleri, saldırganı kısa sürede yakaladı.\n\nSaldırganın kimliği 36 yaşındaki Ivanna Lisette Ortiz olarak belirlendi. The New York Times gazetesi, Ortiz’in olay öncesinde yapay zeka sohbet robotu ChatGPT’ye danıştığını öne sürdü. Kaynağa göre, Ortiz, silahlı çatışma ve çeşitli ekipmanlarla ilgili sorular yöneltti. Ayrıca, Rihanna’nın yaşadığı yer hakkında bilgi istediği iddia edildi. ChatGPT’nin ise ünlü şarkıcının açık adresini paylaşmadığı bildirildi.\n\nSaldırının detayları, polis raporlarına göre 8 Mart tarihinde Rihanna’nın evine ateş açıldığı ve saldırganın kısa sürede tutuklandığı şeklinde özetleniyor. Olay sırasında ölen ya da yaralanan bulunmadığı, ancak 14 ağır suçlama (cinayete teşebbüs, silahlı saldırı, içinde insanların bulunduğu konut veya araca ateş açma) yöneltilmiş.\n\nAmerikan basını, bu yeni gelişmeyi “Rihanna’nın evine yönelik silahlı saldırı” başlığı altında yayınladı. Kaynak AA, olayın detaylarını ve ChatGPT ile ilgili iddiaları içeriyor.\n\nSaldırının öncesinde Ortiz’in ChatGPT ile yaptığı görüşmelerin detayları henüz kamuoyuna açıklanmadı. Ancak, basın raporları, Ortiz’in yapay zeka sohbet robotuna silahlı çatışma ve ekipmanlarla ilgili sorular yönelttiğini ve Rihanna’nın adresiyle ilgili bilgi istediğini belirtiyor.\n\nRihanna’nın evine yönelik bu saldırı, sosyal medyada ve haber kanallarında geniş yankı uyandırdı. Olayın ardından, güvenlik önlemlerinin artırılması ve ünlülerin konut güvenliği konusundaki endişeler yeniden gündeme geldi.\n\nSaldırının ardından polis, olay yerinde yapılan incelemeler sonucunda 14 ağır suçlama yöneltti. Bu suçlamalar arasında cinayete teşebbüs, silahlı saldırı ve içinde insanların bulunduğu konut veya araca ateş açma bulunuyor.\n\nRihanna’nın evine yönelik bu saldırı, 8 Mart tarihinde gerçekleşti. Olay sırasında ölen ya da yaralanan bulunmadığı bildirildi. Polis ekipleri, saldırganı kısa sürede yakaladı.\n\nSaldırının ardından, basın ve sosyal medya platformlarında olayın detayları ve ChatGPT ile ilgili iddialar geniş çapta tartışıldı.\n\nRihanna’nın evine yönelik bu saldırı, ünlülerin konut güvenliği konusundaki endişeleri yeniden gündeme getirdi.\n\nSaldırının ardından, polis, olay yerinde yapılan incelemeler sonucunda 14 ağır suçlama yöneltti.",
+      "highlights": [
+        "Rihanna’nın evine silahlı saldırı 8 Mart’da gerçekleşti",
+        "Saldırgan Ivanna Lisette Ortiz, ChatGPT’ye danıştı",
+        "Polis 14 ağır suçlama yöneltti"
+      ],
+      "externalUrl": "https://www.cnnturk.com/dunya/rihannanin-evine-saldirida-yeni-gelisme-amerikan-basini-duyurdu-3509016",
+      "publishedAt": "2026-12-18T18:10:20.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ntvspor.net/futbol/galeri-tribun-olaylarinin-bedeli-agir-oldu-uefadan-iki-kulube-birden-sok-yaptirim-435008",
       "headline": "Tribün olaylarının bedeli ağır oldu! UEFA'dan iki kulübe birden şok yaptırım",
@@ -3853,7 +3877,8 @@
       "publishedAt": "2026-12-18T15:16:00.000Z",
       "category": "Ekonomi",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-18T18:05:49.261Z"
     },
     {
       "id": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-avrupaya-net-made-in-eu-mesaji-43419128",
@@ -4217,7 +4242,8 @@
       "publishedAt": "2026-12-18T14:57:31.000Z",
       "category": "Yaşam",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-18T18:05:49.261Z"
     },
     {
       "id": "https://tr.euronews.com/2026/12/18/japonya-aciklarinda-72-buyuklugunde-deprem-abdden-tsunami-uyarisi",
@@ -7582,6 +7608,32 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.hurriyet.com.tr/gundem/hususi-cipiyle-ogrenci-tasiyan-tasimacilik-firmasi-sahibine-100-bin-tl-ceza-valilikten-aciklama-43418983",
+      "headline": "Hususi Cipiyle Öğrenci Taşıyan Taşımacılık Firması Sahibine 100 Bin TL Ceza Kesildi; Kocaeli Valiliği Açıklama Yaptı",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2532d29a08a601f67d3cbb.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/hususi-cipiyle-ogrenci-tasiyan-tasimacilik-firmasi-sahibine-100-bin-tl-ceza-valilikten-aciklama-43418983"
+      },
+      "timeAgo": "5 sa önce",
+      "body": "Kocaeli'nin Çayırova ilçesinde, hususi cipi kullanarak okula öğrenci taşıdığı tespit edilen turizm-taşımacılık firması sahibi İ.Y.'ye polis tarafından 100 bin TL tutarında ceza kesildi. Bu durum, sanal medyada tartışmalara yol açtı. İ.Y., araçtaki iki öğrencinin kendisinin arkadaşının ve komşularının çocukları olduğunu iddia etti.\n\nKocaeli Servisçiler Odası Başkanı Şenol İkizek, bu şikayet üzerine harekete geçildiğini belirtti. İkizek, İ.Y.'nin taşımacılık yapan bir firmanın sahibi olduğunu ve daha önce öğrencilerin ile hosteslerin ayakta taşındığı yönünde ihbarlar aldıklarını ifade etti. Bu kapsamda İ.Y.'nin iki aracına işlem yapıldığı ve kendisinin de bu konuda uyarılması bilgisi paylaşıldı.\n\nBaşkan İkizek, İ.Y.'nin servis araçlarının dolu olması sebebiyle kendi şahsi aracıyla da servis hizmeti verdiğini belirtti. Bu nedenle, öğrencileri servis aracı yerine kendi hususi aracıyla okula götürdüğü iddiası, velilerden gelen şikayetlerle öğrenildi. İkizek, öğrencilerin alındığı noktaların tespit edilerek birkaç gün takip edildiğini ve 112 aracılığıyla emniyete ihbar edildiğini aktardı.\n\nAncak İkizek, sürücünün çocukların velisiyle herhangi bir komşuluk bağı olmadığını, çocukların ayrı ayrı noktalarda oturduğunu sözlerine ekledi.\n\nDHA muhabirinin telefonla ulaştığı İ.Y., korsan taşımacılık yaptığı iddialarını reddetti. İ.Y., iki gündür servislerinin çalıştığı okullara denetimler yaptığını, bu esnada arkadaşının ve bir komşusunun çocuğunu arabaya aldığını belirtti. Polis tarafından çevrildiğinde durumu olduğu gibi anlattığını ve tutanaklara da bu şekilde geçtiğini ifade etti.\n\nİ.Y., bu olayın, okula yeni öğrenci gelmesi ve servis kayıtlarının yenilenmesi sürecinde bir sıkıntı yarattığını dile getirdi. Ayrıca, Şenol İkizek'in kendisine destek olmak yerine şikayet ettiğini öne sürdü. İ.Y., Gebze Ticaret Odası'nda seçimleri kaybetmesinin ardından her gün kendisiyle uğraştığını iddia ederek, bu süreci mahkemeye taşıyacağını ve dava açacağını söyledi.\n\nTartışmalara yanıt olarak Kocaeli Valiliği de resmi bir açıklama yaptı. Valilik, sosyal medya ve bazı basın organlarına yansıyan,",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/hususi-cipiyle-ogrenci-tasiyan-tasimacilik-firmasi-sahibine-100-bin-tl-ceza-valilikten-aciklama-43418983",
+      "additionalSources": [
+        {
+          "name": "Habertürk",
+          "url": "https://www.haberturk.com/gundem/hususi-cipiyle-ogrenci-tasiyan-firmaya-ceza-yagdi-kocaeli-valiligi-nden-aciklama-3936062"
+        }
+      ],
+      "publishedAt": "2026-12-18T13:20:36.000Z",
+      "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.haberturk.com/spor/foto/ingiliz-basinindan-mateo-kovacic-iddiasi-besiktas-ve-fenerbahce-transfer-yarisina-girdi-3936057",
       "headline": "Beşiktaş ve Fenerbahçe, Kovacic'i istiyor",
       "source": "Habertürk",
@@ -7726,6 +7778,30 @@
       "externalUrl": "https://www.ntvspor.net/futbol/galeri-dursun-ozbek-illallah-edip-karari-iletti-iki-futbolcu-da-hicbir-yere-gitmeyecek-434997",
       "publishedAt": "2026-12-18T13:11:19.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/gundem/polonyanin-kirmizi-bultenle-aradigi-supheli-antalyada-yakalandi-43418973",
+      "headline": "Polonya'nın Kırmızı Bültenle Aradığı Şüpheli Antalya'da Yakalandı",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b25305d9a7be0d9c9fac975.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/polonyanin-kirmizi-bultenle-aradigi-supheli-antalyada-yakalandi-43418973"
+      },
+      "timeAgo": "5 sa önce",
+      "body": "Polonya makamlarının uyuşturucu ticareti suçlamasıyla kırmızı bülten çıkararak aradığı F.P.D., Antalya'nın Alanya ilçesinde yakalandı. Yakalanan şüpheli F.P.D. hakkında gerekli adli işlemler başlatıldı. Bu gelişme, uluslararası düzeyde yürütülen suçla mücadele kapsamında önemli bir yakalama olarak kayıtlara geçti. Şüpheli F.P.D.'nin Polonya'da uyuşturucu ticareti suçundan aranması, uluslararası adli işbirliğinin bir örneğüdür. Yakalama işlemi Antalya'nın Alanya ilçesinde gerçekleştirildi. Adli işlemlerin başlatılmasıyla birlikte, soruşturmanın devam edeceği belirtildi. Bu olay, Türkiye'deki yetkililerin uluslararası arama kararlarına uyarak suçluları yakalama konusundaki etkinliğini göstermektedir.",
+      "highlights": [
+        "Polonya'nın kırmızı bültenle aradığı F.P.D. Antalya'da yakalandı.",
+        "Şüpheli F.P.D. uyuşturucu ticareti suçlamasıyla aranıyordu.",
+        "Şüpheli hakkında adli işlem başlatıldı."
+      ],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/polonyanin-kirmizi-bultenle-aradigi-supheli-antalyada-yakalandi-43418973",
+      "publishedAt": "2026-12-18T13:10:20.000Z",
+      "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -8929,6 +9005,30 @@
       "lang": "en"
     },
     {
+      "id": "https://www.hurriyet.com.tr/gundem/maltepedeki-vahset-babasi-tarafindan-oldurulen-12-yasindaki-mira-demirele-aci-veda-43418903",
+      "headline": "Maltepe'deki vahşet! Babası tarafından öldürülen 12 yaşındaki Mira Demirel'e acı veda",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2527499a08a601f67d3c2c.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/maltepedeki-vahset-babasi-tarafindan-oldurulen-12-yasindaki-mira-demirele-aci-veda-43418903"
+      },
+      "timeAgo": "6 sa önce",
+      "body": "İstanbul'un Maltepe ilçesi Fındıklı Mahallesi Göksu Sokak'ta önceki gün akşam saatlerinde meydana gelen olay, yürekleri yakan bir trajediye sahne oldu. 12 yaşındaki Mira Demirel, babası Şükrü Demirel tarafından hayatını kaybetti.\n\nOlayın gelişimi, Şükrü Demirel'in eşinden sekiz ay önce boşandığı bilgisiyle bağlantılı olarak başladı. Şükrü Demirel (40), kızı Mira ile eski kayınvalidesi Ş.E.'nin evine gitti. Bu evde, Ş.E. ile Demirel arasında bir tartışma yaşanması, trajedinin fitilini ateşledi.\n\nTartışma sırasında Şükrü Demirel'in tabancasını çekerek ateş ettiği belirtildi. Ateş edilen kurşun, Mira Demirel'i vurarak kanlar içinde yere yığılmasına neden oldu. Olay yerinde bulunan Mira Demirel'in sağlık ekiplerince yapılan kontrolde yaşamını yitirdiği tespit edildi.\n\nŞükrü Demirel'in eylemi sırasında, eski kayınvalidesi Ş.E.'ye ateş etme girişiminde bulunduğu ancak tabancanın tutukluk yapması sonucu bu girişim gerçekleşmediği bilgisi edinildi. İhbar üzerine olay yerine hızla polis ve sağlık ekipleri sevk edildi.\n\nOlayın ardından gözaltına alınan Şükrü Demirel, dün çıkarıldığı mahkeme tarafından tutuklandı. Bu tutuklama kararı, olayın hukuki sürecinin başladığını gösteriyor.\n\nMira Demirel'in otopsi işlemleri tamamlandıktan sonra, ailesi tarafından teslim alındığı bildirildi. Ardından cenaze, memleketi olan Karabük'ün Safranbolu ilçesine bağlı Akkışla köyü Gökçeler Mahallesi'ne götürüldü.\n\nMira Demirel için bugün Gökçeler Camisi'nde öğle vakti cenaze namazı kılındı. Cenaze namazının ardından, mezarlık yolunun karlı ve engebeli olması sebebiyle cenaze traktör yardımıyla aile mezarlığına taşındı.\n\nMira Demirel, aile mezarlığında toprağa verildi. Bu acı olay, Maltepe'de büyük üzüntüye yol açtı ve ailesi için derin bir kayıp anlamına geliyor. Olayla ilgili soruşturma devam ediyor.",
+      "highlights": [
+        "12 yaşındaki Mira Demirel, babası Şükrü Demirel tarafından öldürüldü.",
+        "Olay, İstanbul Maltepe'deki Fındıklı Mahallesi Göksu Sokak'ta meydana geldi.",
+        "Şükrü Demirel, çıkarıldığı mahkeme tarafından tutuklandı."
+      ],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/maltepedeki-vahset-babasi-tarafindan-oldurulen-12-yasindaki-mira-demirele-aci-veda-43418903",
+      "publishedAt": "2026-12-18T12:30:03.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.yenisafak.com/video/gundem/antalyada-kendilerini-polis-ve-savci-olarak-tanitip-4-milyon-800-bin-tllik-vurgun-yaptilar-4883940",
       "headline": "Antalya'da kendilerini polis ve savcı olarak tanıtıp 4 milyon 800 bin TL'lik vurgun yaptılar",
       "source": "Yeni Şafak",
@@ -9210,6 +9310,30 @@
       "externalUrl": "https://www.bloomberght.com/volvo-fabrikalarini-geelyye-satarak-yeniden-yapilandirmayi-hizlandirdi-3798255",
       "publishedAt": "2026-12-18T12:20:04.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/kelebek/magazin/kardesi-mali-acidan-da-havlu-atti-o-yanina-karisini-alip-yeni-arabasiyla-gosteris-yapti-43417634",
+      "headline": "William Yeni Arabasıyla Kral Charles'ın Yemeğine Giderken, Harry Mali Açısından Zorlanıyor",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23e9be9a08a601f67d3723.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/kelebek/magazin/kardesi-mali-acidan-da-havlu-atti-o-yanina-karisini-alip-yeni-arabasiyla-gosteris-yapti-43417634"
+      },
+      "timeAgo": "6 sa önce",
+      "body": "İngiliz kraliyet ailesinin iki kardeşi William ve Harry, yaşam tarzları ve yolları itibarıyla birbirinden oldukça farklı dünyalarda yer alıyor. Kral Charles ile eski eşi Diana'nın büyük oğlu William, mevcut kral olarak, karısı Kate Middleton ve üç çocuğuyla birlikte babasının çizdiği yolda ilerliyor. Öte yandan Prens Harry, altı yıl önce kendi yolunu çizerek karısı Meghan Markle ve iki çocuğuyla birlikte farklı bir yaşam sürmektedir. Harry'nin altı yıl önce ABD'ye taşınması, iki kardeş arasındaki ayrışmayı belirginleştirmiştir.\n\nBu farklılıkların çarpıcı bir örneği, yakın zamanda gerçekleşen bir olayda gözlemlendi. Kral Charles'ın her yıl Noel öncesinde düzenlediği öğle yemeğine Galler Prensi William, Galler Prensesi Kate Middleton ile birlikte özenle hazırlanarak katıldı. Buna karşın, babasının konutlarında kendisine ve ailesine tek gecelik konaklama izni dahi verilmediği belirtilen Prens Harry ise karısı Meghan Markle ve çocuklarıyla birlikte tiyatroya gitti.\n\nWilliam'ın bu özel etkinliğe giderken sergilediği bir davranış dikkat çekti; sanki ayrılıkları olan kardeşine bir gösteriş yapmak ister gibi Buckingham Sarayı'na yeni arabasıyla gitti ve direksiyonun kendisinde olduğu bu yeni aracın keyfini çıkardı. William ve Kate'in o gün kullandığı yeni aracın değeri 167 bin sterlin olarak açıklandı. Bu araç, çevre dostu olmasıyla da bilinen, ünlü ve pahalı bir markanın imzasını taşıyor.\n\nElektrikli olan William'ın yeni aracı, sıfır kilometre hızdan 100 kilometreye sadece 2 buçuk saniyede ulaşabilme özelliğine sahip. Ayrıca, Prens William'ın Kensington Sarayı'ndaki dairesinin yakınında bu aracını şarj edebilmesi için bir istasyon kurduğu bilgisi de paylaşılmıştır.\n\nWilliam'ın babasının sarayındaki yemeğe yeni aracıyla giderken, kardeşi Harry farklı zorluklarla mücadele ediyordu. Kral Charles'ın Harry'ye ve ailesine konutlarında tek gecelik konaklama izni bile vermemesi, Harry'nin mali açıdan rahat olduğu iddiasını zorlaştırıyor.\n\nSussex çiftinin kurduğu Archewell Vakfı'nın mali durumu da dikkat çekiyor. ABD'den İngiltere'ye dönüşlerinin ardında parasal sorunlar olduğu iddiaları bulunuyor. 2025 yılına ait hesaplamalara göre, vakfın harcamaları 4 buçuk milyon dolar iken, elde edilen gelir 2 milyon doların biraz üzerinde kalmış durumda. Bu durum, beklenen gelirin elde edilemediğini gösteriyor.\n\nVakfın düzenlediği bağış toplama etkinlikleri de beklenen geliri sağlayamamış. Bu arada Harry ve Meghan, Archewell yardım kuruluşunun yeni bir sponsor modeline geçtiğini duyurdu. Bu yeni yapıda, Archewell artık bağımsız bir yardım kuruluşu olmaktan çıkıp bir sponsorun yasal çatısı altında faaliyet gösterecek.\n\nAncak Harry ve Meghan, bu yeni sponsor kuruluşun adını ısrarlara rağmen açıklamadılar. Bu gelişmeler, iki kardeşin farklı yaşam koşullarını ve karşılaştıkları zorlukları gözler önüne seriyor.",
+      "highlights": [
+        "William, babasının Noel öncesi öğle yemeğine yeni 167 bin sterlinlik elektrikli arabasıyla katıldı.",
+        "Kral Charles, Prens Harry ve ailesine konutlarında tek gecelik konaklama izni vermedi.",
+        "Archewell Vakfı'nın 2025 yılı hesaplarına göre harcamaları 4 buçuk milyon dolar iken geliri 2 milyon doların biraz üzerinde kaldı."
+      ],
+      "externalUrl": "https://www.hurriyet.com.tr/kelebek/magazin/kardesi-mali-acidan-da-havlu-atti-o-yanina-karisini-alip-yeni-arabasiyla-gosteris-yapti-43417634",
+      "publishedAt": "2026-12-18T12:18:10.000Z",
+      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -10965,6 +11089,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.hurriyet.com.tr/dunya/tom-barrack-iddiasi-atinayi-karistirdi-sadece-turkiyenin-degil-osmanlinin-da-hayrani-43418718",
+      "headline": "Tom Barrack İddiası Atina'yı Karıştırdı: 'Sadece Türkiye'nin Değil, Osmanlı'nın da Hayranı'",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2512ec052c311acfb5ef0b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/dunya/tom-barrack-iddiasi-atinayi-karistirdi-sadece-turkiyenin-degil-osmanlinin-da-hayrani-43418718"
+      },
+      "timeAgo": "7 sa önce",
+      "body": "ABD Dışişleri Bakanı Marco Rubio'nun 2028 başkanlık seçimleri öncesinde görevinden ayrılma ihtimali, Washington kulislerinde hareketliliğe neden oldu. Yunan basını, Rubio'nun olası halefleri arasında gösterilen ABD'nin Ankara Büyükelçisi Tom Barrack'ın Dışişleri Bakanlığı koltuğuna gelebileceği ihtimalini gündeme taşıdı. Yunanistan merkezli Dimokratia gazetesi, Türkiye ile yakın ilişkileri ve Osmanlı İmparatorluğu'na yönelik açıklamaları nedeniyle eleştirilen Barrack'ın Dışişleri Bakanlığı'na gelmesinin Yunanistan, Güney Kıbrıs Rum Yönetimi ve İsrail açısından olumsuz sonuçlar doğurabileceğini öne sürdü.\n\nDimokratia gazetesi, Rubio'nun 2028 başkanlık seçimlerinde aday olabilmesi için gelecek yıl Trump yönetiminden ayrılması gerektiği iddiasını aktardı. Bu bağlamda, olası halefler arasında ABD'nin Ankara Büyükelçisi ve Suriye ile Irak Özel Temsilcisi Tom Barrack'ın öne çıktığını belirtti. Gazete, Barrack'ın Türkiye'ye yakın tutumunu ve Cumhurbaşkanı Recep Tayyip Erdoğan ile olan ilişkilerini vurgulayarak, bu olası atamanın Yunanistan için olumsuz bir gelişme olacağını savundu.\n\nYunan basınındaki değerlendirmelere göre, Barrack'ın Dışişleri Bakanı olması durumunda Ankara-Washington ilişkilerinin güçlenebileceği ve Doğu Akdeniz'deki mevcut dengelerin değişebileceği ileri sürüldü.\n\nBarrack'ın Antalya Diplomasi Forumu'nda yaptığı açıklamalar da Dimokratia tarafından eleştirildi. Gazeteye göre, ABD'nin Ankara Büyükelçisi, Türkiye'nin F-35 programına geri dönmesiyle ilgili bir soruya yanıt verirken, Yunanistan ile Türkiye arasındaki anlaşmazlıkları Mikonos tatili üzerinden değerlendirdi. Barrack,",
+      "highlights": [
+        "Tom Barrack'ın Dışişleri Bakanlığı adayı olması Yunanistan, Güney Kıbrıs Rum Yönetimi ve İsrail açısından olumsuz sonuçlar doğurabilir.",
+        "Barrack, Ege'deki Yunan-Türk anlaşmazlıklarını ticari meseleler gibi değerlendirdiğini öne sürdü.",
+        "Barrack, büyükbabasının 1900'lerin başında Osmanlı pasaportu ile Amerika'ya gittiğini ve bu durumun köklerine dönmek anlamına geldiğini belirtti."
+      ],
+      "externalUrl": "https://www.hurriyet.com.tr/dunya/tom-barrack-iddiasi-atinayi-karistirdi-sadece-turkiyenin-degil-osmanlinin-da-hayrani-43418718",
+      "publishedAt": "2026-12-18T11:08:58.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
       "headline": "Soruşturma, Bondi Saldırıları Sonrası Yahudi Avustralyalıların Risk Altında Olduğunu Belirtti",
       "source": "France 24",
@@ -11169,6 +11317,30 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/gundem/vesikalik-fotograftan-22-yillik-firarin-sonuna-jasat-yuz-binlerce-kisiyi-tarayip-yakaladi-43418751",
+      "headline": "Vesikalık Fotoğraftan 22 Yıllık Firarın Sonu: JASAT Yüz Binlerce Kişiyi Tarayarak Yalçın Ç.'yi Yakaladı",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2512779a7be0d9c9fac8d4.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/vesikalik-fotograftan-22-yillik-firarin-sonuna-jasat-yuz-binlerce-kisiyi-tarayip-yakaladi-43418751"
+      },
+      "timeAgo": "7 sa önce",
+      "body": "Çarşamba ilçesi Sığırtmaç Mahallesi'nde 1 Eylül 2004 tarihinde av tüfeği ile H.Ç.'yi öldürdükten sonra kaçan Yalçın Ç. hakkında Çarşamba Ağır Ceza Mahkemesi tarafından yakalama kararı çıkarılmıştı. Bu uzun yıllar boyunca yakalanamayan şahsın bulunması amacıyla Jandarma Suç Araştırma Timi (JASAT) ekipleri kapsamlı bir çalışma başlattı. Şüphelinin aile yakınlarının İstanbul'a taşındığı tespit edilmesi üzerine, Yalçın Ç.'nin de bu şehirde bulunma ihtimali üzerinde yoğunlaşıldı. Hakkında kırmızı bülten çıkarılan Yalçın Ç.'nin yakalanması süreci, derinleştirilen soruşturmalarla ilerledi.\n\nBaşlangıçta, Yalçın Ç.'nin askerlik dönemine ait fotoğraf ve parmak izi kayıtlarına ulaşılamaması nedeniyle araştırmada bir zorluk yaşandı. Bu engeli aşmak amacıyla, şahsın geçmişte kullandığı bir vesikalık fotoğraf temin edildi ve bu fotoğraf üzerinden yaşlandırma çalışması gerçekleştirildi. Firarinin aile ve yakın çevresine yönelik yapılan araştırmalar sonucunda, Yalçın Ç.'nin bir kadınla dini nikahla birliktelik yaşadığı ve bu birliktelikten üç çocuğunun olduğu bilgisine ulaşıldı.\n\nBu yeni edinilen bilgiler ışığında, analiz sistemleri kullanılarak yaklaşık iki yıl süren detaylı bir araştırma yürütüldü. Yapılan incelemeler neticesinde, yüz binlerce kişi arasından belirlenen 102 kişi üzerinde odaklanılarak çalışma yapıldı. Ardından, yaklaşık altmış gün süren saha araştırmaları tamamlandı ve şüphelinin yakınlarına dair bağlantılar tespit edildi.\n\nTespit edilen bu bağlantılar doğrultusunda, belirlenen kişilerin telefon numaraları ve Geçmiş Trafik Sorgulaması (HTS) kayıtları incelenmeye başlandı. Çarşamba Cumhuriyet Başsavcılığı bünyesinde görevli bilişim uzmanı tarafından gerçekleştirilen incelemeler ve alınan mahkeme kararı çerçevesinde, iletişim kayıtları ile yer değişikliği bilgileri üzerinde titiz bir çalışma yürütüldü.\n\nBu kapsamlı incelemeler ve elde edilen bulgular sonucunda, Yalçın Ç. İstanbul'un Küçükçekmece ilçesine bağlı Kartaltepe Mahallesi'nde Çarşamba İlçe Jandarma Komutanlığı JASAT ekipleri tarafından yakalandı. Bu yakalama, 22 yıldır süren firar durumunun sonunu getirdi.",
+      "highlights": [
+        "Yalçın Ç., 1 Eylül 2004'te H.Ç.'yi öldürdükten sonra kaçtı.",
+        "JASAT ekipleri, vesikalık fotoğraf ve yaşlandırma çalışması ile soruşturmayı derinleştirdi.",
+        "Şüpheli, İstanbul'un Küçükçekmece ilçesi Kartaltepe Mahallesi'nde yakalandı."
+      ],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/vesikalik-fotograftan-22-yillik-firarin-sonuna-jasat-yuz-binlerce-kisiyi-tarayip-yakaladi-43418751",
+      "publishedAt": "2026-12-18T11:02:00.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://webrazzi.com/2026/12/18/linkedin-profilinizi-dijital-kartvizite-donusturen-ozellik-linkedin-business-card/",
@@ -11665,6 +11837,30 @@
       "externalUrl": "https://www.yenisafak.com/gundem/tiktok-instagram-ve-facebook-mercek-altinda-suc-orgutlerine-operasyon-4883910",
       "publishedAt": "2026-12-18T10:18:10.000Z",
       "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/kelebek/magazin/240-milyar-dolarlik-mirasa-yeni-ortak-geldi-unlu-ciftin-dorduncu-bebegi-dogdu-43418331",
+      "headline": "Mark Zuckerberg ve Priscilla Chan'ın Dördüncü Bebeği Leo Dünyaya Geldi",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24e0699a08a601f67d39a2.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/kelebek/magazin/240-milyar-dolarlik-mirasa-yeni-ortak-geldi-unlu-ciftin-dorduncu-bebegi-dogdu-43418331"
+      },
+      "timeAgo": "8 sa önce",
+      "body": "Meta şirketinin sahibi Mark Zuckerberg ve Priscilla Chan, dördüncü çocuklarının dünyaya geldiğini sosyal medya hesapları aracılığıyla tüm dünyaya duyurdu. Çift, hamilelik duyurusunu yapmalarının bir hafta ardından bebeğin doğduğunu paylaştı. Mark Zuckerberg, yeni oğlu Leo ile çekilmiş bir fotoğrafı sosyal medya sayfasında paylaşarak",
+      "highlights": [
+        "Mark Zuckerberg ve Priscilla Chan dördüncü çocukları Leo'yu dünyaya getirdi.",
+        "Çift, hamileliğini uzun süre gizlemişti ve MET Gala'da bunu ustaca sakladı.",
+        "Zuckerberg ve Chan, 2003 yılında Harvard Üniversitesi'nde bir partide tanışmış ve 2012'de evlenmişler."
+      ],
+      "externalUrl": "https://www.hurriyet.com.tr/kelebek/magazin/240-milyar-dolarlik-mirasa-yeni-ortak-geldi-unlu-ciftin-dorduncu-bebegi-dogdu-43418331",
+      "publishedAt": "2026-12-18T10:15:57.000Z",
+      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -13616,6 +13812,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
+      "headline": "Sırbistan'da Fabrika Patlamaları Dört Yılda Üçüncü Büyük Felaket Oldu",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1627856905289-241d258ab2fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjAxMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Xavier Li",
+        "photographerUrl": "https://unsplash.com/@xlnyc",
+        "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
+      },
+      "timeAgo": "11 sa önce",
+      "body": "Sırbistan, başkentine yakın bir fabrika yakınında meydana gelen büyük patlamalarla bir kez daha bir trajediyle karşı karşıya kaldı. 17 Aralık 2026 tarihinde gelen haberlere göre, Prva Iskra tesisinde yaşanan bu patlamalar, geniş çaplı yıkıma yol açtı; 14 kişi hayatını kaybederken 1.700'den fazla kişi yaralandı. Bu olay, Sırbistan'da dört yıldan kısa bir süre içinde yaşanan üçüncü büyük felaket oldu.\n\nBu seri patlamalar, Baric'te gerçekleşti ve fabrika kompleksini yerle bir ederek çevresindeki 6.000 kişilik kasabanın da zarar görmesine neden oldu, binlerce insan evsiz kaldı. Sırbistan halkı için bu olay, 2023'teki ikiz silahlı saldırıların ve bir yıl sonra meydana gelen tren istasyonu saçakının çöküşünün ardından gelen bir yıkım oldu; bu önceki olaylar toplamda 35 kişinin ölümüne neden olmuştu.\n\nBelgrad'dan emekli Mirjana Pavlovic, The Associated Press'e yaptığı açıklamada,",
+      "highlights": [
+        "Prva Iskra tesisindeki patlamalar 14 kişi öldürdü ve 1.700'den fazla kişiyi yaraladı.",
+        "Bu olay, Sırbistan'da dört yıldan kısa sürede yaşanan üçüncü büyük felakettir.",
+        "Psikolog Tamara Dzamonja Ignjatovic, Sırbistan'ın birikimli kolektif travma yaşadığını belirtiyor."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
+      "publishedAt": "2026-12-18T07:19:10.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://abcnews.com/International/wireStory/italy-managed-208-billion-pandemic-recovery-funds-numbers-139028944",
       "headline": "İtalya Pandemi Kurtarma Fonlarından 208 Milyar Doları Nasıl Yönetti: Rakamlarla Değerlendirme",
       "source": "ABC News",
@@ -13656,6 +13876,26 @@
       "externalUrl": "https://shiftdelete.net/steam-kis-indirimi-2026-indirimdeki-50-populer-oyun",
       "publishedAt": "2026-12-18T07:17:39.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/le-pens-path-power-france-includes-tough-choices-139030161",
+      "headline": "Marine Le Pen'in Fransa'daki Güce Ulaşma Yolu Kişisel Zorluklar İçeriyor",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1579525612525-053cd3e8cbd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjAxMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Nick Fewings",
+        "photographerUrl": "https://unsplash.com/@jannerboy62",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-v3F5gFBRwCA"
+      },
+      "timeAgo": "11 sa önce",
+      "body": "Fransa'da Nisan ayında başlayacak olan başkanlık seçimleri öncesinde, önde gelen aday Marine Le Pen, uzun süredir devam eden zimmet olaylarıyla ilgili karmaşık bir ikilemle karşı karşıya bulunuyor. Bu hukuki durum, onun başkanlık yarışındaki yolunu engelleyebilecek bir risk taşıyor. John Leicester'ın Associated Press tarafından 18 Aralık 2026 tarihinde yayınlanan haberine göre, Le Pen'in hukuki kampanyasını sürdürmesi, yani Fransa'nın en yüksek mahkemesinde devam eden itiraz süreci, onun seçimlere katılamaması riskini beraberinde getiriyor. Hukuk uzmanları bu riskin boyutları konusunda farklı görüşlere sahipken, Le Pen giderek itirazını Yargıtay'a (Court of Cassation) bırakabileceğini sinyallemeye başladı; bu, olası bir sonucu önleme çabası olarak görülüyor.\n\nAncak bu kararı vermek, kendisi için zorlu bir durum teşkil ediyor. Her zaman masumiyetini dile getiren eski avukat Le Pen, temyiz mahkemesinin Temmuz ayında verdiği suçlu kararı ve bu kararla birlikte gelen cezanın, mahkeme kararıyla elektronik izleme cihazı takılması dahil, sonuçlarını kabul etmek zorunda kalacak.\n\nLe Pen, başkanlık için her şeyi yapacağını belirtiyor ve kendini Fransa için bir şehit olarak konumlandırıyor. Fransız yayın kuruluşu BFMTV ile yaptığı bir röportajda,",
+      "highlights": [],
+      "externalUrl": "https://abcnews.com/International/wireStory/le-pens-path-power-france-includes-tough-choices-139030161",
+      "publishedAt": "2026-12-18T07:16:40.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -15264,6 +15504,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
+      "headline": "Talarico Vatikan'da Papa Leo ile Görüşerek Göçmenler Üzerine Liderliğini Övdü",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1553045365-405d75c53dd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjAxMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Rafael Leão",
+        "photographerUrl": "https://unsplash.com/@raflfc",
+        "unsplashUrl": "https://unsplash.com/photos/high-rise-buildings-2eGEdSt5waA"
+      },
+      "timeAgo": "21 sa önce",
+      "body": "Teksas Senatör Adayı James Talarico, Perşembe günü Vatikan'da Papa Leo XIV ile bir görüşme gerçekleştirdi. Talarico, bu buluşmanın kendisi için \"en yüksek onur\" olduğunu belirtti ve Papa Leo'nun göçmenler konusundaki ahlaki liderliğini övgüyle dile getirdi. Bu karşılaşma, Talarico'nun Demokrat parti üyesi ve Presbiteryen seminervanı olması ve seçim kampanyasını \"komşunu sev\" temalı, açıkça Hristiyan bir mesaj üzerine kurması bağlamında gerçekleşti.\n\nTalarico, Papa Leo ile Vatikan içinde el sıkıştığı anın fotoğrafını sosyal medya hesabında paylaştı. Bu fotoğraf, Papa Leo'nun Çarşamba günü genel cemaat töreni sonunda çekilmişti. Tarihin ilk ABD doğumlu papası olan Papa Leo gibi, Talarico da Trump yönetiminin göçmenlere yönelik baskı uygulamalarını eleştirmiş ve onlara onurlu muamele çağrısında bulunmuştur.\n\nTalarico, sosyal medya paylaşımında, Papa Leo ile buluşup dua etmenin \"en yüksek onur\" olduğunu ifade etti. Ayrıca, Papa Leo'ya \"en zayıfların\" adına ahlaki liderliği için teşekkür ettiğini belirterek, onu Tanrı'nın en güzel eserlerinden biri olan büyük Teksas'ı ziyaret etmeye davet ettiğini ekledi.\n\nVatikan, bu karşılaşma hakkında herhangi bir yorum yapmadı ve kendi medya kuruluşu olan Vatican News üzerinden bir rapor yayınlamadı; ancak bir Vatikan fotoğrafçısı bu buluşmayı kayda geçirdi.\nTalarico'nun Teksas'ta, bir Senato koltuğunu değiştirmesiyle elde ettiği zafer, belirgin Hristiyan mesajları taşıyan adayların Demokrat parti'deki zafer dalgasının bir parçasıydı. Talarico için Teksas'ta göçmenlik önemli bir meseledir.\n\nTalarico, Teksas'taki bir Pazar günü kilisesinde, ABD Başkanı Donald Trump'ın yasa dışı olarak ABD'de bulunan insanları toplayıp sınır dışı etme çabalarına karşı Kutsal Kitap'tan bir eleştiri sundu. Bu konuşmasında, Bebek İsa'yı bir göçmen, Yusuf ve Meryem'i ise Kral Herod'dan zulümden kaçan mülteciler olarak tanımladı. Talarico, bu durumu, Kutsal Aile bugün Amerika'ya gelseydi, Yusuf'un işe giderken ICE tarafından yakalanacağını, Meryem'in doğum servisi çıkarken gözaltına alınacağını ve Bebek İsa'nın bir hücrede tutulacağını söyleyerek cemaatten alkış ve \"vaaz ver!\" nidaları aldı.\n\nSeçim kampanyası sırasında Talarico, göçmenlik konusunda daha spesifik argümanlar sunuyordu. ABD-Meksika sınırının hem \"kapısında bir kilit\" hem de \"büyük bir karşılama matı\" olması gerektiğini savunuyordu. Papa Leo gibi, kendisinden önceki Papa Francis gibi, Leo da göçmenlere onurlu muamele verilmesi gerekliliğini vurgulamış ve İncil'in \"yabancıyı karşılama\" emrini yansıtmıştır.\n\nPapa Leo, yurt dışı seyahatlerinde göçmenlerle görüşmüş ve ABD piskoposlarının Trump yönetiminin göçmenlik baskısını kınamalarına güçlü destek vermiştir. Bu olaylar, Talarico'nun siyasi duruşunun temelini oluşturmaktadır. Vatikan'dan bu karşılaşma hakkında resmi bir açıklama gelmemesi dikkat çekmektedir.",
+      "highlights": [
+        "Teksas Senatör Adayı James Talarico, Papa Leo XIV ile Vatikan'da görüştü.",
+        "Talarico, Papa Leo'nun göçmenler konusundaki ahlaki liderliğini övdü.",
+        "Talarico, Trump yönetiminin göçmenlere yönelik baskılarını eleştirerek Kutsal Kitap örnekleri sundu."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
+      "publishedAt": "2026-12-17T20:52:17.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.donanimhaber.com/msb-den-f-35-ve-f-16-viper-tedarik-takvimine-dair-aciklama--214330",
       "headline": "MSB’den F-35 ve F-16 Viper tedarik takvimine dair açıklama",
       "source": "DonanımHaber",
@@ -15280,6 +15544,46 @@
       "externalUrl": "https://www.donanimhaber.com/msb-den-f-35-ve-f-16-viper-tedarik-takvimine-dair-aciklama--214330",
       "publishedAt": "2026-12-17T20:50:00.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852",
+      "headline": "Haiti'de Polis Çetelere Karşı Kazanımları Vurgularken İnsan Hakları Endişeleri Artıyor",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1627856905289-241d258ab2fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjAxMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Xavier Li",
+        "photographerUrl": "https://unsplash.com/@xlnyc",
+        "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
+      },
+      "timeAgo": "21 sa önce",
+      "body": "Haiti Ulusal Polisi, son saldırıların ardından çetelerin yerinden edildiği topluluklar üzerindeki kontrolü sürdürmek için çaba gösterdiğini bildirdi. Bu saldırılar, Birleşmiş Milletler'in 30.000'den fazla insanın kaçmak zorunda kaldığını belirttiği olaylara yol açtı.\n\nPolis sözcüsü Michel-Ange Louis Jeune, Port-au-Prince ve çevresindeki toplulukların geri alınması sürecinde yerel ve yabancı güçlerin çaba gösterdiğini ifade etti. Louis Jeune, bu geri alınan topluluklarda onlarca şüpheli çete üyesinin öldürüldüğünü belirtti.\n\nSalvasyalı askerlerle ilgili olarak, Salvasyalı askerler ile çeteler arasındaki bir çatışmada Salvalyalı üç asker öldü ve iki asker yaralandı. Bu olayla ilgili detaylar kamuoyuna açıklanmadı. Bu askerler, geçtiğimiz ay Haiti'ye konuşlandırılan yaklaşık 2.500 asker arasındaydı; bu konuşlandırma, 18 Ekim'deki bir saldırının ardından kendi askerlerinden dördünün kaybolması üzerine gerçekleşmişti.\n\nSalvalva Cumhurbaşkanı Nayib Bukele, Salvalyalı Sub-Sgt. Fernando José Cruz Linares ile askerler Yoni Alfredo García García ve Julio César Ordoñez Rivas'ı kurbanlar olarak tanımladı. Bukele, bir açıklamada, bu askerlerin anavatanlarından uzakta, karşılaştıkları risklerin farkında olarak görevlerini yerine getirdiklerini belirterek onların özverisine asla unutulmayacağını söyledi.\n\nBukele, kurbanların aileleri için 1 milyon dolarlık bir fonun oluşturulacağını duyurdu. Bu fon kapsamında her aileye derhal 200.000 dolar verilecek ve kalan fonlar aylık olarak dağıtılacaktır. Ayrıca Bukele, ülkeye dönmek isteyen askerlerin derhal dönebileceğini ve bu kararlarından dolayı gerekçelendirme yapmalarına veya cezalandırılmalarına gerek olmadığını yineledi.\n\nLouis Jeune, ölümcül olayla ilgili soruları Salvalyalı yetkililere yöneltti. Jeune, yerel güçler ile Salvalyalı birlikler arasındaki koordinasyonun",
+      "highlights": [],
+      "externalUrl": "https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852",
+      "publishedAt": "2026-12-17T20:49:44.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+      "headline": "İran Casusları Londra'daki Gazetecileri Hedef Aldığı İçin İngiltere'de Hapis Cezası Aldı",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1710070213761-acefc882bba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjAxMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Tim  Dennert",
+        "photographerUrl": "https://unsplash.com/@tim_denn",
+        "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
+      },
+      "timeAgo": "21 sa önce",
+      "body": "İran menşeli iki kişi, Londra merkezli bir Farsça yayın kuruluşu için çalışan gazetecilere yönelik casusluk faaliyetleri nedeniyle İngiltere'de hapis cezasına çarptırıldı. Dört gün önce verilen kararla, Mostafa Sepahvand 41 yaşındaki kişi dokuz yıl hapis cezasına hükmedilirken, Farhad Javadi Manesh 46 yaşındaki kişi dört yıl hapis cezası aldı.\n\nHer iki kişi de geçen ay Woolwich Kraliyet Mahkemesi'nde, Birleşik Krallık'ın Temmuz ayında devlet tehditlerine karşı yeni yetkilerle yasakladığı İran Devrim Muhafızları'na yardım etme ihtimali olan eylemlerde bulunmaktan suçlu bulundu.\n\nSepahvand'ın daha uzun ceza almasının nedeni, ayrıca gözetleme ve",
+      "highlights": [],
+      "externalUrl": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+      "publishedAt": "2026-12-17T20:42:57.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -15344,6 +15648,30 @@
       "lang": "tr"
     },
     {
+      "id": "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
+      "headline": "Carney: Siber Saldırılar Şehirleri Geçici Olarak Kapatabilir; Kanada Vatandaşlarını Hazırlanmaya Çağırıyor",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1653157930619-c5e3ffa50ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjAxMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "George Nifakos",
+        "photographerUrl": "https://unsplash.com/@gnifakos",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
+      },
+      "timeAgo": "22 sa önce",
+      "body": "Kanada Başbakanı Mark Carney, yapay zeka tehditlerinin artmasıyla siber saldırıların şehirleri geçici olarak kesintiye uğratabileceğini belirtti. Bu gerekçeyle hükümet, bu hafta Kanadalıları acil durum nakit, kağıt haritalar ve basılı kayıtlar bulundurmaya çağırdı. Carney, Ottawa'da Singapur Başbakanı Lawrence Wong ile yaptığı kapsamlı bir görüşme sırasında bu açıklamaları yaptı.\n\nCarney, Kanada'nın doğal afetler için on yılı aşkın süredir acil durum hazırlık yönergelerine sahip olduğunu hatırlatarak, bu tavsiyelerin yakın bir saldırı uyarısı olmadığını vurguladı. Şehir merkezleri ve diğer yerlerin siber saldırılar nedeniyle belirli bir süre kapalı olma ihtimali olduğunu ifade etti. Hükümet, bu hafta yayınladığı rehberde Kanadalıların acil iletişim bilgilerini yazdırmasını, hayati kayıtları hazır tutmasını ve telefon veya internet hizmetlerinin kullanılamaması durumunda aile buluşma yerleri belirlemesini tavsiye etti.\n\nKanada hükümeti, giderek birbirine bağlı olan hizmetlerin birindeki bir aksaklığın bankacılık, elektrik, iletişim, ulaşım ve sağlık hizmetleri de dahil olmak üzere diğerlerini etkileyebileceği konusunda uyarıda bulundu. Yapay zeka alanındaki ilerlemelerin bu tehdidi hızlandırdığı belirtildi. Hükümet, siber tehditler evrildikçe dijital aksaklıkların muhtemelen daha sık, daha yaygın ve yönetilmesi daha zor hale geleceğini dile getirdi.\n\nCarney, birkaç gün önce Florida'da OpenAI CEO'su Sam Altman ve Anthropic CEO'su Dario Amodei ile ayrı görüşmeler gerçekleştirdi. Carney, yapay zekanın kendini geliştirme yeteneğinin geliştiricileri için bile şaşırtıcı olduğunu belirtti. Ayrıca, siber saldırıların birkaç ay öncesine kıyasla on kat arttığını ve bu tehdidi Başkan Donald Trump'ın G20 zirvesindeki bir kriz olarak tanımladı.\n\nCarney, eski Kanada Merkez Bankası ve İngiltere Merkez Bankası yöneticisi olarak, zirvede Finansal İstikrar Kurulu'na benzer bir teknoloji istikrar kurulu kurulmasını savundu. Kanada, hükümetlerin ve önde gelen yapay zeka şirketlerinin güvenlik testleri ve güvenlik ihlalleri hakkında bilgi paylaşımı dahil olmak üzere güvenceler konusunda gönüllü olarak işbirliği yapmasını istiyor. Bu konudaki bir üst düzey Kanada hükümet yetkilisi, Pazar günü ismini vermeden yaptığı açıklamada bu isteği iletti.\n\nG20 bildirisi, ortaya çıkan teknolojiler konusunda gönüllü uluslararası işbirliğini desteklerken, ulusal egemenliği korudu; ancak Carney'nin önerdiği kurulu onaylamaktan kaçındı. Trump ise Salı günü, Çin ve belki de diğer ülkelerle yapay zeka endüstrisi üzerinde bazı uluslararası güvenlik kuralları oluşturulmasını tartışmaya açık olduğunu belirtti, ancak geniş bir küresel düzenleyici rejimin kurulması çabalarını",
+      "highlights": [
+        "Siber saldırılar şehirleri geçici olarak kesintiye uğratabilir.",
+        "Kanada hükümeti vatandaşları acil nakit, kağıt harita ve basılı kayıt bulundurmaya çağırıyor.",
+        "Carney, siber saldırıların birkaç ayda on kat arttığını belirtti."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
+      "publishedAt": "2026-12-17T20:08:07.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://shiftdelete.net/galaxy-xcover-8-pro-scan-ozellikleri-barkod-rfid",
       "headline": "Galaxy XCover 8 Pro Scan'in özellikleri sızdı",
       "source": "ShiftDelete",
@@ -15360,6 +15688,30 @@
       "externalUrl": "https://shiftdelete.net/galaxy-xcover-8-pro-scan-ozellikleri-barkod-rfid",
       "publishedAt": "2026-12-17T20:08:03.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
+      "headline": "Romanya Rusya'nın Savunma ve Enerji Sektörlerini Hedef Alan Sabotaj Planlarını Engellediğini Duyurdu",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1553045365-405d75c53dd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjAxMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Rafael Leão",
+        "photographerUrl": "https://unsplash.com/@raflfc",
+        "unsplashUrl": "https://unsplash.com/photos/high-rise-buildings-2eGEdSt5waA"
+      },
+      "timeAgo": "22 sa önce",
+      "body": "Romanya Ulusal Savunma Bakanlığı, son aylarda Rusya tarafından koordine edildiği iddia edilen bir dizi sabotaj girişimini engellediğini açıkladı. Bu girişimlerin hedefleri arasında patlayıcı ve drone fabrikaları, NATO birliklerinin bulunduğu bir askeri üs ile enerji altyapısı bulunuyor.\n\nBakanlık, son aylarda Romanya topraklarında askeri alanda stratejik öneme sahip hedefleri, enerji altyapısını ve ticari şirketleri hedef alan “birden çok sabotaj girişimi”nin belgelendiğini ve önlendiğini belirtti. Bakanlık, Aralık ayında devlet ve özel mülkiyete ait patlayıcı ve drone üretim tesislerini hedef alan bir planın engellendiğini bildirdi. Bu plan aynı zamanda Buhareşt ile Ilfov, Brasov ve Cluj illerindeki enerji altyapısını da hedef alıyordu; ancak bu konuda daha fazla ayrıntı verilmedi.\n\nBakanlık ayrıca, Rusya'nın Kasım ayı sonlarında Karadeniz yakınlarındaki Mihail Kogalniceanu hava üssünü keşfetmek amacıyla insanları işe almaya çalıştığını iddia etti. Bu üs NATO birliklerine ev sahipliği yapmaktadır. Rusya veya Rus medyası ile bağlantıları olan koordinatörlerin ilk teması “çoğunlukla Telegram gibi sosyal medya platformları aracılığıyla” kurduğu belirtildi.\n\nİşe alınanların çoğunlukla mali sorunlar ve bağımlılık yaşayan yabancı uyruklu kişiler olduğu ifade edildi. Koordinatörler, yangın çıkarma talimatları verdi ve göreve bağlı olarak kripto para taksitleriyle ödeme teklif ettiler. Bakanlık, bu son gelişmelerin Romanya topraklarındaki sabotaj riskinin yüksek düzeyde kaldığını vurguladı. Romanya yetkililerinin ulusal altyapıyı, ticari kuruluşları ve halkı korumak için bu tür tehditleri önlemek amacıyla yakından izlediği ve derhal harekete geçtiği kaydedildi.\n\nAyrıca, Romanya İstihbarat Servisi, Ekim ayında, merkezi Brasov bölgesindeki 14 Eylül'deki bir yangınla bağlantılı, Rusya tarafından koordine edilen bir “sabotaj ağı” tespit ettiğini duyurmuştu. Servisin yayınladığı video kayıtlarda bir kişinin yangın merdivenine tırmandığı, ardından kısa flaşlar ve alevlerle bir binanın kaplandığı görülüyordu; daha sonra iki kişinin bisikletle uzaklaştığı gözlemlenmişti.\n\nBakanlık, “Düşmanca eylemler Rusya Federasyonu'ndan koordine edildi ve işe alım, finansman ve yürütme açısından sürekli adapte olan mekanizmalar kullanıldı” dedi. Sabotajcılara, düşmanca eylemin hassasiyetine göre değişen “maddi faydalar” vaat edildiği eklendi.\n\nBrasov yangını sonrasında Romanya Cumhurbaşkanı Nicusor Dan, olayın Moskova'nın Avrupa demokrasilerini zayıflatmayı amaçlayan daha geniş bir “hibrit savaş”ının parçası olduğunu belirtti. Dan ayrıca, bu sonbaharda Karadeniz'deki sivil deniz taşımacılığına yönelik saldırılardan da Rusya'yı sorumlu tuttu; bu saldırılarda onlarca denizci ölü veya kayıp oldu.\n\nRusya, Brasov saldırısındaki rolünü reddetmiş ve Avrupa genelindeki ülkelere karşı sabotaj saldırıları düzenlediği iddialarını defalarca inkâr etmiştir. Romanya Bakanlığı, sabotaj riskinin yüksek kaldığını belirterek, yetkililerin ulusal topraklarındaki “kritik altyapı, savunma ile ilgili endüstriyel platformlar, ana ulaşım güzergahları ve büyük lojistik depolar” çevresinde güvenlik ve devriye faaliyetlerini artırdığını bildirdi. Bakanlık ayrıca, “düşmanca aktörlerin” Romanya'da ve Avrupa'nın diğer yerlerinde sabotaj için Telegram kullandığı uyarısında bulundu.",
+      "highlights": [
+        "Romanya, Rusya tarafından koordine edildiği iddia edilen sabotaj girişimlerini engelledi.",
+        "Hedefler arasında patlayıcı/drone fabrikaları, NATO üssü ve enerji altyapısı bulunuyor.",
+        "Romanya İstihbarat Servisi, Brasov'daki bir yangınla bağlantılı Rusya koordinasyonlu bir sabotaj ağı tespit etti."
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
+      "publishedAt": "2026-12-17T20:08:01.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -31534,342 +31886,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/live-g20-liderler-zirvesi-basliyor-cumhurbaskani-erdogan-abdde-7721555",
-      "headline": "G20 Liderler Zirvesi başlıyor! Cumhurbaşkanı Erdoğan ABD'de",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2000eea268b6089390d028.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/gundem/live-g20-liderler-zirvesi-basliyor-cumhurbaskani-erdogan-abdde-7721555"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi kapsamında bulunduğu ABD'nin Florida eyaletindeki Miami kentinde zirvenin düzenleneceği otele giriş yapacak.Yerel saatle 10.00'da (TSİ 18.00) başlaması öngörülen zirvede Cumhurbaşkanı Erdoğan'ın, aile fotoğrafı çekimine katılması ve liderlerin yapacağı 3-5 dakikalık açılış konuşmaları bölümünde hitapta bulunması planlanıyor. Canlı Haber İçerik Kartı",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/live-g20-liderler-zirvesi-basliyor-cumhurbaskani-erdogan-abdde-7721555",
-      "publishedAt": "2026-12-14T15:01:06.000Z",
-      "category": "Gündem",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "headline": "Nigerianlar, köpek, kedi, kuş, at ve hatta yılanları sergileyerek, Afrika’nın en büyük evcil hayvan toplama rekoru için bir festival düzenledi.",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6507/live/dfa52650-f79b-11f1-b408-ad166cb0a6eb.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "21 dk önce",
-      "body": "Nigerianlar, köpek, kedi, kuş, at ve hatta yılanları sergileyerek, Afrika’nın en büyük evcil hayvan toplama rekoru için bir festival düzenledi. 14 Aralık 2026’da Reuters tarafından yayınlanan görsellerde, Lagos’un her yıl düzenlediği köpek karnavalının bu yıl genişletildiği görülüyor. Geleneksel olarak yalnızca köpekleri öne çıkaran etkinlik, bu yıl evcil hayvan çeşitliliğini artırarak Guinness Dünya Rekoru’nu hedefledi.\n\nEtkinliğin arkasındaki organizasyon, “My Dog and I” adlı, kendini köpeksever olarak tanımlayan bir dernek. Başkan Jackie Idimogu, karnavalın 2.500 katılımcı hedefini gerçekleştirememesiyle ilgili olarak, derneğin web sitesinde 1.246 kayıtlı insan ve evcil hayvan bulunduğunu belirtti. Idimogu, karnavalın, Nijeryalıların evcil hayvanlarla ilişkilerini ve bu hayvanların sadece tüketim ya da güvenlik amaçlı değil, aynı zamanda sevgiyle beslenebilen canlılar olduğunu göstermek amacıyla düzenlendiğini söyledi.\n\nNijerya’nın batı Afrika’daki evcil hayvan sahipliği trendi, son yıllarda artış gösterdi. Lagos, köpek gösterisiyle neredeyse on yıldır evcil hayvanları kutluyor. Idimogu, “Köpeklerin koruma evine konulması gerektiği düşüncesi yaygındı. Ama artık şehirdeki insanlar bu hayvanları evcil olarak besliyor” diyerek, evcil hayvanların aile bireyleri olarak görülmesi gerektiğini vurguladı.\n\nKarnaval, 2019’da başlatılan etkinliğin sekizinci kez düzenlendiği bir yıl olarak kaydedildi. Görsellerde, renkli kıyafetler giyen köpekler, kuşlar, kediler ve hatta bir atın gösterildiği anlar yer alıyor. Bazı köpeklerin bağcıklarından kaçmaya çalıştığı, bazı kedilerin de katıldığı anlar fotoğraflarda görülüyor. Fotoğraflar, evcil hayvanların birbirleriyle vakit geçirmesinin keyifli anlarını yansıtıyor.\n\nIdimogu, karnavalın Nijeryalıların evcil hayvanlarla olan ilişkilerini yeniden şekillendirmeye yönelik bir çaba olduğunu belirtti. “Bizim evcil hayvanlarımız çocuklarımızdır” diyerek, evcil hayvanların aile içinde sevgiyle karşılandığını ifade etti.\n\nEtkinlik, Guinness Dünya Rekoru’nu kırma hedefiyle düzenlenmiş olsa da, 2.500 katılımcı hedefi gerçekleşmedi. Organizasyonun web sitesinde 1.246 kayıtlı insan ve evcil hayvan olduğu bildirildi. Bu rakam, hedefin yaklaşık yarısına denk geliyor.\n\nKarnaval, Nijerya’nın evcil hayvan sahipliği konusundaki tutumlarını yansıtan bir platform olarak hizmet etti. Şehirdeki evcil hayvanların sayısının artması, evcil hayvanların sadece tüketim ya da güvenlik amacıyla değil, aynı zamanda sevgiyle beslenebilen canlılar olarak görülmesini sağladı.\n\nGörsellerde, evcil hayvanların renkli kıyafetlerle gösterildiği, bazı köpeklerin bağcıklarından kaçmaya çalıştığı ve kedilerin de katıldığı anlar yer alıyor. Ayrıca, bir atın da etkinlikte yer aldığı görülüyor.",
-      "highlights": [
-        "Nijeryalılar 2.500 katılımcı hedefini gerçekleştiremedi",
-        "My Dog and I derneği 1.246 kayıtlı insan ve evcil hayvan bildirdi",
-        "Etkinlik 2019’da başlatılan köpek karnavalının sekizinci kez düzenlendiği bir yıl"
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T14:56:59.000Z",
-      "category": "Kültür & Sanat",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
-      "headline": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/912b28a4-f7cc-11f1-9a07-efe0e62d6892/w:1024/p:16x9/EN-20261214-150227-150424-CS.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/55236C72-5010-4AC2-8584-EC0F9767BE8E",
-      "videoEmbedAttemptedAt": "2026-12-14T16:05:38.841Z",
-      "timeAgo": "1 sa önce",
-      "body": "To display this content from YouTube, you must enable advertisement tracking and audience measurement. Accept Manage my choices One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site. Try again Cover image: © France 24 01:57 Video content Video World leaders arrive for Trump-hosted G20, Putin to join on Zoom Issued on: 14/12/2026 - 15:53 Modified: 14/12/2026 - 15:54 Share China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda. Weakened at home by the Democratic rout of his Republican party in the…",
-      "highlights": [],
-      "externalUrl": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
-      "publishedAt": "2026-12-14T14:53:17.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.france24.com/en/tv-shows/arts24/20261214-wamen-and-c%C3%A9line-dessberg-on-their-multicultural-musical-identities",
-      "headline": "Wamen ve Céline Dessberg Çok Kültürlü Müzikal Kimliklerini Anlatıyor",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/c4bc04b2-f7c3-11f1-ae60-2733bb4eb9ba/w:1024/p:16x9/capture-2cb81266.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/tv-shows/arts24/20261214-wamen-and-c%C3%A9line-dessberg-on-their-multicultural-musical-identities"
-      },
-      "timeAgo": "1 sa önce",
-      "body": "FRANCE 24 kanalının kültür programı arts24, sezonun son müzik yayınında Wamen ve Céline Dessberg isimli iki sanatçıyı konuk etti. Jennifer Ben Brahim'in sunuculuğunu üstlendiği programda, zengin çok kültürlü müzikal evrenlere sahip olan bu iki ismin sanat yolculukları ele alındı. Program kapsamında gerçekleştirilen sohbetlerde sanatçıların müziklerinde yer verdikleri temalar, geçmiş performansları ve gelecek projeleri detaylı bir şekilde masaya yatırıldı.\n\nKonuk sanatçılardan biri olan Wamen, Fransa ve Kamerun kökenlerine sahip bir şarkı sözü yazarı ve yorumcu olarak öne çıkıyor. Sanatçı, kısa süre önce \"La Vie d'Adulte\" yani \"Yetişkin Hayatı\" adını taşıyan ilk albümünü dinleyicilerle buluşturdu. Wamen, bu albümünde yetişkinlik döneminin getirdiği zorlukları müziğine taşıyor. Şarkılarında aşk, hayal kırıklıkları, sona eren dostluklar ve cinsiyetçilik gibi insan hayatının karmaşık ve mücadele gerektiren yönlerini işliyor.\n\nKariyerinde önemli çıkış yakalayan Wamen, geçtiğimiz mayıs ayında Stade de France'da düzenlenen konserlerde Aya Nakamura'nın ön sanatçısı olarak sahne aldı. Bunun yanı sıra sanatçı, Paris'in tanınmış mekanlarından La Cigale'de gerçekleştirdiği konserin biletlerini tamamen tükterek büyük bir başarıya imza attı. Programda, Wamen'in bu yükseliş grafiği ve çok kültürlü kimliğinin müziğine olan yansımaları değerlendirildi.\n\nProgramın bir diğer konuğu ise Fransa ve Moğolistan kökenli şarkı sözü yazarı, besteci ve arpist Céline Dessberg oldu. Dessberg, kimlik arayışı ve aidiyet duygusu gibi derin temaları müziğinin merkezine yerleştiriyor. Müziğinde bağımsız pop (indie pop) türü ile geleneksel Moğol arpı olan yatga enstrümanının seslerini harmanlayan sanatçı, kendine has özgün bir müzik tarzı yaratıyor.\n\nCéline Dessberg, müziğindeki bu kültürel sentezle uluslararası alanda da dikkat çekiyor. Sanatçı, Hermanos Gutierrez ile birlikte gerçekleştirdiği Avrupa turnesini kısa süre önce tamamladı. Uluslararası konser faaliyetlerine devam eden Dessberg, şubat ayı içerisinde New York ve Los Angeles şehirlerinde sahne alacak.\n\nProgramın sunuculuğunu Jennifer Ben Brahim yürütürken, yayın ekibinde Loïc Chalavon, Marion Chaval, Magali Faure ve Amélia Maradas gibi isimler yer aldı. 14 Aralık 2026 tarihinde yayımlanan arts24 müzik programı, sezonun kapanış bölümü olarak izleyicilerle buluştu ve iki sanatçının çok kültürlü kimliklerinin müziklerine etkisini ekrana taşıdı.",
-      "highlights": [
-        "Wamen, yetişkinlik zorluklarını işlediği 'La Vie d'Adulte' albümünü çıkardı.",
-        "Céline Dessberg, indie pop ile geleneksel Moğol arpı yatgayı harmanlıyor.",
-        "İki sanatçı arts24 programında çok kültürlü kimliklerini anlattı."
-      ],
-      "externalUrl": "https://www.france24.com/en/tv-shows/arts24/20261214-wamen-and-c%C3%A9line-dessberg-on-their-multicultural-musical-identities",
-      "publishedAt": "2026-12-14T14:52:35.000Z",
-      "category": "Kültür & Sanat",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
-      "headline": "War in Ukraine: The underground battle inside abandoned gas pipelines",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/4136451c-f7cd-11f1-813b-2733bb4eb9ba/w:1024/p:16x9/EN-20261214-140620-140852-CS-01.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/EDD8954F-E2CB-4277-BEE3-9DE1630EFDAE",
-      "videoEmbedAttemptedAt": "2026-12-14T17:14:49.336Z",
-      "timeAgo": "2 sa önce",
-      "body": "To display this content from YouTube, you must enable advertisement tracking and audience measurement. Accept Manage my choices One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site. Try again Cover image: © France 24 02:31 Video content Video War in Ukraine: The underground battle inside abandoned gas pipelines Issued on: 14/12/2026 - 15:52 Share As drone warfare makes movement above ground increasingly dangerous, Ukrainian and Russian forces are fighting deep underground in abandoned gas pipelines near the eastern city of Kupiansk. Ukrainian soldiers describe spending weeks crawling through the narrow tunnels, facing harsh conditions and the…",
-      "highlights": [],
-      "externalUrl": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
-      "publishedAt": "2026-12-14T14:52:15.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism",
-      "headline": "Avustralya Bondi'deki saldırıyı anıyor ve antisemitizmle mücadele sözü veriyor",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/88253804-f7b7-11f1-aaaa-250d84a13695/w:1024/p:16x9/EN-20261214-120831-121025-CS-01.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/B20D418F-84FF-4CE5-A033-CD8DF54A9457",
-      "videoEmbedAttemptedAt": "2026-12-14T17:25:19.922Z",
-      "timeAgo": "3 sa önce",
-      "body": "Avustralya, tarihindeki Yahudilere yönelik en büyük saldırının kurbanlarını anmak için Pazartesi günü bir dakikalık duruşta bulundu. İçişleri bakanı, hükümetin bu silahlı saldırıyı önleyememesinin kendisini derinden sarstığını ifade etti.\n\nSöz konusu olayda, bir baba ve oğlunun kalabalık bir topluluk buluşmasında ateş açması sonucu aralarında 10 yaşında bir kız çocuğunun ve yaşlı Holokost kurtulanlarının da bulunduğu 15 kişi yaşamını yitirdi. Saldırıda ayrıca onlarca kişi de yaralandı.\n\nYetkililer ve bakanlar, yaşanan trajedi sonrasında antisemitizmle kararlı bir şekilde mücadele edeceklerini ve benzer olayların tekrarlanmaması için gerekli adımların atılacağını vurguladı. Hükümet kanadından yapılan açıklamalarda, saldırının önlenememiş olmasının yarattığı pişmanlık ve sorumluluk bilinci dile getirildi.\n\nOlayla ilgili olarak baba ve oğlunun topluluğa ateş açtığı iddia edilirken, ülke genelinde anma törenleri ve güvenlik önlemleri de gündemdeki yerini koruyor. Avustralya toplumu, bu acı günün kurbanlarını anarken, benzer şiddet eylemlerine karşı toplumsal birlik ve dayanışma çağrıları yapılıyor.",
-      "highlights": [
-        "Avustralya, Yahudilere yönelik tarihindeki en büyük saldırının kurbanlarını andı.",
-        "Bir baba ve oğlunun açtığı ateş sonucu 10 yaşında bir kız ve yaşlı Holokost kurtulanları dahil 15 kişi hayatını kaybetti, onlarca kişi yaralandı.",
-        "İçişleri bakanı, hükümetin saldırıyı önleyememesinden duyduğu üzüntüyü ve antisemitizmle mücadele sözünü dile getirdi."
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism",
-      "publishedAt": "2026-12-14T14:50:45.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
-      "headline": "Xi, G20 Zirvesi İçin Miami'ye Vardı ve AB Yetkilileriyle Ticaret Dengesizliğini Görüştü",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/e4e2df96-f7c7-11f1-b623-79671445f994/w:1024/p:16x9/EN-20261214-140330-140518-CS-01.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/06F37B0A-805F-4831-BADE-2A70E27F0756",
-      "videoEmbedAttemptedAt": "2026-12-14T17:34:25.124Z",
-      "timeAgo": "3 sa önce",
-      "body": "Çin Devlet Başkanı Xi Jinping, G20 liderler zirvesi ve ABD'li mevkidaşı Donald Trump ile yapacağı görüşme öncesinde pazar günü Florida'ya geldi. Bu ziyaret, Çin devlet yayın kuruluşu CCTV tarafından duyuruldu. Miami'de gerçekleşen temaslar kapsamında Xi Jinping, Avrupa Konseyi Başkanı Antonio Costa ve Avrupa Komisyonu Başkanı Ursula von der Leyen ile bir araya geldi.\n\nGerçekleşen görüşmede taraflar, Çin ile Avrupa Birliği arasındaki ekonomik ilişkileri ele aldı. Çin Devlet Başkanı Xi Jinping, iki taraf arasındaki ticaret dengesizliğinin kalkınma süreci içerisinde ortaya çıkan bir mesele olduğunu ifade etti.\n\nZiyaret, Florida'da düzenlenecek olan G20 liderler zirvesi öncesine denk geldi. Xi Jinping'in Miami'deki temasları ve yapacağı diğer uluslararası görüşmeler, küresel diplomasi ve ticaret gündeminin merkezinde yer alıyor.",
-      "highlights": [
-        "Çin Devlet Başkanı Xi Jinping, G20 zirvesi ve ABD Başkanı Donald Trump ile görüşmesi öncesinde pazar günü Florida'ya geldi.",
-        "Xi Jinping, Miami'de Avrupa Konseyi Başkanı Antonio Costa ve Avrupa Komisyonu Başkanı Ursula von der Leyen ile görüştü.",
-        "Xi, Çin ile AB arasındaki ticaret dengesizliğinin kalkınma sürecinde ortaya çıkan bir mesele olduğunu belirtti."
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
-      "publishedAt": "2026-12-14T14:48:55.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://medyascope.tv/2026/12/14/kadir-inanir-yesilcamin-otesinde-bir-hayat-filmleri-fikirleri-ve-mucadelesi/",
-      "headline": "Mazlum Vesek, Kadir İnanır'ı anlattığı kitabını Müge İplikçi ile Zeytin Dalı programında değerlendirdi",
-      "source": "Medyascope",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": "https://images.unsplash.com/photo-1560121034-e0fdf095f196?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8S2FkaXIlMjBJbmFuaXJ8ZW58MXwwfHx8MTc5NzI1OTQ5OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Bahadır",
-        "photographerUrl": "https://unsplash.com/@bahadirtunaunal",
-        "unsplashUrl": "https://unsplash.com/photos/man-wearing-black-and-white-pullover-hoodie-standing-near-body-of-water-beside-green-open-field-under-white-and-blue-skies-L_IkyhF1KmU"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "Mazlum Vesek, Yeşilçam’ın ötesinde bir hayat süren Kadir İnanır'ın filmlerini, fikirlerini ve mücadelesini konu alan kitabını anlattı. Yazar Vesek, bu çalışmasında ünlü oyuncunun sinema kariyerinin yanı sıra düşünsel dünyasına ve mücadelesine de odaklandı. Söz konusu kitap, Kadir İnanır'ın sadece bir sinema sanatçısı olarak değil, aynı zamanda hayatı ve fikirleriyle de öne çıkan yönlerini ele alıyor. Medyascope ekranlarında yayınlanan Müge İplikçi ile Zeytin Dalı programına konuk olan Mazlum Vesek, eserinin hazırlık sürecini ve kitabın odaklandığı temel temaları izleyicilerle paylaştı. Programda, İnanır'ın Yeşilçam sınırlarını aşan yaşam öyküsü ve sanat anlayışı ayrıntılı bir şekilde masaya yatırıldı.",
-      "highlights": [
-        "Mazlum Vesek, Kadir İnanır'ı anlattığı kitabını tanıttı.",
-        "Kitapta İnanır'ın filmleri, fikirleri ve mücadelesi ele alınıyor.",
-        "Müge İplikçi ile Zeytin Dalı programında eser değerlendirildi."
-      ],
-      "externalUrl": "https://medyascope.tv/2026/12/14/kadir-inanir-yesilcamin-otesinde-bir-hayat-filmleri-fikirleri-ve-mucadelesi/",
-      "publishedAt": "2026-12-14T14:43:25.000Z",
-      "category": "Kültür & Sanat",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/10-yillik-suresi-dolanlar-dikkat-kimlik-ve-ehliyet-sahipleri-nasil-yenileme-yapacak-3506801",
-      "headline": "10 yıllık süresi dolanlar dikkat! Kimlik ve ehliyet sahipleri nasıl yenileme yapacak?",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b1fd6317c5d4a2d17aded15.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/turkiye/10-yillik-suresi-dolanlar-dikkat-kimlik-ve-ehliyet-sahipleri-nasil-yenileme-yapacak-3506801"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "10 yıllık süresi dolanlar dikkat! Kimlik ve ehliyet sahipleri nasıl yenileme yapacak? Paylaş Günün Önemli Haberleri 10 yıllık süresi dolanlar dikkat! Kimlik ve ehliyet sahipleri nasıl yenileme yapacak? 14.12.2026 - 14:40 Son Güncelleme 14.12.2026 - 14:43 Kaynak HABER MERKEZİ Paylaş Bu yıl itibarıyla 10 yıllık geçerlilik süresi dolan 487 bin 596 kimlik kartı ve sürücü belgesinin yenilenmesi gerekiyor. İçişleri Bakanı Mustafa Çiftçi de, herkesin kimlik ve ehliyet kartlarının geçerlilik tarihini kontrol etmesini istemişti. Peki ay sonuna kadar yenileme işlemi yapması gerekenler hangi adımları izlemeli? İşte detaylar... Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Google’da tercih edilen kaynak olarak ekleyin…",
-      "highlights": [],
-      "externalUrl": "https://www.cnnturk.com/turkiye/10-yillik-suresi-dolanlar-dikkat-kimlik-ve-ehliyet-sahipleri-nasil-yenileme-yapacak-3506801",
-      "publishedAt": "2026-12-14T14:43:02.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.webtekno.com/tek-sarjla-900-km-ve-uzeri-menzil-sunabilen-elektrikli-otomobiller-h230566.html",
-      "headline": "Tek Şarjla Yüksek Menzil Sunan Elektrikli Otomobiller",
-      "source": "Webtekno",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=webtekno.com",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/702898/702898-640xauto.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Webtekno",
-        "sourceUrl": "https://www.webtekno.com/tek-sarjla-900-km-ve-uzeri-menzil-sunabilen-elektrikli-otomobiller-h230566.html"
-      },
-      "timeAgo": "1 sa önce",
-      "body": "Geliştirilen batarya teknolojileri, daha verimli elektrik motorları ve rüzgarı adeta bıçak gibi kesen aerodinamik tasarımlar sayesinde artık tek şarjla kat edilen mesafeler akıl almaz seviyelere ulaştı. Peki dünya çapında tek şarjla 900 kilometre ve üzerinde menzil sunabilen elektrikli otomobiller hangileri? Gelin inceleyelim. 1. Denza Z9S - 1.100 km Listenin zirvesinde Denza Z9S yer alıyor. 122,5 kWsa kapasiteli dev bataryaya sahip arkadan itişli versiyonuyla tam 1.100 km CLTC menzile ulaşabilen otomobil, içten yanmalı araçların depo menzillerini bile geride bırakmayı başarıyor. 370 kW (496 HP) güç üreten elektrik motoruyla gelen Denza Z9S'in üç motorlu çok daha yüksek performanslı bir versiyonu da bulunuyor ancak 1.100 km'lik rekor…",
-      "highlights": [],
-      "externalUrl": "https://www.webtekno.com/tek-sarjla-900-km-ve-uzeri-menzil-sunabilen-elektrikli-otomobiller-h230566.html",
-      "publishedAt": "2026-12-14T14:42:38.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.ekonomidunya.com/pekinden-kredi-freni-11-aylik-buyume-yuzde-46da-kaldi/116339",
-      "headline": "Pekin'den kredi freni: 11 aylık büyüme yüzde 4,6'da kaldı",
-      "source": "Ekonomi Dünya",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ekonomidunya.com",
-      "imageUrl": "https://images.ekonomidunya.com/media/2026/12/post116339_6b1fff789e32f.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Ekonomi Dünya",
-        "sourceUrl": "https://www.ekonomidunya.com/pekinden-kredi-freni-11-aylik-buyume-yuzde-46da-kaldi/116339"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "Çin'de yuan kredileri 11 ayda yüzde 4,6 arttı Çin Merkez Bankasından (PBoC) yapılan açıklamaya göre, Ocak-Kasım 2026 döneminde bankalar ve finans kuruluşlarının verdiği yuan kredilerinin toplamı 283,55 trilyon yuan (yaklaşık 42,46 trilyon dolar) oldu. Yuan kredileri 11 ayda, geçen yılın aynı dönemine kıyasla 11,64 trilyon yuan (1,74 trilyon dolar) artış kaydetti, yıllık bazda yüzde 4,6 yükseldi. Bu dönemde hane halkına 1,8 trilyon yuan (270 milyar dolar) daha az, işletmelere ise 12,8 trilyon yuan (1,92 trilyon dolar) daha fazla yeni kredi sağlandı. Yuan bazlı mevduatlarda 23,03 trilyon yuan (3,45 trilyon dolar) artış olurken bunun 10,13 trilyon yuanını (1,52 trilyon dolar) hane halkı mevduatları oluşturdu. Yılın 11 ayında, dolaşımdaki…",
-      "highlights": [],
-      "externalUrl": "https://www.ekonomidunya.com/pekinden-kredi-freni-11-aylik-buyume-yuzde-46da-kaldi/116339",
-      "publishedAt": "2026-12-14T14:39:40.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.rfi.fr/en/africa/20261214-west-african-bloc-ecowas-looks-to-renewed-cooperation-with-sahel-states",
-      "headline": "Batı Afrika bloğu Ecowas Sahel devletleriyle yeniden iş birliği arayışında",
-      "source": "RFI English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
-      "imageUrl": "https://s.rfi.fr/media/display/5785c2fc-8879-11f1-8930-005056bf30b7/w:1024/p:16x9/000-C37Q6FB.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "RFI English",
-        "sourceUrl": "https://www.rfi.fr/en/africa/20261214-west-african-bloc-ecowas-looks-to-renewed-cooperation-with-sahel-states"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "Batı Afrika Devletleri Ekonomik Topluluğu (Ecowas), Nijerya'nın Abuja kentinde düzenlenen 70. zirvesinde ayrılıkçı Sahel devletleriyle bölgesel iş birliğini geliştirme niyetini duyurdu. Pazar günü gerçekleştirilen zirvede, Nijerya'da merkezlenecek bir terörle mücadele tugayının kurulması kararlaştırıldı. Senegalli Devlet Başkanı Bassirou Diomaye Faye'nin ev sahipliğinde toplanan liderler, bölgesel güvenlik ve ekonomik iş birliğine dair çeşitli konuları ele aldı. Zirve, Ecowas'ın döner başkanlığını yürüten Faye'nin liderliğinde toplandı.\n\nLiderler, Burkina Faso, Mali ve Nijer ile diplomatik ilişkilerin yeniden başlatılması çağrısında bulundu. Cunta kontrolü altında bulunan bu üç ülke, Ocak 2025'te Batı Afrika bloğundan ayrılmıştı. 2020 ile 2023 yılları arasında sivil hükümetleri deviren bir dizi darbenin ardından söz konusu üç ülke, anti-emperyalist ve egemenlik yanlısı bir vizyon öne sürerek siyasi olarak Moskova'ya yaklaşmıştı.\n\nBu üç ülke daha sonra Sahel Devletleri İttifakı'nı (AES) kurdu. AES, eski sömürge güç Fransa'ya çok yakın olduğunu düşündükleri Batı Afrika ülkeleriyle periyodik olarak çatışmalar yaşadı. Faye ve Gana'dan John Dramani Mahama'nın onları Ecowas'a geri döndürme girişimleri başarısızlıkla sonuçlandı. Bunun yerine, her iki blok arasında iş birliğini amaçlayan yeni görüşmeler ortaya çıktı; bunlar arasında ekim ayında yapılan ve Ecowas tarafından pazar günü onaylanan ilk resmi bakanlar toplantısı da yer alıyor.\n\nEcowas komisyonu başkanı ve Senegal Ordu Şefi Birame Diop, Fransız haber ajansı AFP'ye yaptığı açıklamada, AES'in geri dönmesinden bahsetmediklerini belirtti. Komşu olarak en iyi ilişkinin nasıl sürdürülebileceğini konuştuklarını ifade eden Diop, bu durumun bölgesel ekonomik entegrasyonun korunmasını da kapsadığını kaydetti. Afrika Birliği ve Birleşmiş Milletler temsilcileri de bu diyaloğa destek verdi.\n\nNijerya Devlet Başkan Yardımcısı Kashim Shettima, siyasi ve kurumsal farklılıkların devam etmesine rağmen her iki tarafın yapıcı bir şekilde katılım gösterme isteğinin yeni bir ilişki çerçevesi kurmak için bir fırsat sunduğunu söyledi. Zirve, Ecowas'ın baş müzakerecisinin görev süresini haziran ayına kadar yenilemeyi kabul etti. Diop, ikinci tur görüşmelerin 2027'nin ilk çeyreğinde yapılabileceğinin muhtemel olduğunu bildirdi.\n\nEcowas liderleri, istihbarat paylaşımını, ortak sınır devriyelerini ve bölge genelinde koordine edilmiş güvenlik operasyonlarını güçlendirme konusunda uzlaştı. Özellikle Nijerya, gelecekteki terörle mücadele tugayının karargâhına ev sahipliği yapacak ve operasyonların temmuz 2027 itibarıyla başlaması bekleniyor. Bu karar, cihatçı şiddetin merkezi Sahel'den kıyıdaki Batı Afrika ülkesine, özellikle Benin, Togo ve Nijerya'ya yayılmasına ilişkin artan endüstriyel ve bölgesel kaygıları yansıtıyor. Ecowas Komisyonu, tugayın kurulması için 8,2 milyon dolar (7,5 milyon euro) tahsis etti.\n\nFaye, terörist grupların giderek daha fazla kamikaze dron kullandığı merkezi Sahel'deki güvenlik tehdidinin yayılmasıyla başa çıkmak için kolektif eylemin gerekli olduğu konusunda uyarıda bulundu. Öte yandan Faye, bölgedeki sivil hükümetlerin demokraside yaşadığı zorlukları da kabul etti. 2025'teki darbeyle sarsılan ve sivil yönetime geçişi amaçlayan aralık seçimleri 2028'e ertelenen Gine-Bissau, askeri devralmanın ardından uzaklaştırıldığı için Abuja'daki toplantıda yoktu.\n\nFaye, en çok arzuladıkları siyasi istikrarın yalnızca Ecowas'ın üye devletlerindeki büyük seçimlerin hazırlık aşamasında veya hemen sonrasında ortaya çıkma eğiliminde olan krizleri önlemede başarılı olması durumunda kalıcı bir temelde elde edilebileceğini belirtti. Nijerya'dan Shettima, bu ayki seçimlerin iptal edilmesini bölgedeki demokrasi ve iyi yönetişim konusundaki ortak duruşları için endişe verici bir gelişme olarak nitelendirdi.\n\nZirvede varılan bir diğer karar ise biyometrik ulusal kimlik kartının hava, kara ve deniz sınırlarında geçerli bir seyahat belgesi olarak kabul edilmesinin yeniden teyit edilmesi oldu. Bu önlemin 1 Ocak 2027'den itibaren yürürlüğe girmesi kararlaştırıldı. Üye devletler ayrıca, 2027-2030 dönemi boyunca kademeli olarak hayata geçirilecek ve \"Eco\" olarak bilinen ortak bir bölgesel para birimi oluşturma arzularını oy birliğiyle yinelediler.",
-      "highlights": [
-        "Ecowas Abuja'daki 70. zirvesinde Sahel devletleriyle iş birliği geliştirme niyetini açıkladı.",
-        "Nijerya'da merkezlenecek ve terörle mücadeleyi amaçlayan yeni bir tugay kurulacak.",
-        "Biyometrik kimlik kartlarının seyahat belgesi olarak kabul edilmesi 1 Ocak 2027'de yürürlüğe girecek."
-      ],
-      "externalUrl": "https://www.rfi.fr/en/africa/20261214-west-african-bloc-ecowas-looks-to-renewed-cooperation-with-sahel-states",
-      "publishedAt": "2026-12-14T14:37:08.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
-      "headline": "David Lisnard: 2027 Fransa cumhurbaşkanlığı seçimleri için anketlerde yükselen aday",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/68d89c5c-f7c6-11f1-a46a-79671445f994/w:1024/p:16x9/capture-6c95fdb5.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "Fransa'nın 2027 yılındaki cumhurbaşkanlığı seçimine aylar kala, sağ kesimden yeni bir aday anketlerde zemin kazanıyor. Cannes Belediye Başkanı David Lisnard, kamu harcamalarında önemli kesintiler, iş gücü piyasasının kuralsızlaştırılması ve daha sıkı göç kontrollerini içeren bir platformda kampanya yürütüyor. Son anketler, bazen Arjantin Devlet Başkanı Javier Milei'ye benzetilen 57 yaşındaki Lisnard'ın ikinci tura kalabileceğini gösteriyor.",
-      "highlights": [
-        "David Lisnard anketlerde yükseliyor",
-        "Kampanya platformunda kamu harcamalarında kesintiler var",
-        "İkinci tura kalabileceği belirtiliyor"
-      ],
-      "externalUrl": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
-      "publishedAt": "2026-12-14T14:34:18.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://medyascope.tv/2026/12/14/sehir-hepimizin-476-bir-arada-yalniz-filmi-olum-aile-ve-sehirde-yalnizlasan-insan/",
-      "headline": "Şehir Hepimizin (476): Bir Arada Yalnız filmi | Ölüm, aile ve şehirde yalnızlaşan insan",
-      "source": "Medyascope",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": "https://images.unsplash.com/photo-1773256652300-2f4a47728cd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8JUM1JTlFZWhpciUyMEhlcGltaXppbiUyMCUyODQ3NiUyOSUzQSUyMEJpciUyMEFyYWRhJTIwWWFsbiVDNCVCMXolMjBmaWxtaSUyMCU3QyUyMCVDMyU5NmwlQzMlQkNtJTJDJTIwYWlsZSUyMHZlJTIwJUM1JTlGZWhpcmRlJTIweWFsbiVDNCVCMXpsYSVDNSU5RmFuJTIwaW5zYW58ZW58MXwwfHx8MTc5NzI1ODk4MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "lhon karwan",
-        "photographerUrl": "https://unsplash.com/@lhonkarwanhamasalih",
-        "unsplashUrl": "https://unsplash.com/photos/person-hunched-over-on-an-empty-road-xZ1tYn_9hBg"
-      },
-      "timeAgo": "2 dk önce",
-      "body": "“Bir Arada Yalnız” filminin yönetmeni Ali Vatansever, ölüm, kent yaşamı ve toplumsal yalnızlık üzerine konuştu. Şehir Hepimizin (476): Bir Arada Yalnız filmi | Ölüm, aile ve şehirde yalnızlaşan insan Medyascope",
-      "highlights": [],
-      "externalUrl": "https://medyascope.tv/2026/12/14/sehir-hepimizin-476-bir-arada-yalniz-filmi-olum-aile-ve-sehirde-yalnizlasan-insan/",
-      "publishedAt": "2026-12-14T14:34:18.000Z",
-      "category": "Kültür & Sanat",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-xml-mrss",
-      "headline": "India's young traders are betting on quick money, big risks",
-      "source": "DW English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
-      "imageUrl": "https://images.unsplash.com/photo-1565374392032-8007fb37c26e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8SW5kaWElMjdzJTIweW91bmclMjB0cmFkZXJzJTIwYXJlJTIwYmV0dGluZyUyMG9uJTIwcXVpY2slMjBtb25leSUyQyUyMGJpZyUyMHJpc2tzfGVufDF8MHx8fDE3OTcyNTk1MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "rupixen",
-        "photographerUrl": "https://unsplash.com/@rupixen",
-        "unsplashUrl": "https://unsplash.com/photos/500-indian-rupee-banknotes-LGM0PPU9Q4U"
-      },
-      "timeAgo": "15 dk önce",
-      "body": "https://p.dw.com/p/5Qatg Prefer DW on Google Futures and options are both financial contracts that allow traders to take positions on a share price without necessarily buying the underlying shares themselves [FILE: November 8, 2026] Image: ANI News/IMAGO Advertisement For 20-year-old trader Shivansh Srivastava, the clock couldn't tick any slower as he sat in class one day. \"I took a position in the morning and thought I would manage it during class. But the teacher was too strict. She made me turn off my phone,\" he told DW. By the time class was over, Srivastava had lost 15,000 rupees (€151, $163), his biggest loss since he started trading. He is one of the young Indians testing the waters of futures and options (F&O) trading in India.…",
-      "highlights": [],
-      "externalUrl": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-xml-mrss",
-      "publishedAt": "2026-12-14T14:30:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
     }
   ],
   "rejectedIds": [
@@ -32303,6 +32319,7 @@
     "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-    "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+    "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220"
   ]
 }
