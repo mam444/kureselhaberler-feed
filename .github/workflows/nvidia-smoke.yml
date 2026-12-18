@@ -19,8 +19,8 @@ jobs:
             method: 'POST',
             headers: { Authorization: `Bearer ${process.env.NVIDIA_API_KEY}`, 'Content-Type': 'application/json' },
             body: JSON.stringify({ model: 'nvidia/nemotron-3.5-bolt-e4b',
-              messages: [{ role: 'user', content: 'Return exactly OK.' }],
-              max_tokens: 32, temperature: 0 }),
+              messages: [{ role: 'user', content: 'Yalnızca geçerli JSON döndür: {"headline":"Deneme başlığı","body":"Bu yalnızca bir testtir."}' }],
+              max_tokens: 128, temperature: 0, response_format: { type: 'json_object' } }),
             signal: AbortSignal.timeout(30_000),
           });
           console.log(`NVIDIA status=${response.status}`);
@@ -28,4 +28,7 @@ jobs:
           const result = await response.json();
           console.log(`model=${result.model ?? 'unspecified'} prompt_tokens=${result.usage?.prompt_tokens ?? 'unspecified'} completion_tokens=${result.usage?.completion_tokens ?? 'unspecified'} choices=${result.choices?.length ?? 0}`);
           if (!result.choices?.length) process.exit(1);
+          const article = JSON.parse(result.choices[0].message.content);
+          if (!article.headline || !article.body) process.exit(1);
+          console.log(`turkish_json=valid headline_chars=${article.headline.length} body_chars=${article.body.length}`);
           EOF
