@@ -329,6 +329,15 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
 
   const requestArticle = async (requestPayload) => {
     let geminiError = null;
+    if (nvidiaApiKey) {
+      try {
+        const article = await parseResponse(await generateNvidiaContent(requestPayload, nvidiaApiKey), 'NVIDIA');
+        console.log('[nvidia] Haber taslağı üretildi.');
+        return { article, provider: 'NVIDIA' };
+      } catch (error) {
+        console.warn(`[nvidia] Üretim başarısız, diğer sağlayıcılar deneniyor: ${error.message}`);
+      }
+    }
     if (apiKey) {
       try {
         return {
@@ -358,15 +367,6 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         return { article: await parseResponse(await generateCerebrasContent(requestPayload, cerebrasApiKey), 'Cerebras'), provider: 'Cerebras' };
       } catch (error) {
         console.warn(`[cerebras] Yedek üretim başarısız: ${error.message}`);
-      }
-    }
-    if (nvidiaApiKey) {
-      try {
-        const article = await parseResponse(await generateNvidiaContent(requestPayload, nvidiaApiKey), 'NVIDIA');
-        console.log('[nvidia] Haber taslağı üretildi.');
-        return { article, provider: 'NVIDIA' };
-      } catch (error) {
-        console.warn(`[nvidia] Yedek üretim başarısız: ${error.message}`);
       }
     }
     if (groqApiKey) {
