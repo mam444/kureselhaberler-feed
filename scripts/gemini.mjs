@@ -14,6 +14,8 @@ const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
 const NVIDIA_URL = 'https://integrate.api.nvidia.com/v1/chat/completions';
 const NVIDIA_MODEL = 'nvidia/nemotron-3.5-bolt-e4b';
+const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
+const OPENROUTER_MODEL = 'google/gemma-4-26b-a4b-it:free';
 const MAX_GROQ_CALLS_PER_PROCESS = 3;
 let groqCallsThisProcess = 0;
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
@@ -279,6 +281,24 @@ async function generateNvidiaContent(payload, apiKey) {
   return response;
 }
 
+async function generateOpenRouterContent(payload, apiKey) {
+  const messages = [
+    { role: 'system', content: payload.systemInstruction.parts.map(p => p.text).join('\n') },
+    ...payload.contents.map(item => ({ role: item.role === 'model' ? 'assistant' : item.role,
+      content: item.parts.map(p => p.text).join('\n') })),
+  ];
+  const response = await fetch(OPENROUTER_URL, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ model: OPENROUTER_MODEL, messages,
+      max_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
+      temperature: 0.2, response_format: { type: 'json_object' } }),
+    signal: AbortSignal.timeout(90_000),
+  });
+  if (!response.ok) throw new Error(`OpenRouter API ${response.status}`);
+  return response;
+}
+
 export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 2) {
   const groqCallsAtStart = groqCallsThisProcess;
   const userContent = [
@@ -304,6 +324,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const groqApiKey = process.env.GROQ_API_KEY;
   const cerebrasApiKey = process.env.CEREBRAS_API_KEY;
   const nvidiaApiKey = process.env.NVIDIA_API_KEY;
+  const openRouterApiKey = process.env.OPENROUTER_API_KEY;
   const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
     const raw = provider === 'Gemini'
@@ -338,6 +359,15 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         console.warn(`[nvidia] Üretim başarısız, diğer sağlayıcılar deneniyor: ${error.message}`);
       }
     }
+    if (openRouterApiKey) {
+      try {
+        const article = await parseResponse(await generateOpenRouterContent(requestPayload, openRouterApiKey), 'OpenRouter');
+        console.log('[openrouter] Haber taslağı üretildi.');
+        return { article, provider: 'OpenRouter' };
+      } catch (error) {
+        console.warn(`[openrouter] Üretim başarısız, diğer sağlayıcılar deneniyor: ${error.message}`);
+      }
+    }
     if (apiKey) {
       try {
         return {
@@ -346,7 +376,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         geminiError = error;
-        if (!agnesApiKey && !groqApiKey && !cerebrasApiKey && !nvidiaApiKey) throw error;
+        if (!agnesApiKey && !groqApiKey && !cerebrasApiKey && !nvidiaApiKey && !openRouterApiKey) throw error;
         console.warn(`[model] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
       }
     }
