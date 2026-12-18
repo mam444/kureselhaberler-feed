@@ -1,6 +1,139 @@
 {
-  "generatedAt": "2026-12-18T01:59:54.807Z",
+  "generatedAt": "2026-12-18T07:57:45.518Z",
   "articles": [
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+      "headline": "BM elçilerinden İsrail'in barış gücü askerlerini öldürmesine karşı hesap verebilirlik talebi",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1673296630925-a16a5592cc14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8VU4lMjBwZWFjZWtlZXBlcnN8ZW58MXwwfHx8MTc5NzU4MDYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Bernd 📷 Dittrich",
+        "photographerUrl": "https://unsplash.com/@hdbernd",
+        "unsplashUrl": "https://unsplash.com/photos/the-united-nations-emblem-is-on-display-in-front-of-a-window-WVXJSJmA0Zc"
+      },
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.410Z",
+      "timeAgo": "8 dk önce",
+      "body": "Birleşmiş Milletler elçileri, Suriye'deki bir BM tesisine düzenlenen İsrail saldırısı sonucunda dört Nepalci barış gücü askerinin yaşamını yitirmesinin ardından hesap verebilirlik çağrısında bulundu. Söz konusu olay, Suriye'de bulunan BM tesislerinin hedef alınmasıyla gerçekleşti. Düzenlenen saldırı neticesinde dört barış gücü askeri hayatını kaybetti. Hayatını kaybeden askerlerin Nepal uyruklu olduğu belirtildi. Yaşanan bu ölümcül gelişme sonrasında BM elçileri, saldırıyla ilgili olarak hesap verilmesini talep etti. Olayın ardından uluslararası düzeyde sorumluların belirlenmesi ve hesap sorulması yönündeki talepler, yetkililer tarafından dile getirildi. Kaynak metinde saldırının zamanlaması, detayları veya diğer olası kayıplar hakkında başka bir bilgi yer almamaktadır.",
+      "highlights": [
+        "Suriye'deki bir BM tesisine İsrail saldırısı düzenlendi",
+        "Saldırıda dört Nepalci barış gücü askeri hayatını kaybetti",
+        "BM elçileri olayla ilgili hesap verebilirlik talep etti"
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+      "publishedAt": "2026-12-18T07:49:13.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/attack-of-titan-uyarlamasi-duyuruldu--214353",
+      "headline": "Attack of Titan yeniden film oluyor",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214353/1200x675attack-of-titan-uyarlamasi-duyuruldu.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/attack-of-titan-uyarlamasi-duyuruldu--214353"
+      },
+      "timeAgo": "9 dk önce",
+      "body": "Yapay Zeka Özeti: Oynat 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Anime dünyasının efsane yapımı Attack on Titan, dev bir bütçeyle Hollywood'a taşınıyor. Hajime Isayama’nın popüler mangasından uyarlanacak yeni filmi Warner Bros. beyazperdeye taşıyacak. Filmin yönetmenliğini J.A. Bayona üstlenirken, yapımcı koltuğunda David Heyman oturacak. İnsanlığın devlere karşı devasa mücadelesini anlatan hikayenin yeni senaryosunu ise Justin Kuritzkes kaleme alıyor. Sinemaseverleri heyecanlandıran bu büyük projenin vizyon tarihi ise henüz açıklanmadı. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler yapay zeka ile…",
+      "highlights": [],
+      "externalUrl": "https://www.donanimhaber.com/attack-of-titan-uyarlamasi-duyuruldu--214353",
+      "publishedAt": "2026-12-18T07:49:00.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/koyluler-tarlalarindan-sokup-atiyoruz-diyorlardi-cok-pahali-bir-sey-bilmiyorlar-7724207",
+      "headline": "Samsun'da Tarım ve Orman Bakanlığı İzinli Salep Orkidesi Üretimi Başlatıldı",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b24e17c1f0ca03add04a47d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/koyluler-tarlalarindan-sokup-atiyoruz-diyorlardi-cok-pahali-bir-sey-bilmiyorlar-7724207"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Tarım ve Orman Bakanlığı'ndan sağlanan özel izinle, endemik bir bitki türü olması sebebiyle doğadan toplanması yasak olan salep orkidesi Samsun sınırları içerisinde yetiştirilmeye başlandı. Canik Belediyesi tarafından hayata geçirilen 2026-2027 Salep Üretimi Teşvik Desteği isimli proje çerçevesinde, 5 kadın üreticiye toplam 400 kilogram salep orkidesi yumrusu teslim edildi. Üretim faaliyetleri, geçtiğimiz kasım ayındagerçekleştirilen dikim çalışmalarıyla resmen başladı.\n\nSöz konusu proje kapsamında Canik ilçesine bağlı Kozluk Mahallesi'nde ikamet eden Zilfi Özdemir, salep üreticiliğiyle geçen yıl oğlu olan Ordu Üniversitesi Deniz Bilimleri Fakültesi Öğretim Üyesi Doç. Dr. Ali Ekber Özdemir vasıtasıyla tanıştığını belirtti. İlk aşamada kendi bahçelerinde deneme amaçlı ekim yaptıklarını aktaran Zilfi Özdemir, elde ettikleri verimli sonuçların ardından bu faaliyeti sürdürmeye karar verdiklerini ifade etti. Mahalledeki diğer insanlara örnek olmak ve onlara ekonomik katkı sağlamak amacıyla yaklaşık 500 metrekarelik alana salep orkidesi yumrusu ektiğini kaydetti.\n\nÜretici Zilfi Özdemir, salep bitkisiyle geçen sene tanıştığını dile getirerek açıklamasında şu ifadelere yer verdi: \"Oğlum bu proje üzerinde çalıştı. Salepleri bizim bahçeye ektik. Baktık güzel oluyor. Köylülere bir faydamız olsun, diye bu işe girdik. Canik Belediye Başkanı da destek verdi. Muhtarımız destek verdi. Köylüler de heveslendi. Salep işi tembel işi. Güzün ekiyorsun, yazın söküyorsun. Çapalamak bilmez, su istemez, hiçbir şey istemiyor. Çok pahalı bir şey ve çok güzel bir şey. Köylüler önce bunu bilmiyordu. İlk ben geçen sene ekip söktüğümde köylüler geliyordu. 'Bu bizim tarlada oluyor. Biz bilmiyoruz. Biz bunu söküp atıyoruz' diyorlardı. Çünkü bilmiyorlardı. Ama şimdi onları da merak sardı. Salebi herkese tavsiye ederim.\"\n\nZilfi Özdemir, sözlerinin devamında belediyenin desteğiyle yumruları aldıklarını, hasat sonrasında yumruları tekrar belediyeye vereceklerini belirterek şunları söyledi: \"Belediye sattığı için köylüler için de kolay oluyor, bizim için de kolay oluyor. Salep bahçemi büyütmek istiyorum. Hiç bırakmayı düşünmüyorum. Hedeflerimiz hep ileri. Yani daha çoğaltıp köylülere daha güzel şeyler yapıp hep hedefimiz ileriyi düşünüyoruz. Ekimi de kolay, sökümü de kolay. Parası da güzel.\"\n\nZilfi Özdemir'e arazisini tahsis eden Emre Ölmez ise kuyumculuk mesleğiyle uğraştığını ve bu sürece Ali Ekber Özdemir aracılığıyla dahil olduğunu bildirdi. Geçen yıl köylerinde bir TÜBİTAK projesi gerçekleştirildiğini belirten Ölmez, TÜBİTAK bünyesinde 30-40 kiloluk salep ekimi yapıldığını ve elde edilen verimin güzel olması üzerine Ali Ekber Özdemir'in bunu köy geneline yaymak istediğini kaydetti. Köy muhtarı ile görüştüklerini ve muhtarın olumlu yaklaşması üzerine belediyeye proje sunmaya karar verdiklerini aktaran Ölmez, Doç. Dr. Ali Ekber Özdemir'in projeyi hazırlayarak Canik Belediye Başkanı İbrahim Sandıkçı'ya sunduğunu ifade etti. Başkan Sandıkçı'nın projeye karşısız destek vereceğini belirttiğini söyleyen Ölmez, İlçe Tarım Müdürlüğü tarafından 400 kilo civarında salep alımı yapıldığını ve 5 kadın çiftçiyle birlikte toprakta ekim gerçekleştirdiklerini dile getirdi.\n\nMayıs ve haziran aylarında hasat yapmayı beklediklerini belirten Emre Ölmez, beklentilerinin maddiyattan ziyade köyün salep konusunda gelişmesi ve kalkınması olduğunu vurguladı. Ölmez, \"Bu işi sadece köyümüz, şehrimiz adına düşünmüyoruz. Ali Hocamın bu konuda çok ciddi gayretleri var. Biz bu işi inşallah Türkiye geneline yaymak istiyoruz. Belli bir hektar üretime Türkiye geneline ulaştıktan sonra ülkemizi salep noktasında yurt dışı ihracatı ile beraber ciddi bir noktalara getirmek gayesindeyiz\" şeklinde konuştu.\n\nOrdu Üniversitesi Deniz Bilimleri Fakültesi Öğretim Üyesi Doç. Dr. Ali Ekber Özdemir de mevcut çalışmanın daha kapsamlı bir projenin pilot uygulaması niteliğinde olduğunu belirtti. Üniversitenin teknopark firması bünyesinde geçen yıl bir salep projesi yürüttüklerini hatırlatan Özdemir, saha çalışmalarının Kozluk Mahallesi'ndeki tarlada denendiğini kaydetti. Beklentinin çok üstünde hasat elde ettiklerini ve doğada salep bitkisinin zaten yaygın şekilde bulunduğunu gördüklerini dile getiren Özdemir, bu durumu muhtar ve belediye başkanıyla paylaştıklarını ifade etti.\n\nDoç. Dr. Ali Ekber Özdemir, asıl hedeflerinin bir Doğu Karadeniz Projesi (DOKAP) kapsamında belediyeyle birlikte bu işi daha geniş çaplı yürütmek olduğunu bildirdi. Canik Belediyesi'nin DOKAP sürecinin uzun vadeli olmasına karşın sonuçları erkenden görebilmek amacıyla pilot projeyi başlattığını belirten Özdemir, nisan aylarında bir DOKAP proje sürecinin başlayabileceğini kaydetti. DOKAP projesinin yazılması durumunda Canik Belediyesi ve Ondokuz Mayıs Üniversitesi (OMÜ) Ziraat Fakültesindeki akademisyenlerle birlikte ürünün paketlenmesi ve öğütülmesi için belediyeye bir tesis kazandırmayı ve salep ekimini köyde yaygınlaştırmayı amaçladıklarını sözlerine ekledi.",
+      "highlights": [
+        "Tarım ve Orman Bakanlığı'ndan alınan izinle Samsun'da salep orkidesi üretimi başlatıldı.",
+        "Canik Belediyesi'nin desteklediği projede 5 kadın üreticiye 400 kilogram salep yumrusu dağıtıldı.",
+        "Üreticiler ve akademisyenler, projeyi Türkiye geneline yaymayı ve yurt dışına ihraç etmeyi hedefliyor."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/koyluler-tarlalarindan-sokup-atiyoruz-diyorlardi-cok-pahali-bir-sey-bilmiyorlar-7724207",
+      "publishedAt": "2026-12-18T07:46:54.000Z",
+      "category": "Bilim",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
+      "headline": "Taiwan receives 3 more delayed US fighter jets",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1519073147904-23e655032ea3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8ZmlnaHRlciUyMGpldHN8ZW58MXwwfHx8MTc5NzU4MDY2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "DON JACKSON-WYATT",
+        "photographerUrl": "https://unsplash.com/@the_don_photography",
+        "unsplashUrl": "https://unsplash.com/photos/flying-black-f14-tomcat-in-sky-b9cU8k3VZNM"
+      },
+      "timeAgo": "22 dk önce",
+      "body": "Taiwan, whose self‑ruled status is contested by Beijing, received three additional F‑16V Block 70 fighter jets from the United States on Friday morning. The aircraft landed at Chihhang Air Base in Taitung, adding to the island’s growing inventory of advanced fighters. According to Taiwan’s air force, another three jets are en route and are expected to arrive shortly.\n\nThe delivery is part of a long‑standing backlog of U.S. arms shipments to Taiwan that total nearly $30 billion. The F‑16Vs account for about $8 billion, roughly a quarter of the entire backlog, according to the Taiwan Security Monitor at George Mason University. Taiwan had originally ordered 66 of these aircraft in 2019, and had received five earlier in 2026. The remaining 61 jets were still on the production line, as noted by Taiwan’s defense ministry.\n\nThe delay in delivery was attributed in part to production and supply‑chain issues. The U.S. Congress recently passed the Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act, a bill designed to accelerate defense purchases for Taiwan. The legislation is now headed to the White House for the president’s signature.\n\nTaiwan’s reliance on U.S. arms is a key element of its defense strategy, especially given the increasing military pressure from China. Beijing has repeatedly sent fighter jets and coast‑guard vessels toward Taiwan, conducting daily exercises and patrols that the Chinese government describes as law‑enforcement operations. In June, the Chinese coast guard extended its patrols off Taiwan’s east coast, moving closer to the island’s mainland.\n\nThe U.S. has been a major supplier of military equipment to Taiwan, a relationship that has been a source of tension between Washington and Beijing. China has labeled Taiwan a core issue and has raised the matter in discussions with the United States. In a recent meeting, Chinese leader Xi Jinping reiterated Taiwan’s importance while meeting U.S. President Donald Trump for the fourth time that year.\n\nCongress had previously pre‑approved a $14 billion arms package for Taiwan in January, but the Trump administration had not yet acted on it. The new bill aims to streamline the procurement process and reduce the time required for Taiwan to receive critical defense equipment.\n\nThe arrival of the three F‑16Vs is a significant milestone for Taiwan’s air defense capabilities. The jets are equipped with advanced avionics and weapons systems, enhancing the island’s ability to respond to potential threats. The delivery also signals a continued commitment by the United States to support Taiwan’s security amid growing regional tensions.\n\nWhile the exact impact of the new jets on Taiwan’s overall defense posture remains to be fully assessed, the addition of these aircraft is expected to strengthen the island’s deterrence against potential aggression. The F‑16Vs will join the existing fleet of advanced fighters that Taiwan has been building over the past several years.\n\nThe U.S. and Taiwan have maintained a robust defense relationship, with the United States providing a range of military equipment and training. The recent shipment underscores the importance of this partnership and the ongoing efforts to address the backlog of U.S. arms deliveries to Taiwan.\n\nAs the remaining three jets are en route, Taiwan’s air force is preparing for their integration into the fleet. The arrival of these aircraft is expected to further enhance Taiwan’s defensive capabilities and reassure the island’s population of its security.\n\nThe delivery also highlights the broader geopolitical dynamics in the Asia‑Pacific region, where the United States and China are engaged in a strategic competition. Taiwan’s position as a key ally of the United States places it at the center of this rivalry, and the continued flow of U.S. military aid is a critical component of the island’s defense strategy.\n\nIn summary, Taiwan’s receipt of three delayed F‑16V fighter jets marks a significant step in addressing the backlog of U.S. arms deliveries. The new aircraft will bolster Taiwan’s air defense capabilities and reinforce the United States’ commitment to the island’s security amid escalating tensions with China.",
+      "highlights": [
+        "Taiwan received three delayed F-16V jets from the U.S. on Friday",
+        "The delivery is part of a $30 billion backlog of U.S. arms to Taiwan",
+        "A new U.S. bill aims to accelerate defense purchases for Taiwan"
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
+      "publishedAt": "2026-12-18T07:36:08.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+      "headline": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/2d18f7f2-fab4-11f1-8b49-93f4f5b28d02/w:1024/p:16x9/AP26350312088520.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors"
+      },
+      "timeAgo": "22 dk önce",
+      "body": "Advertising Dozens dead in India coal mine explosion, rescuers still searching for survivors At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine following the blast and rescue workers are still searching for survivors. Add France 24 to your favorites on Google to see France 24 content appear first in your search results. Issued on: 18/12/2026 - 08:36 2 min Reading time Share By: FRANCE 24 Police try to remove relatives of trapped workers as they block ambulances outside the Chinakuri mine near Asansol in the Indian state of West Bengal, on December 16, 2026. © AP Photo The death toll from a coal mine explosion in India…",
+      "highlights": [],
+      "externalUrl": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+      "publishedAt": "2026-12-18T07:36:07.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.ekonomidunya.com/tubitak-populer-bilim-dergilerinin-bayilerce-dagitim-ve-satisi-icin-ihale-yapacak/116472",
+      "headline": "TÜBİTAK, popüler bilim dergilerinin bayilerce dağıtım ve satışı için ihale yapacak",
+      "source": "Ekonomi Dünya",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ekonomidunya.com",
+      "imageUrl": "https://images.ekonomidunya.com/media/2026/12/post116472_6b24d630e116f.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Ekonomi Dünya",
+        "sourceUrl": "https://www.ekonomidunya.com/tubitak-populer-bilim-dergilerinin-bayilerce-dagitim-ve-satisi-icin-ihale-yapacak/116472"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Kurumun, Resmi Gazete'de yayımlanan ilanına göre, \"kapalı teklif\" usulüyle yapılacak ihale, TÜBİTAK tarafından yayımlanan Bilim ve Teknik, Bilim Çocuk ve Meraklı Minik dergilerinin 2027'de 12 ay süreyle dağıtım ve satışını içeriyor. İhalede tahmini bedel 36 milyon 36 bin lira olarak belirlendi. Yerli ve yabancı isteklilere açık ihale, 29 Aralık günü saat 10.30'da TÜBİTAK Satınalma Müdürlüğünde yapılacak. İstekliler, tekliflerini ihale tarihi ve saatine kadar \"Remzi Oğuz Arık Mahallesi, Tunus Caddesi No: 80 Satınalma Müdürlüğü, Çankaya/ANKARA\" adresine elden teslim edebilecek veya aynı adrese iadeli taahhütlü posta veya kargo vasıtasıyla gönderebilecek. Geçici teminatın alınmayacağı ihalede, işin tamamı için teklif verilecek.",
+      "highlights": [],
+      "externalUrl": "https://www.ekonomidunya.com/tubitak-populer-bilim-dergilerinin-bayilerce-dagitim-ve-satisi-icin-ihale-yapacak/116472",
+      "publishedAt": "2026-12-18T06:44:36.000Z",
+      "category": "Bilim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
       "headline": "Antisemitizm Soruşturması Bondi Hanuka Saldırısı Öncesinde İstihbarat Zafiyeti Bulamadı",
@@ -192,7 +325,7 @@
         "photographerUrl": "https://unsplash.com/@hssanmrad",
         "unsplashUrl": "https://unsplash.com/photos/a-large-group-of-people-holding-flags-and-banners-sVUkJA8vWwc"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:23.495Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "14 dk önce",
       "body": "Tunus'un merkezinde, Cumhurbaşkanı Kais Said yönetimi altındaki kötüleşen yaşam koşulları ve kısıtlanan özgürlükler nedeniyle protestolar düzenlendi.\n\nGerçekleşen eylemlerde katılımcılar, ülkedeki mevcut duruma ve özgürlüklerin sınırlandırılmasına tepki gösterdi.\n\nProtestolar, Arap Baharı'nın 16. yıl dönümünde merkezi kesimde patlak verdi.",
       "highlights": [
@@ -217,7 +350,7 @@
         "photographerUrl": "https://unsplash.com/@yessijes",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-painting-JNTSoyb_bbw"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:27.930Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "23 dk önce",
       "body": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
       "highlights": [],
@@ -1837,7 +1970,7 @@
         "photographerUrl": "https://unsplash.com/@mfbeki",
         "unsplashUrl": "https://unsplash.com/photos/a-dry-riverbed-runs-through-a-town-with-hills-behind-pYfz_1zoXhY"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "8 dk önce",
       "body": "Kosova'nın eski başbakanı Ramush Haradinaj, meclis oturumu esnasında iktidar partisinden bir milletvekiline tokat attı. Olay, parlamento binasındaki genel kurul oturumu sırasında gerçekleşti. Yaşanan bu fiziksel müdahale, meclis çalışmalarına yansıyan gergin anlar arasında kaydedildi. Eski başbakan Haradinaj'ın hedef aldığı ismin iktidar partisine mensup olduğu belirtildi. Olayın ardından meclisteki oturumda yaşananlara ilişkin başka bir ayrıntı veya resmi bir gerekçe kaynak metinde yer almadı. İki isim arasındaki tartışmanın veya tokat olayının arka planına dair herhangi bir ek bilgi bulunmuyor.",
       "highlights": [
@@ -1946,7 +2079,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/yaylada-ortaya-cikan-kemik-parcalari-korkunc-gercegi-gun-yuzune-cikardi-4883751"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "30 dk önce",
       "body": "19 yaşındaki A.Z. ile 20 yaşındaki M.M. isimli iki arkadaş, vakit geçirmek amacıyla Çömlekçiler Yaylası’na gitti. Yaylada bulunan mesire alanında iki arkadaş arasında henüz bilinmeyen bir nedenle tartışma çıktı. Tartışmanın büyümesi üzerine M.M., yerde bulduğu taşla A.Z.’nin başına vurarak onu öldürdü. Cinayetin ardından M.M. olay yerinden uzaklaştı.Aylar sonra cinayet olduğu ortaya çıktıOlay yerinde hayatını kaybeden A.Z.’nin cansız bedeni, 6 aylık süreçte bölgede yaşayan yabani hayvanlar tarafından parçalandı. Geçtiğimiz kasım ayında piknik yapmak amacıyla bölgeye giden bir grup vatandaş, arazide kafatası buldu. Vatandaşların ihbarı üzerine olay yerine gelen ekipler, çevrede yaptıkları incelemede başka kemik parçalarına da ulaştı.Olayla…",
       "highlights": [],
@@ -2735,7 +2868,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/sirnakta-uyusturucu-operasyonu-20-gozalti-4883744"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "14 dk önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 18:03, 17/12/2026 , Perşembe DHA Şırnak’ta uyuşturucu operasyonu: 20 gözaltı Şırnak’ta, İl Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerince Cizre ilçesinde uyuşturucu veya uyarıcı madde kullandığı değerlendirilen şüphelilere yönelik çalışma başlatıldı. Bu kapsamda belirlenen 20 adrese düzenlenen eş zamanlı operasyonda 20 şüpheli yakalanarak gözaltına alındı. Şüphelilerin emniyetteki işlemlerinin sürdüğü belirtildi. Başlıklar : Şırnak Uyuşturucu Operasyon Twitter (X) Facebook Telegram Whatsapp Yorumlar Sırala: Tarihe Göre En popüler En yeniler En…",
       "highlights": [],
@@ -2776,7 +2909,7 @@
         "photographerUrl": "https://unsplash.com/@solenfeyissa",
         "unsplashUrl": "https://unsplash.com/photos/smartphone-displaying-tiktok-logo-Yaw9mfG9QfQ"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "20 dk önce",
       "body": "Avrupa Komisyonu, popüler video paylaşım platformu TikTok'a kullanıcılar üzerindeki zararlı etkileri ve bağımlılık yapıcı özellikleri nedeniyle rekor düzeyde bir para cezası kesti.\n\nVerilen cezanın miktarı 1,9 milyar euro, yani yaklaşık 2,1 milyar dolar olarak açıklandı.\n\nAvrupa Komisyonu tarafından uygulanan bu yaptırım, platformun kullanıcıları olumsuz etkileyen ve bağımlılık yaratan özelliklerini hedef aldı.\n\nSöz konusu karar, Avrupa'da teknoloji şirketlerine yönelik denetimlerin ve atılan adımların bir parçası olarak kayıtlara geçti.\n\nTikTok yönetimi veya yetkililerinin karara ilişkin yapacağı olası açıklamalar ve atacağı adımlar ilerleyen süreçte takip edilecek.",
       "highlights": [
@@ -2903,7 +3036,7 @@
         "photographerUrl": "https://unsplash.com/@navymedicine",
         "unsplashUrl": "https://unsplash.com/photos/young-female-marine-in-uniform-with-rifle-and-helmet-9d-8BDnTKK4"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "38 dk önce",
       "body": "Bir Hava Kuvvetleri subayı, İran savaşına karşı çıktığı gerekçesiyle onurlu bir şekilde terhis edilen bilinen ilk ABD askeri personeli oldu.\n\nSöz konusu gelişme, bir askeri personelin İran'a yönelik olası bir savaşa karşı duruşu nedeniyle resmi olarak terhis edilmesiyle dikkat çekti.\n\nKaynakta paylaşılan bilgilere göre, bu karar ABD silahlı kuvvetlerinde bir ilk olma özelliği taşıyor.\n\nSubayın terhis türünün onurlu terhis olduğu bilgisi de paylaşılan detaylar arasında yer alıyor.\n\nOlayla ilgili olarak raporda yer alan diğer tüm hususlar, bu askeri personelin savaş karşıtı tutumunu açıkça vurgulamaktadır.\n\nAktarılan bu sınırlı ve net bilgiler, haberin doğrulanabilir ana çerçevesini oluşturmaktadır.",
       "highlights": [
@@ -4603,7 +4736,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/mersinde-tipi-yolu-kapatti-mahsur-kalan-12-kisi-kurtarildi-4883512"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "6 dk önce",
       "body": "Mersin'in Erdemli ilçesine bağlı Toros dağlarının eteğindeki Evdilek yaylasının olduğu bölgeye 3-4 gün içinde yoğun kar yağdı. Kar yağışının durmasının ardından bugün 3 araçla 12 kişi bölgeye gezmeye gitti. Akşam üzeri dönüşe geçen ekip, bir anda çıkan tipi nedeniyle zor anlar yaşadı. Tipi nedeniyle ilçe merkezine 50 kilometre kala yol karla kapandı. Araçlarla mahsur kalanlar jandarma ve Erdemli Belediyesinden yardım istedi. Bölgeye iş makineleri ile giden belediye ekipleri yolu açtı. Yolun açılmasıyla birlikte kurtulan 12 kişi araçlarıyla jandarma eşliğinde devam ederek kurtuldu. 3 araçla 12 kişi geziye geldiklerini ve tipinin yolu bir saatte kapattığını anlatan gruptakiler, Erdemli Belediyesi ekiplerinin jandarma eşliğinde kendilerini…",
       "highlights": [],
@@ -5097,7 +5230,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/ankara-kulislerini-hareketlendirecek-11-gun-kapsamli-bir-kabine-degisikligi-olabilir-4883506"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "40 dk önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 20:55, 16/12/2026 , Çarşamba G: Güncelleme: 21:22, 16/12/2026 , Çarşamba Tvnet Ankara kulislerini hareketlendirecek 11 gün: Kapsamlı bir kabine değişikliği olabilir TVNET'te canlı yayınlanan Siyaseten programında Yeni Şafak yazarları İsmail Kılıçarslan ve Aydın Ünal, Ankara kulislerinde konuşulan olası kabine değişikliğini değerlendirdi. Kılıçarslan, Cumhurbaşkanı Erdoğan'ın bütçe görüşmelerinin tamamlanmasının ardından yılın son 11 gününde kapsamlı bir kabine değişikliğine gidebileceğine yönelik söylentilerin güçlendiğini aktardı. Ünal ise son haftalarda böyle bir…",
       "highlights": [],
@@ -5843,7 +5976,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/usakta-bogazina-tost-parcasi-kacan-ogrenciyi-ogretmenleri-heimlich-manevrasiyla-kurtardi-4883492"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "5 dk önce",
       "body": "Uşak'ta bulunan Ayşe Ana Mesleki ve Teknik Anadolu Lisesi'nde eğitim gören 10. sınıf öğrencisi Ahmet Gülşen, teneffüs esnasında tost yediği sırada talihsiz bir olay yaşadı ve boğazına yiyecek parçası kaçtı.\n\nÖğrencinin nefes almakta zorlandığını ve zor durumda olduğunu fark eden sınıf arkadaşları, durumu vakit kaybetmeden okulun öğretmenlerine bildirdi.\n\nİhbar üzerine olay yerine koşan okul öğretmenlerinden Cemile Gürten, Kemal Gürlevik ve Mehmet Özçelik, öğrenciye müdahalede bulundu.\n\nÖğretmenler, Ahmet Gülşen'in boğazına kaçan tost parçasını başarılı bir şekilde Heimlich manevrası uygulayarak çıkardı.\n\nGerçekleştirilen müdahalenin ardından sağlık durumunun iyi olduğu öğrenilen Gülşen'in derslerine kaldığı yerden devam ettiği bildirildi.\n\nÖte yandan, öğrencinin boğazına yiyecek kaçması ve öğretmenlerin müdahale ettiği anlar okulun güvenlik kameraları tarafından saniye saniye kaydedildi.",
       "highlights": [
@@ -6088,7 +6221,7 @@
         "photographerUrl": "https://unsplash.com/@sonuagvan",
         "unsplashUrl": "https://unsplash.com/photos/man-in-black-jacket-and-black-pants-carrying-black-backpack-walking-on-street-during-daytime-_Xlcw84K7Tg"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "59 dk önce",
       "body": "İsrail güçleri, al-Mughayyir ortaokuluna bir baskın gerçekleştirdi. Baskının ardından okulda bulunan bazı öğrenciler ve öğretmenler İsrail güçleri tarafından gözaltına alındı. Olayla ilgili olarak kaynaklarda başka bir ayrıntı veya açıklama yer almamaktadır.",
       "highlights": [
@@ -6424,7 +6557,7 @@
         "photographerUrl": "https://unsplash.com/@tim_denn",
         "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
       },
-      "videoEmbedAttemptedAt": "2026-12-17T22:54:08.919Z",
+      "videoEmbedAttemptedAt": "2026-12-18T07:57:11.340Z",
       "timeAgo": "42 dk önce",
       "body": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
       "highlights": [],
@@ -21956,131 +22089,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "headline": "What we know about the deadly Serbia factory blast",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "50 dk önce",
-      "body": "Image source, Reuters By Tessa Wong Published 13 December 2026, 05:56 GMT Updated 50 minutes ago Investigators in Serbia are looking into a deadly blast at an explosives factory near the capital Belgrade which has killed 11 people and injured more than 1,700 others. Hundreds have been evacuated from their homes following the massive explosion at Barič early on Saturday. Here's what we know about the incident so far. There were multiple explosions There was a series of explosions in the early hours of Saturday morning, destroying most of the Prva Iskra factory and causing considerable damage to surrounding residential areas. The country's seismological institute recorded more than 10 detonations in five minutes, according to state…",
-      "highlights": [],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T06:34:05.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-      "headline": "US Senator displays bomb casing decorated for Christmas",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1507346133734-74a59b9b2459?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8VVMlMjBTZW5hdG9yJTIwZGlzcGxheXMlMjBib21iJTIwY2FzaW5nJTIwZGVjb3JhdGVkJTIwZm9yJTIwQ2hyaXN0bWFzfGVufDF8MHx8fDE3OTcxNDQyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Elias Andres-Jose",
-        "photographerUrl": "https://unsplash.com/@eliasandres",
-        "unsplashUrl": "https://unsplash.com/photos/person-standing-beside-two-christmas-trees-with-baubles-2-0sbJvn8iE"
-      },
-      "videoEmbedAttemptedAt": "2026-12-17T14:54:22.510Z",
-      "timeAgo": "10 dk önce",
-      "body": "US Senator James Lankford is facing backlash over displaying a 500-pound bomb casing decorated for Christmas.",
-      "highlights": [],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-      "publishedAt": "2026-12-13T06:34:03.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.webtekno.com/nissan-qashqai-aile-icin-iyi-bir-suv-mu-bagaj-koltuklar-guvenlik-ve-uzun-yol-konforu-h229912.html",
-      "headline": "Nissan Qashqai Aile İçin İyi mi? Bagaj, Koltuk, Güvenlik, Uzun Yol",
-      "source": "Webtekno",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=webtekno.com",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/699779/699779-640xauto.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Webtekno",
-        "sourceUrl": "https://www.webtekno.com/nissan-qashqai-aile-icin-iyi-bir-suv-mu-bagaj-koltuklar-guvenlik-ve-uzun-yol-konforu-h229912.html"
-      },
-      "timeAgo": "11 sa önce",
-      "body": "Son Güncelleme: 3 Aralık 2026 Evet, Nissan Qashqai 4-5 kişilik bir aile için iyi bir SUV. motor ve donanım seçeneğine bağlı olarak 504 litreye kadar çıkan bagaj, 85° açılan arka kapılar, tüm paketlerde ISOFIX ve en temel paketten itibaren standart gelen yaya-bisikletli algılamalı Akıllı Çarpışma Önleme Sistemi aileye günlük hayatta ve tatil yolunda işe yarıyor. Uzun yol konforunda ise Skypack ve üzerindeki ProPILOT Asistanı, panoramik cam tavan ve arka yolcular için 2 adet USB-C girişi öne çıkıyor. Aile için SUV alırken bagajın ölçülerine, arka koltuk erişimine, standart güvenlik donanımına ve uzun yolda sürücüyü rahatlatan asistanlara bakmak gerekiyor; Qashqai'de bunların hangisinin hangi pakette olduğunu bilmek doğru seçimi…",
-      "highlights": [],
-      "externalUrl": "https://www.webtekno.com/nissan-qashqai-aile-icin-iyi-bir-suv-mu-bagaj-koltuklar-guvenlik-ve-uzun-yol-konforu-h229912.html",
-      "publishedAt": "2026-12-13T06:30:02.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/dunya/okullari-tatil-ettiren-firar-son-buldu-55-kamerayla-izlenen-bengal-kaplani-yakalandi-7720654",
-      "headline": "Okulları tatil ettiren firar son buldu: 55 kamerayla izlenen Bengal kaplanı yakalandı!",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b1e3a05a268b6089390c749.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/dunya/okullari-tatil-ettiren-firar-son-buldu-55-kamerayla-izlenen-bengal-kaplani-yakalandi-7720654"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "HABER MERKEZİ/ BBC'nin aktardığına göre Tamil Nadu eyaleti Orman Bakanı Ranjith Kumar, Pazar günü yaptığı açıklamada, resmi kayıtlarda GFD22 koduyla yer alan 12 yaşındaki erkek kaplanın sağlıklı ve hareketli olduğunu doğruladı. Yetkililerin daha önce iki tarım işçisini öldürdüğünü belirttiği hayvan, 5 Aralık'ta rehabilitasyon merkezinden kaçmasının ardından filleri, silahlı komandoları, termal dronları ve hatta canlı keçileri kapsayan geniş çaplı bir arama operasyonu başlatılmasına neden olmuştu. Bakan Kumar, kaplanın nasıl kaçtığına dair detaylı bir inceleme başlatılacağını ve Vandalur'daki kurtarma merkezinin güvenliğinin tamamen yenileneceğini söyledi. BAYILTMA GİRİŞİMİ BAŞARISIZ OLDU Cuma günü kaplanı uyuşturucu iğneyle bayıltma…",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/dunya/okullari-tatil-ettiren-firar-son-buldu-55-kamerayla-izlenen-bengal-kaplani-yakalandi-7720654",
-      "publishedAt": "2026-12-13T06:26:59.000Z",
-      "category": "Dünya",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-      "headline": "Hezbollah supporters protest in Lebanon for 12th straight day",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1768041398617-6fd7f4e7bcf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8SGV6Ym9sbGFoJTIwc3VwcG9ydGVycyUyMHByb3Rlc3QlMjBpbiUyMExlYmFub24lMjBmb3IlMjAxMnRoJTIwc3RyYWlnaHQlMjBkYXl8ZW58MXwwfHx8MTc5NzE0NzI2NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Christian Harb",
-        "photographerUrl": "https://unsplash.com/@c7arb",
-        "unsplashUrl": "https://unsplash.com/photos/pope-francis-speaking-to-a-crowd-on-a-large-screen-n8eSUP949OA"
-      },
-      "videoEmbedAttemptedAt": "2026-12-17T14:54:22.510Z",
-      "timeAgo": "1 sa önce",
-      "body": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
-      "highlights": [],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-      "publishedAt": "2026-12-13T06:25:30.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-      "headline": "İsrail'in yeni hükümeti Filistinli vatandaşların dışlanmasını kesinleştiriyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1652395524859-276888b4418a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8SXNyYWVsJUUyJTgwJTk5cyUyMG5ldyUyMGdvdmVybm1lbnQlMjBzZWFscyUyMHRoZSUyMGV4Y2x1c2lvbiUyMG9mJTIwUGFsZXN0aW5pYW4lMjBjaXRpemVuc3xlbnwxfDB8fHwxNzk3MTQ3ODczfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "shraga kopstein",
-        "photographerUrl": "https://unsplash.com/@sfkopstein",
-        "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-holding-flags-_l2lEGGdb6Q"
-      },
-      "timeAgo": "1 sa önce",
-      "body": "İsrail'in yeni hükümetinin kurulmasıyla birlikte, Filistinli vatandaşların yönetimden dışlanması süreci netlik kazandı. Ortaya çıkan son tablo, Filistinlilerin hangi tavizleri verirlerse versinler İsrail'de iktidara erişmelerine izin verilmeyeceğini açıkça ortaya koyuyor. Mevcut siyasi gelişmeler, Filistinli vatandaşların ülkedeki siyasi mekanizmalardan tamamen uzak tutulacağını gösteriyor.",
-      "highlights": [
-        "İsrail'in yeni hükümeti Filistinli vatandaşların dışlanmasını kesinleştirdi.",
-        "Filistinlilerin hangi tavizleri verirse versin iktidara erişmesine izin verilmeyeceği belirtiliyor."
-      ],
-      "externalUrl": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-      "publishedAt": "2026-12-13T06:24:40.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
