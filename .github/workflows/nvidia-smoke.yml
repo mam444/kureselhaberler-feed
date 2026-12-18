@@ -1,0 +1,31 @@
+name: Verify NVIDIA news model
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check model and token usage
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          node --input-type=module <<'EOF'
+          const response = await fetch('https://integrate.api.nvidia.com/v1/chat/completions', {
+            method: 'POST',
+            headers: { Authorization: `Bearer ${process.env.NVIDIA_API_KEY}`, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ model: 'nvidia/nemotron-3.5-bolt-e4b',
+              messages: [{ role: 'user', content: 'Return exactly OK.' }],
+              max_tokens: 32, temperature: 0 }),
+            signal: AbortSignal.timeout(30_000),
+          });
+          console.log(`NVIDIA status=${response.status}`);
+          if (!response.ok) process.exit(1);
+          const result = await response.json();
+          console.log(`model=${result.model ?? 'unspecified'} prompt_tokens=${result.usage?.prompt_tokens ?? 'unspecified'} completion_tokens=${result.usage?.completion_tokens ?? 'unspecified'} choices=${result.choices?.length ?? 0}`);
+          if (!result.choices?.length) process.exit(1);
+          EOF
