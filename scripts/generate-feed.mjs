@@ -18,11 +18,9 @@ import {
 } from './turkish-headline.mjs';
 
 const FEED_PATH = path.resolve('docs/haberler.json');
-// The feed runs every ten minutes. Keep a per-run and rolling-hour cap based
-// on the measured number of distinct NTV RSS stories.
-const MAX_NEW_PER_RUN = 12;
-const MAX_NEW_PER_HOUR = 72;
-const MAX_GEMINI_REWRITES_PER_RUN = 12;
+// Process every fresh source item across successive scheduled runs. Stop before
+// the next ten-minute slot so API latency cannot block publishing altogether.
+const NEW_ARTICLE_PROCESSING_BUDGET_MS = 7 * 60_000;
 const MAX_TOTAL_ARTICLES = 1_500;
 // Keep a useful recent archive for browsing older stories, but never let a
 // stale RSS backlog (or a publisher's ancient archive item) masquerade as
@@ -371,12 +369,6 @@ async function main() {
 
   const previousFeed = await loadPreviousFeed();
   const previous = previousFeed.articles.filter((article) => isWithinNewsWindow(article, now));
-  const alreadyPublishedThisHour = previous.filter((article) => {
-    const publishedAt = Date.parse(article.publishedAt ?? '');
-    return Number.isFinite(publishedAt) && publishedAt > now - 60 * 60 * 1000;
-  }).length;
-  const hourlySlotsRemaining = Math.max(0, MAX_NEW_PER_HOUR - alreadyPublishedThisHour);
-  const runSlotsRemaining = Math.min(MAX_NEW_PER_RUN, hourlySlotsRemaining);
   const previousIds = new Set(previous.map((a) => a.id));
   const rejectedIds = new Set(previousFeed.rejectedIds);
 
@@ -444,7 +436,7 @@ async function main() {
     return null;
   };
   const brandNewRaw = [];
-  while (brandNewRaw.length < runSlotsRemaining) {
+  while (true) {
     // Keep English-origin global feeds visible alongside Turkish coverage.
     const preferredLanguage = brandNewRaw.length % 2 === 0 ? 'en' : 'tr';
     const article = takeFromLanguage(preferredLanguage)
@@ -452,28 +444,28 @@ async function main() {
     if (!article) break;
     brandNewRaw.push(article);
   }
-  console.log(`[main] ${brandNewRaw.length} yeni haber işlenecek (${alreadyPublishedThisHour}/${MAX_NEW_PER_HOUR} son saat kotası kullanılmış, çalıştırma sınırı ${MAX_NEW_PER_RUN}, ${bySource.size} kaynaktan).`);
+  console.log(`[main] ${brandNewRaw.length} yeni haber adayı (${bySource.size} kaynaktan); iş süresince olabildiğince çok aday işlenecek.`);
 
   // Sıralı işlenir (paralel değil): dakikalık istek/token limitine paralel
   // isteklerle takılmamak için.
   const rewritten = [];
   const permanentlyRejected = [];
   let dailyGeminiQuotaExceeded = !GEMINI_API_KEY && !AGNES_API_KEY && !process.env.GROQ_API_KEY && !process.env.CEREBRAS_API_KEY && !process.env.NVIDIA_API_KEY && !process.env.OPENROUTER_API_KEY;
-  let geminiRewriteCount = 0;
+  const processingDeadline = Date.now() + NEW_ARTICLE_PROCESSING_BUDGET_MS;
   for (const raw of brandNewRaw) {
+    if (Date.now() >= processingDeadline) {
+      console.log(`[main] İşleme süresi doldu; kalan ${brandNewRaw.length - rewritten.length} aday sonraki çalışmaya bırakıldı.`);
+      break;
+    }
     const videoSource = await enrichWithPublisherVideo(raw);
     const articleSource = await enrichWithPublisherBody(videoSource);
     articleSource.relatedSources = relatedSources(articleSource, fetched)
       .filter(s => String(s.body ?? '').trim().length >= MIN_SOURCE_SUMMARY_CHARS);
-    if (
-      dailyGeminiQuotaExceeded ||
-      geminiRewriteCount >= MAX_GEMINI_REWRITES_PER_RUN
-    ) {
+    if (dailyGeminiQuotaExceeded) {
       const fallback = await createRssFallback(articleSource);
       if (fallback) rewritten.push(fallback);
       continue;
     }
-    geminiRewriteCount++;
     const result = await rewriteAndIllustrate(articleSource);
     if (result.article) rewritten.push(result.article);
     else if (result.dailyQuotaExceeded) {
