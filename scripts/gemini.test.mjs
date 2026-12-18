@@ -2,6 +2,33 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { rewriteArticle } from './gemini.mjs';
 
+test('falls from a rate-limited NVIDIA request to OpenRouter without losing the article', async () => {
+  const originalFetch = globalThis.fetch;
+  const previous = Object.fromEntries(['NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'GEMINI_API_KEY', 'AGNES_API_KEY', 'CEREBRAS_API_KEY', 'GROQ_API_KEY']
+    .map(key => [key, process.env[key]]));
+  Object.assign(process.env, { NVIDIA_API_KEY: 'test-nvidia', OPENROUTER_API_KEY: 'test-openrouter',
+    GEMINI_API_KEY: '', AGNES_API_KEY: '', CEREBRAS_API_KEY: '', GROQ_API_KEY: '' });
+  const called = [];
+  globalThis.fetch = async (url) => {
+    called.push(String(url));
+    if (String(url).includes('nvidia.com')) return new Response('{}', { status: 429 });
+    return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({
+      headline: 'Doğrulanmış başlık', body: 'Kaynağa dayalı kısa test metni.', highlights: [], imageKeyword: null,
+    }) } }] }), { status: 200 });
+  };
+  try {
+    const article = await rewriteArticle({ headline: 'Doğrulanmış başlık', body: 'Kısa kaynak.', category: 'Dünya' }, '');
+    assert.equal(article.headline, 'Doğrulanmış başlık');
+    assert.deepEqual(called, ['https://integrate.api.nvidia.com/v1/chat/completions',
+      'https://openrouter.ai/api/v1/chat/completions']);
+  } finally {
+    globalThis.fetch = originalFetch;
+    for (const [key, value] of Object.entries(previous)) {
+      if (value === undefined) delete process.env[key]; else process.env[key] = value;
+    }
+  }
+});
+
 test('uses the configured Groq key as a bounded JSON rewrite fallback', async () => {
   const originalFetch = globalThis.fetch;
   const originalGeminiKey = process.env.GEMINI_API_KEY;
@@ -30,7 +57,7 @@ test('uses the configured Groq key as a bounded JSON rewrite fallback', async ()
     assert.equal(request.options.headers.Authorization, 'Bearer test-groq-key');
     const payload = JSON.parse(request.options.body);
     assert.equal(payload.model, 'openai/gpt-oss-20b');
-    assert.deepEqual(payload.response_format, { type: 'json_object' });
+    assert.equal(payload.response_format.type, 'json_schema');
   } finally {
     globalThis.fetch = originalFetch;
     for (const [key, value] of Object.entries({

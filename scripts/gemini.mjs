@@ -18,6 +18,8 @@ const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
 const OPENROUTER_MODEL = 'google/gemma-4-26b-a4b-it:free';
 const MAX_GROQ_CALLS_PER_PROCESS = 3;
 let groqCallsThisProcess = 0;
+let nvidiaRateLimited = false;
+let openRouterRateLimited = false;
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 const MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION = 550;
 const GROQ_ARTICLE_RESPONSE_FORMAT = {
@@ -350,21 +352,23 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
 
   const requestArticle = async (requestPayload) => {
     let geminiError = null;
-    if (nvidiaApiKey) {
+    if (nvidiaApiKey && !nvidiaRateLimited) {
       try {
         const article = await parseResponse(await generateNvidiaContent(requestPayload, nvidiaApiKey), 'NVIDIA');
         console.log('[nvidia] Haber taslağı üretildi.');
         return { article, provider: 'NVIDIA' };
       } catch (error) {
+        if (/NVIDIA API (?:401|403|429)\b/.test(error.message)) nvidiaRateLimited = true;
         console.warn(`[nvidia] Üretim başarısız, diğer sağlayıcılar deneniyor: ${error.message}`);
       }
     }
-    if (openRouterApiKey) {
+    if (openRouterApiKey && !openRouterRateLimited) {
       try {
         const article = await parseResponse(await generateOpenRouterContent(requestPayload, openRouterApiKey), 'OpenRouter');
         console.log('[openrouter] Haber taslağı üretildi.');
         return { article, provider: 'OpenRouter' };
       } catch (error) {
+        if (/OpenRouter API (?:401|403|429)\b/.test(error.message)) openRouterRateLimited = true;
         console.warn(`[openrouter] Üretim başarısız, diğer sağlayıcılar deneniyor: ${error.message}`);
       }
     }
@@ -418,7 +422,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const firstResult = await requestArticle(payload);
   const first = firstResult.article;
   const sourceWordCount = String(body ?? '').trim().split(/\s+/u).filter(Boolean).length;
-  const targetWords = sourceWordCount >= 2200 ? 1800 : sourceWordCount >= 1500 ? 1500 : sourceWordCount >= 800 ? 1000 : 600;
+  const targetWords = sourceWordCount >= 3000 ? 2200 : sourceWordCount >= 2200 ? 1800 : sourceWordCount >= 1500 ? 1500 : sourceWordCount >= 800 ? 1000 : 600;
   const firstWordCount = first.body.split(/\s+/u).filter(Boolean).length;
   if (sourceWordCount < MIN_SOURCE_WORDS_FOR_LONG_FORM || firstWordCount >= targetWords) return first;
 
