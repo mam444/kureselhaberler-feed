@@ -12,6 +12,8 @@ const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
 const AGNES_MODEL = 'agnes-2.0-flash';
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
+const NVIDIA_URL = 'https://integrate.api.nvidia.com/v1/chat/completions';
+const NVIDIA_MODEL = 'nvidia/nemotron-3.5-bolt-e4b';
 const MAX_GROQ_CALLS_PER_PROCESS = 3;
 let groqCallsThisProcess = 0;
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
@@ -259,6 +261,24 @@ async function generateCerebrasContent(payload, apiKey) {
   return response;
 }
 
+async function generateNvidiaContent(payload, apiKey) {
+  const messages = [
+    { role: 'system', content: payload.systemInstruction.parts.map(p => p.text).join('\n') },
+    ...payload.contents.map(item => ({ role: item.role === 'model' ? 'assistant' : item.role,
+      content: item.parts.map(p => p.text).join('\n') })),
+  ];
+  const response = await fetch(NVIDIA_URL, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ model: NVIDIA_MODEL, messages,
+      max_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
+      temperature: 0.2, response_format: { type: 'json_object' } }),
+    signal: AbortSignal.timeout(90_000),
+  });
+  if (!response.ok) throw new Error(`NVIDIA API ${response.status}`);
+  return response;
+}
+
 export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 5) {
   const groqCallsAtStart = groqCallsThisProcess;
   const userContent = [
@@ -283,6 +303,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const agnesApiKey = process.env.AGNES_API_KEY;
   const groqApiKey = process.env.GROQ_API_KEY;
   const cerebrasApiKey = process.env.CEREBRAS_API_KEY;
+  const nvidiaApiKey = process.env.NVIDIA_API_KEY;
   const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
     const raw = provider === 'Gemini'
@@ -316,7 +337,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         geminiError = error;
-        if (!agnesApiKey && !groqApiKey && !cerebrasApiKey) throw error;
+        if (!agnesApiKey && !groqApiKey && !cerebrasApiKey && !nvidiaApiKey) throw error;
         console.warn(`[model] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
       }
     }
@@ -337,6 +358,13 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         return { article: await parseResponse(await generateCerebrasContent(requestPayload, cerebrasApiKey), 'Cerebras'), provider: 'Cerebras' };
       } catch (error) {
         console.warn(`[cerebras] Yedek üretim başarısız: ${error.message}`);
+      }
+    }
+    if (nvidiaApiKey) {
+      try {
+        return { article: await parseResponse(await generateNvidiaContent(requestPayload, nvidiaApiKey), 'NVIDIA'), provider: 'NVIDIA' };
+      } catch (error) {
+        console.warn(`[nvidia] Yedek üretim başarısız: ${error.message}`);
       }
     }
     if (groqApiKey) {
