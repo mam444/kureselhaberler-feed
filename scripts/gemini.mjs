@@ -279,7 +279,7 @@ async function generateNvidiaContent(payload, apiKey) {
   return response;
 }
 
-export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 5) {
+export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 2) {
   const groqCallsAtStart = groqCallsThisProcess;
   const userContent = [
     `Başlık: ${headline}`,
@@ -362,7 +362,9 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
     }
     if (nvidiaApiKey) {
       try {
-        return { article: await parseResponse(await generateNvidiaContent(requestPayload, nvidiaApiKey), 'NVIDIA'), provider: 'NVIDIA' };
+        const article = await parseResponse(await generateNvidiaContent(requestPayload, nvidiaApiKey), 'NVIDIA');
+        console.log('[nvidia] Haber taslağı üretildi.');
+        return { article, provider: 'NVIDIA' };
       } catch (error) {
         console.warn(`[nvidia] Yedek üretim başarısız: ${error.message}`);
       }

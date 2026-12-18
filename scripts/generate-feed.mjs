@@ -20,9 +20,9 @@ import {
 const FEED_PATH = path.resolve('docs/haberler.json');
 // The feed runs every ten minutes. Keep a per-run and rolling-hour cap based
 // on the measured number of distinct NTV RSS stories.
-const MAX_NEW_PER_RUN = 6;
-const MAX_NEW_PER_HOUR = 36;
-const MAX_GEMINI_REWRITES_PER_RUN = 3;
+const MAX_NEW_PER_RUN = 8;
+const MAX_NEW_PER_HOUR = 48;
+const MAX_GEMINI_REWRITES_PER_RUN = 8;
 const MAX_TOTAL_ARTICLES = 1_000;
 // Keep a useful recent archive for browsing older stories, but never let a
 // stale RSS backlog (or a publisher's ancient archive item) masquerade as
