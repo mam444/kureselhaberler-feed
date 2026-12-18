@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-18T16:10:27.606Z",
+  "generatedAt": "2026-12-18T16:15:16.558Z",
   "articles": [
+    {
+      "id": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+      "headline": "Güneydoğu Asyalılar Rusya'nın Ukrayna'daki Savaşında Savaşmak İçin Kandırıldı",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/2ca36cdc-fae9-11f1-ac04-216aed18483f/w:1024/p:16x9/EN-ACCESS-ASIA-18-12-26-2027-ep-11-PAD.png",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Güneydoğu Asya'dan yüzlerce erkeğin şu an Rus ordusunda görev yaptığı ve bölgedeki ailelerin hükümetlerini bu kişileri eve getirmeleri için çağırdığı bildirildi. Birçok kişi, güvenli iş vaatleriyle kandırıldıklarını ifade ediyor.\n\nİsmi yalnızca Juan olarak belirtilen Filipinli bir güvenlik görevlisi, kendisine siper kazmak ve sığınak onarmak gibi \"genel işler\" karşılığında iyi bir maaş teklif edildiğini söyledi.\n\nJuan şu anda işgal altındaki Ukrayna'da bir eğitim kampında bulunuyor ve kendilerine kısa süre içinde cepheye gönderileceklerinin söylendiğini aktarıyor.\n\nBölgedeki aileler, akrabalarının eve getirilmesi için kendi hükümetlerine çağrıda bulunuyorlar.\n\nOlayla ilgili olarak mağdur yakınlarının endişeleri artarken, işe alım sürecinde güvenli iş vaatlerinin kullanıldığı belirtiliyor.",
+      "highlights": [
+        "Güneydoğu Asya'dan yüzlerce erkek Rus ordusunda görev yapıyor",
+        "Aileler hükümetlerinden yakınlarını eve getirmelerini istiyorlar",
+        "Juan adlı Filipinli güvenlik görevlisi cepheye gönderileceğini söylüyor"
+      ],
+      "externalUrl": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+      "publishedAt": "2026-12-18T16:10:16.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://medyascope.tv/2026/12/18/kilicdaroglu-guneydoguda-erdogan-g20den-nasil-dondu-video/",
+      "headline": "Haftaya Bakış (345): Özel'den sonra Kılıçdaroğlu Güneydoğu'da ve Erdoğan'ın G20 temasları değerlendirildi",
+      "source": "Medyascope",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
+      "imageUrl": "https://images.unsplash.com/photo-1524514419275-fa942a023c92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8cG9saXRpa2F8ZW58MXwwfHx8MTc5NzYxMDQ2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Johan Anblick",
+        "photographerUrl": "https://unsplash.com/@viquad",
+        "unsplashUrl": "https://unsplash.com/photos/hotel-polonia-building-DOm2QfZ-2fM"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Ruşen Çakır ve Kemal Can, Haftaya Bakış programının 345. bölümünde güncel siyasi gelişmeleri ele aldı.\n\nProgramda, Cumhuriyet Halk Partisi Genel Başkanı Özgür Özel'in ardından Kemal Kılıçdaroğlu'nun Güneydoğu Anadolu bölgesine gerçekleştirdiği ziyaretler değerlendirildi.\n\nSöz konusu değerlendirmelerde, bölgedeki ziyaretlerin yanı sıra son dönemde gündemde yer alan kayyım tartışmaları da masaya yatırıldı.\n\nÖte yandan yayında, Cumhurbaşkanı Recep Tayyip Erdoğan'ın G20 zirvesindeki temasları ve bu zirveden dönüşü ele alınan bir diğer önemli başlık oldu.",
+      "highlights": [
+        "Özgür Özel ve Kemal Kılıçdaroğlu'nun Güneydoğu ziyaretleri ele alındı",
+        "Kayyım tartışmaları değerlendirildi",
+        "Erdoğan'ın G20 temasları ve dönüşü konuşuldu"
+      ],
+      "externalUrl": "https://medyascope.tv/2026/12/18/kilicdaroglu-guneydoguda-erdogan-g20den-nasil-dondu-video/",
+      "publishedAt": "2026-12-18T16:09:18.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
+      "headline": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1486000/borsa-istanbul-aa-1487978.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 2,17 ve dolar/TL yüzde 0,40 değer kazanırken, euro/TL yüzde 0,49, altının gram fiyatı yüzde 1,32 değer kaybetti. 18/12/2026 19:08 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
+      "publishedAt": "2026-12-18T16:08:00.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-super-lig-kasimpasa-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-ilk-11ler-434978",
+      "headline": "SÜPER LİG | Kasımpaşa - Fenerbahçe maçı ne zaman, saat kaçta, hangi kanalda? (İlk 11'ler)",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/kasvfb1-298276.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-super-lig-kasimpasa-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-ilk-11ler-434978"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Süper Lig'e verilecek araya umutlu girmenin peşinde olan Fenerbahçe, 16. haftanın açılış gününde Kasımpaşa'ya konuk olacak. Kasımpaşa - Fenerbahçe maçı ne zaman, saat kaçta başlayacak ve hangi kanaldan canlı olarak ekranlara getirilecek? Maça dair son gelişmeler... Ligde oynadığı son maçta Trabzonspor'u sahasında 3-1 mağlup eden sarı-lacivertli ekip, sezonun ilk bölümünü Kasımpaşa deplasmanında noktalayacak. Geride kalan 15 maçta 8 galibiyet, 3 beraberlik ve 4 mağlubiyet yaşayan Fenerbahçe 27 puan topladı. Averajla Kasımpaşa'nın bir sıra üzerinde yer alan sarı-lacivertliler, ligde 5. sırada bulunuyor. EKSİKLER Fenerbahçe, Kasımpaşa maçında 3 oyuncusundan yararlanamayacak. Uzun süredir sakatlığı bulunan Marco Asensio'nun yanı sıra henüz…",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-super-lig-kasimpasa-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-ilk-11ler-434978",
+      "publishedAt": "2026-12-18T16:07:48.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ntv.com.tr/turkiye/bakan-guler-s-400leri-baska-ihtiyaclarla-degistirmek-elimizden-cikarmak-istiyoruz-1756182",
       "headline": "Bakan Güler: S-400'leri başka ihtiyaçlarla değiştirmek, elimizden çıkarmak istiyoruz",
@@ -259,6 +347,30 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431",
+      "headline": "Prague Shoppers Snap Up ‘Imperfect’ Christmas Trees from Czech Forests",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1448375240586-882707db888b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8Zm9yZXN0JTIwdHJlZXN8ZW58MXwwfHx8MTc5NzYxMDUxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Sebastian Unrau",
+        "photographerUrl": "https://unsplash.com/@sebastian_unrau",
+        "unsplashUrl": "https://unsplash.com/photos/trees-on-forest-with-sun-rays-sp-p7uuT0tw"
+      },
+      "timeAgo": "40 dk önce",
+      "body": "Prague’s holiday shoppers now have a new way to decorate their homes with Christmas trees that are anything but perfect. The city’s residents are turning to a local venture that sells trees with crooked branches, uneven shapes, or even two trunks – a stark contrast to the flawless conifers traditionally grown on farms.\n\nThe idea began six years ago when brothers Jiri and Vladimir Sedlak noticed that many trees left behind during forest thinning were still healthy but not ideal for commercial sale. They decided to turn these “weak” and “poorly developed” trees into a product, offering them at a fraction of the price of farm‑grown trees. The brothers, who are also friends with a dozen other forest workers, now cut, select, and sell the trees at local markets.\n\nJiri, a consultant who previously ran a zero‑waste project, says the venture is a form of “boycotting perfection.” The trees cost 499 Czech koruna (about $22) and 449 koruna for customers who order in advance. In comparison, commercially grown Christmas trees can cost more than $100. Vladimir, a forester, adds that imperfection can actually bring more happiness to a holiday.\n\nThe brothers’ operation has grown in popularity. This year they prepared roughly 3,000 spruces, pines, and firs for sale, but plan to reduce the number by about 500 in the future to avoid burnout. They hope to keep the business manageable while still meeting demand.\n\nThe trees are sourced from regular forest thinning, a practice that removes smaller trees to give larger ones more space to grow. This not only promotes healthier trees but also reduces competition for water, nutrients, and sunlight. The practice can also make forests more resilient to disease and fire, a benefit the brothers emphasize.\n\nAccording to the Statistics Office, about 1.5 million Christmas trees are sold in the Czech Republic each year, a country of roughly 11 million people. More than half a million of those trees are imported from Denmark and other countries. Jiri notes that importing trees from far away is not sustainable, and that his and his brother’s trees offer Czech families a domestic alternative.\n\nCustomers have responded positively. Lubomir Kralik, a Prague shopper, said he was happy to buy a unique tree on Friday. Robert Ambrisko, who bought a tree at the Holesovice market, explained that he and his wife choose trees with sparse branches because they fit their environmental values.\n\nThe venture also appeals to those who want to avoid the environmental impact of large‑scale tree farming. By using trees that would otherwise be left standing, the brothers reduce waste and support forest health.\n\nWhile the concept is still relatively new, the trend reflects a growing interest in sustainable and locally sourced products. The brothers hope that their “imperfect” trees will become a staple of Czech Christmas traditions, offering a greener, more authentic alternative to the perfect, farm‑grown conifers.\n\nThe initiative has sparked conversations about the environmental costs of conventional Christmas tree production and the potential for forest management practices to provide both ecological and economic benefits.\n\nAs the holiday season approaches, Prague’s residents can now choose a tree that is not only affordable but also a symbol of sustainability and a celebration of natural beauty in its imperfect form.",
+      "highlights": [
+        "Prague shoppers are buying imperfect Christmas trees from local forests",
+        "The trees cost about $22, much less than farm‑grown alternatives",
+        "The venture supports forest health by using trees left behind in thinning"
+      ],
+      "externalUrl": "https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431",
+      "publishedAt": "2026-12-18T15:35:02.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
@@ -21841,127 +21953,6 @@
       "externalUrl": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
       "publishedAt": "2026-12-13T13:39:19.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/japan-s-royal-succession-debate",
-      "headline": "Japan's Royal succession debate",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/4e186332-f6f1-11f1-a0d5-af8654021c81/w:1024/p:16x9/EN-20261213-121203-121342-CS.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/japan-s-royal-succession-debate"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "Japonya'nın imparatorluk ailesi, uygun varis sayısının azalmaya devam etmesiyle birlikte bir veraset kriziyle karşı karşıya kalmaktadır. Yaşanan bu durum, dünyanın en eski kalıtsal monarşilerinden birinin geleceği üzerine tartışmaları alevlendirmektedir.\n\nÜlkenin uzun süredir yürürlükte olan ve sadece erkeklerin tahta çıkmasına izin veren veraset kuralları yeniden inceleme altına alınmıştır. Bu durum, Başbakan Sanae Takaichi'nin sistemi korumak amacıyla bu yaz yeni tedbirleri hayata geçirmesinin ardından gündeme gelmiştir.\n\nBaşbakan Sanae Takaichi tarafından itilerek yürürlüğe konulan yeni önlemler, halk arasında popüler olan Prenses Aiko'nun potansiyel bir halef olmasını dışarıda bırakmıştır.\n\nPrenses Aiko'nun olası bir halef olarak dışlanması halkın tepkisini çekmiş ve ülkede protestoların başlamasına yol açmıştır.\n\nDünyanın en eski kalıtsal monarşilerinden birinin geleceğini etkileyen bu gelişmeler, Caitlin Brown tarafından rapor edilmiştir.\n\nJaponya'daki taht verasetine ilişkin bu tartışmalar ve gelişmeler, ülkenin gelecekteki liderlik yapısını doğrudan ilgilendiren hassas bir süreç olarak takip edilmektedir.",
-      "highlights": [
-        "Japonya imparatorluk ailesi azalan uygun varisler nedeniyle veraset kriziyle karşı karşıya.",
-        "Başbakan Sanae Takaichi, erkek egemen veraset sistemini korumak için yaz aylarında yeni tedbirler uyguladı.",
-        "Prenses Aiko'nun halef olmasının dışlanması protestolara yol açtı."
-      ],
-      "externalUrl": "https://www.france24.com/en/japan-s-royal-succession-debate",
-      "publishedAt": "2026-12-13T13:38:22.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
-      "headline": "Malcolm X: Ne pahasına olursa olsun adalet",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1694878981789-130374dde465?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8TWFsY29sbSUyMFh8ZW58MXwwfHx8MTc5NzE2OTQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Kelly Sikkema",
-        "photographerUrl": "https://unsplash.com/@kellysikkema",
-        "unsplashUrl": "https://unsplash.com/photos/a-phone-case-with-the-letter-x-on-it-8i8Xyo4jKp4"
-      },
-      "videoEmbedAttemptedAt": "2026-12-18T13:54:21.081Z",
-      "timeAgo": "11 dk önce",
-      "body": "Malcolm X, sorunlu bir gençlik döneminden Amerika Birleşik Devletleri'ndeki Siyahi siyasetini yeniden şekillendiren etkili bir liderliğe uzanan bir yaşam ve suikast sürecinin öznesidir. Kaynaklarda belirtildiği üzere, hayatı boyunca geçirdiği dönüşüm ve yaşadığı trajik suikast, ülkedeki siyasi dinamiklerin dönüşümünde kritik bir rol oynamıştır. Gençlik yıllarında yaşadığı zorluklar ve çalkantılı süreç, onun ilerleyen dönemdeki duruşunu ve liderlik vasıflarını etkileyen faktörler arasında yer almıştır. Siyahi hakları mücadelesinde izlediği yol ve benimsediği yaklaşım, Amerikan toplumunda derin izler bırakmıştır. Onun liderlik mirası, suikastıyla birlikte tarihsel bir dönüm noktası oluşturmuş ve Siyahi siyasetinin geleceğini doğrudan etkilemiştir. Hayatının her aşaması, dönemin toplumsal ve politik yapısı içinde ayrı bir önem taşımaktadır.",
-      "highlights": [
-        "Sorunlu bir gençlikten etkili bir liderliğe geçiş süreci",
-        "ABD'deki Siyahi siyasetini yeniden şekillendiren bir yaşam",
-        "Suikastla sonuçlanan tarihi bir liderlik mirası"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
-      "publishedAt": "2026-12-13T13:33:45.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor--214143",
-      "headline": "Galaxios, Samsung akıllı saatlere iPhone desteği getiriyor",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214143/1200x675galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor--214143"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "Samsung'un akıllı saatlerini Wear OS işletim sistemine geçirmesiyle birlikte iPhone desteği ortadan kalkmıştı. Şirketin eski modelleri olan Galaxy Watch 3 ve bazı önceki versiyonları resmi olarak iPhone cihazları destekliyordu. Ancak yeni nesil Galaxy Watch modelleri yalnızca Android telefonlarla eşleştirilerek kullanılabiliyordu. Bu durum, iPhone kullanıcılarının Samsung akıllı saatleri tercih etmesini engelliyordu ve bu kısıtlama önemli bir sınırlama olarak dikkat çekiyordu.\n\nSöz konusu kısıtlamayı aşmak amacıyla geliştirilen Galaxios adlı uygulama, kullanıcılara alternatif bir çözüm sunuyor. Ücretsiz ve açık kaynaklı bir proje olarak yayınlanan bu uygulama, geliştirici tarafından daha önceki WatchBridge çalışmasına dayandırılarak hazırlandı. Tamamen ücretsiz olarak indirilebilen Galaxios, Galaxy Watch 7 gibi akıllı saatlerin iPhone ile eşleştirilmesine imkan tanıyor ve iki cihaz arasında çeşitli özelliklerin kullanılmasını sağlıyor.\n\nAkıllı saate yüklendikten sonra Galaxios, kullanıcılara çeşitli temel işlevleri kazandırıyor. Bu özellikler arasında iPhone bildirimlerini almak, gelen aramaları yanıtlamak, müzik çalmayı kontrol etmek ve iPhone kamerasını uzaktan açmak yer alıyor. Ayrıca uygulama, tek dokunuşla Android ve iOS sistemleri arasında geçiş yapılmasına da olanak tanıyor.\n\nİsteğe bağlı olarak sunulan iPhone uygulamasının yüklenmesiyle birlikte çok daha fazla özelliğin kilidi açılıyor. Bu kapsamda Galaxy Watch, toplanan aktivite ve uyku verilerini Apple Sağlık uygulamasına aktarabiliyor. Kullanıcılar ayrıca GPS destekli antrenmanlarını kaydedebiliyor ve kalp atış hızı grafikleri dahil olmak üzere performans verilerini iPhone tarafına aktarabiliyor.\n\nDesteklenen diğer işlevler arasında hava durumu tahminleri, takvim girişleri, hatırlatıcılar ve saatin pil seviyesi ile egzersiz bilgilerini gösteren araç takımları bulunuyor. Galaxios, kullanıcıların Siri'den sesli komutla Galaxy Watch'larını bulmasını istemesine bile olanak tanıyor. Ancak tüm bu özelliklere rağmen sunulan bu çözüm, saati doğrudan bir Android telefonla eşleştirmekle tamamen aynı deneyimi sağlamıyor.\n\nUygulamanın bazı belirgin sınırlamaları bulunuyor. Kullanıcılar gelen mesajlara bu yöntemle yanıt veremiyor. Bunun yanı sıra EKG, tansiyon takibi, kan oksijen ölçümleri ve ayrıntılı uyku evresi verileri gibi sağlık odaklı özelliklere bu çözüm üzerinden erişilemiyor.\n\nGalaxios resmi bir Samsung uygulaması olmadığından, standart uygulama mağazaları üzerinden erişilebilir durumda değil. Kurulum süreci ayrıca bir Android telefon ve bilgisayar gerektiriyor. Öte yandan, isteğe bağlı olarak yüklenen iPhone uygulamasının çalışabilmesi için iOS 17 veya daha yeni bir işletim sistemi sürümü gerekiyor.\n\nÜcretsiz Apple geliştirici hesaplarına sahip kullanıcılar için ek bir kısıtlama da mevcut. Uygulamanın kesintisiz bir şekilde çalışmaya devam edebilmesi için her yedi günde bir yenilenmesi gerekiyor. Galaxios, resmi iPhone desteğini doğrudan geri getirmese de, mevcut telefonundan vazgeçmeden yeni nesil Galaxy Watch kullanmak isteyen kullanıcılar için pratik bir alternatif oluşturuyor.",
-      "highlights": [
-        "Galaxios adlı ücretsiz ve açık kaynaklı uygulama, Galaxy Watch 7'yi iPhone ile eşleştirmenize olanak tanıyor.",
-        "Uygulama sayesinde bildirim alma, aramaları yanıtlama ve aktivite verilerini Apple Sağlık'a gönderme gibi özellikler kullanılabiliyor.",
-        "Mesajlara yanıt verememe, EKG ve tansiyon takibi gibi bazı sağlık özelliklerine erişilememe gibi sınırlamalar bulunuyor."
-      ],
-      "externalUrl": "https://www.donanimhaber.com/galaxios-samsung-galaxy-watch-a-iphone-destegi-getiriyor--214143",
-      "publishedAt": "2026-12-13T13:30:00.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.hurriyet.com.tr/gundem/artvinde-heyelan-dev-kayalar-yolu-kapatti-4-kisi-olumden-dondu-43412944",
-      "headline": "Artvin'de heyelan: Dev kayalar yolu kapattı, 4 kişi ölümden döndü",
-      "source": "Hürriyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
-      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e9b7f9a7be0d9c9fa9e2f.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Hürriyet",
-        "sourceUrl": "https://www.hurriyet.com.tr/gundem/artvinde-heyelan-dev-kayalar-yolu-kapatti-4-kisi-olumden-dondu-43412944"
-      },
-      "timeAgo": "43 dk önce",
-      "body": "Artvin'in Hopa ilçesine bağlı Kuledibi Mahallesi'nde dün akşam saatlerinde korkunç bir heyelan olayı yaşandı. Yamaçtan kopan devasa kaya parçaları, büyük bir gürültüyle mahalle yoluna düştü. Meydana gelen bu ani toprak ve kaya kayması, bölgede yaşayan vatandaşlar arasında büyük bir panik ve endişe yarattı.\n\nİhbar edilmesi üzerine olay kısa sürede yetkili mercilere bildirildi ve bölgeye çok sayıda kurtarma ekibi sevk edildi. Hopa Belediyesi itfaiye ekipleri, HOPAK, jandarma ve AFAD ekipleri olay yerine intikal ederek hızla müdahalede bulundu. Ekipler, olası yeni bir tehlikeye karşı bölgede geniş güvenlik önlemleri alarak çalışmalara başladı.\n\nYaşanan heyelanda kapanan mahalle yolu, havadan dron yardımıyla görüntülenerek felaketin boyutu belgelendi. Dev kayaların altında kalmaktan son anda kurtulan mahalle sakinlerinden Vildan Köroğlu, olay anını ve yaşadığı korkuyu anlattı. Hopa'da bu caddede ikamet ettiğini belirten Köroğlu, daha önce de benzer bir tehlike atlattıklarını vurguladı.\n\nVildan Köroğlu açıklamasında, bundan birkaç ay önce de aynı bölgede heyelan meydana geldiğini hatırlattı. Köroğlu, söz konusu yolun gerekli önlemler alınmadan yeniden trafiğe açıldığını iddia etti. Dün akşam saatlerinde taksiyle yoldan geçtiklerini ifade eden Köroğlu, araçta 3 yaşındaki oğlu, kızı ve kendisinin bulunduğunu aktardı.\n\nSokak lambalarının ışığı sayesinde yukarıdan taşların düştüğünü fark ettiğini belirten Vildan Köroğlu, şoföre derhal durmasını söylediğini ifade etti. Şoförün ne olduğunu anlayamadan aniden frene bastığını, o sırada da kayaların aracın hemen önüne düştüğünü dile getirdi. Kayaların düşmesiyle birlikte şoföre hemen geri gitmesini söylediğini kaydetti.\n\nOlay anındaki hava koşullarına da değinen Köroğlu, çok fazla rüzgar olduğunu ve heyelanın sebebinin de rüzgar olabileceğini düşündüğünü belirtti. Ağaçların sallanmasıyla kayaların yerinden oynadığını savunan Köroğlu, bu caddede mutlaka acil önlem alınması gerektiğinin altını çizdi. Dün burada ölümden döndüğünü, bugün belki de konuşamayacak durumda olabileceğini ifade eden Köroğlu, caddenin büyük bir risk taşıdığı gerekçesiyle trafiğe kapatılması gerektiğini dile getirdi. Bugün 4 kişi hayatta olmayabileceklerini söyleyen Köroğlu, yaşananların kendileri için ikinci bir şans olduğunu belirtti.\n\nMahallede ikamet eden bir diğer vatandaş Umut Sarı ise olayla ilgili tanıklıklarını paylaştı. Yan binada oturduğunu belirten Sarı, büyük bir ses duyduktan sonra balkona çıktığını ve dev kayaların yola düştüğünü gördüğünü söyledi. AFAD ekiplerinin olay yerine geldiğini belirten Sarı, ekiplerin kayaların altını kontrol ettiğini ifade etti.\n\nEkiplerin olay yerinde araç veya insan kalıp kalmadığını detaylı bir şekilde incelediğini belirten Umut Sarı, yapılan kontroller sonucunda şans eseri yaralanan veya mahsur kalan kimsenin olmadığını kaydetti. Sarı, yaşanan bu tehlikeli olayın ardından dileğini belirterek, Allah'a şükür kimseye bir şey olmadığını ve inşallah böyle bir felaketin bir daha yaşanmayacağını sözlerine ekledi.",
-      "highlights": [
-        "Artvin'in Hopa ilçesinde dün akşam saatlerinde heyelan meydana geldi.",
-        "Yamaçtan kopan dev kaya parçaları mahalle yolunu kapattı.",
-        "Araç içerisindeki 4 kişi kayaların altında kalmaktan son anda kurtuldu."
-      ],
-      "externalUrl": "https://www.hurriyet.com.tr/gundem/artvinde-heyelan-dev-kayalar-yolu-kapatti-4-kisi-olumden-dondu-43412944",
-      "publishedAt": "2026-12-13T13:21:42.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://tr.euronews.com/2026/12/13/g20de-trump-erdogan-gorusmesi-turkiye-ile-abd-arasinda-hangi-konular-ele-alinacak",
-      "headline": "G20'de Trump-Erdoğan görüşmesi: Türkiye ile ABD arasında hangi konular ele alınacak?",
-      "source": "Euronews",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": "https://images.unsplash.com/photo-1589083130544-0d6a2926e519?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8RzIwJTIwc3VtbWl0JTIwTWlhbWl8ZW58MXwwfHx8MTc5NzE2ODI4MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Antonio Cuellar",
-        "photographerUrl": "https://unsplash.com/@antoniocphoto",
-        "unsplashUrl": "https://unsplash.com/photos/aerial-view-of-miami-beach-coastline-KDS5lCrj_ew"
-      },
-      "timeAgo": "9 dk önce",
-      "body": "Cumhurbaşkanı Recep Tayyip Erdoğan ve ABD Başkanı Donald Trump, 14-15 Aralık tarihlerinde ABD'nin Miami kentinde düzenlenecek G20 Liderler Zirvesi kapsamında ikili bir görüşme gerçekleştirecek. Beyaz Saray tarafından yapılan açıklamaya göre, liderlerin yüz yüze görüşmesi 15 Aralık Salı günü yapılacak. Bu kritik zirve, Türkiye ile ABD arasındaki savunma, güvenlik ve bölgesel meselelerin gündemdeki yerini koruduğu bir dönemde organize ediliyor.\n\nABD Başkanı Trump, 10 Aralık Perşembe günü yaptığı açıklamada Erdoğan'la Miami'de bir araya geleceğini doğrularken, Türkiye ve Cumhurbaşkanı Erdoğan'a yönelik olumlu ifadeler kullandı. S-400 hava savunma sistemleriyle ilgili bir soruyu yanıtlayan Trump, Türkiye'nin ve Erdoğan'ın büyük hayranı olduğunu belirtti. Liderler arasındaki bu olumlu kişisel üsluba rağmen, iki ülke arasında uzun süredir çözülemeyen stratejik anlaşmazlıklar varlığını sürdürüyor.\n\nGörüşmenin en önemli başlıklarından birini Türkiye'nin Rusya'dan satın aldığı S-400 hava savunma sistemleri oluşturuyor. Washington yönetimi, Rus sistemlerinin NATO altyapısıyla uyumsuz olduğunu ve F-35 savaş uçaklarının güvenliği açısından risk yarattığını savunuyor. Ankara ise S-400'leri ülkenin hava savunma ihtiyacını karşılamak amacıyla temin ettiğini vurguluyor ve taraflar arasındaki bu temel görüş ayrılığı devam ediyor.\n\nTrump, 10 Aralık'taki açıklamasında Irak'ın S-400 sistemlerini satın almayı değerlendirdiğini öne sürdü ve olası bir satış karşılığında yaptırım muafiyeti tanınıp tanınamayacağı konusunu inceleyeceğini söyledi. Ancak Irak, 12 Aralık'ta Türkiye'den S-400 satın almak için herhangi bir talepte bulunmadığını duyurarak bu iddiaları yalanladı. Middle East Eye ise Türkiye'nin S-400'lerin satışı konusunda Endonezya ile anlaşmaya vardığını yazdı, ancak bu iddia henüz resmi olarak doğrulanmadı.\n\nSistemlerin üçüncü bir ülkeye devredilmesine ilişkin kamuoyuna açıklanmış net bir anlaşma bulunmuyor. Trump daha önce 1 Aralık'ta Türkiye'nin S-400 sistemlerinden vazgeçmeyi kabul ettiğini öne sürmüş, ancak Ankara bu açıklamayı somut bir anlaşmanın detaylarıyla doğrulamamıştı. Milli Savunma Bakanlığı, ABD ile S-400 meselesinin çözümü için diplomatik ve askeri görüşmelerin sürdüğünü bildiriyor.\n\nS-400 anlaşmazlığının doğrudan bir sonucu olarak Türkiye, 2019 yılında ABD öncülüğündeki F-35 savaş uçağı programından çıkarılmıştı. Washington yönetimi Rus sistemlerinin uçakları tehlikeye atacağını savunurken, Ankara bu değerlendirmeye itiraz ediyor. Ayrıca ABD, 2020 yılında Türkiye'nin Savunma Sanayii Başkanlığına ve bazı yetkililere CAATSA kapsamında yaptırım uygulamıştı. Ankara, F-35 programına yeniden dönmeyi ve bu kısıtlamaların kaldırılmasını talep ediyor.\n\nMilli Savunma Bakanı Yaşar Güler'in aralık ayı başında Pentagon'da ABD Savunma Bakanı Pete Hegseth ile yaptığı görüşmenin ardından Türk makamları, F-35, F-16 tedariki ve CAATSA yaptırımları konularında temasların devam ettiğini açıkladı. Milli Savunma Bakanlığı 10 Aralık'taki açıklamasında, bu konulardaki beklentilerin ABD tarafına iletildiğini ve olumlu yanıtlar alındığını bildirdi. Buna karşın, mevcut ABD mevzuatı Türkiye'nin S-400'lere sahip olduğu sürece F-35 teslimatını kısıtlıyor.\n\nSavunma meselelerinin yanı sıra Miami'deki görüşmede Gazze, Suriye, Ukrayna ve İran gibi bölgesel gelişmelerin de ele alınması bekleniyor. Kongre Araştırma Servisi'nin değerlendirmelerinde bu başlıklar iki ülkenin yakın iş birliği yürüttüğü alanlar arasında gösteriliyor. Gazze'deki ateşkes süreci, insani yardımlar ve yeniden imar ile Suriye'deki güvenlik gelişmelerinin liderlerin değerlendirebileceği olası konular arasında bulunduğu belirtiliyor.\n\nÖte yandan Cumhurbaşkanı Erdoğan'ın G20 Zirvesi kapsamında \"Büyüme ve Deregülasyon,\" \"Enerji Bolluğu\" ve \"İnovasyon\" başlıklı üç ayrı oturumda konuşma yapması planlanıyor. Erdoğan'ın zirveye katılan diğer ülkelerin liderleriyle de ikili görüşmeler gerçekleştirmesi öngörülüyor. Miami'deki bu temasların, uzun süredir devam eden anlaşmazlıkların çözümü için somut bir yol haritası sunup sunamayacağı ise uluslararası kamuoyu tarafından yakından takip ediliyor.",
-      "highlights": [
-        "Erdoğan ve Trump, Miami'deki G20 Liderler Zirvesi kapsamında 15 Aralık'ta ikili görüşme yapacak.",
-        "S-400 sistemleri, Türkiye'nin F-35 programına dönüşü ve CAATSA yaptırımları görüşmenin öne çıkan başlıkları arasında yer alıyor.",
-        "Görüşmede savunma meselelerinin yanı sıra Gazze, Suriye ve Ukrayna gibi bölgesel gelişmelerin de ele alınması bekleniyor."
-      ],
-      "externalUrl": "https://tr.euronews.com/2026/12/13/g20de-trump-erdogan-gorusmesi-turkiye-ile-abd-arasinda-hangi-konular-ele-alinacak",
-      "publishedAt": "2026-12-13T13:15:37.000Z",
-      "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr"
     }
