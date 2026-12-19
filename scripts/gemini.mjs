@@ -15,7 +15,9 @@ const GROQ_MODEL = 'openai/gpt-oss-20b';
 const NVIDIA_URL = 'https://integrate.api.nvidia.com/v1/chat/completions';
 const NVIDIA_MODEL = 'nvidia/nemotron-3.5-bolt-e4b';
 const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
-const OPENROUTER_MODEL = 'google/gemma-4-26b-a4b-it:free';
+// Automatically choose from OpenRouter's currently available free text models.
+// Per-model free endpoints can be exhausted independently, so avoid pinning one.
+const OPENROUTER_MODEL = 'openrouter/free';
 const MAX_GROQ_CALLS_PER_PROCESS = 3;
 let groqCallsThisProcess = 0;
 let nvidiaRateLimited = false;
