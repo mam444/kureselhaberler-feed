@@ -200,7 +200,7 @@ async function generateAgnesContent(payload, apiKey) {
       messages,
       max_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
     }),
-    signal: AbortSignal.timeout(90_000),
+    signal: AbortSignal.timeout(30_000),
   });
   if (!response.ok) {
     const details = (await response.text()).slice(0, 500);
@@ -236,7 +236,7 @@ async function generateGroqContent(payload, apiKey) {
       response_format: GROQ_ARTICLE_RESPONSE_FORMAT,
       temperature: 0.2,
     }),
-    signal: AbortSignal.timeout(90_000),
+    signal: AbortSignal.timeout(30_000),
   });
   if (!response.ok) {
     const details = (await response.text()).slice(0, 500);

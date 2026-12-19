@@ -20,8 +20,8 @@ import {
 const FEED_PATH = path.resolve('docs/haberler.json');
 // Process every fresh source item across successive scheduled runs. Stop before
 // the next ten-minute slot so API latency cannot block publishing altogether.
-const NEW_ARTICLE_PROCESSING_BUDGET_MS = 7 * 60_000;
-const MAX_TOTAL_ARTICLES = 1_500;
+const NEW_ARTICLE_PROCESSING_BUDGET_MS = 8 * 60_000;
+const MAX_TOTAL_ARTICLES = 5_000;
 // Keep a useful recent archive for browsing older stories, but never let a
 // stale RSS backlog (or a publisher's ancient archive item) masquerade as
 // current news in the app or on the website.
