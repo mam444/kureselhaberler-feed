@@ -1,6 +1,198 @@
 {
-  "generatedAt": "2026-12-19T11:08:05.609Z",
+  "generatedAt": "2026-12-19T11:17:51.876Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/teknoloji/astra-dudak-okuyor-3509245",
+      "headline": "Astra dudak okuyor",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263df19d0a5877d1f78c06.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/astra-dudak-okuyor-3509245"
+      },
+      "timeAgo": "şimdi",
+      "body": "OpenAI’ın yeni amiral gemisi GPT-6.3 Astra’nın yetenekleri, sosyal medyada paylaşılan çeşitli örneklerle gündeme gelmeye devam ediyor. Modelin ses ve görüntü işleme alanındaki becerilerini gözler önüne seren bu paylaşımlar kullanıcılar arasında büyük ilgi görürken, bazı örnekler sosyal medyada şaşkınlıkla karşılandı.\n\nCarExpert’in aktardığı bilgilere göre, X platformunda Atareh isimli bir kullanıcı, altı farklı otomobil arızasına ait ses kayıtlarını GPT-6.3 Astra’ya dinletti. Kullanıcının aktardığına göre yapay zeka, dinlettiği seslerin beşini ilk denemede doğru bir şekilde teşhis etmeyi başardı. Model, dizel bir BMW’den gelen sesin kaynağının triger zincirinden kaynaklandığını tespit ederken, Audi A4 modelindeki sesin ise tekerlek rulmanına ait olduğunu belirledi. Ancak V8 motorlu bir pikaptan gelen seste ilk tahmininde yanılgıya düşen yapay zeka, egzoz manifoldundaki cıvatanın kırıldığını ikinci tahmininde doğru olarak buldu.\n\nOpenAI, GPT-6.3 Astra’yı tanıttığı dönemde modelin sesleri doğrudan işleyebilme kapasitesine sahip olduğunu duyurmuştu. Yapay zekanın bu süreçte konuşan kişinin ses tonundaki değişimleri hassasiyetle ayırt edebildiği, ayrıca arka plandaki sesleri de ayrıştırabildiği belirtiliyor. Model, videoda duydukları ile aynı anda görüntüde meydana gelen olaylar arasında mantıksal bir bağ kurma yeteneği de sergiliyor.\n\nSosyal medyadaki bir diğer dikkat çekici örnek ise parçalanmış belgeler üzerinden paylaşıldı. Thijs adlı X kullanıcısı, dört ayrı belgeyi çapraz kesim yapan bir kağıt imha makinesinden geçirdikten sonra, parçalanmış kağıtların üstten taranmış görüntüsünü Astra’ya verdi. Kullanıcının iddiasına göre yapay zeka, bu karışık görüntüleri kullanarak 20 dakika gibi bir sürede dört belgeyi de eksiksiz bir şekilde yeniden oluşturmayı başardı. Öte yandan Reddit platformunda yer alan bir başka konu başlığında, yazılanların görsel olarak görünmediği bir videoda Astra’nın kalemin hareketlerinden ve çıkardığı sesten ne yazıldığını çözebildiği öne sürüldü.\n\nModelin kabiliyetleri arasında gösterilen bir başka testte ise bir basketbol maçında tribündeki bir çiftin ses içermeyen görüntüleri Astra’ya izletildi. Bu test sırasında modelin dudak okuma yöntemiyle ikilinin karşılıklı konuşmalarını yazıya döktüğü ifade edildi. Müzik alanında da benzer çalışmalar kendine yer buldu; Andrew Allday tarafından paylaşılan bir çalışmada, Black Eyed Peas’in ikonik “I Gotta Feeling” şarkısı, enstrüman seslerinin tek tek ayrıştırılıp ardından tekrar bir araya getirilmesiyle yeniden oluşturuldu.\n\nSosyal medyada en çok tartışma yaratan ve şaşkınlık uyandıran testlerden biri ise zar tahminiyle ilgili oldu. X platformunda, GPT-6.3 Astra’nın bir bardağın altında kalan zarın kaç geleceğini hem görüntü hem de ses verilerinden hareketle bildiği öne sürüldü ve bu duruma ilişkin bir video yayımlandı. Ancak videonun sonunda bardağın kaldırılıp kesin sonucun gösterilmediği, ayrıca X platformundaki paylaşıma eklenen topluluk notunda da bu detaya özellikle dikkat çekildiği görüldü.\n\nPaylaşılan tüm bu testler ve örneklerin bir kısmı sosyal medya iddiaları olarak kalmaya devam etse de, genel çerçevede GPT-6.3 Astra’nın ses ve görüntü analizi konusunda kat ettiği mesafenin oldukça etkileyici bir seviyede olduğu ifade ediliyor.",
+      "highlights": [
+        "GPT-6.3 Astra, otomobil arızalarının ses kayıtlarını dinleyerek kaynaklarını büyük ölçüde doğru tespit etti.",
+        "X platformunda paylaşılan görüntülerde modelin dudak okuyarak konuşmaları yazıya döktüğü belirtildi.",
+        "Parçalanmış kağıt imha makinesinden geçen belgelerin Astra tarafından yeniden oluşturulduğu öne sürüldü."
+      ],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/astra-dudak-okuyor-3509245",
+      "publishedAt": "2026-12-19T11:19:06.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/kultur-sanat/bakan-ersoy-duyurdu-555-yillik-hat-sanati-mirasi-dijital-dunyada-bulustu-3509243",
+      "headline": "Bakan Ersoy duyurdu! 555 yıllık hat sanatı mirası dijital dünyada buluştu",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263ca09d0a5877d1f78bf8.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/kultur-sanat/bakan-ersoy-duyurdu-555-yillik-hat-sanati-mirasi-dijital-dunyada-bulustu-3509243"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy tarafından yapılan açıklamaya göre, hat sanatının en eski tarihli örneği 1471 yılına uzanan 253 murakka' ilk kez kapsamlı bir toplu katalog halinde dijital erişime açıldı. Türkiye Yazma Eserler Kurumu Başkanlığı (TÜYEK) koordinesinde gerçekleştirilen bu çalışma sonucunda, ülkenin farklı müzelerinde, kütüphanelerinde ve özel koleksiyonlarında muhafaza edilen nadide eserler Yazma Eserler Veritabanı üzerinden araştırmacıların ve sanatseverlerin incelemesine sunuldu. Bakan Ersoy, sosyal medya platformları üzerinden yaptığı bilgilendirmede, asırlara dayanan hat mirasının dijital ortamda bir araya getirildiğini vurguladı.\n\nHazırlanan bu dijital katalog, Şeyh Hamdullah, Hâfız Osman, Ahmed Karahisârî ve İsmail Zühdî gibi hat sanatının önde gelen ustalarının eserlerini barındırıyor. Aynı zamanda tezhip, ebru ve cilt gibi geleneksel kitap sanatlarının en seçkin örneklerini de bünyesinde barındıran koleksiyon, yaklaşık 200 hattatın imzasını taşıyor. Fatih Sultan Mehmed ile Kanuni Sultan Süleyman’a atfedilen tuğra örnekleri de yine bu katalogda yer alan dikkat çekici öğeler arasında bulunuyor.\n\nKoleksiyonda yer alan murakka'lar arasında Osmanlı padişahlarının tuğralarına dair önemli kayıtlar da mevcuttur. Süleymaniye Kütüphanesi Hamidiye Koleksiyonu'nda korunan bir murakkada yer alan iki tuğranın altında, bu eserlerin Fatih Sultan Mehmed ile Kanuni Sultan Süleyman'a ait olduğunu belirten ibareler bulunmaktadır. Bunun yanı sıra Türk ve İslâm Eserleri Müzesi'ndeki bir başka murakkada dîvânî belgeler eşliğinde toplam 10 tuğra örneği yer almaktadır.\n\nDijitalleştirilen koleksiyonun en eski tarihli parçası, Türk ve İslâm Eserleri Müzesi envanterinde bulunan ve Muhammed b. Seyyidî Ahmed b. Ali es-Sûfî el-Merâgî tarafından 1471 yılında tamamlanan eserdir. Hz. Ali'ye nispet edilen 100 kelimelik “Sad Kelime” metnini ve Reşîdüddin Vatvât'ın bu esere yazdığı Farsça tercümeyi bir araya getiren bu murakka, özellikle tercih edilen yazı teknikleri ve ağırlıklı olarak beyaz mürekkeple düşülen notlarıyla dikkat çekmektedir.\n\nKatalogdaki erken dönem eserler arasında ayrıca Şeyh Hamdullah'ın 1496 senesinde İstanbul'da kaleme aldığı bir kıt'a, 1508 tarihli bir hadis murakka'sı ve Ahmed Şemseddin Karahisârî'nin 1517 tarihli ketebe kaydını içeren çalışması da yer almaktadır. Üzerinde kesin tarih kaydı bulunan 71 murakka, 15. yüzyıldan 20. yüzyıla kadar uzanan geniş bir zaman dilimini temsil etmekte olup, bu eserlerin yarısından fazlasının 17. ve 18. yüzyıllara ait olduğu tespit edilmiştir.\n\nTürkiye Yazma Eserler Kurumu Başkanlığı tarafından yürütülen kataloglama faaliyetleri neticesinde, erişime açılan 253 murakkadan 177 tanesinde hattat imzası veya ketebe kaydı saptanmıştır. Bu kayıtlarda yaklaşık 200 farklı hattatın imzası belirlenmiş durumdadır. İmzası en çok rastlanan isim 28 eserle Hâfız Osman olurken, onu 17 murakka ile Şeyh Hamdullah ve 13 murakka ile Mehmed Râsim takip etmektedir.\n\nKoleksiyondaki eserlerin yazı türleri incelendiğinde, 194 murakkada sülüs ve nesih hatlarının birlikte kullanıldığı görülmektedir. Bunların yanı sıra muhakkak, reyhânî, tevkî, rikâ, nesta‘lîk, ta‘lîk, dîvânî ve kûfî gibi pek çok farklı yazı çeşidinin seçkin örnekleri de araştırmacıların incelemesine sunulmuştur. Murakka'larda yer alan meşk, karalama ve icâzet kayıtları, geleneksel hat eğitiminin tarihsel süreçteki gelişimini gözler önüne sermektedir.\n\nEserlerin içerik analizi yapıldığında hadis-i şeriflerin ağırlıkta olduğu ve 119 murakkada hadis metinlerine yer verildiği görülmektedir. Ayrıca Kasîde-i Bürde 22 farklı murakkada yer alırken, çeşitli kasîdeleri içeren toplam murakka sayısı 41'e ulaşmaktadır. Hâfız Osman'ın 1671 tarihli, başında hilye barındıran Kasîde-i Bürde murakka'sı bu gruptaki en önemli parçalar arasında öne çıkmaktadır. Nesta‘lîk hattının tercih edildiği 41 murakka ise İran ve Horasan coğrafyasındaki hat ekolünün izlerini taşımaktadır.\n\nDaha önce sınırlı sergilerde izleyiciyle buluşan bu 253 eser, ilk kez bu çalışma sayesinde tek bir dijital adreste toplanmıştır. Eserlerin 121'i Süleymaniye Kütüphanesi'nde, 94'ü Türk ve İslâm Eserleri Müzesi'nde, kalan 38'i ise çeşitli kütüphane ve müze koleksiyonlarında muhafaza edilmektedir. Sanatseverler ve akademisyenler, bu zengin arşive Türkiye Yazma Eserler Kurumu Başkanlığının resmi web sitesi olan portal.yek.gov.tr adresindeki Yazma Eserler Veritabanı üzerinden erişim sağlayabilmektedir.",
+      "highlights": [
+        "Kültür ve Turizm Bakanlığı tarafından 253 murakka' ilk kez dijital erişime açıldı.",
+        "Koleksiyonda Şeyh Hamdullah ve Hâfız Osman gibi ustalara ait 200'e yakın hattatın imzası bulunuyor.",
+        "Eserlere Türkiye Yazma Eserler Kurumu Başkanlığı veritabanından ulaşılabiliyor."
+      ],
+      "externalUrl": "https://www.cnnturk.com/kultur-sanat/bakan-ersoy-duyurdu-555-yillik-hat-sanati-mirasi-dijital-dunyada-bulustu-3509243",
+      "publishedAt": "2026-12-19T11:14:18.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/dunya/disisleri-bakanligi-sadabad-pakti-kitabini-yayimladi-7725003",
+      "headline": "Dışişleri Bakanlığı 'Sadabad Paktı' kitabını yayımladı",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b26666d1f0ca03add04ac5c.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/dunya/disisleri-bakanligi-sadabad-pakti-kitabini-yayimladi-7725003"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Dışişleri Bakanlığı tarafından hazırlanan ve Mustafa Serdar Palabıyık kaleme aldığı yeni eser, Genel Müdürlüğün Türk Diplomatik Arşivi Yayınları dizisinin 11. kitabı olarak kasım ayında okuyucuların beğenisine sunuldu. Eserin proje yöneticiliğini Diplomatik Arşiv Genel Müdürü Dr. Polat Safi üstlenirken, projenin sorumluluğunu ise Genel Müdür Yardımcısı Dr. Ali Özgün Öztürk yürüttü.\n\nKitapta yer alan bilgilere göre, söz konusu saldırmazlık paktının imza töreni 8 Temmuz 1937 sabahı Tahran’da gerçekleştirildi. Tören için İran şahlarının yazlık sarayı olan ve pakta ismini veren Sadabad Sarayı’nın bahçesine özel bir çadır kuruldu. Tarihi antlaşmayı dört ülkenin dışişleri bakanları imzaladı; Türkiye adına Tevfik Rüştü Aras, İran adına İnayetullah Sami Han, Irak adına Naci el-Asil ve Afganistan adına Faiz Muhammed Han imza attı.\n\nDışişleri Bakanı Hakan Fidan, eserin sunuş yazısında Avrupa’da siyasi tansiyonun yükseldiği ve Milletler Cemiyetinin zayıfladığı bir döneme dikkat çekti. Fidan, bu paktın bölge güvenlik mimarisinin bölge dışı bir gücün himayesine ihtiyaç duyulmadan kurulabileceğini kanıtladığını belirterek, güvenlik olgusunun komşuların birbirine karşı değil, birlikte üretebilecekleri ortak bir değer olduğu yönündeki kurucu mantığa vurgu yaptı.\n\nMetinde ayrıca Türk Hariciyesinin Balkan Antantı ile batıda hayata geçirdiği bölgesel işbirliği anlayışını Sadabad Paktı vasıtasıyla doğu sınırlarına taşıdığı ifade edildi. Bakan Fidan, paktın asıl mirasının kuruluş biçiminde yattığını belirterek, günümüz Türk dış politikasındaki bölgesel sahiplenme yaklaşımının bu tarihsel birikimden beslendiğini ve bölge sorunlarının çözümünde asli sorumluluğun bölge ülkelerine ait olduğunu kaydetti.\n\nSadabad Paktı’na ilham veren bu yaklaşımın, 89 yıl sonra Türkiye’nin Suudi Arabistan ve Pakistan ile imzaladığı Mekke Ortak Savunma Anlaşması’nda da karşılık bulduğu belirtildi. 7 Ağustos 2026 tarihinde imzalanan bu anlaşmanın da bölgedeki barış ve istikrarın bölgesel sahiplenme ve işbirliğine dayalı güvenlik temeliyle bölge ülkeleri tarafından ortaklaşa sağlanmasını hedeflediği aktarıldı.\n\nEserde ayrıca paktın imzalanmasının önündeki başlıca iki büyük engel olarak görülen İran-Afganistan sınır gerilimi ile Irak ve İran arasındaki Şattülarap sorunu detaylıca ele alındı. Kitapta, paktın 2 Ekim 1935 tarihinde Cenevre’de parafe edilmesi süreci, imza sonrasında düzenlenen üç konsey toplantısı ile İkinci Dünya Savaşı esnasında ve sonrasında paktın geçerliliğine dair yürütülen tartışmalara yer verildi.\n\nKitabın belgeler bölümünde ise Hariciye Vekaleti ile başta Tahran, Bağdat, Kabil ve Londra olmak üzere çeşitli temsilcilikler arasında gerçekleştirilen şifreli telgraflar ve resmi yazışmalar paylaşıldı. Ayrıca bu bölümde Fahrettin Altay tarafından hazırlanan İran-Afgan hududunun tayinine ilişkin hakem kararının Türkçe metni, parafe edilen saldırmazlık misakının Fransızca nüshası ile dönemin yabancı basınında yer alan haberler ve bu haberlerin çevirileri okurların bilgisine sunuldu.",
+      "highlights": [
+        "Mustafa Serdar Palabıyık’ın kaleme aldığı eser, Dışişleri Bakanlığı Türk Diplomatik Arşivi Yayınları’nın 11. kitabı olarak kasım ayında yayımlandı.",
+        "Paktın imza töreni 8 Temmuz 1937 sabahı Tahran’daki Sadabad Sarayı’nın bahçesine kurulan çadırda Türkiye, İran, Irak ve Afganistan dışişleri bakanlarının katılımıyla gerçekleştirildi.",
+        "Eserin belgeler bölümünde şifreli telgraflar, yazışmalar, Fahrettin Altay’ın hakem kararı ve dönemin yabancı basınındaki haberlerin çevirileri yer alıyor."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/dunya/disisleri-bakanligi-sadabad-pakti-kitabini-yayimladi-7725003",
+      "publishedAt": "2026-12-19T11:12:38.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.rfi.fr/en/podcasts/international-report/20261219-israel-ties-with-somaliland-test-hopes-of-improving-relations-with-turkey",
+      "headline": "İsrail'in Somaliland ile Kurduğu Bağlantı, Türkiye ile İlişkileri Geliştirme Umutlarını Sorguluyor",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/50b13ca8-1872-11f1-8879-005056a90284/w:1024/p:16x9/berbera-afp-000-98AY84R.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/podcasts/international-report/20261219-israel-ties-with-somaliland-test-hopes-of-improving-relations-with-turkey"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "İsrail’in yeni hükümeti, Somaliland ile ilişkileri derinleştirme sözü vererek, Afrika’nın Horn bölgesinde bölgesel gerginlikleri azaltma potansiyeline sahip bir adım atıyor. Bu hamle, Somalia’nın yakın müttefiki Türkiye ile ilişkileri zorlayabilir. 19 Aralık 2026’da yayımlanan uluslararası rapor, İsrail’in Somaliland ile kurduğu diplomatik bağların Türkiye’ye olan etkisini ve bölgesel güvenlik dinamiklerini detaylı bir şekilde ele alıyor.\n\nİsrail’in yeni dışişleri bakanı Yair Lapid’in Somaliland’a ilk diplomatik mesajı, iki taraf arasında yakın işbirliğine dair taahhütleri içeriyordu. Lapid, Somaliland’ın 1991’te Somalia’dan bağımsızlığını ilan etmesinin ardından, İsrail’in 2025’te bu bölgeyi bağımsız bir devlet olarak tanıyan ilk ülke olduğunu vurguladı. Somaliland liderleri, diğer ülkelerin de bu adımı izlemesini beklerken, Somalia ve Afrika Birliği, tanıma girişimini Somali egemenliğine aykırı olarak nitelendirdi. Türkiye de bu hamleyi kınadı.\n\nTürkiye’nin endişeleri, Somaliland’da yeni hükümetin politikayı tersine çevireceği korkusundan kaynaklanıyor. Tel Aviv’deki Ulusal Güvenlik Çalışmaları Enstitüsü’nden Türkiye uzmanı Gallia Lindenstrass, “Somaliland’da yeni hükümetin politikayı tersine çevireceği endişesi vardı. Bu yüzden güvenceye ihtiyaç duyuldu” dedi.\n\nİsrail’in Somaliland ile ilişkilerini güçlendirme motivasyonu, Houthi hareketinin tehditleriyle de bağlantılı. Yemen’in güneyinde İran destekli Houthi isyancı grubu, İsrail ve uluslararası gemi trafiğine yönelik tekrarlayan saldırılar düzenledi. Lindenstrass, “İsrail’in Horn of Africa’daki ana endişesi Houthi tehdidi ve Bab el-Mandeb geçidinin İsrail’in gemi trafiğini etkileyen geçişi” olduğunu belirtti. Bu bağlamda, İsrail’in Somaliland ile işbirliği, Houthi tehdidine karşı stratejik bir önlem olarak görülüyor.\n\nİsrail’in bölgedeki varlığı, şu ana kadar istihbarat amaçlı bir faaliyet olarak sınırlı kalmış durumda. İtalyan Trieste Üniversitesi’nde uluslararası ilişkiler profesörü Federico Donelli, “İsrail’in bölgedeki varlığı ve Somaliland’daki varlığı şu ana kadar bir istihbarat varlığıdır” diyerek, “İsrail’in yakın gelecekte Berbera havalimanını Houthilere karşı saldırılar için kullanma ihtimali” olduğunu öne sürdü. Berbera, Birleşik Arap Emirlikleri’nin kurduğu bir havalimanına ev sahipliği yapıyor.\n\nSomaliland Savunma Bakanı, İsrail’in polis ve silahlı kuvvetleriyle eğitim programları yürüttüğünü ancak herhangi bir askeri yerleşim veya üs kurma görüşmesi olmadığını belirtti. Bu açıklama, Somaliland’ın İsrail ile askeri işbirliğine dair beklentilerini netleştirirken, aynı zamanda bölgedeki askeri dengelerin değişebileceğine işaret ediyor.\n\nTürkiye için bu gelişme, özellikle Somalia’da en büyük yurtdışı askeri üsse sahip olan ve Somali deniz kuvvetlerini geliştirmeye yardımcı olan ülke için hassas bir konudur. Türkiye, İsrail’in Somaliland ile yakın askeri işbirliği yapmasının, Somalia’daki yatırımlarına bir tehdit oluşturabileceğini düşünüyor. İstanbul’da Koc Üniversitesi’nde uluslararası ilişkiler uzmanı Soli Özel, “Türkiye, İsrail’in bölgedeki varlığını kendi Somalia’daki yatırımları için bir tehdit olarak görebilir” dedi.\n\nİsrail ve Türkiye arasındaki ilişkiler, Gazze’deki savaş ve Türkiye’nin Hamas’a siyasi destek vermesiyle zaten gergin durumda. Özel, “İsrail’in Gazze’deki savaş ve Türkiye’nin Hamas’a destek vermesi, iki ülke arasındaki ilişkileri zaten ciddi şekilde zorladı” diye ekledi. Özel ayrıca, “İsrail’in bölgedeki varlığı, Türkiye’nin Somalia’daki yatırımlarını tehdit edebilir” şeklinde bir değerlendirme sundu.\n\nBununla birlikte, İsrail’in yeni başbakanı Gadi Eisenkot’un göreve gelmesi, Türkiye ile ilişkilerin iyileşmesi için bir fırsat yaratabilir. Özel, “Ankara, Netanyahu hükümetini eleştirirken, yeni İsrail hükümetinin Gazze’deki ‘şiddet rejimini’ sonlandırıp sonlandırmayacağını görmek için bekleyecek” dedi. Bu durum, Türkiye ile İsrail arasındaki gerginliği azaltma potansiyeline sahip.\n\nSuriye, hem Türkiye hem de İsrail’in askerî varlıklarıyla bölgedeki bir diğer gerilim kaynağıdır. Ankara, Suriye’deki hükümete destek veriyor ve bu durum iki ülke arasında ek bir gerilim yaratıyor. Washington, Suriye ve İsrail arasında güvenlik görüşmelerini yeniden canlandırmak için çalışıyor. Ancak, İsrail’in Suriye’deki bir saldırısı, dört Birleşmiş Milletler personelinin ölümüne yol açtı. İsrail, saldırının kaza olduğunu belirtti.\n\nLindenstrass, “Suriye, düşük çiçekli bir hedef olarak görülüyor; yani İsrail ve Suriye arasında bir güvenlik anlaşması ulaşılabilir” diyerek, “İsrail ve Suriye arasında bir güvenlik anlaşması, İsrail ve Türkiye arasındaki gerginliği kesinlikle azaltacaktır” şeklinde bir öngörü sundu.\n\nİsrail’in Somaliland ile ilişkileri, bölgesel güvenlik, stratejik rekabet ve birçok dış güçün çıkarlarıyla bağlantılı olarak uluslararasılaşan bir tartışmanın parçası. Donelli, “Bu tartışma, ABD, Çin, Tayvan ve Hindistan gibi birçok dış güçün çıkarlarıyla giderek bağlantılı hale geliyor” diyerek, bu durumun bölgesel dengeleri nasıl etkileyebileceğini vurguladı.\n\nSonuç olarak, İsrail’in Somaliland ile kurduğu yeni ilişkiler, hem bölgesel güvenlik dinamiklerini hem de Türkiye ile İsrail arasındaki ilişkileri yeniden şekillendirme potansiyeline sahip. Bu gelişmeler, bölgedeki askeri ve siyasi dengelerin nasıl evrileceğini belirleyecek kritik bir döneme işaret ediyor.",
+      "highlights": [
+        "İsrail, Somaliland’ı bağımsız bir devlet olarak tanıyan ilk ülke oldu",
+        "Türkiye, Somaliland ile İsrail arasındaki işbirliğini kınadı",
+        "İsrail’in yeni başbakanı, Türkiye ile ilişkilerin iyileşmesi için bir fırsat yaratabilir"
+      ],
+      "externalUrl": "https://www.rfi.fr/en/podcasts/international-report/20261219-israel-ties-with-somaliland-test-hopes-of-improving-relations-with-turkey",
+      "publishedAt": "2026-12-19T11:11:10.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/ekonomi/bakan-yumakli-lisansli-depo-tartismalarina-son-noktayi-koydu-sorumlular-bedelini-odeyecek-7724999",
+      "headline": "Bakan Yumaklı lisanslı depo tartışmalarına son noktayı koydu: Sorumlular bedelini ödeyecek",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2664981f0ca03add04ac3b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/ekonomi/bakan-yumakli-lisansli-depo-tartismalarina-son-noktayi-koydu-sorumlular-bedelini-odeyecek-7724999"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Bakan Yumaklı, Türkiye Büyük Millet Meclisi Genel Kurulu’nda gerçekleştirilen 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi Görüşmeleri sırasında önemli açıklamalarda bulundu. Lisanslı depolarda meydana gelen olaylarla ilgili kamuoyunu yeniden bilgilendiren Yumaklı, konuya dair daha önce Ticaret Bakanlığı ile Toprak Mahsulleri Ofisi (TMO) tarafından resmi açıklamaların yapıldığını hatırlattı. Kendisinin de daha önce bakanlığın bütçe görüşmelerinde bu meseleye değindiğini belirten Yumaklı, konunun kamuoyunda haklı bir hassasiyet yarattığının farkında olduklarını ifade etti. Yumaklı, işin her yönünü sorgulayarak kamu malına sahip çıkacaklarını, ancak bunu yaparken konuyu özünden saptıracak söylemlerden de kaçınılması gerektiğini vurguladı.\n\nLisanslı depoculuk sisteminin üreticinin emeğinin korunması ve tarımsal piyasaların sağlıklı işlemesi bakımından hayati öneme sahip olduğunu dile getiren Bakan Yumaklı, sistemi korumak adına kurallara uygun şekilde faaliyet gösteren yüzlerce işletmenin yaşanan bu münferit olaydan ayrı tutulması gerektiğini belirtti. Topyekûn bir sektörü zan altında bırakmanın ve ülke için kıymetli olan bu sistemin çökmesi amacıyla gerçek dışı konuları tartışmalara dâhil etmenin millete ve çiftçiye hiçbir fayda sağlamayacağını kaydetti. Yanlış uygulamaların üzerine gidildiğini ve düzeltilmesi gereken hususlar için ellerinden geleni yaptıklarını aktaran Yumaklı, Türkiye genelinde 380 lisanslı deponun bulunduğunu bildirdi.\n\nBenzer olayların tekrar yaşanmaması amacıyla hem lisanslı depoların hem de tüm ilgili kurumların incelemeler gerçekleştirdiğini vurgulayan Yumaklı, çiftçilerin herhangi bir kaybının bulunmadığının altını çizdi. Konunun sürekli gündemde tutulması adına bazı doğru olmayan hususların öne sürüldüğünü belirten Bakan, söz konusu ürünlerin TMO’nun aldığı 13 milyon tonluk miktar içerisinde küçük bir paya sahip olduğunu ifade etti. Yumaklı, 2026 yılında TMO’nun çiftçilerin mağdur olmaması adına tarihin en yüksek alımını gerçekleştirdiğini de sözlerine ekledi.\n\nTMO’nun bu süreçte tek bir kuruş dahi zarara uğramadığını belirten Yumaklı, ürünlerin bedeli olan yaklaşık 320 milyon liralık tutarın tamamının lisanslı depo şirketlerinin teminat mektupları ile bu şirketler tarafından oluşturulan Tazmin Fonu’ndan karşılanmaya devam ettiğini açıkladı. Yaşanan usulsüzlüğün Ticaret Bakanlığı ve TMO’nun ortaklaşa yürüttüğü düzenli denetimler neticesinde ortaya çıkarıldığını bildiren Yumaklı, tespitin hemen ardından her iki kurumun da savcılığa suç duyurusunda bulunduğunu aktardı.\n\nAdli sürecin devam ettiğini ve şüphelilerin tutuklandığını belirten Yumaklı, devletin gereğini yaptığını ve yapmaya devam edeceğini ifade etti. Meselenin yalnızca adli süreçle sınırlı kalmadığını belirten Bakan, ilgili kurumlar aracılığıyla gerekli idari soruşturmaların da titizlikle yürütüldüğünü kaydetti. Bu süreçte ihmali bulunan herkesin hesabını vereceğini vurgulayan Yumaklı, benzer olayların önlenmesi amacıyla kamu ve özel sektör iş birliğiyle tüm paydaşların sorumluluk üstleneceğini belirtti.\n\nBakanlıkların, Ticaret Bakanlığı’nın, Türkiye Odalar ve Borsalar Birliği’nin (TOBB) ve lisanslı depo firmalarının bu doğrultuda gerekli düzenlemeleri yapacağını ifade eden Yumaklı, durumu özetleyen şu değerlendirmelerde bulundu: Çiftçinin herhangi bir zararı bulunmuyor, kamunun da zararı söz konusu değil. Suçu tespit eden devlet olurken, şüpheliler cezaevinde bulunuyor. Yumaklı, açıklamasını sorumluların kesinlikle bedelini ödeyeceğini vurgulayarak tamamladı.",
+      "highlights": [
+        "Çiftçinin ve kamunun herhangi bir zararı bulunmuyor.",
+        "Ürünlerin bedeli olan yaklaşık 320 milyon lira teminat mektupları ve Tazmin Fonu’ndan karşılanıyor.",
+        "Soruşturma kapsamında şüpheliler tutuklandı ve adli süreç devam ediyor."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/ekonomi/bakan-yumakli-lisansli-depo-tartismalarina-son-noktayi-koydu-sorumlular-bedelini-odeyecek-7724999",
+      "publishedAt": "2026-12-19T11:10:51.000Z",
+      "category": "Ekonomi",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/spor/futbol/galatasarayda-alanyaspor-oncesi-surpriz-kadro-okan-buruk-rotasyona-gidiyor-3509244",
+      "headline": "Galatasaray’da Alanyaspor öncesi sürpriz kadro! Okan Buruk rotasyona gidiyor",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263bdff653c0ca525fbec0.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/spor/futbol/galatasarayda-alanyaspor-oncesi-surpriz-kadro-okan-buruk-rotasyona-gidiyor-3509244"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Galatasaray, Süper Lig’in 16. haftasında RAMS Park’ta Alanyaspor’u konuk etmeye hazırlanırken, sarı-kırmızılı ekipte bu mücadele öncesinde teknik heyetin planlamaları dikkat çekiyor. Teknik Direktör Okan Buruk’un, takımın geride bıraktığı hafta Eyüpspor ile oynadığı karşılaşmaya kıyasla Alanyaspor karşısında sahaya daha farklı bir ilk 11 ile çıkmayı planladığı ifade ediliyor.\n\nSarı-kırmızılı kulüpte yaşanan bu kadro yapılanması kapsamında, teknik direktör Okan Buruk’un Singo’yu ilk 11 kadrosuna dahil edeceği öğrenildi. Bu hamleyle birlikte, hücum hattında görev yapan Deniz Gül’ün yedek kulübesine çekileceği belirtiliyor. Deniz Gül’ün maçın gidişatına ve taktiksel gelişmelere bağlı olarak ilerleyen dakikalarda süre bulabileceği aktarılıyor.\n\nYapılacak bu taktiksel düzenlemeler doğrultusunda, takımın kanat ve hücum yerleşiminde de değişiklikler yaşanması bekleniyor. Sallai’nin sol kanat pozisyonunda görev yapması planlanırken, milli futbolcu Barış Alper Yılmaz’ın ise sahadaki dizilişte en uç noktada görev alacağı öngörülüyor.\n\nKadroda planlanan rotasyon yalnızca hücum hattıyla sınırlı kalmıyor; orta saha kurgusunda da birtakım değişikliklerin yaşanması söz konusu. Bu bağlamda, Sara’nın mücadeleye yedek soyunması beklenirken, orta sahanın merkezinde Lucas Torreira ile birlikte Lemina’nın ilk 11’de sahaya çıkacağı ifade ediliyor.\n\nSavunma hattında ise Okan Buruk’un geçen haftaki tercihlerine göre bazı kaydırmalar yapacağı öğrenildi. Bir önceki hafta stoper mevkiinde görev yapan Jakobs’un, Alanyaspor karşılaşmasında bu kez bek pozisyonuna kaydırılacağı belirtiliyor. Savunmanın merkezinde ise Abdülkerim’in ilk 11’de sahaya çıkacağı ifade ediliyor.\n\nGalatasaray camiası, Süper Lig’deki liderlik konumunu korumak ve ligin ilk yarısını galibiyetle kapatmak amacıyla Alanyaspor karşısına bu farklı oyun planı ve kadro kurgusuyla çıkmaya hazırlanıyor.",
+      "highlights": [
+        "Okan Buruk Alanyaspor maçında rotasyona gidiyor",
+        "Singo ilk 11'e girerken Deniz Gül yedek kulübesine çekiliyor",
+        "Torreira ve Lemina orta sahada ilk 11'de görev yapacak"
+      ],
+      "externalUrl": "https://www.cnnturk.com/spor/futbol/galatasarayda-alanyaspor-oncesi-surpriz-kadro-okan-buruk-rotasyona-gidiyor-3509244",
+      "publishedAt": "2026-12-19T11:10:12.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/gundem/17-agustos-depremi-sonrasi-ic-rahatlatan-aciklama-74luk-sarsinti-icin-250-yil-gecmesi-gerek-4884150",
+      "headline": "17 Ağustos depremi sonrası iç rahatlatan açıklama: '7,4’lük sarsıntı için 250 yıl geçmesi gerek'",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/19/7813952f-17-agustos-depremi-sonrasi-ic-rahatlatan-aciklama.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/gundem/17-agustos-depremi-sonrasi-ic-rahatlatan-aciklama-74luk-sarsinti-icin-250-yil-gecmesi-gerek-4884150"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Deprem araştırmacısı Ahmet Yakut, 17 Ağustos 1999 depreminin ardından Kocaeli’nin deprem tehlikesini ve olası büyük Marmara depreminin kent üzerinde yaratabileceği etkileri ayrıntılı bir şekilde değerlendirdi. Kuzey Anadolu Fayı’nın geçmiş dönemdeki kırılma süreçlerine dikkat çeken Yakut, Gölcük merkezli 1999 depreminde kırılan fay segmentinin yeniden aynı büyüklükte bir deprem üretmesi için 200 ile 250, en fazla ise 300 yıl geçmesi gerektiğini savundu. Açıklamalarında Yalova Çınarcık Çukuru’ndaki olası deprem senaryolarına ve bölgenin zemin özelliklerine de değinen Yakut, sahil şeridindeki gevşek zeminlerin deprem etkisini artırabileceğini belirterek eski yapı stokunun acilen yenilenmesi ve detaylı zemin etütlerinin yapılması gerektiğini vurguladı.\n\nKocaeli’nin 17 Ağustos 1999 depremi sonrasındaki durumunu ve olası büyük İstanbul depreminin kente etkisini ele alan Yakut, kentin Adapazarı ve Yalova ile birlikte en büyük darbeyi alan ve depremde yıkılan illerden biri olduğunu hatırlattı. Bu büyük felaketlerin ardından herkesin büyük İstanbul ya da Marmara depremini beklediğini ve 'Kocaeli de bundan payını alacak mı?' sorusunu sorduğunu belirten Yakut, Yalova Çınarcık Çukuru açıklarında meydana gelebilecek olası bir depremin farklı şekillerde hissedileceğini ifade etti. Ancak merkez üssü olarak Gölcük merkezli o depremde fay segmentinin kendini kırdığına işaret eden Yakut, Kuzey Anadolu Fayı’nın kendini yenileme süreci göz önüne alındığında Kocaeli’de 7,4 büyüklüğünde bir depremin daha meydana gelmesi için en azından o depremden sonra 200-250, maksimum 300 küsur sene geçmesi gerektiğini dile getirdi.\n\nBölgedeki kritik fay hatlarına ve mevcut eski yapı stokuna dikkat çeken Yakut, Yalova Çınarcık Çukuru’nda 6 veya üzerinde bir deprem meydana gelmesi durumunda kuzeydoğu-güneybatı yönlü bir kırılım gerçekleşeceğini belirtti. Bu tür bir kırılımın Yalova’nın yanı sıra Tuzla, Gebze ve özellikle Dilovası gibi bölgelerde önemli zararlara yol açabileceğini aktaran Yakut, bu alanlardaki zemin yapısının yumuşak olması nedeniyle sarsıntı şiddetini büyüterek farklı bir etki ortaya çıkarabileceği konusunda uyardı. Bölgede hâlâ 30 yaşından büyük binaların bulunduğunu ve deprem gerçeğiyle yüzleşilmesine rağmen bazı yaparların yenilenmediğini belirten Yakut, bu eski ve riskli yapıların ciddi sorunlar teşkil ettiğini ifade etti.\n\nKocaeli’nin zemin yapısına ve doğru şehirleşmenin hayati önemine değinen Yakut, sahil şeridine yerleşen yapılaşmaya dikkat çekti. Örnek olarak Yahya Kaptan bölgesinde bulunduklarını belirten Yakut, bu bölgenin 1999 depremini yaşadığını, zemin olarak bölgenin en bozuk yerlerinden biri olmasına karşın en sağlam bölgelerinden de biri konumunda bulunduğunu söyledi. İstisnai durumlarda zeminin ne kadar yumuşak olduğundan ziyade, zemin güçlendirildikten ve temel sağlam atıldıktan sonra en bozuk zeminde bile binaların ayakta kalabildiğini vurguladı. Kocaeli’nin özellikle denize yakın kısımlarının gevşek alüvyon zeminlerden oluştuğunu belirten Yakut, bu tür zeminlerin örneğin 6 büyüklüğündeki bir depremin şiddetsel olarak 7 büyüklüğünde hissedilmesine ve şehrin daha fazla hasar almasına neden olabildiğini kaydetti. Şehir yapılaşmasında ve zemin taramalarında bu unsurlara önem verilmesi gerektiğini belirten Yakut, bir deprem sonucunun en etken kaynağının o bölgede yapılan şehirleşme olduğunu, ancak şehirleşme öncesinde yapılan zemin taramaları ve zemin güçlendirmenin şehri ayakta tutan en büyük unsur olduğunu sözlerine ekledi.\n\nGeçmişteki büyük depremleri hatırlatarak tüm Marmara bölgesi için uyarılarda bulunan Yakut, Darıca, Gebze, Dilovası ve Çayırova bölgelerinin daha önceki büyük İstanbul depremlerinde; özellikle 1509, 1766 ve 1894 tarihlerinde damga vuran depremlerde önemli hasarlar aldığını hatırlattı. Bugün olası bir Marmara depremi İstanbul için konuşuluyorsa Yalova, Gebze, Tuzla, Dilovası, Balıkesir ve Bursa için de aynı hassasiyetle konuşulması gerektiğini belirtti. Olası bir depremde özellikle sahil şeridindeki şehirleşmenin ve eski yapı stokunun bir an önce revize edilmesi gerektiğini belirten Yakut, depremin beklemediğini, ansızın kapıyı çaldığında yıkıp geçtiğini ifade etti.",
+      "highlights": [
+        "1999 depreminde kırılan fay segmentinin aynı büyüklükte sarsıntı üretmesi için 200-250 yıl geçmesi gerekiyor.",
+        "Sahil şeridindeki gevşek ve alüvyon zeminler deprem şiddetinin daha büyük hissedilmesine neden oluyor.",
+        "30 yaşından büyük eski yapı stokunun ve riskli binaların bir an önce yenilenmesi önem taşıyor."
+      ],
+      "externalUrl": "https://www.yenisafak.com/gundem/17-agustos-depremi-sonrasi-ic-rahatlatan-aciklama-74luk-sarsinti-icin-250-yil-gecmesi-gerek-4884150",
+      "publishedAt": "2026-12-19T11:09:35.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+      "headline": "İşgal Altındaki Batı Şeria'da Büyük Askeri Operasyon",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1653157930619-c5e3ffa50ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk3NjY1MTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "George Nifakos",
+        "photographerUrl": "https://unsplash.com/@gnifakos",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
+      },
+      "videoEmbedAttemptedAt": "2026-12-19T11:15:57.789Z",
+      "timeAgo": "8 dk önce",
+      "body": "İsrail, güvenlik tehditleri olduğu iddialarını gerekçe göstererek işgal altındaki Batı Şeria genelinde büyük bir askeri operasyon başlattı.\n\nBaşlatılan bu operasyonun ölçeği ve kapsamı, bölgedeki güvenlik gerekçelerine dayandırılıyor.\n\nOperasyonun detayları ve sahadaki gelişmeler, güvenlik tehditleri iddiası çerçevesinde takip ediliyor.\n\nİsrail makamları tarafından atılan bu askeri adım, Batı Şeria'daki mevcut durumun bir parçası olarak kaydedildi.",
+      "highlights": [
+        "İsrail, işgal altındaki Batı Şeria'da büyük bir askeri operasyon başlattı.",
+        "Operasyonun gerekçesi olarak güvenlik tehditleri gösterildi."
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+      "publishedAt": "2026-12-19T11:08:04.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/teknoloji/nvidia-hisseleri-cakildi-3509241",
       "headline": "Nvidia hisseleri çakıldı",
@@ -46,6 +238,30 @@
       "externalUrl": "https://www.cnnturk.com/teknoloji/efsane-gtx-10un-ensesine-yapisti-3509239",
       "publishedAt": "2026-12-19T11:06:32.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://tr.euronews.com/2026/12/19/brexitten-abye-donus-tartismalarina-ingiltere-2026da-avrupa-ile-iliskilerini-nasil-yeniden",
+      "headline": "Brexit'ten AB'ye dönüş tartışmalarına: İngiltere 2026'da Avrupa ile ilişkilerini nasıl yeniden şekillendirdi?",
+      "source": "Euronews",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
+      "imageUrl": "https://images.unsplash.com/photo-1586879070755-b560b8aa4b8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8VUslMjBhbmQlMjBFVSUyMGZsYWdzfGVufDF8MHx8fDE3OTc2NzkwNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Christian Lue",
+        "photographerUrl": "https://unsplash.com/@christianlue",
+        "unsplashUrl": "https://unsplash.com/photos/blue-and-white-star-print-textile-kWeQAvVeboA"
+      },
+      "timeAgo": "12 dk önce",
+      "body": "Brexit referandumunun üzerinden 10 yıl geçmesinin ardından İngiltere siyasetinde dikkat çekici bir dönüşüm yaşandı. Temmuz ayında Keir Starmer'ın yerine başbakanlık görevine gelen Andy Burnham, ülkenin Avrupa ile ilişkilerine yönelik tartışmaların çerçevesini kökten değiştirerek Birliğe yeniden katılım ihtimalini gündeme taşıdı. 2026 yılının başında bir İngiltere başbakanının AB'ye dönme olasılığını açıkça dile getirmesi gerçekçi görünmezken, yılın sonuna doğru hükümet Brexit'in vadettiği sonuçları vermediğini kabul etmeye başladı.\n\nSiyasi tabu olarak görülen bu meselelerin hızla geride bırakılması, Burnham'ın perşembe günü açıkladığı 10 yıllık planla somutlaştı. Planın merkezine Avrupa ile daha yakın ilişkiler kurulmasını yerleştiren başbakan, bu vizyonun ülkenin ekonomik ve siyasi açıdan yeniden güçlenmesini sağlayacağını savundu. Hazırlanan belgede vaat edilen Brexit'in beklentileri karşılamadığı, işlerin daha iyiye gitmek yerine kötüleştiği vurgulandı. Brüksel ile ilişkilerde mevcut durumun sürdürülmesi, AB Gümrük Birliği'ne katılım, AB Tek Pazarı'na katılım ve Birliğe tam üyelik olmak üzere dört farklı seçenek raporda sıralandı.\n\nÖnceki başbakan Keir Starmer, İşçi Partisinin 2024 seçimlerindeki zaferinin ardından Brüksel ile diyalog kursa da Tek Pazar, Gümrük Birliği ve serbest dolaşım gibi temel kırmızı çizgilerini korumuştu. Burnham ise ilişkilerden nelerin feda edileceği yerine, nelerin kazanılacağına odaklanmayı seçti. AP üyesi ve AB-İngiltere Parlamenter Ortaklık Meclisi eş başkanı Sandro Gozi, bu yaklaşımı cesur ve yürekli olarak nitelendirirken, herkesin kapalı kapılar ardında konuştuğunu yüksek sesle dile getirdiğini belirtti.\n\nKamuoyundaki eğilimler de bu değişimi destekler nitelikte seyrediyor. YouGov tarafından haziran ayında gerçekleştirilen bir anket, İngiltere'de vatandaşların yüzde 57'sinin AB'den ayrılma kararını hatalı bulduğunu, yüzde 30'luk bir kesimin ise doğru olduğunu savunduğunu ortaya koydu. Ayrılık kararını destekleyen seçmen kitlesinin de önemli bir kısmı artık Birlikle daha sıkı bağlar kurmaktan yana tavır alıyor. Ayrıca 2016'daki referandumda oy kullanamayacak yaşta olan yeni bir nesil de seçmen havuzuna dâhil oldu.\n\nEkonomik veriler de ayrılığın yarattığı maliyeti gözler önüne seriyor. Bütçe Sorumluluğu Ofisi (OBR), Brexit nedeniyle ülkenin uzun vadeli verimliliğinin AB üyeliğinin devam etmesi senaryosuna göre yüzde 4 oranında azalacağını öngörüyor. İhracatçılar bürokratik engellerle boğuşurken, işletmeler de iş gücü bulmakta sıkıntı yaşıyor. Göç politikasında tam kontrol sağlama vaadi de beklentileri tam anlamıyla karşılamadı. İşçi Partisi milletvekili Stella Creasy, Brexit'in ulusal güvenlik başta olmak üzere fark edilmeyen zararlar verdiğini belirterek, üyeliğe dönüş şartlarının netleştirilmesini ve halkın onayına sunulmasını savunuyor.\n\nKüresel ölçekteki jeopolitik kırılmalar da Londra ile Brüksel arasındaki yakınlaşmayı hızlandıran etkenler arasında yer aldı. Küresel ticaretin serbestleştiği ve İngiltere'nin tek başına başarabileceği varsayılan eski dünya düzeninin yerini, ekonomik blokların rekabetine bıraktığı görüldü. Rusya'nın Ukrayna'ya saldırısı ve ABD siyasetindeki belirsizlikler, Avrupa kıtasındaki ülkelerle İngiltere'yi ortak hareket etmeye zorladı. Burnham'ın planında dünyanın ekonomik bloklara bölündüğü ve ticaretin silah olarak kullanıldığı bir dönemde İngiltere'nin sıkışıp kalma tehlikesiyle karşı karşıya olduğu ifade edildi.\n\nBu stratejik değişim, 20 Kasım'da Brüksel'de gerçekleştirilen AB-İngiltere Zirvesi'nde somut anlaşmalara dönüştü. Ursula von der Leyen, António Costa ve Andy Burnham'ın katıldığı zirvede; gıda ve tarım ticaretindeki engellerin azaltılması, karbon piyasalarının entegrasyonu ve gençlerin her iki tarafta üç yıla kadar kalabilmesini sağlayan bir hareketlilik programı üzerinde mutabakata varıldı. İngiltere ayrıca Erasmus+ programına geri dönüyor. Kasim ayında kararlaştırılan bu paket sayesinde, 2040 yılına kadar GSYH'nin yıllık yüzde 0,5 oranında, başka bir deyişle 17 milyar sterlin artabileceği hesaplanıyor.\n\nÖnümüzdeki dönemde İngiltere'yi bekleyen en büyük meydan okuma, bu ilişkileri derinleştirirken dengeyi korumak olacak. Gümrük Birliği mal ticaretini rahatlatırken bağımsız ticaret politikası alanını daraltacak; Tek Pazar ise serbest dolaşım ve AB kurallarına uyumu zorunlu kılacak. Tam üyelik yolunda ise siyasal mutabakat, tüm üye ülkelerin onayı ve çetin müzakereler aşılması gereken engeller olarak duruyor.",
+      "highlights": [
+        "İngiltere Başbakanı Andy Burnham, Brexit'in beklentileri karşılamadığını belirterek AB'ye yeniden katılım ihtimalini gündeme taşıdı.",
+        "YouGov anketine göre İngilizlerin yüzde 57'si AB'den ayrılma kararının yanlış olduğunu düşünüyor.",
+        "Brüksel'deki zirvede gıda ticareti, karbon piyasaları ve gençlik hareketliliği konularında önemli anlaşmalara varıldı."
+      ],
+      "externalUrl": "https://tr.euronews.com/2026/12/19/brexitten-abye-donus-tartismalarina-ingiltere-2026da-avrupa-ile-iliskilerini-nasil-yeniden",
+      "publishedAt": "2026-12-19T11:06:19.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -118,6 +334,53 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html",
+      "headline": "23 yıldır aranan cinayet ve yağma zanlısı Şanlıurfa'da yakalandı",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/tutuklama-2512015.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html"
+      },
+      "timeAgo": "12 dk önce",
+      "body": "Erzincan'ın Tercan ilçesinde 23 yıl önce işlenen cinayet ve yağma suçlarından aranan zanlı, jandarma ekiplerince Şanlıurfa'da yakalandı. Jandarma ekiplerinin yürüttüğü çalışmalar sonucunda uzun süredir aranan şüpheli Şanlıurfa'da ele geçirildi. Yakalanan zanlının Erzincan'ın Tercan ilçesinde 23 yıl önce meydana gelen cinayet ve yağma olaylarının şüphelisi olduğu bildirildi. Operasyonun detayları ve zanlının adli makamlara sevk durumu hakkında başka bir bilgi paylaşılmadı.",
+      "highlights": [
+        "Erzincan'ın Tercan ilçesinde 23 yıl önce işlenen cinayet ve yağma suçlarından aranan zanlı yakalandı.",
+        "Operasyon jandarma ekipleri tarafından gerçekleştirildi.",
+        "Zanlı Şanlıurfa'da ele geçirildi."
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html",
+      "publishedAt": "2026-12-19T11:04:00.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+      "headline": "İsrail İçin Öngörülen 7 Milyar Dolarlık ABD Silah Anlaşması: Bilinenler",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1586736937926-062c138b088b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8d2VhcG9ucyUyMGRlYWx8ZW58MXwwfHx8MTc5NzY3ODk2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Andy Montes de Oca",
+        "photographerUrl": "https://unsplash.com/@andyluismdo96",
+        "unsplashUrl": "https://unsplash.com/photos/black-semi-automatic-pistol-beside-brown-and-silver-pocket-knife-prXk-yNGjlQ"
+      },
+      "timeAgo": "12 dk önce",
+      "body": "Washington yönetimi, ABD'nin İsrail'e yönelik öngörülen 7 milyar dolarlık silah satış anlaşmasını ilerletmek için adımlar atmaktadır. Bu gelişme, Washington'ın bu hamleyi gerçekleştirdiği dönemin, Donald Trump'ın İsrail'in yeni başbakanını ağırlamasından günler öncesine denk gelmesiyle dikkat çekmektedir.",
+      "highlights": [
+        "Washington, İsrail için 7 milyar dolarlık silah satışını ilerletiyor.",
+        "Süreç, Trump'ın İsrail'in yeni başbakanını ağırlamasından günler önce yaşanıyor."
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+      "publishedAt": "2026-12-19T11:03:33.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.cnnturk.com/teknoloji/yapay-zeka-ozelliklerini-erteledi-3509234",
       "headline": "Apple, Apple Watch modelleri için duyurduğu yapay zekâ özelliklerini erteledi",
       "source": "CNN Türk",
@@ -139,6 +402,29 @@
       "publishedAt": "2026-12-19T11:03:29.000Z",
       "category": "Teknoloji",
       "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/turkiye/beyin-olumu-gerceklesen-hastanin-organlari-6-kisiye-umut-oldu-967166.html",
+      "headline": "Beyin ölümü gerçekleşen hastanın organları 6 kişiye umut oldu",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/organ-nakli-2512014.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/turkiye/beyin-olumu-gerceklesen-hastanin-organlari-6-kisiye-umut-oldu-967166.html"
+      },
+      "timeAgo": "15 dk önce",
+      "body": "Amasya'da beyin kanaması sebebiyle tedavi gördüğü hastanede beyin ölümü gerçekleşen 41 yaşındaki bir hastanın organları bağışlandı.\n\nYetkililerden alınan bilgilere göre, hastanede tedavisi sürerken beyin ölümü gerçekleşen 41 yaşındaki hastanın yakınları organ bağışı kararı aldı.\n\nMerhum hastanın bağışlanan organlarının, Türkiye genelinde organ nakli bekleyen 6 farklı kişiye nakledileceği belirtildi.\n\nOrgan nakli süreciyle ilgili başka bir detay paylaşılmazken, bağış kararı nakil bekleyen hastalar için umut oldu.",
+      "highlights": [
+        "Amasya'da beyin ölümü gerçekleşen 41 yaşındaki hastanın organları bağışlandı",
+        "Bağışlanan organlar nakil bekleyen 6 kişiye nakledilecek"
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/turkiye/beyin-olumu-gerceklesen-hastanin-organlari-6-kisiye-umut-oldu-967166.html",
+      "publishedAt": "2026-12-19T11:01:00.000Z",
+      "category": "Sağlık",
+      "isBreaking": true,
       "lang": "tr"
     },
     {
@@ -2888,8 +3174,12 @@
       "headline": "Özlem Yalım yazdı | Made in Europe: Üretimin coğrafyası, tasarımın siyaseti",
       "source": "Medyascope",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1604893080692-2a656f2a8875?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8bmV3cyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk3Njc5MDcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Manny Becerra",
+        "photographerUrl": "https://unsplash.com/@mannyb",
+        "unsplashUrl": "https://unsplash.com/photos/black-and-silver-bicycle-in-front-of-the-man-in-black-shirt-pQ8j__a4He4"
+      },
       "timeAgo": "1 sa önce",
       "body": "Avrupa’nın Made in Europe stratejisi karşısında Türkiye’nin fason üretimden özgün tasarıma ve markalaşmaya geçiş ihtiyacı ele alınıyor. Özlem Yalım yazdı | Made in Europe: Üretimin coğrafyası, tasarımın siyaseti Medyascope",
       "highlights": [],
@@ -2897,7 +3187,8 @@
       "publishedAt": "2026-12-19T09:20:26.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-19T11:14:19.687Z"
     },
     {
       "id": "https://www.haberturk.com/dunya/israil-ordusu-isgal-altindaki-bati-seria-da-genis-capli-saldirilar-baslattigini-duyurdu-3936224",
@@ -3004,8 +3295,12 @@
       "headline": "Aslı Tunç yazdı | SOYKA: “Sevilmemiş Bir Kadının Kıpkırık Hikâyesi”",
       "source": "Medyascope",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1650984661525-7e6b1b874e47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8bmV3cyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk3Njc5MDcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Mika Baumeister",
+        "photographerUrl": "https://unsplash.com/@kommumikation",
+        "unsplashUrl": "https://unsplash.com/photos/a-building-with-a-sign-on-the-roof-_Y5jvYypnZA"
+      },
       "timeAgo": "2 sa önce",
       "body": "Aslı Tunç, Bedia Ceylan Güzelce’nin Soyka romanından uyarlanan Soyka-Benim Hikâyem, tiyatro oyunu üzerine yazdı. Aslı Tunç yazdı | SOYKA: “Sevilmemiş Bir Kadının Kıpkırık Hikâyesi” Medyascope",
       "highlights": [],
@@ -3013,7 +3308,8 @@
       "publishedAt": "2026-12-19T09:09:55.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-19T11:14:19.687Z"
     },
     {
       "id": "https://www.dw.com/tr/macron-fon-gelirlerini-açıkladı-fransa-cumhurbaşkanı-ne-kazandı/a-80265695?maca=tur-rss-tur-all-1495-xml-mrss",
@@ -48494,6 +48790,7 @@
     "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ketaib-hizbullah-in-cekildigi-curf-es-sahar-da-incelemelerde-bulundu/4164322",
     "https://www.aa.com.tr/tr/spor/galatasaray-ile-alanyaspor-21-randevuda/4163459",
     "https://www.aa.com.tr/tr/spor/galatasaray-super-ligde-yarin-alanyasporu-agirlayacak/4163345",
-    "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-165-santimetreyle-palandokende-olculdu/4164550"
+    "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-165-santimetreyle-palandokende-olculdu/4164550",
+    "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss"
   ]
 }
