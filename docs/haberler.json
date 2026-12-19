@@ -1,6 +1,265 @@
 {
-  "generatedAt": "2026-12-19T10:56:01.394Z",
+  "generatedAt": "2026-12-19T11:08:05.609Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/teknoloji/nvidia-hisseleri-cakildi-3509241",
+      "headline": "Nvidia hisseleri çakıldı",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263b549d0a5877d1f78bf2.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/nvidia-hisseleri-cakildi-3509241"
+      },
+      "timeAgo": "şimdi",
+      "body": "Nvidia hisseleri ekim ayından bu yana değerinin yarısını kaybederek Mayıs 2025'ten bu yana en düşük seviyesine geriledi. Donanım Günlüğü'nün aktardığı bilgilere göre, teknoloji devinin hisseleri 15 Aralık tarihinde yüzde 3,6 oranında bir değer kaybı yaşayarak günü 119,22 dolardan kapattı. Yaşanan bu düşüş ve piyasalardaki hareketlilik, şirketin CEO'su Jensen Huang'ın özel hayatı etrafında dönen iddialar ve gelişmelerle aynı döneme denk geldi.\n\nNvidia CEO’su Jensen Huang’ın özel hayatıyla ilgili iddialar basın manşetlerinde yer almaya devam ediyor. Geçtiğimiz hafta ABD Temsilciler Meclisi İstihbarat Komitesi’ne ifade veren Jensen Huang'ın, biri Tayvanlı olmak üzere iki kadınla daha evlilik dışı ilişki yaşadığını kabul ettiği öne sürüldü. Söz konusu ilişkilerin tam olarak ne zaman gerçekleştiği bilinmezken, kaynaklar Huang'ın ifadelerinden bu ilişkilerin uzun sürmediği izleniminin edinildiğini aktarıyor.\n\nNvidia cephesi ise konuya ilişkin bir savunma ve açıklama yaptı. Jensen Huang bu ayın başında Dışişleri Komitesi’ne verdiği ifadede, 2023 yılından bu yana Alice Huang dışında başka biriyle ilişki yaşamadığını dile getirmişti. Şirket de Jensen Huang’ın bu beyanının doğru olduğunu belirtiyor. Nvidia ve Jensen'e göre bahsedilen diğer iki kadınla olan ilişkiler 2023 yılında veya bu tarihten daha önce yaşandı. Ancak firma, bu iddialarla ilgili herhangi bir tarih veya farklı bir ayrıntı paylaşmaktan kaçındı.\n\nYaşanan süreçte Jensen Huang’ın geçmişteki ilişkileri ve istifa süreci de dikkat çekiyor. Nvidia’nın patronu geçen ay Alice Huang’la olan ilişkisini kabul ederek görevinden istifa etmişti. Çin adına casusluk yapmakla suçlanan Alice Huang, aynı zamanda Nvidia’dan gelişmiş çipler satın alan Singapur merkezli Megaspeed şirketinin yöneticisi konumundaydı. Bazı ABD’li siyasetçiler, bu ilişkinin ulusal güvenlik açısından risk oluşturabileceği yönünde endişelerini dile getirmişti.\n\nTüm bu tartışmalar ve istifa kararının ardından Jensen Huang’ın CEO koltuğuna geri dönmesi ise yalnızca 11 gün sürmüştü. Şirket yönetimindeki bu hareketlilik ve özel hayata dair iddialar, borsadaki hisse performansını doğrudan etkiledi. Ekim ayındaki zirve noktasından bu yana değerinin yarısını kaybeden Nvidia hisseleri, Mayıs 2025'ten beri en düşük seviyeyi gördü. 15 Aralık'taki %3,6'lık düşüş ve 119,22 dolarlık kapanış fiyatı, şirketin piyasalardaki son durumunu ortaya koydu.",
+      "highlights": [
+        "Nvidia hisseleri ekim ayından bu yana değerinin yarısını kaybetti.",
+        "Jensen Huang'ın evlilik dışı ilişki yaşadığı iddia edildi.",
+        "Nvidia hisseleri 15 Aralık'ta %3,6 değer kaybederek 119,22 dolardan kapandı."
+      ],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/nvidia-hisseleri-cakildi-3509241",
+      "publishedAt": "2026-12-19T11:07:57.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/teknoloji/efsane-gtx-10un-ensesine-yapisti-3509239",
+      "headline": "Efsane GTX 10’un ensesine yapıştı",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263b039d0a5877d1f78be9.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/efsane-gtx-10un-ensesine-yapisti-3509239"
+      },
+      "timeAgo": "şimdi",
+      "body": "Nvidia’nın yeni ekran kartı serisi piyasaya çıktığı dönemde epey eleştiri almıştı. Bu eleştirilere üstüne eklenen stok sıkıntısı ve yüksek fiyatlar da eşlik etmişti. Ancak yaşanan tüm bu olumsuzluklara rağmen RTX 50 serisi, Steam’de önceki üç neslin kullanım oranını neredeyse ikiye katlamayı başardı. Donanım Günlüğü'nün aktardığı bilgilere göre, SteamGPUs sitesinin geliştiricisi Lost_Player, Steam Donanım Anketi’nin geçmiş sonuçlarını inceleyerek kapsamlı bir analiz gerçekleştirdi. Yapılan bu incelemede, Nvidia’nın son beş ekran kartı serisi ilk senenin sonunda ulaştıkları kullanım oranlarına göre birbiriyle karşılaştırıldı. Sadece masaüstü ekran kartlarının dâhil edildiği bu karşılaştırmada, sonuçların fazla etkilenmemesi amacıyla üç aylık ortalamalar esas alındı. Elde edilen verilere göre GeForce RTX 50 serisi ilk yılını yüzde 10,1’lik pazar payı ile kapattı.\n\nÖnceki nesillerin performansına bakıldığında ise RTX 20, RTX 30 ve RTX 40 serilerinin ilk yıllarını doldurduklarında Steam’deki kullanım oranlarının yüzde 4,7 ile yüzde 5,6 arasında değiştiği görüldü. Tarihsel süreçte ilk yılını Blackwell mimarili kartların önünde kapatmayı başaran tek seri ise Pascal mimarili GTX 10 serisi oldu. Bir dönem oyuncuların gözdesi konumunda bulunan bu efsane kartlar, aynı süre zarfında yüzde 10,6’lık bir kullanım payına ulaşmıştı. Güncel verilere göre yeni seri, bu efsane serinin oldukça yakınına kadar gelmiş durumda.\n\nSteam’in Kasım 2026 anketine katılan bilgisayarların yüzde 14,34’ünde masaüstü RTX 50 serisi ekran kartlarının yer aldığı tespit edildi. Ankette ayrı ayrı listelenen dizüstü bilgisayar modelleri de hesaba katıldığında bu oran toplamda yüzde 18,76 seviyesini buluyor. Bu istatistik, ankete katılan neredeyse her beş oyuncudan birinin RTX 50 serisi bir ekran kartı kullandığını açıkça ortaya koyuyor. Bahsi geçen kullanım oranları listesinin ilk sırasında ise yüzde 3,91’lik oranla RTX 5070 yer alıyor. Bununla birlikte, Steam anketlerine katılımın tamamen isteğe bağlı olduğu ve açıklanan bu rakamların doğrudan ekran kartı satış adetlerini göstermediği de özellikle vurgulanıyor. Donanım dünyasında yakalanan bu ivme, yeni nesil kartların piyasadaki tüm eleştirilere rağmen geniş kitleler tarafından benimsendiğini gösteriyor.",
+      "highlights": [
+        "RTX 50 serisi ilk yılını yüzde 10,1'lik payla kapattı.",
+        "Pascal mimarili GTX 10 serisi aynı sürede yüzde 10,6'lık paya ulaşmıştı.",
+        "Steam Kasım 2026 anketine göre listenin ilk sırasında yüzde 3,91 ile RTX 5070 var."
+      ],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/efsane-gtx-10un-ensesine-yapisti-3509239",
+      "publishedAt": "2026-12-19T11:06:32.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/teknoloji/yeni-islemci-eski-islemcinin-gerisinde-kaldi-3509238",
+      "headline": "Yeni işlemci eski işlemcinin gerisinde kaldı",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263ac19d0a5877d1f78be0.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/yeni-islemci-eski-islemcinin-gerisinde-kaldi-3509238"
+      },
+      "timeAgo": "1 dk önce",
+      "body": "Intel’in merakla beklenen yeni Nova Lake işlemci serisine ait test sonuçları ortaya çıktı. Kaynak Donanım Günlüğü tarafından aktarılan bilgilere göre, Donanım dünyasında büyük bir merakla beklenmekte olan Intel Nova Lake ailesine mensup yeni işlemciler Geekbench 7 platformunda kendini gösterdi. Ortaya çıkan test sonuçları, Core Ultra 7 modeli için oldukça olumlu bir tablo çizerken, Core Ultra 5 modelinde ise biraz karışık sonuçların elde edildiğini gözler önüne serdi.\n\nTest sürecine katılan modeller arasında yer alan Core Ultra 7 4850K ve Core Ultra 5 4650KF işlemcilerinin her ikisi de platform üzerinde üçer kez test edildi. Elde edilen verilere göre, Intel Nova Lake ailesinden 24 çekirdekli yapıya sahip olan Core Ultra 7 4850K modelinin temel saat hızı 3,5 GHz seviyesinde bulunuyor. Bununla birlikte, bu işlemcinin saat hızının 5,2 GHz seviyesine kadar çıkabildiği belirtiliyor.\n\nGeekbench 7 testlerinde Core Ultra 7 4850K işlemcisi tek çekirdekte 3031 puana, çoklu çekirdekte ise 30234 puana kadar ulaştı. Gerçekleştirilen bu ölçümler neticesinde, yeni nesil işlemcinin selefi konumundaki Core Ultra 265KF modelini geride bıraktığı görüldü. Söz konusu test sonuçlarına göre Core Ultra 7 4850K, eski modele kıyasla tek çekirdekte yaklaşık yüzde 8, çoklu çekirdek performansında ise yaklaşık yüzde 30 oranında daha yüksek bir başarı elde etti.\n\nBuna karşılık, serinin diğer üyesi olan Core Ultra 5 modelinde durum biraz daha farklı bir seyir izledi. Toplamda 22 çekirdeğe sahip olan Core Ultra 5 4650KF işlemcisi, çoklu çekirdek testinde en yüksek 23237 puanı aldı. Bu sonuç, söz konusu işlemcinin selefi olan Core Ultra 5 245KF modelinden yaklaşık yüzde 23 daha iyi bir performans ortaya koyduğunu gösterdi.\n\nAncak çoklu çekirdekteki bu olumlu tablonun aksine, Core Ultra 5 4650KF tek çekirdek testinde beklenilenin gerisinde kaldı. İşlemci, tek çekirdek kategorisinde ancak 1868 puana ulaşabildi. Bu durum, yeni nesil işlemcinin tek çekirdek performansında eski modele göre yaklaşık yüzde 30 oranında bir düşüş yaşadığı anlamına geliyor.\n\nCore Ultra 5 4650KF modelinin tek çekirdek performansının düşük çıkmasının arkasında yatan nedenlere dair bazı teknik ihtimaller üzerinde duruluyor. Kayıtlara yansıyan bilgilere göre, işlemcinin saat hızının sabit bir çizgide kalmayıp 1,8 ile 3,6 GHz arasında dalgalandığı gözlemlendi. Ayrıca, Windows işletim sisteminin iş yükünü performans odaklı çekirdekler yerine doğrudan verimlilik çekirdeklerine yönlendirmiş olabileceği de ihtimaller arasında değerlendiriliyor.\n\nÖte yandan, ortaya çıkan bu ilk test sonuçlarına bakarak kesin bir karara varmak için henüz erken olduğu ifade ediliyor. Intel’in yeni nesil Nova Lake masaüstü işlemcilerini CES 2027 fuarında resmi olarak tanıtması ve aynı yılın ilk çeyreği içerisinde piyasaya sürerek satışa sunması bekleniyor. Ayrıca Intel'in bu yeni masaüstü işlemci serisinde çekirdek sayısını artırırken, daha hızlı olan DDR5 bellek standartlarına da destek vereceği bilinen detaylar arasında yer alıyor.",
+      "highlights": [
+        "Core Ultra 7 4850K selefini tek çekirdekte %8, çoklu çekirdekte %30 geride bıraktı.",
+        "Core Ultra 5 4650KF çoklu çekirdekte %23 iyi sonuç alırken tek çekirdekte %30 düştü.",
+        "Intel Nova Lake masaüstü işlemcilerinin CES 2027'de tanıtılması bekleniyor."
+      ],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/yeni-islemci-eski-islemcinin-gerisinde-kaldi-3509238",
+      "publishedAt": "2026-12-19T11:05:43.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/spor/futbol/kanaryanin-en-buyuk-silahi-cezali-greenwood-amedsporda-forma-giyemeyecek-3509235",
+      "headline": "Kanarya’nın en büyük silahı cezalı: Greenwood Amedspor’a karşı forma giyemeyecek",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263a5df653c0ca525fbeb7.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/spor/futbol/kanaryanin-en-buyuk-silahi-cezali-greenwood-amedsporda-forma-giyemeyecek-3509235"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Fenerbahçe, Süper Lig’in 16. haftasında deplasmanda Kasımpaşa ile 0-0 berabere kalarak 2 puan bıraktı ve devre arasına puan kaybıyla girdi. Karşılaşmanın en kritik gelişmesi ise sahadaki skorun yanı sıra Mason Greenwood’un gördüğü sarı kart oldu. DHA kaynaklı bilgilere göre, İngiliz yıldız mücadelenin 27. dakikasında hakem Ozan Ergün’den sarı kart gördü. Bu ceza, sezonun dördüncü sarı kartı olması sebebiyle Greenwood’un ligin 17. haftasında Fenerbahçe’nin sahasında Amed Sportif Faaliyetler ile oynayacağı maçta cezalı duruma düşmesine ve forma giyememesine yol açtı.\n\nHücum hattının en etkili isimlerinden biri olarak öne çıkan Mason Greenwood, sarı-lacivertli formayla bu sezon çıktığı karşılaşmalarda yüksek bir skor katkısı sergiliyordu. Ancak Amedspor mücadelesi öncesinde yaşanan bu ceza, teknik kadronun planlarını etkiledi. Kaynakta yer alan bilgilere göre Greenwood’un yokluğu, Emre Belözoğlu’nun Amedspor maçındaki hücum planını yeniden şekillendirmesini zorunlu kılacak bir gelişme olarak değerlendiriliyor.\n\nFenerbahçe’nin Kasımpaşa karşısında aldığı 0-0’lık beraberlik, takımın deplasman performansındaki istikrarsızlığı da bir kez daha gündeme taşıdı. Sarı-lacivertliler, son üç deplasman maçında da sahadan beraberlikle ayrıldı; Kasımpaşa ile 0-0, Başakşehir ile 2-2 ve Kocaelispor ile 2-2 berabere kalan takım, bu süreçte hemşehrilerine toplam 10 puan kaptırdı. Ayrıca Kasımpaşa ile oynanan son üç karşılaşmanın da berabere bitmesi dikkat çekti.\n\nGeride kalan 16 maçlık periyotta Fenerbahçe, 8 galibiyet, 4 beraberlik ve 4 mağlubiyet sonucunda 28 puana ulaştı ve devre arasına bu puan kaybıyla girdi. Sezon boyunca toplam 20 puan kaybeden sarı-lacivertli ekip, rakip fileleri 39 kez havalandırırken kalesinde ise yalnızca 15 gol gördü. Deplasmanda yaşanan bu puan kayıpları ve devre arasına girilirken yaşanan fikstür sonuçları takımın ligdeki genel seyrini şekillendirdi. Greenwood’un cezalı duruma gelmesi de bu dönemeçte takım açısından önemli bir eksiklik olarak kayıtlara geçti.",
+      "highlights": [
+        "Mason Kasımpaşa maçında 27. dakikada sarı kart gördü.",
+        "Sezonun dördüncü sarı kartını gören Greenwood Amedspor maçında cezalı duruma düştü.",
+        "Fenerbahçe Kasımpaşa ile 0-0 berabere kalarak devre arasına puan kaybıyla girdi."
+      ],
+      "externalUrl": "https://www.cnnturk.com/spor/futbol/kanaryanin-en-buyuk-silahi-cezali-greenwood-amedsporda-forma-giyemeyecek-3509235",
+      "publishedAt": "2026-12-19T11:05:39.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/teknoloji/fiziksel-sim-yuvasi-tamamen-kalkabilir-3509236",
+      "headline": "Fiziksel SIM yuvası tamamen kalkabilir",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263a9e9d0a5877d1f78bd7.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/fiziksel-sim-yuvasi-tamamen-kalkabilir-3509236"
+      },
+      "timeAgo": "3 dk önce",
+      "body": "Fiziksel SIM yuvası tamamen kalkabilir Paylaş Günün Önemli Haberleri Fiziksel SIM yuvası tamamen kalkabilir 19.12.2026 - 11:04 Son Güncelleme 19.12.2026 - 11:04 Kaynak Donanım Günlüğü Paylaş Önümüzdeki yıl iPhone’un 20. yıl dönümünü kutlamaya hazırlanan Apple’ın, bu özel kilometre taşı için dört yeni üst segment model üzerinde çalıştığı bir süredir teknoloji gündemini meşgul ediyor. Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Google’da tercih edilen kaynak olarak ekleyin Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Reklam Reklam Reklam Reklam Tedarik zincirinden gelen son sızıntılar ise şirketin bağlantı mimarisinde köklü bir değişikliğe giderek serinin tamamında fiziksel SIM kart…",
+      "highlights": [],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/fiziksel-sim-yuvasi-tamamen-kalkabilir-3509236",
+      "publishedAt": "2026-12-19T11:04:54.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.cnnturk.com/teknoloji/yapay-zeka-ozelliklerini-erteledi-3509234",
+      "headline": "Apple, Apple Watch modelleri için duyurduğu yapay zekâ özelliklerini erteledi",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b263a4b9d0a5877d1f78bd1.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/teknoloji/yapay-zeka-ozelliklerini-erteledi-3509234"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Apple, yeni nesil akıllı saatleri Apple Watch Series 12 ve Apple Watch Ultra 4 modelleri için planlanan Siri Recap ve Live Rewind yapay zekâ özelliklerinin genel kullanıma sunulma takviminde ertelemeye gitti. Ses Zekâsı paketi içerisinde yer alan bu yeniliklerin, Kasım ayı başında yayınlanan ilk watchOS 27.3 geliştirici betasıyla test edilmeye başlandığı ve kararlı watchOS 27.3 güncellemesiyle birlikte tüm kullanıcılara ulaştırılmasının beklendiği bildirildi. Ancak şirket, yayınladığı son güncel sürümde bu özellikleri kapsam dışında bırakmayı tercih etti.\n\nResmî açıklamalara göre söz konusu özelliklerin ertelenme gerekçesi, müşteri ile teknoloji topluluğundan gelen geri bildirimleri değerlendirmek ve araçları daha rafine bir yapıya kavuşturmak olarak açıklandı. Kararlı watchOS 27.3 yazılım güncellemesi kullanıcılarla buluşmasına rağmen, Siri Recap ve Live Rewind şimdilik yalnızca geliştirici ve herkese açık beta programlarına kayıtlı kullanıcılar tarafından denenmeye devam edecek. Apple, bu iki yapay zekâ özelliğinin nihai genel sürümünün hangi tarihte yayınlanacağına dair henüz resmi bir takvim paylaşmadı.\n\nSiri Recap ve Live Rewind özelliklerinin işleyişine dair teknik detaylar da kaynakta yer alıyor. Live Rewind, Digital Crown tuşuna iki kez art arda basıldığında, son 15 saniye içinde sarf edilen sözleri akıllı saatin ekranında metin tabanlı bir özet şeklinde gösteriyor. Siri Recap ise gün içerisinde gerçekleşen konuşmaları takip ederek notlar tutuyor ve her bir diyalog için Siri uygulaması içinde başlık, kısa özet ile anahtar noktalar üretiyor. Tamamen kullanıcı onayına bağlı çalışan bu fonksiyonlar, Apple'ın gizlilik mimarisi gereği S11 yongasında bulunan Secure Exclave donanım birimine ihtiyaç duyuyor; bu nedenle yalnızca Apple Watch Series 12 ve Apple Watch Ultra 4 cihazlarında çalışabiliyor.\n\nİlk olarak bu yıl içerisinde çıkarılması hedeflenen özellikler, duyuruldukları günden bu yana saatleri sürekli dinleme yapan bir cihaza dönüştürdüğü ve çevredeki kişilerin durumdan haberdar olup onay veremediği yönünde tartışmaları beraberinde getirdi. 404 Media tarafından yürütülen testlerde, Siri Recap özelliğinin kafedeki yabancıların sohbetlerini ve hatta yan odada gerçekleştirilen telefon görüşmelerinin belirli kısımlarını yakalayıp özetleyebildiği tespit edildi. Live Rewind etkinleştirildiğinde sesli uyarı ve ekran mikrofon göstergesi sunarken, Siri Recap çevredeki insanlara ortamın dinlendiğine dair herhangi bir görsel ya da işitsel işaret vermiyor.\n\nApple, bu araçların ham ses kaydı oluşturmadığını savunarak kullanıcılara bulundukları yerin yerel yasalarına uymaları çağrısında bulundu. Buna karşın, pek çok ABD eyaletinde ve farklı ülkelerde bir konuşmanın kaydedilebilmesi için diyaloğa katılan tüm tarafların açık rızasının aranması hukuki süreçleri tetikledi. New Hampshire Adalet Bakanlığı'nın söz konusu özellikleri incelemeye aldığı ve konuyla ilgili doğrudan Apple ile temasa geçtiği aktarıldı.\n\nGizlilik tartışmalarının yanı sıra özelliklerin teknik açıdan da henüz tamamlanmadığı gözlendi. The Verge tarafından yapılan incelemeler, Siri Recap'in telefondan oynatılan TikTok videolarındaki yayın seslerini gerçek sohbetler sanarak özetlemeye çalıştığını ortaya koydu. Ayrıca Live Rewind özelliğinin sesli uyarısının ve ekran animasyonunun gürültülü ortamlarda kolayca gözden kaçabildiği saptandı. Apple'ın bu teknik ve yasal engellerin ardından genel sürüm için yeni bir tarih vermediği yinelendi.",
+      "highlights": [
+        "Apple, Apple Watch Series 12 ve Ultra 4 için planlanan Siri Recap ve Live Rewind özelliklerini erteledi.",
+        "Özelliklerin çevredeki kişilerin rızası olmadan sesleri kaydetmesi ve gizlilik tartışmaları hukuki incelemelere yol açtı.",
+        "Siri Recap ve Live Rewind şimdilik yalnızca geliştirici ve herkese açık beta sürümlerinde test edilmeye devam ediyor."
+      ],
+      "externalUrl": "https://www.cnnturk.com/teknoloji/yapay-zeka-ozelliklerini-erteledi-3509234",
+      "publishedAt": "2026-12-19T11:03:29.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/hyundai-suruculerin-sevmedigi-ozelligi-elantra-dan-kaldiriyor--214420",
+      "headline": "Hyundai sürücülerin şikayet ettiği özelliği bazı otomobillerinden kaldırıyor",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214420/1200x675hyundai-suruculerin-sevmedigi-ozelligi-elantra-dan-kaldiriyor.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/hyundai-suruculerin-sevmedigi-ozelligi-elantra-dan-kaldiriyor--214420"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Otomobil dünyasında uzun yıllardır tartışma konusu olan ve sürücüler tarafından sıklıkla rahatsız edici bulunan start-stop teknolojisi, bazı yeni araçlarda yer almamaya başlıyor. Güney Kore merkezli otomobil devi Hyundai, ABD pazarında satışa sunacağı bazı yeni araçlarında bu popüler olmayan sistemi kullanmama kararı aldığını duyurdu. Trafik ışıklarında veya dur-kalk trafiğinde motorun kendiliğinden durup kısa süre sonra tekrar çalışması, birçok sürücü için konforsuz bir deneyim yaratıyordu. Hatta pek çok otomobil sahibi, aracı çalıştırır çalıştırmaz ilk iş olarak bu özelliği devre dışı bırakan düğmeye basmayı alışkanlık haline getirmişti. Yakın gelecekte ise bazı otomobil alıcıları bu düğmeyle uğraşmak zorunda kalmayacak.\n\nAlman otomobil dergisi Auto Motor und Sport tarafından aktarılan bilgilere göre, Hyundai markası ABD pazarında yer alacak 2027 model Elantra serisinin SEL Sport ve Limited donanım paketlerinde start-stop sistemini tamamen iptal edecek. 2.0 litrelik benzinli motor seçeneğiyle tercih edilebilen bu özel versiyonlarda, araç durduğu an motoru otomatik olarak durduran mekanizma artık tüketicilere sunulmayacak. Sürücülerin bu özelliğin sarsıntısından ve kapanma anındaki rahatsızlıktan şikayet etmesine rağmen, Hyundai'nin bu adımı atmasındaki temel motivasyon kullanıcı memnuniyetsizliği olmadı.\n\nAlınan bu stratejik kararın arkasındaki en temel etkenin çevre düzenlemelerinde yaşanan değişimler olduğu belirtiliyor. ABD Çevre Koruma Ajansı (EPA), Şubat 2026 tarihi itibarıyla otomobil üreticilerinin araçlarına bu teknolojiyi entegre etmeleri karşılığında sunduğu emisyon kredisi teşviklerini sonlandırdı. Devlet teşviklerinin ve sağlanan avantajların ortadan kalkmasıyla birlikte, üreticiler açısından start-stop sistemini araçlarda zorunlu kılmanın ekonomik ve stratejik cazibesi de büyük ölçüde kaybolmuş oldu.\n\nSürücülerin günlük kullanımda yaşadıkları sarsıntı ve konforsuzluk şikayetlerine karşın, bağımsız test kuruluşları ve araştırma merkezleri söz konusu sistemin yakıt tasarrufu potansiyeline her zaman dikkat çekmişti. ABD'de faaliyet gösteren Oak Ridge Ulusal Laboratuvarı uzmanlarının gerçekleştirdiği testler ile Alman otomobil kulübü ADAC tarafından yapılan ölçümler, özellikle yoğun şehir içi trafiğinde start-stop sisteminin yakıt tüketimini yüzde 15 oranına varan miktarlarda azaltabildiğini kanıtlamıştı. Bununla birlikte, yeni nesil marş jeneratörleri teknolojisi, ilk dönemdeki sistemlere kıyasla motorun çok daha hızlı ve minimum sarsıntıyla yeniden çalışmasını mümkün kılmaktaydı.\n\nHyundai tarafından atılan bu adım şu an için yalnızca ABD pazarındaki belirli model ve donanımlarla sınırlı tutuluyor. Şirketin Avrupa bölgesinde tüketiciye sunduğu otomobil modellerinden de start-stop teknolojisini kaldıracağına dair resmi ve net bir açıklama henüz yapılmış değil. Buna karşın, benzer bir uygulamanın gelecekte Avrupa pazarında da hayata geçirilmesi durumunda, bu durumun start-stop sisteminden hoşlanmayan ve sürekli kapatmak zorunda kalan çok sayıda Avrupalı sürücüyü memnun edeceği tahmin ediliyor. Otomobil pazarındaki bu değişimin diğer üreticiler tarafından nasıl takip edileceği ise ilerleyen dönemde netleşecek.",
+      "highlights": [
+        "Hyundai, start-stop özelliğini ABD'deki bazı modellerinden kaldırma kararı aldı.",
+        "Kararın arkasındaki temel nedenin, ABD Çevre Koruma Ajansı'nın emisyon kredisi teşviklerini kaldırması olduğu belirtildi.",
+        "İlk uygulama 2027 model Elantra'nın SEL Sport ve Limited donanım paketlerinde görülecek."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/hyundai-suruculerin-sevmedigi-ozelligi-elantra-dan-kaldiriyor--214420",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.diken.com.tr/insanlik-40-yil-oncesine-gore-yuzde-15-daha-hizli-yuruyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=insanlik-40-yil-oncesine-gore-yuzde-15-daha-hizli-yuruyor",
+      "headline": "40 yıl öncesine göre yüzde 15 daha hızlı yürüyoruz",
+      "source": "Diken",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
+      "imageUrl": "https://images.unsplash.com/photo-1506751470038-e579eb91f580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8ZmFzdCUyMHdhbGtpbmclMjBjaXR5fGVufDF8MHx8fDE3OTc2NzgzNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Arturo Kast",
+        "photographerUrl": "https://unsplash.com/@01kast",
+        "unsplashUrl": "https://unsplash.com/photos/man-in-dress-suit-outfit-walking-in-front-of-building-tPE60iK97qw"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Günümüz insanlarının geçmiş dönemlere kıyasla daha hızlı yürüdüğü yönündeki tespitler, yapılan araştırmalarla desteklenmektedir. Yapılan incelemeler, insanlığın 40 yıl öncesine kıyasla yaklaşık yüzde 15 oranında daha hızlı hareket ettiğini ortaya koymaktadır. Bu durumun arkasındaki nedenler ve değişim süreci, çeşitli akademik çalışmaların konusu olmuştur.\n\nBBC'nin aktardığı bilgilere göre, ABD'deki Massachusetts Teknoloji Enstitüsü (MIT) tarafından yürütülen bir araştırma bu hızlanma eğilimini doğrulamaktadır. Prof. Dr. Carlo Ratti ve meslektaşları, Boston, Philadelphia ve New York şehirlerinde 30 yıllık bir zaman farkıyla kaydedilen yaya video kayıtlarını incelemiştir.\n\nElde edilen verilere göre, 1980'li yıllarda yayalar 1 kilometrelik mesafeyi ortalama 13 dakika 20 saniyede kat ediyordu. 2010 yılına gelindiğinde ise bu sürenin 11 dakika 49 saniyeye gerilediği tespit edilmiştir. Bu veri, insanların geçmişe kıyasla yürüyüş hızını yüzde 15 oranında artırdığını göstermektedir.\n\nHızlı yürüme eğiliminin nedenleri arasında teknolojinin rolü de sorgulanmıştır. 2000'li yıllardan bu yana sosyal yaşamın büyük ölçüde telefonlar üzerinden yürütülmesi, adımların hızının beynin hızına yetişmeye çalışması ihtimalini akıllara getirmektedir. Ancak araştırmacılar, 2010 yılında bile cep telefonlarının bugünkü kadar yaygın olmadığını belirtmektedir.\n\nO dönemde ABD'li yetişkinlerin yaklaşık yüzde 80'inin cep telefonuna sahip olduğu, fakat akıllı telefon kullanım oranının yüzde 40'ın altında kaldığı ifade edilmiştir. Dahası, araştırmacıların yapay zeka kullanarak yaptığı tespitler, incelenen dört bölgenin tamamında yayaların yüzde 10'undan azının telefon kullandığını göstermiştir. Bu nedenle, yürüme hızındaki artışı yalnızca telefonlarla açıklamanın mümkün olmadığı vurgulanmaktadır.\n\nYürüme hızındaki artışın arkasındaki olası etkenlerden biri de nüfus artışı olarak değerlendirilmektedir. Psikologların 1970'lerde öne sürdüğü bir kurama göre, kalabalık sokakların bunaltıcılığı insanları daha hızlı hareket etmeye itmektedir. Ayrıca sokaklarda oyalanmanın azalmasında, her köşede kafe gibi kapalı alanların kurulmasının da payı olabileceği düşünülmektedir.\n\nABD'deki söz konusu çalışma yalnızca üç kenti kapsasa da, Psikolog Richard Wiseman ile British Council'ın gerçekleştirdiği başka bir araştırma da benzer sonuçlara ulaşmıştır. Dünya genelindeki kentlerde insanların 2006 yılında, 1990'lara kıyasla yaklaşık yüzde 10 daha hızlı yürüdüğü saptanmıştır.\n\nBu kapsamda Londra, New York, Tokyo ve Wellington kentlerindeki yayaların 18 metrelik mesafeyi 12 ile 13 saniye arasında yürüdüğü belirlenmiştir. Bu bulgular, 2010 yılındaki ABD araştırma sonuçlarıyla büyük ölçüde örtüşmektedir. Araştırmacılar, bu hızlanma eğiliminin mantıken bir sınırı olması gerektiğini, aksi takdirde insanların bir süre sonra yürümeyi bırakıp koşmaya başlayabileceğini belirtmektedir. Hızlı yürümenin psikolojisi ve toplumsal etkileri üzerine yapılan bu analizler, modern şehir yaşamının insan hareketliliği üzerindeki dönüştürücü etkisini gözler önüne sermektedir.",
+      "highlights": [
+        "İnsanlar 40 yıl öncesine göre yüzde 15 daha fazla hızla yürüyor.",
+        "MIT araştırması Boston, Philadelphia ve New York'taki yaya hızlarını karşılaştırdı.",
+        "Hızlanmanın tek nedeni cep telefonları değil; nüfus artışı ve kalabalıklar da etkili."
+      ],
+      "externalUrl": "https://www.diken.com.tr/insanlik-40-yil-oncesine-gore-yuzde-15-daha-hizli-yuruyor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=insanlik-40-yil-oncesine-gore-yuzde-15-daha-hizli-yuruyor",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/330-gram-altini-bulan-calisani-hem-sahibi-hem-patronu-odullendirdi-7724996",
+      "headline": "Diyarbakır'da halı yıkama fabrikasında bulunan 330 gram altın sahibine teslim edildi",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2662cf593a0c3b3e495803.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/330-gram-altini-bulan-calisani-hem-sahibi-hem-patronu-odullendirdi-7724996"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Diyarbakır Organize Sanayi Bölgesi'nde faaliyet gösteren bir halı yıkama firmasında çalışan bir personel, yıkama işlemleri sırasında önemli bir olayla karşılaştı. İş yerinde yıkanmak üzere getirilen halıların kontrolü yapıldığı esnada, halılardan birinin içinden bir altın kesesi yere düştü. Durumu fark eden duyarlı personel, keseyi vakit kaybetmeden müdür odasına götürdü.\n\nPersonel, bulduğu altın kesesini firma müdürüne ve firma sahibi Hüseyin Kızılay'a teslim ederek durumu detaylı bir şekilde anlattı. Bunun üzerine firma yetkilileri, altın dolu kesenin hangi müşteriye ait halıdan çıktığını tespit etmek için çalışma başlattı. O gün firmaya halı getiren müşterilerin listesi çıkarılarak telefonla aranmaya başlandı.\n\nGerçekleştirilen telefon görüşmeleri sonucunda, dördüncü aramada altınların sahibine ulaşıldı. Altınların sahibinin H.A. olduğu belirlenerek kendisi firmaya davet edildi. Yaklaşık yirmi dakikalık bir sürenin ardından firmaya gelen H.A., içinde 330 gram altın bulunan kesesini teslim aldı.\n\nOlayın ardından açıklamalarda bulunan firma sahibi Hüseyin Kızılay, yıllardır babası ve ağabeyiyle birlikte halı yıkama sektöründe faaliyet gösterdiklerini belirtti. Müşteri memnuniyetine büyük önem verdiklerini ifade eden Kızılay, firmalarına gelen her halıyı titizlikle incelediklerini ve gerekli kontrollerden geçirdikten sonra yıkama sürecine aldıklarını kaydetti.\n\nOlayın gerçekleştiği 17 Aralık tarihinde firmaya getirilen halılardan birinin içinden altın kesesinin düştüğünü aktaran Hüseyin Kızılay, sürecin detaylarını paylaştı. Personelin halıları makineden geçirdiği sırada kesenin yere düştüğünü, çalışanın da yeri süpürürken ya da kontrol ederken gördüğü keseyi müdüriyete getirdiğini söyledi.\n\nKızılay, kesenin müdüriyete getirilmesinin ardından kendisini ve tüm personelin odaya çağrıldığını, keseden çıkan altınlara şahit olduklarını ifade etti. Altınların hangi halıdan düştüğünü ilk başta bilmedikleri için o gün halı teslim alan bütün müşterileri tek tek aradıklarını ve bu sayede sahibine ulaştıklarını belirtti.\n\nAltın sahibi H.A.'nın kısa süre içinde, yaklaşık 20 dakikada firmaya geldiğini dile getiren Kızılay, müşterinin büyük bir mutluluk yaşadığını, kendilerinin de bu durumdan dolayı son derece mutlu olduklarını vurguladı. Yaşanan dürüstlük örneğinin ardından altın sahibi H.A.'nın, altını bulan çalışanı parayla ödüllendirdiği belirtildi.\n\nFirma sahibi Hüseyin Kızılay ise çalışanın sergilediği bu dürüst davranıştan duyduğu memnuniyeti dile getirerek, altınları bulan personeli ödüllendiren altın sahibinin yanı sıra kendisinin de işletmedeki tüm çalışanları yemeğe götürdüğünü kaydetti. Kızılay açıklamasını, \"Personelimizden Allah razı olsun\" sözleriyle tamamladı.",
+      "highlights": [
+        "Diyarbakır'da halı yıkama firmasında çalışan personel, halının içinden çıkan 330 gram altın kesesini müdüre teslim etti.",
+        "Firma yetkilileri o gün halı getiren müşterileri arayarak dördüncü aramada altınların sahibi H.A.'ya ulaştı.",
+        "Altın sahibi çalışanı parayla ödüllendirirken, firma sahibi Hüseyin Kızılay da tüm çalışanları yemeğe götürdü."
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/330-gram-altini-bulan-calisani-hem-sahibi-hem-patronu-odullendirdi-7724996",
+      "publishedAt": "2026-12-19T10:59:46.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://shiftdelete.net/chatgpt-skydive-windows",
+      "headline": "ChatGPT Skydive Windows'a geldi",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/19/chatgpt-skydive-windows-kapak-1912.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/chatgpt-skydive-windows"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Bilgisayarı sesle ya da yazıyla yönetme imkanı sunan Skydive uygulaması, Mac platformunun ardından Windows kullanıcılarının hizmetine sunuldu. Yeni sürümle birlikte Windows kullanıcıları da uygulamaya erişim sağlamaya başladı. Yapılan açıklamaya göre, Türkiye'deki Plus aboneleri bu özelliği yılbaşı kampanyası kapsamında haftada 1 saat süreyle ücretsiz olarak deneyebilme imkanına sahip oluyor.",
+      "highlights": [
+        "Skydive Windows uygulaması kullanıcıların erişimine açıldı",
+        "Türkiye'deki Plus aboneleri yılbaşı kampanyasıyla haftada 1 saat ücretsiz deneyebiliyor"
+      ],
+      "externalUrl": "https://shiftdelete.net/chatgpt-skydive-windows",
+      "publishedAt": "2026-12-19T10:58:29.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/tekirdagda-zincirleme-kaza-5-kisi-yaralandi-7724998",
+      "headline": "Tekirdağ'da zincirleme kaza: 5 kişi yaralandı",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2663191f0ca03add04ac31.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/tekirdagda-zincirleme-kaza-5-kisi-yaralandi-7724998"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Tekirdağ'da Otoban Bulvarı üzerinde bir kamyon, bir minibüs ve iki otomobilin karıştığı zincirleme bir trafik kazası meydana geldi. Çarpışmanın şiddetiyle kazaya karışan otomobillerden biri orta refüje çıktı. Kazayı görenlerin durumu bildirmesi üzerine olay yerine hızla polis, sağlık ve itfaiye ekipleri sevk edildi. Yaşanan bu kazada yaralanan toplam 5 kişi, sağlık ekiplerinin olay yerindeki ilk müdahalelerinin ardından ambulanslarla Çerkezköy Devlet Hastanesi'ne kaldırılarak tedavi altına alındı. Kaza nedeniyle bir süre trafiğe kapanan yol, kazaya karışan araçların olay yerinden kaldırılmasının ardından yeniden ulaşıma açıldı.",
+      "highlights": [
+        "Otoban Bulvarı'nda kamyon, minibüs ve iki otomobil çarpıştı",
+        "Kazada yaralanan 5 kişi Çerkezköy Devlet Hastanesi'ne kaldırıldı",
+        "Yol araçların kaldırılmasıyla yeniden ulaşıma açıldı"
+      ],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/tekirdagda-zincirleme-kaza-5-kisi-yaralandi-7724998",
+      "publishedAt": "2026-12-19T10:58:07.000Z",
+      "category": "Sağlık",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/ekonomi/bakan-kacir-duyurdu-250-milyon-dolarlik-bir-finansman-anlasmasi-imzaladik-3509233",
       "headline": "Bakan Kacır duyurdu: 250 milyon dolarlık bir finansman anlaşması imzaladık",
@@ -22,6 +281,101 @@
       "externalUrl": "https://www.cnnturk.com/ekonomi/bakan-kacir-duyurdu-250-milyon-dolarlik-bir-finansman-anlasmasi-imzaladik-3509233",
       "publishedAt": "2026-12-19T10:57:50.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/spor/foto/serdal-adali-dan-flas-aciklamalar-hakem-kararlari-sampiyonluk-transfer-3936235",
+      "headline": "Serdal Adalı'dan Divan Kurulu'nda flaş açıklamalar",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/19/ver1797677760/3936235/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/spor/foto/serdal-adali-dan-flas-aciklamalar-hakem-kararlari-sampiyonluk-transfer-3936235"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Beşiktaş'ta Başkan Serdal Adalı, siyah-beyazlı kulübün 2026 Yılı 3. Olağan Divan Kurulu Toplantısı’nda açıklamalarda bulundu. Adalı, toplantı kapsamında şampiyonluk yarışından kulübün mali durumuna, hakem kararlarından transfer çalışmalarına kadar birçok konu hakkında önemli ifadeler kullandı.\n\nFutbol takımının uzun süredir devam eden kötü performansının göreve gelmeden önce en büyük sorun olduğunu belirten Adalı, kadro için 1,5 yıllık süre istediklerini hatırlattı. Kadronun bugün Beşiktaşlıları mutlu eden bir durumda olduğunu ifade eden Adalı, hedeflerine ulaşmak için son maça kadar bir futbol takımı ile geldiklerini ve sezon sonunda takımın daha iyi olacağına inancının tam olduğunu kaydetti. Adalı, kadro kalitesi ve oyun açısından önemli bir duruma geldiklerini, son 10 sezonun en fazla puan toplayan, en fazla gol atan, Avrupa'da en çok puanı alan ve kadrosunda dünya yıldızları barındıran bir noktada bulunduklarını dile getirdi.\n\nÜlkenin en iyi futbolunu oynayan, seyir zevki en yüksek takımı olduklarını savunan Adalı, hakem hataları olmasa ligin en tepesinde olabileceklerini belirtti. Takımın son haftaya kadar savaşacağını vurgulayan Beşiktaş Başkanı, Avrupa'da ilk 8 hedefinin devam ettiğini, Batum'da oynadıkları maçta Gürcistan emniyeti ile uğraştıklarını söyledi. Filistin sokaklarında Beşiktaş'ın sevinç resimlerinin olmasının en büyük galibiyet olduğunu ifade eden Adalı, Türkiye'yi kenetlemenin Beşiktaş'a nasip olduğunu kaydetti. Adalı, cefakar taraftara, desteklerini hissettiren rakiplere ve başta Cumhurbaşkanı Recep Tayyip Erdoğan olmak üzere tüm devlet erkanına teşekkür etti.\n\nTransfer haberlerinin şimdiden çıkmaya başladığını ve insanların ayrılık maddelerinden medet umar hale geldiğini belirten Adalı, camiaya seslenerek hayal ettikleri Beşiktaş için adım adım ilerlediklerini ve bu hedefe ulaşana kadar hiçbir oyuncu ile yollarını ayırmayacaklarını ifade etti. Mevcut kadroyu güçlendirmenin planlarını yaptıklarını belirten Adalı, teknik direktörün ve ekibinin istediği transferleri yaparak sezonun ikinci yarısına çok güçlü gireceklerini aktardı.\n\nBonservis eleştirilerine de değinen Adalı, Dusan Vlahovic'in bonservissiz geldiğini, Premier Lig şampiyonu Arsenal'dan Leandro Trossard'ı 18 milyon euroya kadroya kattıklarını, kendi bölgesinin en iyilerinden Orkun Kökçü'yü ve Almanya Milli Takımı'nın kalecisini transfer ettiklerini belirtti. Kendisinin de para vermemek isteyeceğini ancak bunun bu şekilde yür inmediğini söyleyen Adalı, rakiplerin tek bir oyuncu için verdiği bonservisi kendilerinin yaz döneminde harcadıklarını, onların ödediği maaşların çok daha makulüyle yarışarak rakiplerinin önüne geçeceklerini ifade etti. Ayrıca futbolda olduğu gibi basketbolda da transferler olacağını, sakatlık sorunları yaşadıklarını ancak takımın daha iyi bir performans göstereceğine emin olduğunu belirtti.\n\nKulübün mali durumu hakkında da bilgi veren Adalı, 128 milyon dolar olan banka borçlarını 53 milyon dolara indirdiklerini, Dikilitaş'tan gelecek geliri bu borçlara bağladıklarını açıkladı. Borcu 5 yıla yayarak ödenebilir hale getirdiklerini ve Beşiktaş'ı faiz yükünden kurtardıklarını belirten Adalı, göreve geldiklerinden bu yana 500 milyon dolar seviyesinde ödeme yaptıklarını ve gecikme ya da aksama yaşanmadığını vurguladı.\n\nGeçmiş döneme ilişkin hukuki süreçlere değinen Adalı, Hasan Arat, Kaan Şakul ve diğer isimlere dava açmadıklarını belirterek Hüseyin Yücel'e teşekkür edilmesini istedi. Beşiktaş'ın bir zararı olup olmadığı yönünde inceleme yaptırdıklarını, kimseyi dava etmediklerini ancak bazı konularda inceleme yapılması için şikayette bulunduklarını ifade etti. Hasan Arat ile ilgili üç konudan şikayette bulunulduğunu belirten Adalı; bunların Samet Aybaba'nın basın toplantısı sonrası bir vatandaşın Cimer'e yaptığı şikayet sonucu savcılığın açtığı kamu davası, stat ışıklandırması ve membran çatı işiyle ilgili denetim kurulu raporu üzerine başlatılan ve bilirkişinin abartı bulmadığı inceleme ile kulüp veri tabanından ve PDF'lerden bilgilerin silinmesi iddiaları üzerine siber suçların yürüttüğü incelemeler olduğunu kaydetti.\n\nDikilitaş Projesi'nde her şeyin hazır olduğunu ve bir iki pürüz kaldığını belirten Adalı, Emlak Konut'un projenin her aşamasıyla ilgilendiğini ifade etti. Bu pürüzlerin çözüldükten sonra yıkım işlemine başlanacağını, satış ofislerinin kurulacağını ve temel atma töreninin yapılacağını belirten Adalı, proje bitince kasaya 8,5 milyar TL gireceğini, 2,1 milyar TL'nin halihazırda alındığını ve bu proje kapsamında Sancaktepe Tesisleri'nin kazandırılarak 16 Mayıs 2026'dan itibaren faaliyete geçtiğini bildirdi.\n\nKulübe önemli sponsorluklar kazandırdıklarını ve yaklaşık 6 milyar TL gelir getirdiklerini belirten Adalı, forma satışlarının artarak 200 binin üzerine çıktığını, gelirlerin 1,6 milyar TL'ye çıkarıldığını ve Kartal Yuvası gelirlerinin artırıldığını söyledi. MHK içindeki hassas konulara dikkat çektiklerini ve Beşiktaş'ın menfaatlerini göz etme konusunda önemli bir mücadele sergilediklerini belirten Adalı, camianın desteğiyle Beşiktaş'ın yükselme devrinin başladığını vurguladı.",
+      "highlights": [
+        "Göreve gelmeden önceki en büyük sorunun uzun süredir devam eden kötü performans olduğunu belirten Başkan Adalı, kadro kalitesi ve oyun açısından önemli bir duruma geldiklerini ifade etti.",
+        "Hakem hataları olmasa ligin en tepesinde olabileceklerini savunan Adalı, kulübün banka borçlarını 128 milyon dolardan 53 milyon dolara indirdiklerini açıkladı.",
+        "Dikilitaş Projesi tamamlandığında kasaya 8,5 milyar TL gireceğini belirten Adalı, 200 binin üzerinde forma sattıklarını ve kulübe önemli sponsorluklar kazandırdıklarını kaydetti."
+      ],
+      "externalUrl": "https://www.haberturk.com/spor/foto/serdal-adali-dan-flas-aciklamalar-hakem-kararlari-sampiyonluk-transfer-3936235",
+      "publishedAt": "2026-12-19T10:55:59.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/turkiye/e-doktor-sistemiyle-48-bin-100-hukumlu-ve-tutuklu-uzaktan-muayene-edildi-967165.html",
+      "headline": "EDoktor sistemiyle 48 bin 100 hükümlü ve tutuklu uzaktan muayene edildi",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/e-doktor-2512013.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/turkiye/e-doktor-sistemiyle-48-bin-100-hukumlu-ve-tutuklu-uzaktan-muayene-edildi-967165.html"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Adalet Bakanı Akın Gürlek, Sağlık Bakanlığı ile işbirliği içerisinde hayata geçirilen E-Doktor sistemi hakkında açıklamalarda bulundu. Bakan Gürlek, söz konusu sistem aracılığıyla bugüne kadar toplam 48 bin 100 hükümlü ve tutuklunun uzaktan muayenesinin gerçekleştirildiğini bildirdi. Yapılan açıklamada sistemin işleyişine ve sonraki aşamalara dair başka bir ayrıntıya yer verilmedi.",
+      "highlights": [
+        "Adalet Bakanı Akın Gürlek, E-Doktor sisteminin Sağlık Bakanlığı ile işbirliği içinde hayata geçirildiğini belirtti.",
+        "Sistemle bugüne kadar 48 bin 100 hükümlü ve tutuklunun uzaktan muayenesi gerçekleştirildi."
+      ],
+      "externalUrl": "https://www.trthaber.com/haber/turkiye/e-doktor-sistemiyle-48-bin-100-hukumlu-ve-tutuklu-uzaktan-muayene-edildi-967165.html",
+      "publishedAt": "2026-12-19T10:55:00.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548",
+      "headline": "ABD, İsrail'e Yaklaşık 7 Milyar Dolarlık Silah Satışı İçin Kongre'yi Bilgilendirdi",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_1fc97863e154e60b468938526f29eca1.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548"
+      },
+      "timeAgo": "13 dk önce",
+      "body": "Amerika Birleşik Devletleri'nin, İsrail'e yönelik yaklaşık 7 milyar dolar tutarındaki saldırı silahları satış teklifini ilerletmek amacıyla harekete geçtiği bildirildi. Önerilen bu satışa ilişkin olarak Kongre'nin resmi olarak bilgilendirildiği vurgulandı. Gerçekleştirilen bu hamlenin, bazı Demokrat Kongre üyelerinin söz konusu silahsızlanma veya satış teklifine yönelttiği itirazlara rağmen yapıldığı ifade edildi.",
+      "highlights": [
+        "ABD, İsrail'e yaklaşık 7 milyar dolarlık saldırı silahı satışını ilerletiyor.",
+        "Önerilen satış teklifiyle ilgili olarak Kongre'ye bilgilendirme yapıldı.",
+        "Satış adımı, Demokrat Kongre üyelerinin itirazlarına rağmen atıldı."
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/abdnin-israile-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongreye-bildirdigi-belirtildi/4164548",
+      "publishedAt": "2026-12-19T10:54:45.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/yikanmak-uzere-firmaya-gonderilen-halinin-icindeki-330-gram-altini-bulan-calisan-odullendirildi/4164546",
+      "headline": "Yıkanmak Üzere Firmaya Gönderilen Halının İçinde 330 Gram Altın Bulan Çalışan Ödüllendirildi",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_eebc96887d89f1c3ae6b0091f5f871da.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/yikanmak-uzere-firmaya-gonderilen-halinin-icindeki-330-gram-altini-bulan-calisan-odullendirildi/4164546"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "Diyarbakır'da meydana gelen olayda, yıkanmak amacıyla bir halı yıkama firmasına gönderilen halının içerisinden 330 gram altın çıktı. Halıyı inceleyen ve temizlik işlemi öncesinde içinde bulunan değerli madeni fark eden firma çalışanı, dürüst davranarak durumu yetkililere ve halının sahibine bildirdi.\n\nKaynaktan edinilen bilgilere göre, halıyı firmaya gönderen sahibi, çalışanın gösterdiği bu dürüstlük karşısında duyduğu memnuniyeti belirterek çalışanı ödüllendirdi. 330 gram altının eksiksiz bir şekilde sahibine teslim edilmesi, olayda herhangi bir mağduriyetin yaşanmasının önüne geçti.",
+      "highlights": [
+        "Diyarbakır'da yıkanmak üzere firmaya gönderilen halının içinden 330 gram altın çıktı",
+        "Altını bulan firma çalışanı dürüst davranarak durumu bildirdi",
+        "Çalışan, halının sahibi tarafından ödüllendirildi"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/yikanmak-uzere-firmaya-gonderilen-halinin-icindeki-330-gram-altini-bulan-calisan-odullendirildi/4164546",
+      "publishedAt": "2026-12-19T10:54:03.000Z",
+      "category": "Gündem",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -282,6 +636,30 @@
       "externalUrl": "https://www.haberturk.com/gundem/son-dakika-haberi-circir-fabrikasinda-kadin-iscinin-trajik-olumu-urfa-haberleri-3936237",
       "publishedAt": "2026-12-19T10:35:51.000Z",
       "category": "Sağlık",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+      "headline": "İsrail'in Gazze'nin Merkezine Düzenlediği Hava Saldırısında Anne ve Genç Kızı Yaşamını Yitirdi",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1716299733862-7c3df22446c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8R2F6YSUyMGNvbmZsaWN0JTIwd2ludGVyfGVufDF8MHx8fDE3OTc2NzgzNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Emad El Byed",
+        "photographerUrl": "https://unsplash.com/@emad_el_bayed",
+        "unsplashUrl": "https://unsplash.com/photos/a-white-bus-parked-next-to-a-blue-and-white-sign-ifmg9WJakBA"
+      },
+      "timeAgo": "31 dk önce",
+      "body": "İsrail'in Gazze'nin merkezine yönelik gerçekleştirdiği hava saldırısı sonucunda bir anne ve genç kızının hayatını kaybettiği bildirildi. Bu acı olay, bölgedeki sivillerin yaşadığı derin insani krizin ortasında meydana geldi.\n\nGazze halkı, İsrail'in getirdiği kısıtlamalar ve kış soğuklarıyla aynı anda mücadele etmek zorunda kalıyor. Bölgedeki zorlu hava koşulları ve kısıtlamalar, günlük yaşamı daha da imkansız hale getiriyor.\n\nYaşanan bu olumsuz şartlar ve kriz ortamında, çocuk ölümlerinde artış yaşandığına dikkat çekiliyor. Bölgedeki çocuklar, hem çatışmaların hem de ağır kış ve yaşam koşullarının doğrudan hedefi oluyor.\n\nBununla birlikte, abluka altındaki bölgeye giren yardım miktarının oldukça sınırlı kalması, insani durumu daha da ağırlaştırıyor. Gazze'deki halk, hayatta kalabilmek için yetersiz yardımlarla mücadele etmeye devam ediyor.",
+      "highlights": [
+        "İsrail'in Gazze'nin merkezine düzenlediği hava saldırısında bir anne ve genç kızı öldü.",
+        "Gazze halkı İsrail'in kısıtlamaları ve kış soğuğuyla mücadele ediyor.",
+        "Bölgede çocuk ölümleri artarken, içeriye giren yardım miktarı sınırlı kalıyor."
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+      "publishedAt": "2026-12-19T10:35:14.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -1126,6 +1504,36 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.dw.com/tr/tayfun-kahraman-beni-öldürmelerine-izin-vermeyin/a-80265904?maca=tur-rss-tur-all-1495-xml-mrss",
+      "headline": "Tayfun Kahraman'dan tepki: Beni öldürmelerine izin vermeyin",
+      "source": "DW Türkçe",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
+      "imageUrl": "https://images.unsplash.com/photo-1579109489311-4f1ae01fd83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8cHJpc29uJTIwY2VsbHxlbnwxfDB8fHwxNzk3Njc4NDc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Grant Durr",
+        "photographerUrl": "https://unsplash.com/@grant_durr",
+        "unsplashUrl": "https://unsplash.com/photos/white-metal-gate-PPWXd6bvRoM"
+      },
+      "timeAgo": "50 dk önce",
+      "body": "Gezi davasından Nisan 2022'den beri tutuklu bulunan Tayfun Kahraman, Anayasa Mahkemesinin hak ihlali kararına ikinci kez uyulmamasının ardından avukatları aracılığıyla sosyal medyadan bir açıklama yaptı. Kahraman mesajında, \"Beni öldürmeye çalıştığınızı biliyorum\" ifadelerini kullanarak duruma tepki gösterdi.\n\nSırf kendisinin hapiste tutulması amacıyla her seferinde yeni kurallar ve uygulamaların uydurulduğunu gördüğünü belirten Tayfun Kahraman, yetkiler olmadığı hâlde Anayasa Mahkemesi kararlarının devletin hukuki niteliğini bozacak biçimde tanınmadığını bildiğini kaydetti. Kahraman, 4,5 yıldan uzun bir süredir haksız bir şekilde esir tutulduğunu dile getirdi.\n\nAnayasa Mahkemesinin adil yargılanmadığına ve yeniden yargılanması gerektiğine dair iki kez karar verdiğini hatırlatan Kahraman, bu kararlara neden uyulmadığını sordu. Tüm Türkiye'ye ve siyasilere seslenen Kahraman, kendisine isnat edilen suçlarla ilgisinin bulunmadığının açıkça görüldüğünü, kendisiyle ilgisi olmayan eylemlerden ötürü cezaevinde olduğunu belirtti.\n\nSıradan bir vatandaş olarak tüm Türkiye'den, vicdan sahibi herkesten, tüm siyasi partilerin genel başkanlarından ve milletvekillerinden talepte bulunan Tayfun Kahraman, \"Beni öldürmelerine izin vermeyin!\" çağrısında bulundu. Diken'in aktardığına göre, tutuklu şehir plancısı Tayfun Kahraman haksız ve hukuksuz halde esir tutulduğunu vurguladı.\n\nYaşanan hukuki sürecin geçmişinde, Anayasa Mahkemesi'nin Gezi davasında \"hükümeti devirmeye teşebbüse yardım\" suçundan 18 yıl hapis cezasına mahkûm edilen Tayfun Kahraman'a ilişkin verdiği ikinci hak ihlali kararı da yerel mahkemeden dönmüştü. İstanbul 13'üncü Ağır Ceza Mahkemesi, Kahraman hakkındaki infazın devamına hükmetmişti.\n\nDaha önce verilen hak ihlali kararları da yine İstanbul 13'üncü Ağır Ceza Mahkemesi tarafından uygulanmamıştı. Anayasa Mahkemesi, bireysel başvuru ve hakkaniyete uygun yargılanma haklarının ihlal edildiğine hükmetmişti. DW ve Diken kaynaklarında yer alan bilgilere göre süreç bu şekilde gelişti.",
+      "highlights": [
+        "Tayfun Kahraman, AYM kararlarına uyulmamasına sosyal medyadan tepki gösterdi.",
+        "İstanbul 13'üncü Ağır Ceza Mahkemesi infazın devamına hükmetti.",
+        "Kahraman, \"Beni öldürmelerine izin vermeyin\" çağrısında bulundu."
+      ],
+      "externalUrl": "https://www.dw.com/tr/tayfun-kahraman-beni-öldürmelerine-izin-vermeyin/a-80265904?maca=tur-rss-tur-all-1495-xml-mrss",
+      "additionalSources": [
+        {
+          "name": "Diken",
+          "url": "https://www.diken.com.tr/tayfun-kahraman-esir-tutuluyorum-beni-oldurmelerine-izin-vermeyin/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tayfun-kahraman-esir-tutuluyorum-beni-oldurmelerine-izin-vermeyin"
+        }
+      ],
+      "publishedAt": "2026-12-19T10:18:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.dw.com/tr/tayfun-kahraman-beni-öldürmeye-çalışıyorsunuz/a-80265904?maca=tur-rss-tur-all-1495-xml-mrss",
       "headline": "Tayfun Kahraman: Beni öldürmeye çalışıyorsunuz",
       "source": "DW Türkçe",
@@ -1211,8 +1619,12 @@
       "headline": "Haftanın LGBTİ+ gündemi: 13. Yargı Paketi iddiası, tutsak aktivistlerden dayanışma çağrısı, Avrupa Yeşiller Partisi’nden yaptırım talebi…",
       "source": "Medyascope",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1561491431-71b89da6056a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8bmV3cyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk3NjA4OTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Evangeline Shaw",
+        "photographerUrl": "https://unsplash.com/@evangelineshaw",
+        "unsplashUrl": "https://unsplash.com/photos/annual-meeting-2019-ysbTWw4hrG4"
+      },
       "timeAgo": "38 dk önce",
       "body": "İSTANBUL (Medyascope, KAOS GL) – LGBTİ+’lara hapis cezası öngören düzenlemelerin 13. Yargı Paketi’ne dahil edileceği iddia edilirken cinsiyet uyum süreçlerine yönelik operasyonda 39 kişi gözaltına alındı. Türkiye, “Ailem Güvende” operasyonlarına ilişkin Birleşmiş Milletler’e savunma gönderirken Avrupa Yeşiller Partisi yaptırım çağrısında bulundu. Bu haftanın LGBTİ+ gündeminde, daha önce yargı paketlerinden çıkarılan LGBTİ+ karşıtı düzenlemelerin yeniden gündeme […] Haftanın LGBTİ+ gündemi: 13. Yargı Paketi iddiası, tutsak aktivistlerden dayanışma çağrısı, Avrupa Yeşiller Partisi’nden yaptırım talebi… Medyascope",
       "highlights": [],
@@ -1220,7 +1632,8 @@
       "publishedAt": "2026-12-19T10:10:26.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-19T11:04:27.521Z"
     },
     {
       "id": "https://www.haberturk.com/gundem/ankara-da-ilcede-operasyon-5-bin-110-litre-kacak-icki-ele-gecirildi-3936233",
@@ -2227,8 +2640,12 @@
       "headline": "AK vicdan",
       "source": "Diken",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1704616141460-beea951796df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8QUslMjB2aWNkYW58ZW58MXwwfHx8MTc5NzY3ODQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Oh Taeyeon",
+        "photographerUrl": "https://unsplash.com/@ohtaeyeon",
+        "unsplashUrl": "https://unsplash.com/photos/a-large-blue-and-yellow-sign-in-front-of-a-building-HszCKUD6W6c"
+      },
       "timeAgo": "1 sa önce",
       "body": "AK vicdan A Arda Ekşigil 19/12/2026 12:31 Okuma süresi: 4 Dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır Gibi dizisinin kültleşmiş bir sekansında, karakterlerden biri (İlkkan) evine misafirliğe gelmiş arkadaşına kahvaltıda tam 14 yumurta haşlar. Misafir arkadaş sporcudur, bol protein ihtiyacı vardır. Üçüncü bir karakter ise (Yılmaz) İlkkan’a servisi niçin 14üncü yumurtada kestiğini sorar: “Seni 14’üncü yumurtada durduran neydi?” Fon vurgununda AK Parti içinden yükselen feryat da benzer bir ‘eşik sorgulaması’ na sürüklüyor insanı. Gözümüzün önünde kayda geçmiş binbir türlü hak ihlalini vicdanına iyi kötü sığdırabilmiş bir hareketin mensupları ne oldu da kalıplarına sığamadı bu defa? O sarsılmaz…",
       "highlights": [],
@@ -2236,7 +2653,8 @@
       "publishedAt": "2026-12-19T09:31:20.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-19T11:04:27.521Z"
     },
     {
       "id": "https://www.ntv.com.tr/turkiye/m12-umraniye-atasehir-goztepe-metrosu-acildi-iste-yeni-metro-hattinin-duraklari-1756216",
@@ -6182,6 +6600,30 @@
       "highlights": [],
       "externalUrl": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-ve-necran-kentlerinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4164376",
       "publishedAt": "2026-12-19T06:39:20.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-biri-cocuk-3-filistinli-hayatini-kaybetti/4164374",
+      "headline": "İsrail'in Gazze saldırılarında biri çocuk 3 Filistinli hayatını kaybetti",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_97e6da8dcea0cb1631f52479c89ca10c.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-biri-cocuk-3-filistinli-hayatini-kaybetti/4164374"
+      },
+      "timeAgo": "5 sa önce",
+      "body": "İsrail ordusunun Gazze Şeridi'nin farklı bölgelerine gerçekleştirdiği saldırılar sonucunda can kayıpları yaşandı.\n\nYetkililerin aktardığı bilgilere göre, düzenlenen son saldırılarda bir kadın ile bir kız çocuğu yaşamını yitirdi.\n\nSöz konusu saldırılarda toplam 5 kişinin de yaralandığı bildirildi.\n\nÖte yandan, bir önceki gece düzenlenen saldırıda yaralanan bir Filistinlinin de yapılan müdahalelere rağmen hayatını kaybettiği aktarıldı.",
+      "highlights": [
+        "İsrail ordusunun Gazze Şeridi'ne düzenlediği saldırılarda biri çocuk 3 kişi hayatını kaybetti.",
+        "Saldırılarda 5 kişi yaralandı.",
+        "Dün geceki saldırıda yaralanan bir Filistinli de yaşamını yitirdi."
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-biri-cocuk-3-filistinli-hayatini-kaybetti/4164374",
+      "publishedAt": "2026-12-19T06:34:35.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
@@ -48051,6 +48493,7 @@
     "https://www.aa.com.tr/tr/spor/besiktas-super-ligde-yarin-caykur-rizesporu-agirlayacak/4164411",
     "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ketaib-hizbullah-in-cekildigi-curf-es-sahar-da-incelemelerde-bulundu/4164322",
     "https://www.aa.com.tr/tr/spor/galatasaray-ile-alanyaspor-21-randevuda/4163459",
-    "https://www.aa.com.tr/tr/spor/galatasaray-super-ligde-yarin-alanyasporu-agirlayacak/4163345"
+    "https://www.aa.com.tr/tr/spor/galatasaray-super-ligde-yarin-alanyasporu-agirlayacak/4163345",
+    "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-165-santimetreyle-palandokende-olculdu/4164550"
   ]
 }
