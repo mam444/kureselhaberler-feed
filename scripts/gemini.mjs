@@ -278,9 +278,9 @@ async function generateNvidiaContent(payload, apiKey) {
     method: 'POST',
     headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({ model: NVIDIA_MODEL, messages,
-      max_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
+      max_tokens: Math.min(payload.generationConfig?.maxOutputTokens ?? 4500, 4500),
       temperature: 0.2, response_format: { type: 'json_object' } }),
-    signal: AbortSignal.timeout(90_000),
+    signal: AbortSignal.timeout(45_000),
   });
   if (!response.ok) throw new Error(`NVIDIA API ${response.status}`);
   return response;
@@ -296,9 +296,10 @@ async function generateOpenRouterContent(payload, apiKey) {
     method: 'POST',
     headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({ model: OPENROUTER_MODEL, messages,
-      max_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
-      temperature: 0.2, response_format: { type: 'json_object' } }),
-    signal: AbortSignal.timeout(90_000),
+      max_tokens: Math.min(payload.generationConfig?.maxOutputTokens ?? 4500, 4500),
+      temperature: 0.2, response_format: { type: 'json_object' },
+      plugins: [{ id: 'response-healing' }] }),
+    signal: AbortSignal.timeout(35_000),
   });
   if (!response.ok) throw new Error(`OpenRouter API ${response.status}`);
   return response;
@@ -332,10 +333,11 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const openRouterApiKey = process.env.OPENROUTER_API_KEY;
   const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
+    const choice = data?.choices?.[0];
     const raw = provider === 'Gemini'
       ? data?.candidates?.[0]?.content?.parts?.map((part) => part.text ?? '').join('').trim()
-      : String(data?.choices?.[0]?.message?.content ?? '').trim();
-    if (!raw) throw new Error(`${provider} yanıtı boş döndü`);
+      : String(choice?.message?.content ?? '').trim();
+    if (!raw) throw new Error(`${provider} yanıtı boş döndü (finish_reason=${choice?.finish_reason ?? 'yok'})`);
 
     const unfenced = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```\s*$/, '').trim();
     let parsed;
