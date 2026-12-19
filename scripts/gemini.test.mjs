@@ -21,6 +21,9 @@ test('falls from a rate-limited NVIDIA request to OpenRouter without losing the 
     assert.equal(article.headline, 'Doğrulanmış başlık');
     assert.deepEqual(called, ['https://integrate.api.nvidia.com/v1/chat/completions',
       'https://openrouter.ai/api/v1/chat/completions']);
+    called.length = 0;
+    await rewriteArticle({ headline: 'İkinci başlık', body: 'Başka kısa kaynak.', category: 'Dünya' }, '');
+    assert.deepEqual(called, ['https://openrouter.ai/api/v1/chat/completions']);
   } finally {
     globalThis.fetch = originalFetch;
     for (const [key, value] of Object.entries(previous)) {

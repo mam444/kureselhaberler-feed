@@ -22,6 +22,7 @@ const MAX_GROQ_CALLS_PER_PROCESS = 3;
 let groqCallsThisProcess = 0;
 let nvidiaRateLimited = false;
 let openRouterRateLimited = false;
+let geminiUnavailable = false;
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 const MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION = 550;
 const GROQ_ARTICLE_RESPONSE_FORMAT = {
@@ -369,7 +370,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         console.log('[nvidia] Haber taslağı üretildi.');
         return { article, provider: 'NVIDIA' };
       } catch (error) {
-        if (/NVIDIA API (?:401|403|429)\b/.test(error.message)) nvidiaRateLimited = true;
+        nvidiaRateLimited = true;
         console.warn(`[nvidia] Üretim başarısız, diğer sağlayıcılar deneniyor: ${error.message}`);
       }
     }
@@ -379,11 +380,11 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         console.log('[openrouter] Haber taslağı üretildi.');
         return { article, provider: 'OpenRouter' };
       } catch (error) {
-        if (/OpenRouter API (?:401|403|429)\b/.test(error.message)) openRouterRateLimited = true;
+        openRouterRateLimited = true;
         console.warn(`[openrouter] Üretim başarısız, diğer sağlayıcılar deneniyor: ${error.message}`);
       }
     }
-    if (apiKey) {
+    if (apiKey && !geminiUnavailable) {
       try {
         return {
           article: await parseResponse(await generateContent(requestPayload, apiKey, retries)),
@@ -391,6 +392,10 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         geminiError = error;
+        if ([401, 403, 429, 500, 502, 503, 504].includes(error.status)
+            || error.name === 'AbortError' || error.name === 'TimeoutError') {
+          geminiUnavailable = true;
+        }
         if (!agnesApiKey && !groqApiKey && !cerebrasApiKey && !nvidiaApiKey && !openRouterApiKey) throw error;
         console.warn(`[model] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
       }
