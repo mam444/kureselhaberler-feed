@@ -336,7 +336,16 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
       : String(data?.choices?.[0]?.message?.content ?? '').trim();
     if (!raw) throw new Error(`${provider} yanıtı boş döndü`);
 
-    const parsed = JSON.parse(raw);
+    const unfenced = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```\s*$/, '').trim();
+    let parsed;
+    try {
+      parsed = JSON.parse(unfenced);
+    } catch (error) {
+      const start = unfenced.indexOf('{');
+      const end = unfenced.lastIndexOf('}');
+      if (start < 0 || end <= start) throw error;
+      parsed = JSON.parse(unfenced.slice(start, end + 1));
+    }
     if (!parsed.headline || !parsed.body) {
       throw new Error(`${provider} yanıtı beklenen alanları içermiyor`);
     }

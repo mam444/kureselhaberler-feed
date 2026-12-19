@@ -12,9 +12,9 @@ test('falls from a rate-limited NVIDIA request to OpenRouter without losing the 
   globalThis.fetch = async (url) => {
     called.push(String(url));
     if (String(url).includes('nvidia.com')) return new Response('{}', { status: 429 });
-    return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({
+    return new Response(JSON.stringify({ choices: [{ message: { content: `\`\`\`json\n${JSON.stringify({
       headline: 'Doğrulanmış başlık', body: 'Kaynağa dayalı kısa test metni.', highlights: [], imageKeyword: null,
-    }) } }] }), { status: 200 });
+    })}\n\`\`\`` } }] }), { status: 200 });
   };
   try {
     const article = await rewriteArticle({ headline: 'Doğrulanmış başlık', body: 'Kısa kaynak.', category: 'Dünya' }, '');
