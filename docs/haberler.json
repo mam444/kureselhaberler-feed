@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-19T09:03:47.873Z",
+  "generatedAt": "2026-12-19T09:21:03.501Z",
   "articles": [
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "headline": "Trump, ticaret açığı nedeniyle ABD askerlerini Güney Kore'den çekmekle tehdit etti",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1614764429927-8bf52b449f28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8VVMlMjB0cm9vcHMlMjBTb3V0aCUyMEtvcmVhfGVufDF8MHx8fDE3OTc2NzExNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Hakan Nural",
+        "photographerUrl": "https://unsplash.com/@hakannural",
+        "unsplashUrl": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-O-vrkqLT-IM"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "ABD Başkanı, ticaret ve askeri masraflar konusunda bir anlaşmaya varılamaması durumunda askerleri geri çekeceğini ifade etti.\n\nYapılan açıklamaya göre bu hamle, iki ülke arasında ticaret ve askeri maliyetler konularında uzlaşma sağlanmasına bağlı olarak değerlendiriliyor.\n\nBaşkan, tarafların bu konularda bir anlaşmaya varmaması halinde askeri varlığın çekileceğini açıkça belirtti.\n\nSöz konusu tehdit, ticaret açığı meselesinin iki müttefik ülke arasındaki ilişkilerde önemli bir başlık olmaya devam ettiğini gösteriyor.\n\nAskerlerin geleceği, ilerleyen süreçte yapılacak olası ticaret ve maliyet müzakerelerinin sonuçlarına endekslenmiş durumda.\n\nKonuya ilişkin olarak taraflar arasında resmi bir anlaşmanın henüz sağlanamadığı aktarılıyor.",
+      "highlights": [
+        "ABD Başkanı askerleri çekme tehdidinde bulundu",
+        "Gerekçe olarak ticaret ve askeri masraflar gösterildi",
+        "Anlaşmaya varılması şart koşuldu"
+      ],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "publishedAt": "2026-12-19T08:55:02.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ntv.com.tr/turkiye/okul-muduru-ogrencinin-hayatini-kurtardi-1756256",
       "headline": "Okul Müdürü Öğrencinin Hayatını Kurtardı",
@@ -21,6 +45,30 @@
       ],
       "externalUrl": "https://www.ntv.com.tr/turkiye/okul-muduru-ogrencinin-hayatini-kurtardi-1756256",
       "publishedAt": "2026-12-19T08:51:44.000Z",
+      "category": "Eğitim",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/turkiye-savaslardan-etkilenen-ulkelere-yuksekogretim-destegi-sunuyor/4164471",
+      "headline": "Türkiye'den Savaş Bölgesindeki Öğrenci ve Akademisyenlere Yükseköğretim Desteği",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_f31eb6a6feed45b0b8c61dfe196fcc6b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/turkiye-savaslardan-etkilenen-ulkelere-yuksekogretim-destegi-sunuyor/4164471"
+      },
+      "timeAgo": "25 dk önce",
+      "body": "Türkiye, dünya genelinde çatışmalar ve insani krizlerin yaşandığı bölgelerde bulunan öğrencilerin eğitim hayatlarının kesintiye uğramasını önlemek amacıyla çeşitli destekler hayata geçiriyor. Gerçekleştirilen bu çalışmalar kapsamında, yaşanan olaylar sebebiyle okullarına devam edemeyen gençlerin yükseköğretim süreçlerine katkı sunulması hedefleniyor.\n\nSöz konusu inisiyatif, yalnızca öğrencileri değil, aynı zamanda bölgedeki akademik personeli de kapsıyor. Çatışma ortamları ve krizler nedeniyle bilimsel araştırmaları ile akademik faaliyetleri sekteye uğrayan araştırmacılara da destek sağlanarak çalışmalarını sürdürmelerine imkan tanınıyor.\n\nEğitim alanında sunulan bu yardımların bir diğer önemli ayağını ise fiziki altyapı oluşturuyor. Yaşanan savaşlar ve insani krizler neticesinde binaları, laboratuvarları ve genel imkanları zarar gören üniversitelerin yeniden ayağa kaldırılması ve eğitim altyapısının güçlendirilmesi için çeşitli adımlar atılıyor.",
+      "highlights": [
+        "Türkiye savaş ve kriz mağduru öğrencilere eğitim desteği veriyor",
+        "Akademik çalışmaları kesintiye uğrayan araştırmacılara yardım sağlanıyor",
+        "Zarar gören üniversite altyapılarının onarılması için destek sunuluyor"
+      ],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/turkiye-savaslardan-etkilenen-ulkelere-yuksekogretim-destegi-sunuyor/4164471",
+      "publishedAt": "2026-12-19T08:44:10.000Z",
       "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
@@ -356,6 +404,30 @@
       "category": "Yaşam",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "headline": "US Says Thousands of Somali Refugees Could Be Deported",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "2 sa önce",
+      "body": "The United States Department of State has announced that thousands of Somali refugees residing in the country without permanent resident status may face deportation. The directive, issued by Secretary of State Marco Rubio on Friday, clears the way for the removal of Somali nationals who entered the United States under a special humanitarian status but have not yet obtained a green card.\n\nIn a statement, Assistant Secretary of State for Public Affairs Dylan Johnson explained that Somalia presents a “persistent terrorist threat” to the United States—a view that has been reiterated by the Trump administration. Johnson said that the order would enable the Department of Homeland Security to initiate removal operations against Somali nationals who have not integrated into American society.\n\nThe White House confirmed that more than 4,440 Somali nationals are affected by the order. The agency also noted that the United States has resettled roughly 8,600 Somali refugees since October 2022, and that this group will remain unaffected.\n\nSomali refugees are eligible to apply for permanent residency after one year in the United States. Johnson warned that “terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations,” and that this poses a threat to national security.\n\nThe order also alleges that Somali refugees “disproportionately” use federal welfare programs and that “significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia.”\n\nThe move follows a series of actions by the Trump administration aimed at tightening restrictions on the Somali immigrant community. In January, Immigration and Customs Enforcement (ICE) agents intensified raids on Somali residents in Minnesota, a state that hosts about 80,000 Somalis—the largest Somali population in the country. The administration also revoked Temporary Protected Status for Somali nationals, a designation that protects holders from deportation and is granted to people deemed to be in danger if they return home because of war, natural disaster or other extraordinary circumstances.\n\nGlobal Refuge, a faith‑based refugee resettlement nonprofit, described the decision as “cruel.” The organization noted that every person affected entered the United States after completing the most extensive security screening the federal government applies to any traveler. Global Refuge’s president, Krish O’Mara Vignarajah, said that the U.S. Citizenship and Immigration Services agency has largely frozen decisions on green‑card applications for recently arrived refugees.\n\n“Our government vetted these families, welcomed them, and asked them to build a life here,” Vignarajah said. “They followed the law and did everything that was asked of them. Many have waited months on green‑card applications that a federal agency has refused to process, and now the same government wants to tear them from their homes over its own delay.”\n\nThe White House added that Somali nationals “cannot be screened or vetted properly” because of chaotic circumstances in their home country. In December of the previous year, former President Trump stated that he did not want Somalis in the United States and that the country would “go the wrong way if we keep taking in garbage.”\n\nThe announcement has sparked concern among Somali‑American communities and human‑rights advocates, who argue that the deportation order targets a vulnerable population that has already endured significant hardship. Critics also point out that the U.S. has a legal obligation to process green‑card applications for refugees who have lived in the country for at least one year.\n\nThe Department of State has not yet provided a detailed timeline for the implementation of the order. However, officials have indicated that the removal process could begin shortly after the directive is finalized.\n\nThe decision comes at a time when U.S. immigration policy remains a contentious issue, with ongoing debates over the treatment of refugees and the balance between national security and humanitarian commitments.\n\nThe Somali community in the United States has historically faced challenges related to integration, employment, and access to services. Many families have built new lives in cities across the country, contributing to local economies and cultural diversity.\n\nThe potential deportation of thousands of Somali refugees raises questions about the United States’ commitment to international refugee protection agreements and its responsibilities under U.S. law.\n\nAs the situation develops, legal experts and advocacy groups are monitoring the situation closely, preparing to offer legal assistance to those who may be affected by the order.\n\nThe U.S. government’s decision to target Somali refugees has drawn criticism from international human‑rights organizations, which warn that such actions could undermine the country’s reputation as a safe haven for those fleeing persecution.\n\nThe policy shift also highlights the broader debate over the role of national security concerns in shaping immigration policy, particularly in the context of perceived threats from specific regions.\n\nThe outcome of this directive will likely influence future discussions on refugee resettlement and the balance between security and humanitarian obligations in U.S. immigration policy.\n\nThe United States has historically been a destination for refugees from conflict zones, and the current decision marks a significant shift in how Somali refugees are treated under U.S. law.\n\nThe impact of the order on the Somali community and the broader refugee population remains to be seen, as legal challenges and appeals may delay or alter the implementation of the directive.\n\nThe U.S. government’s stance on Somali refugees reflects a broader trend of tightening immigration controls and prioritizing national security concerns over humanitarian considerations.\n\nThe decision has prompted calls for a review of the criteria used to assess the security risks posed by refugees from specific countries.\n\nThe United States’ approach to refugee resettlement continues to evolve, with policy changes reflecting shifting political priorities and public sentiment.\n\nThe potential deportation of Somali refugees underscores the complex interplay between national security, humanitarian obligations, and the legal rights of refugees.\n\nThe outcome of this policy will have lasting implications for the Somali diaspora and the future of refugee resettlement in the United States.\n\nThe United States remains a key player in global refugee protection, and the current decision will be closely watched by international partners and human‑rights advocates.\n\nThe policy’s implementation will likely involve coordination between federal agencies, state authorities, and local communities.\n\nThe decision has sparked a broader conversation about the treatment of refugees and the responsibilities of host countries.\n\nThe United States’ handling of Somali refugees will be a critical test of its commitment to international refugee protection standards.\n\nThe policy’s impact on the Somali community will be felt for years to come, as families navigate the uncertainties of potential removal.\n\nThe United States’ approach to refugee resettlement will continue to shape the country’s identity as a destination for those fleeing persecution.\n\nThe decision highlights the need for a balanced approach that considers both security concerns and the rights of refugees.\n\nThe United States’ handling of this situation will be closely monitored by policymakers, advocacy groups, and the international community.\n\nThe policy’s implications for future refugee resettlement efforts remain uncertain, as the United States grapples with competing priorities.\n\nThe United States’ decision to target Somali refugees reflects a broader trend of tightening immigration controls and prioritizing national security concerns over humanitarian considerations.\n\nThe policy’s impact on the Somali community\n\nThe policy’s",
+      "highlights": [
+        "Secretary of State Marco Rubio issued a deportation order for Somali refugees",
+        "More than 4,440 Somali nationals are affected",
+        "The order follows a series of actions by the Trump administration to tighten restrictions on Somali immigrants"
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:27:23.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
@@ -32272,74 +32344,6 @@
       "externalUrl": "https://www.diken.com.tr/mustan-sonra-vanda-da-bugday-kayboldu/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mustan-sonra-vanda-da-bugday-kayboldu",
       "publishedAt": "2026-12-15T14:29:01.000Z",
       "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.com/turkce/articles/ck868zq480pno?at_medium=RSS&at_campaign=rss",
-      "headline": "Türkiye'de cinsiyet geçiş ameliyatları için yasal şartlar neler?",
-      "source": "BBC Türkçe",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee25/live/999b4170-f85a-11f1-8532-635291c868b6.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC Türkçe",
-        "sourceUrl": "https://www.bbc.com/turkce/articles/ck868zq480pno?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Türkiye'de cinsiyet geçiş ameliyatları için yasal şartlar neler? Kaynak, Getty Images Fotoğraf altı yazısı, Arşiv fotoğrafı Haber bilgisi Yazan, Melisa Gülbaş Unvan, BBC News Türkçe Bildirdiği yer, İstanbul Yayın tarihi 15 Aralık 2026, 10:48 +03 Güncelleme 6 dakika önce Okuma süresi 4 dk Haberlerimizi takip etmek için BBC World Service'in yeni uygulamasını indirin. BBC News Türkçe'yi seçin, son dakika haberlerine, araştırma dosyalarımıza ve videolarımıza tek bir yerden ulaşın. (Uygulama Birleşik Krallık ve ABD'de kullanılmamaktadır ve İngilizce versiyonu bulunmamaktadır.) İstanbul merkezli 13 ilde, yasal şartlar sağlanmadan ve sahte sağlık raporları kullanılarak cinsiyet geçiş ameliyatları yapıldığı iddiasıyla düzenlenen operasyonda,…",
-      "highlights": [],
-      "externalUrl": "https://www.bbc.com/turkce/articles/ck868zq480pno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-15T14:27:29.000Z",
-      "category": "Sağlık",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/gundem/konya-da-ogrenci-servisi-otomobille-carpisti-1-olu-14-yarali-3935189",
-      "headline": "Konya Karapınar’da Öğrenci Servisi Otomobille Çarpıştı: 1 Ölü, 14 Yaralı",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797344690/3935189/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/gundem/konya-da-ogrenci-servisi-otomobille-carpisti-1-olu-14-yarali-3935189"
-      },
-      "timeAgo": "10 dk önce",
-      "body": "Konya’nın Karapınar ilçesinde, Önder A. yönetimindeki öğrenci servisi ile Cemal Kovalı’nın idaresinde bir otomobilin çarpışması sonucu meydana gelen trafik kazasında 1 kişi hayatını kaybetti, 13 öğrenci ve 1 sürücü yaralandı. Olay, 15 Aralık 2026 sabahı, Karapınar-Emirgazi karayolu İpekçi Mahallesi’ndeki bir kavşakta gerçekleşti.\n\nKaza anında, öğrenci servisi otobüsü ile otomobilin çarpışması sonucu otomobilin sürücüsü Kovalı, tüm müdahaleye rağmen kurtarılamadı. 13 öğrenci ve 1 sürücü ambulanslarla Konya’nın hastanelerine kaldırıldı. 112 Acil Sağlık, jandarma, polis ve itfaiye ekipleri olay yerine sevk edildi.\n\nKonya Valiliği, sosyal medya hesabından yaptığı paylaşımda, “Kazayla ilgili tahkikat başlatılmıştır. Yaralı vatandaşlarımıza acil şifalar diliyor, kendilerine ve ailelerine geçmiş olsun dileklerimizi iletiyoruz” ifadelerini kullandı.\n\nAnadolu Ajansı’nın haberine göre, yaralı otomobil sürücüsü Kovalı, tüm müdahaleye rağmen kurtarılamadı. Olayla ilgili soruşturma başlatıldı.\n\nKaza, Karapınar ilçesinin İpekçi Mahallesi’ndeki Karapınar-Emirgazi karayolu üzerinde meydana geldi. Öğrenci servisi, Önder A. tarafından yönetiliyordu. Otomobil ise Cemal Kovalı’nın idaresinde bulunuyordu.\n\nOlayın ardından, 112 Acil Sağlık, jandarma, polis ve itfaiye ekipleri hızla olay yerine sevk edildi. Yaralılar, ambulanslarla Konya’nın hastanelerine kaldırıldı.\n\nAnadolu Ajansı’nın haberine göre, yaralı otomobil sürücüsü Kovalı, tüm müdahaleye rağmen kurtarılamadı.\n\nOlayla ilgili soruşturma başlatıldı.\n\nKonya Karapınar’da meydana gelen bu trafik kazası, yerel halk ve öğrenci topluluğu tarafından büyük bir üzüntüyle karşılandı. Olayın detayları ve kazanın nedenleri hakkında henüz resmi bir açıklama yapılmadı.\n\nKaza, Konya’nın Karapınar ilçesinde, Önder A. yönetimindeki öğrenci servisi ile Cemal Kovalı’nın idaresinde bir otomobilin çarpışması sonucu meydana geldi. Olay, 15 Aralık 2026 sabahı, Karapınar-Emirgazi karayolu İpekçi Mahallesi’ndeki bir kavşakta gerçekleşti.",
-      "highlights": [
-        "1 kişi hayatını kaybetti",
-        "13 öğrenci yaralandı",
-        "Konya Valiliği tahkikat başlattı"
-      ],
-      "externalUrl": "https://www.haberturk.com/gundem/konya-da-ogrenci-servisi-otomobille-carpisti-1-olu-14-yarali-3935189",
-      "publishedAt": "2026-12-15T14:24:09.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://tr.euronews.com/2026/12/15/erkek-kisirligi-diger-hastaliklar-icin-erken-uyari-olabilir",
-      "headline": "Erkek kısırlığı diğer hastalıklar için erken uyarı olabilir",
-      "source": "Euronews",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": "https://images.unsplash.com/photo-1609606466211-78b4a59f2bc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8bWFsZSUyMGluZmVydGlsaXR5JTIwaGVhbHRofGVufDF8MHx8fDE3OTczNDQ4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Deon Black",
-        "photographerUrl": "https://unsplash.com/@deonblack",
-        "unsplashUrl": "https://unsplash.com/photos/red-fruit-with-white-background-1NvNQIYToic"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "Marta Iraola Iribarren tarafından 15 Aralık 2026 tarihinde aktarılan bilgilere göre, yeni bir araştırma erkek kısırlığının yalnızca üreme sağlığıyla sınırlı kalmayıp ilerleyen yaşam dönemlerinde ortaya çıkabilecek diyabet, kalp rahatsızlıkları ve çeşitli kanser türleri gibi daha geniş sağlık sorunlarının habercisi olabileceğini ortaya koydu. İlgili derleme çalışmasında, çocuk sahibi olamayan erkeklerin ilerleyen yıllarda diyabetten kalp hastalıklarına ve erken ölüme kadar pek çok farklı rahatsızlıkla karşılaşma ihtimalinin çocuk sahibi olabilen bireylere kıyasla daha yüksek seyredebildiği ifade edildi.\n\nAvustralya sınırları içinde yer alan New South Wales Üniversitesi'nin öncülüğünde gerçekleştirilen kapsamlı projede, erkek kısırlığı ile diğer tıbbi durumlar arasındaki olası bağlar mercek altına alındı. Bu kapsamda 34 derleme ve 35 çalışma dahil olmak üzere 20 binden fazla makale titizlikle incelendi ve elde edilen veriler istatistiksel açıdan değerlendirildi.\n\nAraştırmanın başyazarlığını üstlenen Jack Marozzi, elde edilen en çarpıcı bulgunun, çocuk sahibi olamayan erkeklerin doğurganlık yetisi bulunanlara oranla testis kanseri geliştirme riskini iki kat daha fazla taşıması olduğunu ifade etti. Marozzi, genel popülasyonda testis kanserine yakalanma oranının düşük seviyelerde seyrettiğine dikkat çekerek, erkeklerin tahmini yüzde 0,4'lük kesimine yaşamları boyunca bu tanının konulduğunu ve bu rahatsızlığın tüm kanser vakalarının yüzde 0,5'ini kapsadığını kaydetti.\n\nSöz konusu incelemeyi yürüten uzmanlar, kısırlık sorunuyla karşı karşıya kalan erkeklerin, doğurganlık yetisi olanlara kıyasla prostat kanserine yakalanma riskinin yaklaşık 1,7 kat, diyabet, kalp rahatsızlıkları ve erken ölüm ihtimalinin ise 1,3 kat daha fazla olduğunu tespit etti. Human Reproduction Update adlı derlemede yayımlanan çalışmada, artış gösteren bu risklerin doğrudan kısırlık durumundan kaynaklanmayabileceği, arkasında birden fazla etkenin bulunabileceği vurgulandı.\n\nDoğurganlık tedavisi almak amacıyla başvuran erkeklerin çoğunlukla ayrıntılı tıbbi taramalardan geçtiği ve sağlık personeliyle düzenli iletişim kurduğu belirtildi. Gerçekleşen bu durumun, diğer potansiyel rahatsızlıkların daha başlangıç aşamasındayken teşhis edilmesine olanak tanıdığı ifade edildi. Çalışmanın yazarları, durumların birinin diğerini tetiklemesinden ziyade, hem kısırlığın hem de kronik hastalıkların çoğunlukla aynı biyolojik temellerden veya kök mekanizmalardan beslendiğini aktardı.\n\nYunanistan'da bulunan Selanik Aristoteles Üniversitesi'nden çalışmanın ortak yazarı Christos Venetis, hazırladıkları derlemenin kısırlığın söz konusu hastalanmalara yol açtığını kanıtlayamayacağını belirterek, doğurganlık sorunu ile ilerleyen dönemde görülen rahatsızlıkların ortak bir kökene dayanabileceğini dile getirdi. Venetis; genetik yapıdaki değişimlerin, hormon dengesizliklerinin, tütün mamulleri kullanımının, aşırı kilonun veya belirli kimyasal maddelere maruz kalmanın erkeklerin üreme sağlığını ve kalp-damar sistemi başta olmak üzere diğer sağlık alanlarını doğrudan etkileyebileceğini belirtti. Uzman, sebebin ne olduğuna bakılmaksızın kısırlığın, bir erkeğin vücut sağlığının yakın takibe alınması gerektiğine işaret eden erken bir uyarı niteliği taşıdığını sözlerine ekledi.\n\nAraştırma ekibinde yer alan bilim insanları, kısırlık incelemeleri esnasında uygulanan tıbbi muayenelerin, hekimler için hastaları farklı hastalıklar yönünden taramak adına kusursuz bir fırsat sunduğunun altını çizdi. Dünya Sağlık Örgütü verilerine göre erkek kısırlığı küresel ölçekte yaygın bir problem teşkil ediyor ve çiftlerin yaklaşık yüzde 17,5'lik kesimi yaşamlarının bir evresinde kısırlıkla mücadele ediyor. Vakaların yüzde 30 ila 50 arasındaki bölümü erkek kaynaklı unsurlardan, benzer bir oran ise kadın kaynaklı etkenlerden ileri geliyor. Kalan yaklaşık yüzde 30'luk dilimde ise neden saptanamıyor.\n\nErkeklerde gözlenen kısırlık vakalarının en sık görülen etkenleri arasında spermin vücut dışına atılmasındaki engeller, hiç sperm bulunmaması, düşük sperm yoğunluğu ile spermin şekil ve hareket bozuklukları yer alıyor. Araştırmaya doğrudan katılmayan ancak konuyu değerlendiren İspanya'daki Rovira i Virgili Üniversitesi'nden Albert Salas-Huetos, tavuk-yumurta ikilemi üzerinde henüz netliğe kavuşmamış ciddi bir tartışmanın sürdüğüne işaret etti. Salas-Huetos, kısırlık durumunun bireyin sağlığı açısından arka planda başka süreçlerin işlediğini gösteren bir sinyal mi, yoksa temeldeki farklı bir sorunun neticesi mi olduğu sorusunun yanıtının bulunmasının yıllar alabileceğini belirtti.",
-      "highlights": [
-        "Kısıtlı erkeklerin testis kanseri riskinin iki kat fazla olduğu tespit edildi.",
-        "Kısırlık ile kronik hastalıkların aynı biyolojik kök mekanizmalardan kaynaklanabileceği belirtildi.",
-        "Uzmanlar kısırlığın genel sağlık için erken bir uyarı olabileceğini vurguladı."
-      ],
-      "externalUrl": "https://tr.euronews.com/2026/12/15/erkek-kisirligi-diger-hastaliklar-icin-erken-uyari-olabilir",
-      "publishedAt": "2026-12-15T14:22:31.000Z",
-      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     }
