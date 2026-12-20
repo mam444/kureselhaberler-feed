@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-12-20T04:55:50.698Z",
+  "generatedAt": "2026-12-20T05:05:55.749Z",
   "articles": [
+    {
+      "id": "https://tr.euronews.com/2026/12/20/navarra-merkezli-additive-3d-cerrahlar-icin-yapay-zeka-destekli-3d-organ-modelleri",
+      "headline": "Navarra merkezli Additive 3D: Cerrahlar için yapay zekâ destekli 3D organ modelleri",
+      "source": "Euronews",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
+      "imageUrl": "https://images.unsplash.com/photo-1715529407928-288670fb57df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8M2QtcHJpbnRlZC1vcmdhbnxlbnwxfDB8fHwxNzk3NzQzMTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Europeana",
+        "photographerUrl": "https://unsplash.com/@europeana",
+        "unsplashUrl": "https://unsplash.com/photos/a-drawing-of-a-piece-of-art-on-a-white-background--LutrVCT68I"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Navarra merkezli bir start‑up, Additive 3D, cerrahların eğitim ve planlama süreçlerini hızlandırmak amacıyla yapay zekâ destekli 3D organ modelleri üretmekte. 20 Aralık 2026’da Euronews’e verdiği röportajda Pablo Larumbe ve Álvaro Santamaría, gerçek tıbbi görüntüleri analiz eden yapay zekâyı polimerler, silikon, hidrojel ve 3D yazıcıyla birleştirerek insan organlarını çoğaltma sürecini anlattı.\n\nEkip, tıbbi görüntüleri (örneğin bilgisayarlı tomografi –BT–) analiz eden bir yapay zeka sistemi geliştirdi. Sistem, organları, damarları ve tümörleri tanımlayıp bunları üç boyutlu bir modele dönüştürüyor. Model, organik bir maddeden görece olarak benzer ve şekillendirilebilir malzemeler kullanılarak hidrojel içinde basılıyor. Böylece, canlı bir organizmaya olabildiğince sadık kalınması hedefleniyor. Aynı zamanda kanser gibi patolojiler de farklı bölümlerde yeniden üretilebiliyor.\n\nSantamaría, “Bir öğrenci bir sütür nasıl yapacağını çalışabilir, ancak bir cerrah için çok daha gerçekçi ve gerçek bir organ gibi davranan bir organ da üretebiliriz; böylece bir müdahaleyi bu şekilde pratiğe dökebiliriz” diyerek, modellerin cerrahların ameliyat öncesi planlama ve eğitimde kullanılması için ideal olduğunu vurguladı.\n\nAdditive 3D, 8 bin euro değerinde en iyi proje ödülünü CEIN (Centro Europeo de Empresas e Innovación de Navarra) tarafından verilen ‘ex aequo’ olarak kazandı. Ekip, tam bir gövdenin BT görüntüsünü segmentlere ayırmanın yaklaşık 20 dakika sürdüğünü belirtti. Bu süre, 3D yazıcıları bulunan hastanelerde bu modelleri üretmekte çok daha uzun sürüyor; çünkü bu teknolojide uzmanlaşmamış ve mesaisinde başka işleri olan doktorlarla çalışıyorlar.\n\nSantamaría, “Onlar için bu birimleri devreye sokmak ve çalışır halde tutmak oldukça pahalı. Bunu çok az kullanıyorlar. Pahalı olduğu için ve bu birimlere adanmış kişiler olmadıklarından zamanlarını alıyor” diyerek, mevcut altyapının maliyet ve zaman açısından zorluklar yaşadığını ifade etti.\n\nŞubat ayında doğan ekip, ilk siparişini almış durumda: estetik cerrahi alanında akademik bir klinik için on parça. Modeller, eğitim amaçlı genel parçalar olduğundan, bir hasta için özel olarak hazırlanmış modele gerekli olacak düzenleyici onaya ihtiyaç duymadıklarını belirtti.\n\nTeknolojinin hâlâ karşılaştığı zorluklar arasında, çok küçük kılcal damarların, sinirlerin ya da çok küçük lezyonların modellenmesi yer alıyor. Ayrıca, üretim organik dokular olmadığı için hücre içermiyor ve vücut tarafından reddedilebilecek bir yapıya sahip. Bu nedenle, Additive 3D’nin modelleri nakil amaçlı kullanılmıyor.\n\nLarumbe ve Santamaría, biyomimetikteki son yıllardaki ilerlemelerin bu alanda önemli bir rol oynadığını kabul ediyor. Santamaría, “Bir ya da iki yıl önce sana, aramızda ışık yılları olduğunu söylerdim. Şimdi ise yapay zekanın gelişimi ve bu alana giren para ile sana kesin bir tahmin veremem, ancak 10 ya da 15 yıl içinde bence sektör orada olabilir” diyerek, geleceğe dair umutlu bir perspektif sundu.\n\nŞimdilik ikili, modellerini yalnızca eğitim ve öğretim amaçlı satmayı planlıyor. Öğrencilerin, kopyalarının (bilgisayarlı tomografi ya da MR’dan daha gerçekçi olan bu modellerin) yanında patolojileri ve bunların hastalar için daha güvenli biçimde nasıl ameliyat edilebileceğini görebilmeleri için sanal gerçeklik gözlükleri veya mobil uygulamalar kullanmasını öneriyorlar.\n\nAdditive 3D’nin yaklaşımı, cerrahların ve tıp öğrencilerinin gerçek organ anatomisini deneyimleyerek becerilerini geliştirmelerine olanak tanıyor. Aynı zamanda, hastaneler için üretim hızını artırarak maliyetleri düşürmeyi hedefliyor. Şu an için teknoloji, klinik uygulama yerine eğitim alanında yoğunlaşmış durumda, ancak gelecekte daha geniş tıbbi uygulamalara açılma potansiyeli taşıyor.",
+      "highlights": [
+        "Additive 3D, yapay zekâ destekli 3D organ modelleri üretiyor",
+        "Model üretimi hidrojel içinde yapılır, kanser patolojileri de yeniden üretilebilir",
+        "Şu an için modeller eğitim amaçlı satılıyor, klinik uygulama henüz planlanmadı"
+      ],
+      "externalUrl": "https://tr.euronews.com/2026/12/20/navarra-merkezli-additive-3d-cerrahlar-icin-yapay-zeka-destekli-3d-organ-modelleri",
+      "publishedAt": "2026-12-20T05:00:02.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/gundem/hava-sicakliklari-yurt-genelinde-artiyor-bazi-bolgelerde-saganak-yagis-buzlanma-ve-don-uyarisi-3936360",
+      "headline": "Hava sıcaklıkları yurt genelinde artıyor",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/20/ver1797742699/3936360/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/gundem/hava-sicakliklari-yurt-genelinde-artiyor-bazi-bolgelerde-saganak-yagis-buzlanma-ve-don-uyarisi-3936360"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Haberler Gündem Hava Durumu Hava sıcaklıkları yurt genelinde artıyor: Bazı bölgelerde sağanak yağış, buzlanma ve don uyarısı Hava sıcaklıkları yurt genelinde artıyor: Bazı bölgelerde sağanak yağış, buzlanma ve don uyarısı Meteoroloji Genel Müdürlüğü, yurdun batı kesimlerinde yağmur ve sağanak yağış beklendiğini, Balıkesir'in Edremit ilçesinde yağışların yer yer kuvvetli olacağını bildirdi. Marmara'nın batısı ve Kuzey Ege kıyılarında rüzgarın 40-60 kilometre hızla esmesi beklenirken, iç ve doğu kesimlerde pus, sis, buzlanma ve don olayının görüleceği tahmin ediliyor Habertürk Giriş: 20 Aralık 2026 - 07:59 Güncelleme: 20 Aralık 2026 - 07:59 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/gundem/hava-sicakliklari-yurt-genelinde-artiyor-bazi-bolgelerde-saganak-yagis-buzlanma-ve-don-uyarisi-3936360",
+      "publishedAt": "2026-12-20T05:00:00.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/bilgi/foto/hafta-sonu-altin-fiyatlarinda-son-durum-20-aralik-gram-ve-ceyrek-altin-bugun-ne-kadar-kac-tl-3936359",
+      "headline": "Hafta sonu altın fiyatlarında son durum!",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/20/ver1797741942/3936359/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/bilgi/foto/hafta-sonu-altin-fiyatlarinda-son-durum-20-aralik-gram-ve-ceyrek-altin-bugun-ne-kadar-kac-tl-3936359"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Haberler Bilgi HAFTA SONU ALTIN FİYATLARINDA SON DURUM! 20 Aralık gram ve çeyrek altın bugün ne kadar, kaç TL? HAFTA SONU ALTIN FİYATLARINDA SON DURUM! 20 Aralık gram ve çeyrek altın bugün ne kadar, kaç TL? Altın fiyatları 20 Aralık 2026 Pazar günü yatırımcılar tarafından yakından takip ediliyor. Hafta sonu altın alım satımı yapacak vatandaşlar gram altın, çeyrek altın, yarım altın ve Cumhuriyet altınının güncel alış ve satış fiyatlarını araştırıyor. Peki, bugün gram ve çeyrek altın kaç TL? İşte, 20 Aralık 2026 altın fiyatları alış-satış tablosu… Habertürk Giriş: 20 Aralık 2026 - 07:59 Güncelleme: 20 Aralık 2026 - 07:59 facebook twitter-x nsosyal linkedin whatsapp mail copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/bilgi/foto/hafta-sonu-altin-fiyatlarinda-son-durum-20-aralik-gram-ve-ceyrek-altin-bugun-ne-kadar-kac-tl-3936359",
+      "publishedAt": "2026-12-20T04:59:03.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://shiftdelete.net/aksaray-sarjdaki-skywell-elektrikli-otomobil-patladi",
       "headline": "Şarjdaki Skywell patladı, 20 araç zarar gördü",
@@ -103,6 +167,26 @@
       "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
       "publishedAt": "2026-12-20T04:32:33.000Z",
       "category": "Sağlık",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/sporarena/besiktas-ile-fenerbahce-transferde-karsi-karsiya-geldi-resmi-girisimler-basliyor-43420428",
+      "headline": "Beşiktaş ile Fenerbahçe, transferde karşı karşıya geldi! Resmi girişimler başlıyor",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b275a4c052c311acfb5f468.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/sporarena/besiktas-ile-fenerbahce-transferde-karsi-karsiya-geldi-resmi-girisimler-basliyor-43420428"
+      },
+      "timeAgo": "34 dk önce",
+      "body": "1 Ocak’ta başlayacak kış transfer dönemi öncesi orta saha kurgusunu güçlendirmeyi planlayan Beşiktaş ve Fenerbahçe, rotayı İngiltere’ye kırdı. Ada basınından TEAMtalk’un haberine göre; Süper Lig’de şampiyonluk mücadelesi veren iki dev kulüp, Manchester City forması giyen Mateo Kovacic’i kadrosuna katmak için resmi girişimlere hazırlanıyor. DÜZENLİ FORMA GİYMEK İSTİYOR Son olarak dün Hull City'yi evinde 2-1 mağlup eden Manchester City’nin yaz döneminde Elliott Anderson, Ayyoub Bouaddi ve Enzo Fernandez takviyelerini yapmasıyla rotasyonda geriye düşen 32 yaşındaki futbolcu, düzenli forma giyebileceği bir takıma gitmeye sıcak bakıyor. MILAN, JUVENTUS, NAPOLI VE AL-NASSR DA TAKİPTE Süper Lig devlerinin transfer yarışındaki rakipleri ise…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/sporarena/besiktas-ile-fenerbahce-transferde-karsi-karsiya-geldi-resmi-girisimler-basliyor-43420428",
+      "publishedAt": "2026-12-20T04:32:15.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -524,6 +608,26 @@
       "publishedAt": "2026-12-20T04:01:36.000Z",
       "category": "Dünya",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/sporarena/fenerbahce-ilk-transferini-bitirdi-gelecek-hafta-imza-bekleniyor-43420304",
+      "headline": "Fenerbahçe ilk transferini bitirdi! Gelecek hafta imza bekleniyor",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b275ebf052c311acfb5f499.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/sporarena/fenerbahce-ilk-transferini-bitirdi-gelecek-hafta-imza-bekleniyor-43420304"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Ara transfer döneminin başlamasına 11 gün kala Fenerbahçe, ilk takviyesini İngiliz devi Arsenal'den yapmak üzere. İşte detaylar...",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/sporarena/fenerbahce-ilk-transferini-bitirdi-gelecek-hafta-imza-bekleniyor-43420304",
+      "publishedAt": "2026-12-20T04:00:00.000Z",
+      "category": "Spor",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -35834,7 +35938,7 @@
         "photographerUrl": "https://unsplash.com/@zulfugarkarimov",
         "unsplashUrl": "https://unsplash.com/photos/man-holding-a-sleeping-baby-outdoors-with-city-skyline-background-dqVf9svgwas"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:24:18.700Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "30 dk önce",
       "body": "Bir aylık Rajaa Abu Hatab, Gazze'de bu kış aşırı soğuklar nedeniyle hayatını kaybeden üçüncü Filistinli çocuk oldu.\n\nBebeğin ölümü, bölgede yaşanan şiddetli soğuk hava koşullarının ve temel malzeme sıkıntısının çocuklar üzerindeki ölümcül etkisini ortaya koydu.\n\nYaşanan bu trajedi, İsrail'in bölgeye yönelik uyguladığı kısıtlamaların temel ihtiyaç maddelerinin teminini engellemesiyle doğrudan ilişkilendiriliyor.\n\nRajaa Abu Hatab'ın ölümü, Gazze'deki insani krizin boyutlarını ve özellikle bebekler ile çocuklar açısından barınma ve ısınma gibi en temel ihtiyaçların dahi karşılanamadığını gösteren vakalar arasında yer alıyor.\n\nBölgedeki zorlu kış şartları ve süregelen kısıtlamalar, sivillerin hayatını tehdit etmeye devam ediyor.",
       "highlights": [
@@ -36649,7 +36753,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/antalyada-kuyumcu-soygununu-istirahatli-polis-engelledi-o-anlar-kamerada-4883960"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:24:18.700Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "18 dk önce",
       "body": "Antalya'nın Kepez ilçesi Yeşiltepe Mahallesi Mithatpaşa Caddesi'nde meydana gelen olayda, elinde biber gazı, sopa ve tabanca bulunan bir kişi kuyumcuya girdi. İş yerindeki görevliyi tabancayla tehdit eden şüpheli, silahı elinden almaya çalışan kuyumcuya biber gazı sıktı. Yaşanan arbedenin ardından çekmecedeki yaklaşık 100 bin TL'yi alan şüpheli, iş yerinden çıktı.O sırada kuyumcuya yakın bir kafede arkadaşlarıyla oturan, izin günündeki polis memuru Kemal Çetin, bağırış seslerini duyunca iş yerine yöneldi. Kapıdan çıkan ve elinde sopa ile tabanca bulunan şüpheliyle karşılaşan Çetin, tereddüt etmeden müdahalede bulundu. Çevredeki vatandaşların da yardımıyla etkisiz hale getirilen şüpheli, olay yerine gelen polis ekiplerine teslim edildi.…",
       "highlights": [],
@@ -37781,7 +37885,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/canli-yayinda-bomba-kulis-chpde-genel-baskanlik-adaylari-4883949"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T14:14:20.574Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "5 sa önce",
       "body": "CHP'de kurultay hazırlıkları hız kazanırken genel başkanlık için yarışacak isimler de gündeme gelmeye başladı. Partinin eski milletvekili Aytuğ Atıcı adaylığını açıklayan ilk isim olurken CHP İstanbul Milletvekili Oğuz Kaan Salıcı da yarışa katılacağını duyurmuştu. TGRT Haber'de yayımlanan Gündem Özel programına katılan CHP İstanbul Milletvekili Engin Altay ise genel başkanlık ihtimaline ilişkin dikkat çeken açıklamalarda bulundu.Kurultay sürecinde yeni isimlerin ortaya çıkabileceğini ifade eden Altay, parti içerisinde çok sesliliğin önemine dikkat çekti. Farklı görüşlerin dile getirilmesini doğal karşıladığını belirten Altay, dedi.CHP kulislerinde konuşulan \"Engin Abi formülü\" hakkında değerlendirmelerde bulunan Altay, şimdiden bir isim…",
       "highlights": [],
@@ -38636,7 +38740,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/antalyada-kendilerini-polis-ve-savci-olarak-tanitip-4-milyon-800-bin-tllik-vurgun-yaptilar-4883940"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T14:14:20.574Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "6 sa önce",
       "body": "Antalya'da yaşayan G.K. isimli vatandaş, kendisini telefonla arayan ve istihbarat biriminde görevli polis ile Cumhuriyet savcısı olduklarını söyleyen kişilerin tuzağına düştü. Şüpheliler, G.K.'ye kimliğinin bir olayda kullanıldığını ve FETÖ terör örgütüne aktarılmak üzere yurt dışına para transferi yapıldığını söyledi. Şüphelilerin baskı ve yönlendirmeleriyle hareket eden G.K., evine gelen kişiye 2,5 milyon TL değerindeki ziynet eşyalarını elden teslim etti. Şüphelilerle görüşmeye devam eden mağdur, bu kez Korkuteli ilçesindeki evini 2 milyon 300 bin TL'ye satarak elde ettiği parayı kendisini polis olarak tanıtan kişiye verdi. Olayın ardından çalışma başlatan Antalya Emniyet Müdürlüğü Asayiş Şube Müdürlüğü ekipleri, dolandırıcılık olayını…",
       "highlights": [],
@@ -39397,7 +39501,7 @@
         "photographerUrl": "https://unsplash.com/@dulana_hansisi",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-young-boys-walking-down-a-dirt-road-0R-rPOSUyxw"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T14:14:20.574Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "6 sa önce",
       "body": "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, Birleşmiş Milletler'in Gazze ve Ukrayna'daki halkları koruyamadığını ifade etti. Guterres, BM'nin koruma sağlayamadığı insanların çektiği acıları üstleneceğini belirtti. Bu açıklama, çatışma bölgelerindeki insani durumun ciddiyetini ve BM'nin karşılaştığı zorlukları gözler önüne serdi. Genel Sekreter, koruma mekanizmalarının yetersiz kaldığı bu zorlu süreçte, mağdurların acılarına ortak olacağını vurguladı. Bu durum, uluslararası toplumun insani krizlere müdahale kapasitesi ve sınırları hakkında önemli bir değerlendirme sunmaktadır. Guterres'in bu sözleri, BM'nin operasyonel kısıtlamaları ve çatışmaların karmaşık doğası bağlamında ele alınmaktadır. İnsanların çektiği bu büyük acı, uluslararası yardım çabalarının ve diplomatik girişimlerin önündeki engelleri de göstermektedir. Genel Sekreter, bu zorlu dönemde yaşanan mağduriyetlerin ağırlığını taşıyacağını dile getirmiştir.",
       "highlights": [
@@ -40638,7 +40742,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/mogan-golunde-yurek-isitan-caba-kuslar-icin-buzlari-parcaladi-4883920"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T14:24:26.303Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "7 sa önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 14:19, 18/12/2026 , Cuma IHA Mogan Gölü'nde yürek ısıtan çaba: Kuşlar için buzları parçaladı Ankara'nın Gölbaşı ilçesinde etkili olan soğuk hava nedeniyle Mogan Gölü'nün kıyı kesimleri buz tuttu. Buzlanma nedeniyle su kuşlarının beslenme ve hareket alanları kısıtlanırken, gölde kayıkçılık yapan Arif Uysal kuşlar için buzları kırmaya başladı. Uysal, kuşların beslenebilmesi amacıyla kayığıyla göl kıyısında açık su alanları oluşturdu. Mogan Gölü buz tuttu: Kuşlar için kayıkla buzları kırıyor Ankara'da etkili olan soğuk hava, Gölbaşı ilçesindeki Mogan Gölü'nün kıyı kesimlerini…",
       "highlights": [],
@@ -42614,7 +42718,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/yurt-disina-cikarilmak-istenen-binlerce-kutu-ilac-ele-gecirildi-4883899"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:24:18.700Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "9 sa önce",
       "body": "İstanbul Havalimanı'nda yurt dışına çıkarılmak istenen 29 bin 817 kutu faturasız ilaç ele geçirildi. Olayla ilgili yabancı uyruklu 4 kadın gözaltına alındı. İstanbul Emniyet Müdürlüğü Havalimanı Şube Müdürlüğü ekipleri, güvenlik kameralarından yaptıkları incelemede daha önce aynı suçtan kaydı bulunan bir kişinin havalimanındaki emanet bagaj alanına valizler bıraktığını tespit etti.Valizlerin yabancı uyruklu 4 kadına ait olduğunu belirleyen polis ekipleri, şüphelileri yurt dışına çıkmak üzere check-in işlemlerini yaptıkları sırada yakaladı. Valizlerde yapılan aramalarda kanser, diyabet ve psikiyatrik hastalıkların tedavisinde kullanılan toplam 29 bin 817 kutu faturasız ilaç bulundu. Gözaltına alınan 4 şüpheli, emniyetteki işlemlerinin…",
       "highlights": [],
@@ -42635,7 +42739,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/sampiyon-milli-tekvandocu-furkan-ubeyde-camoglu-israilin-takimi-onunde-namaz-kildi-4883898"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:24:18.700Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "9 sa önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 12:18, 18/12/2026 , Cuma G: Güncelleme: 12:18, 18/12/2026 , Cuma Yeni Şafak Şampiyon milli tekvandocu Furkan Übeyde Çamoğlu İsrail’in takımı önünde namaz kıldı Hırvatistan'da düzenlenen Ümitler Avrupa Tekvando Şampiyonası'nda Türkiye'yi 58 kiloda temsil eden milli tekvandocu Furkan Übeyde Çamoğlu, altın madalya kazanarak kariyerinin dördüncü Avrupa şampiyonluğuna imza attı. Milli sporcunun soykırımcı İsrail'in takımı önünde namaz kıldığı anlar ise sosyal medyada gündem oldu. Başlıklar : Furkan Übeyde Çamoğlu Tekvando Namaz Twitter (X) Facebook Telegram Whatsapp Yorumlar…",
       "highlights": [],
@@ -43803,7 +43907,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/izmirde-taksinin-bagajinda-48-bin-sentetik-hap-ele-gecirildi-4883887"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:24:18.700Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "10 sa önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 11:16, 18/12/2026 , Cuma G: Güncelleme: 11:17, 18/12/2026 , Cuma DHA İzmir'de taksinin bagajında 48 bin sentetik hap ele geçirildi İzmir Cumhuriyet Başsavcılığı koordinesinde, Narkotik Suçlarla Mücadele ve İstihbarat Şube Müdürlüğü ekipleri tarafından yürütülen çalışmalar kapsamında Karabağlar ilçesinde bir taksi durduruldu. Takside yapılan aramada, bagajda toplam 48 bin 848 sentetik ecza hap ele geçirildi. Taksideki 2 şüpheli gözaltına alındı. Şüphelilerin polisteki işlemlerinin sürdüğü bildirildi. Başlıklar : İzmir Taksi Uyuşturucu Twitter (X) Facebook Telegram Whatsapp…",
       "highlights": [],
@@ -44173,7 +44277,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/istanbulda-silahli-suc-orgutune-operasyon-39-supheli-yakalandi-4883881"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:24:18.700Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "10 sa önce",
       "body": "İstanbul Anadolu Yakası'nda faaliyet gösterdiği öne sürülen silahlı suç örgütüne yönelik düzenlenen operasyonda 39 şüpheli yakalandı. İstanbul Anadolu Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında şüpheliler hakkında suç işlemek amacıyla örgüt kurma, örgüte üye olma, kasten öldürmeye teşebbüs, nitelikli yağma ve genel güvenliğin kasten tehlikeye sokulması suçlamaları yöneltildi.Soruşturma kapsamında MASAK verileri, banka hareketleri, HTS analizleri ve çeşitli kurumlardan elde edilen deliller incelendi. Yapılan incelemelerde şüphelilerin mağdurlardan maddi menfaat sağlamak amacıyla tehditte bulunduğu, kişilere ve iş yerlerine yönelik kurşunlama eylemleri gerçekleştirdiği tespit edildi.İstanbul İl Emniyet Müdürlüğü…",
       "highlights": [],
@@ -44194,7 +44298,7 @@
         "photographerUrl": "https://unsplash.com/@hdbernd",
         "unsplashUrl": "https://unsplash.com/photos/the-united-nations-emblem-is-on-display-in-front-of-a-window-WVXJSJmA0Zc"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:34:22.138Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "8 dk önce",
       "body": "Birleşmiş Milletler elçileri, Suriye'deki bir BM tesisine düzenlenen İsrail saldırısı sonucunda dört Nepalci barış gücü askerinin yaşamını yitirmesinin ardından hesap verebilirlik çağrısında bulundu. Söz konusu olay, Suriye'de bulunan BM tesislerinin hedef alınmasıyla gerçekleşti. Düzenlenen saldırı neticesinde dört barış gücü askeri hayatını kaybetti. Hayatını kaybeden askerlerin Nepal uyruklu olduğu belirtildi. Yaşanan bu ölümcül gelişme sonrasında BM elçileri, saldırıyla ilgili olarak hesap verilmesini talep etti. Olayın ardından uluslararası düzeyde sorumluların belirlenmesi ve hesap sorulması yönündeki talepler, yetkililer tarafından dile getirildi. Kaynak metinde saldırının zamanlaması, detayları veya diğer olası kayıplar hakkında başka bir bilgi yer almamaktadır.",
       "highlights": [
@@ -45695,7 +45799,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/eskisehirde-alkollu-surucu-park-halindeki-4-araci-bicti-4883861"
       },
-      "videoEmbedAttemptedAt": "2026-12-19T13:34:22.138Z",
+      "videoEmbedAttemptedAt": "2026-12-20T05:04:24.983Z",
       "timeAgo": "11 sa önce",
       "body": "Eskişehir'in Odunpazarı ilçesinde alkollü sürücünün kullandığı otomobil, park halindeki 4 araca çarparak hasara neden oldu. Yapılan kontrolde sürücünün 1,72 promil alkollü olduğu belirlendi. Kaza, Vişnelik Mahallesi Öğretmenler Bulvarı'nda meydana geldi. M.Ü. (36) yönetimindeki 26 ACT 687 plakalı otomobil, sürücüsünün direksiyon hakimiyetini kaybetmesi sonucu park halindeki araçlara çarptı.Çevredekilerin ihbarı üzerine olay yerine polis ekipleri sevk edildi. Kazayı yara almadan atlatan sürücünün yapılan alkol kontrolünde 1,72 promil alkollü olduğu tespit edildi. Sürücüye 25 bin lira idari para cezası uygulanırken ehliyetine 6 ay süreyle el konuldu. M.Ü., işlemleri için polis merkezine götürüldü.",
       "highlights": [],
