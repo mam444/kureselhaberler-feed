@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-12-20T07:35:51.274Z",
+  "generatedAt": "2026-12-20T07:45:55.127Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/turkiye/msb-aci-haberi-duyurdu-1-sehit-3509381",
+      "headline": "MSB acı haberi duyurdu: 1 şehit",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b275d7eca61aabc4554b4bc.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/turkiye/msb-aci-haberi-duyurdu-1-sehit-3509381"
+      },
+      "timeAgo": "şimdi",
+      "body": "MSB acı haberi duyurdu: 1 şehit Paylaş Günün Önemli Haberleri MSB acı haberi duyurdu: 1 şehit 20.12.2026 - 07:46 Son Güncelleme 20.12.2026 - 07:46 Kaynak DHA Paylaş Van Başkale'de görevi başında rahatsızlanan Piyade Er Mehmet Emin Topuz, kaldırıldığı hastanede şehit düştü. Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Google’da tercih edilen kaynak olarak ekleyin Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Reklam Reklam Reklam Reklam Milli Savunma Bakanlığı tarafından açıklamada, \" Van Başkale Ali Şahan Hudud Karakolu sorumluluk sahasında görevli kahraman silah arkadaşımız Piyade Er Mehmet Emin TOPUZ 15 Aralık'ta rahatsızlanarak hastaneye sevk edilmiş, yapılan tüm müdahalelere rağmen…",
+      "highlights": [],
+      "externalUrl": "https://www.cnnturk.com/turkiye/msb-aci-haberi-duyurdu-1-sehit-3509381",
+      "publishedAt": "2026-12-20T07:46:43.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/gundem/istanbulda-bahar-havasi-basliyor-sicaklik-15-dereceye-cikacak-4884330",
+      "headline": "İstanbul’da bahar havası başlıyor: Sıcaklık 15 dereceye çıkacak",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/20/2121c689-istanbulda-bahar-havasi-basliyor-sicaklik-15.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/gundem/istanbulda-bahar-havasi-basliyor-sicaklik-15-dereceye-cikacak-4884330"
+      },
+      "timeAgo": "3 dk önce",
+      "body": "İstanbul Büyükşehir Belediyesi (İBB) Afet Koordinasyon Merkezi (AKOM), kentte 21-26 Aralık tarihlerini kapsayan haftalık hava durumu tahminlerini paylaştı. Buna göre İstanbul, yeni haftada çoğunlukla güneşli ve yer yer parçalı bulutlu bir gökyüzüyle bahar değerlerini görecek; ancak gece ve sabah erken saatlerdeki serinlik etkisini sürdürecek.AKOM verilerine göre İstanbul’da gündüz sıcaklıkları hafta içi 14-15 derece bandında seyredecek, yalnızca 22 Aralık Salı günü çok bulutlu ve hafif yağmurlu bir hava hakim olacak. 26 Aralık Cumartesi günü ise gündüz sıcaklığı 10, gece sıcaklığı 6 dereceye gerileyecek.Ülke genelinde de yeni hafta çoğunlukla güneşli geçecek.Ülke genelinde de yeni hafta çoğunlukla güneşli geçecek. İstanbul bugün parçalı…",
+      "highlights": [],
+      "externalUrl": "https://www.yenisafak.com/gundem/istanbulda-bahar-havasi-basliyor-sicaklik-15-dereceye-cikacak-4884330",
+      "publishedAt": "2026-12-20T07:43:11.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/teknoloji/yapay-zeka-ajanlarinin-kararlarini-anlamak-zorlasiyor-7725432",
+      "headline": "Yapay zeka ajanlarının kararlarını anlamak zorlaşıyor",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6aabcd35fd15af693c1c1771.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/teknoloji/yapay-zeka-ajanlarinin-kararlarini-anlamak-zorlasiyor-7725432"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "OpenAI tarafından dün yayımlanan araştırmada, şirketin yapay zeka destekli kodlama aracı Codex’in araştırmacılar adına aldığı kararların yeterince anlaşılamadığı belirlendi. Araştırma kapsamında 94 OpenAI araştırmacısına, Codex’in yakın zamanda gerçekleştirdiği çalışmalarda aldığı kararlara ilişkin toplam 540 çoktan seçmeli soru yöneltildi. Araştırmacılar, yapay zeka ajanlarının ne yaptığından emin olmadıklarını soruların yüzde 43’ünde belirtirken, yanıtlamaya çalıştıkları soruların yalnızca yüzde 45’ine doğru cevap verebildi. Araştırmacıların en önemli olarak değerlendirdiği kararlar söz konusu olduğunda ise başarı oranı ancak yüzde 51’e yükseldi. ARAŞTIRMA KARARLARI 16 KAT ARTTI Araştırmada, yapay zeka ajanlarının araştırma…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/teknoloji/yapay-zeka-ajanlarinin-kararlarini-anlamak-zorlasiyor-7725432",
+      "publishedAt": "2026-12-20T07:40:48.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/ekonomi/malezyada-bankalar-siber-guvenlik-tehditleri-nedeniyle-transfer-islemlerine-gecici-limit-getirdi/4164943",
+      "headline": "Malezya'da bankalar, siber güvenlik tehditleri nedeniyle transfer işlemlerine geçici limit getirdi",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_2cf7aa2d838cddbaa8b73cedbff8bf7a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/malezyada-bankalar-siber-guvenlik-tehditleri-nedeniyle-transfer-islemlerine-gecici-limit-getirdi/4164943"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Malezya'da bankalar, siber güvenlik tehditleri nedeniyle para transferlerine geçici olarak işlem limiti getirdi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/ekonomi/malezyada-bankalar-siber-guvenlik-tehditleri-nedeniyle-transfer-islemlerine-gecici-limit-getirdi/4164943",
+      "publishedAt": "2026-12-20T07:40:07.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/dunya/hukumetin-test-sistemine-siber-saldiri-350-bin-kisi-etkilendi-7725430",
+      "headline": "Hükümetin test sistemine siber saldırı: 350 bin kişi etkilendi",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2785fd1f0ca03add04b02d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/dunya/hukumetin-test-sistemine-siber-saldiri-350-bin-kisi-etkilendi-7725430"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Kanada merkezli CBC News'ün haberine göre, Alberta yönetiminden yakın zamanda eyalet sistemlerinin hedef alındığı siber saldırıya ilişkin açıklama yapıldı. İlginizi Çekebilir Açıklamada, bu siber saldırının yaklaşık 350 bin kişiyi etkilediğinin tahmin edildiği belirtilerek, kişilerin isimlerinin, doğum tarihlerinin, adreslerinin ve sağlık sigortası numaralarının sızdırılmış olabileceği belirtildi. 1 MİLYAR KANADA DOLARI HARCANACAK Veri sızıntısından etkilenen kişilerle iletişime geçileceği kaydedilen açıklamada, \"kimlik hırsızlığına karşı koruma, kredi bilgilerinin izlenmesine yönelik koruma hizmetleri için\" yaklaşık 1 milyon Kanada doları harcama yapılacağı bildirildi. Alberta Başbakanı Danielle Smith, katıldığı radyo programında, test…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/dunya/hukumetin-test-sistemine-siber-saldiri-350-bin-kisi-etkilendi-7725430",
+      "publishedAt": "2026-12-20T07:38:39.000Z",
+      "category": "Teknoloji",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.com/turkce/articles/ck9q8r5z21w5o?at_medium=RSS&at_campaign=rss",
+      "headline": "Vücudunuzda başka insanların hücrelerini taşıyor olabilirsiniz",
+      "source": "BBC Türkçe",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78e5/live/0aca2f30-f7e5-11f1-8195-9b194497d3ab.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC Türkçe",
+        "sourceUrl": "https://www.bbc.com/turkce/articles/ck9q8r5z21w5o?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Vücudunuzda başka insanların hücrelerini taşıyor olabilirsiniz Haber bilgisi Yazan, David Robson Yayın tarihi 5 dakika önce Okuma süresi 6 dk Pek çoğumuz vücudumuzda annemize, büyükannemize, kardeşlerimize ve hatta \"kayıp ikizlerimize\" ait hücreler taşıyoruz. Bilim insanları bu hücrelerin sağlığımızı nasıl etkilediğini araştırıyor. Lydia Fairchild, 2002'de sosyal yardım almak için başvurduğunda iki çocuğunun annesi olduğunu kanıtlaması istendi. Ancak yapılan DNA testinde Fairchild'ın çocuklarının biyolojik annesi olmadığı sonucuna varıldı. Bir sosyal hizmet görevlisi, test sonuçlarının \"yüzde 100 doğru\" olduğunu söyleyerek Fairchild'a \"Öyleyse siz kimsiniz?\" diye sordu. Sosyal yardım alamayan Fairchild, dolandırıcılıkla suçlandı.…",
+      "highlights": [],
+      "externalUrl": "https://www.bbc.com/turkce/articles/ck9q8r5z21w5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T07:38:39.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/son-dakika-vanda-5-7lik-deprem-sonrasi-uzmanlardan-fay-kusagi-uyarisi-bolge-geriliyor-7725412",
+      "headline": "Son dakika: Van'da 5,7'lik deprem sonrası uzmanlardan fay kuşağı uyarısı! 'Bölge geriliyor'",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2784d2f90bdab6f5c47e09.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/son-dakika-vanda-5-7lik-deprem-sonrasi-uzmanlardan-fay-kusagi-uyarisi-bolge-geriliyor-7725412"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Van'ın Muradiye ilçesinde 20 Aralık 2026 tarihinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi. Depremin 10,16 kilometre derinlikte gerçekleştiği belirlendi. Depremi değerlendiren uzmanlar, bölgedeki fay sistemine, artçı sarsıntılara ve yapı güvenliğine dikkat çekti. Bazı uzmanlar daha büyük deprem potansiyeline işaret ederken, deprem tahmini konusunda kesin konuşulamayacağının altını çizdi. PROF. DR. OSMAN BEKTAŞ: KOMŞU FAYLARDA DA DEPREMLER GELİŞEBİLİR Prof. Dr. Osman Bektaş, Muradiye depreminin orta büyüklükte olduğunu ancak 5 km gibi sığ odak derinliği nedeniyle yüzeyde şiddetli sarsıntı oluşturabileceğini belirtti. 1976 yılında meydana gelen 7,3 büyüklüğündeki Çaldıran ve 2011'de yaşanan 7,2 büyüklüğündeki Van depremlerinin…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/son-dakika-vanda-5-7lik-deprem-sonrasi-uzmanlardan-fay-kusagi-uyarisi-bolge-geriliyor-7725412",
+      "publishedAt": "2026-12-20T07:37:52.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.com/turkce/articles/cr9d7zl8p7zxo?at_medium=RSS&at_campaign=rss",
+      "headline": "Son Osmanlı padişahı Vahdettin'in mezarı neden Şam'da?",
+      "source": "BBC Türkçe",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6612/live/63006810-fabd-11f1-ae35-e9a3296410f4.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC Türkçe",
+        "sourceUrl": "https://www.bbc.com/turkce/articles/cr9d7zl8p7zxo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Son Osmanlı padişahı Vahdettin'in mezarı neden Şam'da? Kaynak, Photo12/UIG/Getty Images Fotoğraf altı yazısı, Sultan Vahdettin'in İstanbul'dan kaçmadan önce çekilmiş son fotoğraflardan biri. Haber bilgisi Yazan, Hilken Doğaç Boran Unvan, BBC News Türkçe Bildirdiği yer, İstanbul Yayın tarihi 6 dakika önce Okuma süresi 6 dk Haberlerimizi takip etmek için BBC World Service'in yeni uygulamasını indirin . BBC News Türkçe'yi seçin, son dakika haberlerine, araştırma dosyalarımıza ve videolarımıza tek bir yerden ulaşın. (Uygulama Birleşik Krallık ve ABD'de kullanılmamaktadır ve İngilizce versiyonu bulunmamaktadır.) Osmanlı İmparatorluğu'nun son padişahı Vahdettin'in Suriye'nin başkenti Şam'daki mezarı, TBMM Başkanı Numan Kurtulmuş ve beraberindeki…",
+      "highlights": [],
+      "externalUrl": "https://www.bbc.com/turkce/articles/cr9d7zl8p7zxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T07:37:45.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/magazin/esra-bilgic-her-sey-yolunda-3936377",
+      "headline": "\"Her şey yolunda\"",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/20/ver1797751985/3936377/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/magazin/esra-bilgic-her-sey-yolunda-3936377"
+      },
+      "timeAgo": "12 dk önce",
+      "body": "Haberler Magazin Esra Bilgiç: Her şey yolunda Esra Bilgiç: Her şey yolunda Uzun süredir aşk yaşadığı Faruk Sabancı ile Arnavutköy'de görüntülenen Esra Bilgiç, ilişkileri hakkındaki sorulara \"Her şey yolunda\" yanıtını verdi Nazif Şahin Karpuz nkarpuz@showtv.com.tr Giriş: 20 Aralık 2026 - 10:33 Güncelleme: 20 Aralık 2026 - 10:33 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın \"Her şey yolunda\" Oyuncu Esra Bilgiç ve DJ Faruk Sabancı , Arnavutköy'deki bir mekana girerken objektiflere yansıdı. Basın mensuplarının sorularını yanıtlayan Bilgiç, \"Arkadaşımın doğum gününe geldik, dışarısı çok soğuk biz müsaadenizle içeriye girelim\" ifadelerini kullandı. Esra Bilgi, Faruk…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/magazin/esra-bilgic-her-sey-yolunda-3936377",
+      "publishedAt": "2026-12-20T07:33:21.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/spor/cooper-flagg-yildizlasti-dallas-mavericks-kazandi-3936376",
+      "headline": "Flagg yıldızlaştı Mavericks kazandı!",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/20/ver1797751836/3936376/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/spor/cooper-flagg-yildizlasti-dallas-mavericks-kazandi-3936376"
+      },
+      "timeAgo": "15 dk önce",
+      "body": "Haberler Spor Basketbol NBA Cooper Flagg yıldızlaştı, Dallas Mavericks kazandı! Cooper Flagg yıldızlaştı, Dallas Mavericks kazandı! Amerikan Basketbol Ligi'nde (NBA) Dallas Mavericks, Chicago Bulls'u 128-107 yendi. Los Angeles Lakers da konuk olduğu Denver Nuggets'ı 114-106 mağlup etti. Anadolu Ajansı Giriş: 20 Aralık 2026 - 10:31 Güncelleme: 20 Aralık 2026 - 10:31 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Flagg yıldızlaştı Mavericks kazandı! Amerikan Basketbol Ligi'nde ( NBA ) Dallas Mavericks, Chicago Bulls'u 128-107 yendi. American Airlines Center'da Bulls'u ağırlayan Mavericks, Cooper Flagg'in 48 sayı, 7 ribaunt, 8 asist, 3 top çalma ve 2 blokla…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/spor/cooper-flagg-yildizlasti-dallas-mavericks-kazandi-3936376",
+      "publishedAt": "2026-12-20T07:31:18.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.donanimhaber.com/grafik-tasarim-icin-monitor-tavsiyeleri-ve-onerileri--214369",
       "headline": "Grafik tasarım ve video düzenleme için monitör nasıl seçilir?",
@@ -18,6 +218,26 @@
       "externalUrl": "https://www.donanimhaber.com/grafik-tasarim-icin-monitor-tavsiyeleri-ve-onerileri--214369",
       "publishedAt": "2026-12-20T07:30:00.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cidde-kentindeki-gaz-sirketini-iha-ile-hedef-aldi/4164937",
+      "headline": "Arap Koalisyonu: Husiler, Suudi Arabistan'ın Cidde kentindeki gaz şirketini İHA ile hedef aldı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_1dc4b99f7cc6709cb85aa4628c603f7d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cidde-kentindeki-gaz-sirketini-iha-ile-hedef-aldi/4164937"
+      },
+      "timeAgo": "17 dk önce",
+      "body": "Yemen'deki İran destekli Husilerin Suudi Arabistan'ın Cidde kentindeki bir gaz şirketine insansız hava aracıyla (İHA) saldırı düzenlediği bildirildi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cidde-kentindeki-gaz-sirketini-iha-ile-hedef-aldi/4164937",
+      "publishedAt": "2026-12-20T07:29:17.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -62,6 +282,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.ntvspor.net/futbol/galeri-takimda-kalmak-istese-de-aziz-yildirim-gozunun-yasina-bakmadi-karar-kesin-435112",
+      "headline": "Takımda kalmak istese de Aziz Yıldırım gözünün yaşına bakmadı! Karar kesin",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/aziz-yildirim-kadikoy-3-341395.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-takimda-kalmak-istese-de-aziz-yildirim-gozunun-yasina-bakmadi-karar-kesin-435112"
+      },
+      "timeAgo": "20 dk önce",
+      "body": "Fenerbahçe'de gözler ocak ayında yapılacak transferlere çevrildi. Takviyelerin yanı sıra sarı-lacivertliler kontenjanda yer açmak adına bazı yabancı futbolcularla ayrılık kararı da aldı. Başkan Aziz Yıldırım ve yönetimi, bu bağlamda bazı isimlerin biletini kesti. Yönetimin gözden çıkardığı futbolcular arasında takımda kalmak isteyen bir ismin de yer aldığı ifade edildi. OOSTERWOLDE Sabah'a göre o futbolcu Jayden Oosterwolde. Hollandalı futbolcunun talebine karşın yönetimin yabancı kontenjanında yer açmak adına Oosterwolde'ye gelecek teklifleri değerlendireceği aktarıldı. SEMEDO Fenerbahçe'de bileti kesilen bir diğer isim Nelson Semedo. Yıllık 4 milyon euro ücreti olan futbolcunun menajeriyle görüşme gerçekleştirilirken, deneyimli sağ bek…",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-takimda-kalmak-istese-de-aziz-yildirim-gozunun-yasina-bakmadi-karar-kesin-435112",
+      "publishedAt": "2026-12-20T07:25:41.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.ntvspor.net/futbol/galeri-8-1lik-hezimet-sonrasi-bandirmaspor-hocasinin-hareketi-olay-ceza-olur-mu-diye-sordu-435111",
       "headline": "8-1 sonrası Bandırmaspor hocasının hareketi olay",
       "source": "NTV Spor",
@@ -99,6 +339,26 @@
       "publishedAt": "2026-12-20T07:25:25.000Z",
       "category": "Dünya",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/gundem/tbmmde-butce-sonrasi-yogun-yasama-mesaisi-967212.html",
+      "headline": "TBMM'de bütçe sonrası yoğun yasama mesaisi",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/tbmm-butce-2026-aa-2509095.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/gundem/tbmmde-butce-sonrasi-yogun-yasama-mesaisi-967212.html"
+      },
+      "timeAgo": "22 dk önce",
+      "body": "Türkiye Büyük Millet Meclisi'nin yaklaşık iki aydır süren bütçe maratonu sona erdi. Meclis'in gündemi yeni haftada da yoğun olacak. 20/12/2026 10:24 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/gundem/tbmmde-butce-sonrasi-yogun-yasama-mesaisi-967212.html",
+      "publishedAt": "2026-12-20T07:24:00.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -387,6 +647,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.hurriyet.com.tr/gundem/vandaki-5-7lik-deprem-sadece-baslangic-mi-dort-ayri-fay-dikkat-cekiyor-bunu-goz-ardi-etmemek-lazim-43420491",
+      "headline": "Van’daki 5,7’lik deprem sadece başlangıç mı? Dört ayrı fay dikkat çekiyor! ‘Bunu göz ardı etmemek lazım’",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b277d6a052c311acfb5f583.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/vandaki-5-7lik-deprem-sadece-baslangic-mi-dort-ayri-fay-dikkat-cekiyor-bunu-goz-ardi-etmemek-lazim-43420491"
+      },
+      "timeAgo": "40 dk önce",
+      "body": "Van’da meydana gelen 5.7 büyüklüğündeki depremin ardından bölgedeki fay hatları yeniden gündeme geldi. Prof. Dr. Süleyman Pampal, sarsıntının Erciş-Muradiye fay zonundaki kırılmadan kaynaklandığını belirterek son aylarda bu bölgede sismik hareketlilik kaydedildiğini söyledi. Kuzeybatıdan güneydoğuya uzanarak İran’a kadar devam eden fay zonunun yanı sıra çevrede başka aktif fay sistemlerinin de bulunduğuna dikkat çeken uzman isim, bölgenin deprem üretme potansiyelini değerlendirdi.DEPREMİN ARDINDAN DÖRT FAY HATTI YENİDEN GÜNDEMDEVan çevresindeki fay hatlarının yalnızca 2011 depremine neden olan sistemden ibaret olmadığını vurgulayan Prof. Dr. Süleyman Pampal, Erciş-Muradiye fay zonunun yanı sıra Çaldıran ve Doğubayazıt faylarının da…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/vandaki-5-7lik-deprem-sadece-baslangic-mi-dort-ayri-fay-dikkat-cekiyor-bunu-goz-ardi-etmemek-lazim-43420491",
+      "publishedAt": "2026-12-20T07:05:39.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.ntvspor.net/futbol/galeri-galatasarayda-bir-devrin-sonu-umit-karan-anlastigini-duydum-diyerek-yeni-adresi-bile-acikladi-435110",
       "headline": "Galatasaray'da bir devrin sonu! Ümit Karan ayrılığı duyurdu",
       "source": "NTV Spor",
@@ -403,6 +683,26 @@
       "externalUrl": "https://www.ntvspor.net/futbol/galeri-galatasarayda-bir-devrin-sonu-umit-karan-anlastigini-duydum-diyerek-yeni-adresi-bile-acikladi-435110",
       "publishedAt": "2026-12-20T07:05:10.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/gundem/e-5te-trafigi-kilitleyen-zincirleme-kaza-hem-alkollu-hem-ehliyetsiz-cikti-43420502",
+      "headline": "E-5'te trafiği kilitleyen zincirleme kaza: Hem alkollü hem ehliyetsiz çıktı",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b277e0a9a08a601f67d43b9.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/e-5te-trafigi-kilitleyen-zincirleme-kaza-hem-alkollu-hem-ehliyetsiz-cikti-43420502"
+      },
+      "timeAgo": "41 dk önce",
+      "body": "Büyükçekmece'de sol şeritteki kazaya ve İETT otobüsüne çarpan ehliyetsiz kadın sürücü ortalığı birbirine kattı; 3 kişinin yaralandığı kaza nedeniyle Edirne istikametinde yoğunluk oluştu.",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/e-5te-trafigi-kilitleyen-zincirleme-kaza-hem-alkollu-hem-ehliyetsiz-cikti-43420502",
+      "publishedAt": "2026-12-20T07:04:44.000Z",
+      "category": "Gündem",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -442,6 +742,26 @@
       "highlights": [],
       "externalUrl": "https://www.haberturk.com/gundem/alkollu-surucu-zincirleme-kazaya-sebep-oldu-3936372",
       "publishedAt": "2026-12-20T07:03:10.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/kelebek/hayat/ozcan-deniz-her-seyimi-kaybettim-iki-yildir-yeniden-ayaga-kalkmaya-calisiyorum-43420490",
+      "headline": "Özcan Deniz: Her şeyimi kaybettim, iki yıldır yeniden ayağa kalkmaya çalışıyorum",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b277d8c052c311acfb5f587.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/kelebek/hayat/ozcan-deniz-her-seyimi-kaybettim-iki-yildir-yeniden-ayaga-kalkmaya-calisiyorum-43420490"
+      },
+      "timeAgo": "44 dk önce",
+      "body": "A Para ekranlarında katıldığı programda özel hayatı ve ailesiyle yaşadığı sorunlar hakkında konuşan Özcan Deniz, özellikle ağabeyi Ercan Deniz ile arasındaki anlaşmazlığın kendisini maddi açıdan zor durumda bıraktığını ifade etti. 22 yıl boyunca menajerliğini yapan ağabeyiyle yaşadığı gerilimin merkezinde Sarıyer'deki villaların bulunduğu iddia edilmişti. Tapu iptali davasının ardından Ercan Deniz'in kardeşini ölümle tehdit ettiği ve Samar Deniz'e hakaretlerde bulunduğu öne sürülmüş, Özcan Deniz de ağabeyi hakkında tedbir kararı aldırmak için mahkemeye başvurmuştu. “NE YAPTIĞIMI VE PARAMIN NEREYE GİTTİĞİNİ BİLMEK İSTEDİM” Maddi kayıplarının nedenlerine değinen Özcan Deniz, mali açıdan doğru yönetilmediğini savundu. Kazancının nereye…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/kelebek/hayat/ozcan-deniz-her-seyimi-kaybettim-iki-yildir-yeniden-ayaga-kalkmaya-calisiyorum-43420490",
+      "publishedAt": "2026-12-20T07:02:00.000Z",
       "category": "Gündem",
       "isBreaking": false,
       "lang": "tr"
@@ -66633,26 +66953,6 @@
       "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/teknoloji/putin-terk-edilmis-madenleri-yapay-zeka-veri-merkezlerine-donusturmek-istiyor-7720701",
-      "headline": "Putin, terk edilmiş madenleri yapay zeka veri merkezlerine dönüştürmek istiyor",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b1bcd731f0ca03add048651.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/teknoloji/putin-terk-edilmis-madenleri-yapay-zeka-veri-merkezlerine-donusturmek-istiyor-7720701"
-      },
-      "timeAgo": "6 gün önce",
-      "body": "HABER MERKEZİ - Yapay zeka teknolojilerinin gelişmesiyle birlikte veri merkezlerinin enerji ve su tüketimi giderek daha büyük bir sorun haline gelirken Rusya, bu sorunlara alternatif bir çözüm geliştirmeye hazırlanıyor. Rusya Devlet Başkanı Vladimir Putin, yıllık soru-cevap programında ülkenin kuzeyindeki Vorkuta kentinde bulunan terk edilmiş kömür madenlerinin yer altı veri merkezlerine dönüştürülmesi planına destek verdi. Rusya'nın özel temsilcisi Kirill Dmitriev de ABD'li Jared Kushner ve Steve Witkoff ile gerçekleştirdiği görüşmelerde söz konusu projeyi gündeme getirdi. EKSİ 52 DERECEYE ULAŞAN HAVA, BÜYÜK AVANTAJ GETİREBİLİR Sovyetler Birliği'nin dağılmasının ardından çok sayıda kömür madeninin kapatıldığı Vorkuta, yıllar içerisinde…",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/teknoloji/putin-terk-edilmis-madenleri-yapay-zeka-veri-merkezlerine-donusturmek-istiyor-7720701",
-      "publishedAt": "2026-12-13T07:42:12.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -67141,6 +67441,7 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
     "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
     "https://www.aa.com.tr/tr/spor/trabzonspor-sahasinda-kocaelispor-ile-karsilasacak/4164893",
-    "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss"
+    "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+    "https://www.aa.com.tr/tr/spor/nbade-dallas-mavericks-cooper-flaggin-48-sayi-attigi-maci-kazandi/4164932"
   ]
 }
