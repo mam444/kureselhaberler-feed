@@ -2,8 +2,8 @@ name: Generate feed
 
 on:
   schedule:
-    # Keep ten-minute updates away from the :00/:30 traffic spikes.
-    - cron: '3,13,23,33,43,53 * * * *'
+    # Poll publisher feeds every five minutes while recent items are available.
+    - cron: '*/5 * * * *'
   workflow_dispatch: {}
 
 permissions:
