@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-26T15:16:24.795Z",
+  "generatedAt": "2026-12-26T15:26:08.801Z",
   "articles": [
+    {
+      "id": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
+      "headline": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_6bd56b7a8891f95359ac67c30b44d4b1.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Kuzey Koreli hackerların, düzenledikleri siber saldırılarda ABD merkezli şirketlerin yapay zeka modellerinden yararlandığı iddia edildi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
+      "publishedAt": "2026-12-26T15:20:31.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949",
+      "headline": "Türkiye, Çad'da düzenlenen terör saldırısını şiddetle kınadı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_502b8ce8acdb3bd57416f70c9c59358d.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Dışişleri Bakanlığı, Çad’da gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949",
+      "publishedAt": "2026-12-26T15:18:02.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html",
+      "headline": "Türkiye'den Çad'daki terör saldırısına tepki",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1760000/disisleri-bakanligi-depo-1761807.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html"
+      },
+      "timeAgo": "15 dk önce",
+      "body": "Dışişleri Bakanlığı, Çad'da Boko Haram terör örgütü tarafından gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını şiddetle kınadı. 26/12/2026 18:11 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html",
+      "publishedAt": "2026-12-26T15:11:00.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/kiliste-14-yil-hapis-cezasi-bulunan-firari-hukumlu-yakalandi-7827414",
       "headline": "Kilis'te 14 yıl hapis cezası bulunan firari hükümlü yakalandı",
@@ -19,6 +79,26 @@
       "publishedAt": "2026-12-26T15:10:24.000Z",
       "category": "Türkiye",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934",
+      "headline": "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle çok sayıda uçuş aksadı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_20f4b307a4ea1df68ce2632db796ea05.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934"
+      },
+      "timeAgo": "16 dk önce",
+      "body": "Almanya’daki Düsseldorf Havalimanı'nda sabah saatlerinde bagaj sisteminde meydana gelen teknik arıza nedeniyle çok sayıda uçuş aksadı ve terminalde uzun kuyruklar oluştu.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934",
+      "publishedAt": "2026-12-26T15:09:34.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -390,6 +470,30 @@
       "externalUrl": "https://shiftdelete.net/kingdom-hearts-4-gelistirme-bitiyor-2027",
       "publishedAt": "2026-12-26T14:49:14.000Z",
       "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-vincenzo-italiano-bizzat-istedi-italyan-yildiz-besiktasa-yesil-isik-yakti-435415",
+      "headline": "Vincenzo Italiano bizzat istedi! İtalyan yıldız Beşiktaş'a yeşil ışık yaktı",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/vincenzo-italiano-713001.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-vincenzo-italiano-bizzat-istedi-italyan-yildiz-besiktasa-yesil-isik-yakti-435415"
+      },
+      "timeAgo": "37 dk önce",
+      "body": "Beşiktaş, kış transfer döneminde stoper arayışının yanı sıra sağ kanat takviyesi için de çalışmalarını hızlandırdı. Teknik direktör Vincenzo Italiano’nun isteği doğrultusunda kulüp, İtalya’ya yöneldi. Nicolo Schira’nın haberine göre Beşiktaş, Napoli’den 33 yaşındaki sağ kanat Matteo Politano’ya 2029’a kadar yıllık 4 milyon euro sözleşme teklifinde bulundu. Politano, bu teklifi kabul ederek Beşiktaş’a yeşil ışık yaktı.\n\nNapoli, Politano için 5 milyon euro bonservis talep ediyor. İtalyan kulübü, teknik direktörün istediği oyuncu için bu bedeli ödemeye hazır. Öte yandan, son söylentilere rağmen Borussia Mönchengladbach ile herhangi bir görüşme bulunmadığı bildirildi.\n\nBu sezon 23 maçta forma giyen Politano, 3 gol ve 5 asistle katkı sağladı. 30 Haziran 2028’e kadar kulübüyle sözleşmesi devam ediyor ve Transfermarkt’ta 4.5 milyon euro piyasa değeri bulunuyor.\n\nBeşiktaş’ın bu transfer hamlesi, teknik direktörün taktiksel planlarına uygun bir ekleme olarak değerlendiriliyor. Politano’nun sağ kanatta sergileyeceği performans, takımın hücum hattını güçlendirecek.\n\nKulüp yetkilileri, Politano’nun transferinin tamamlanması için gerekli tüm adımların atıldığını belirtti. İtalyan oyuncunun Beşiktaş’a katılması, takımın Avrupa ve Süper Lig hedeflerine katkı sağlayacak.\n\nPolitano, Napoli’deki son performansıyla dikkat çekti. 2028’e kadar kulübüyle sözleşmesi devam ediyor ve transfer sürecinde kulübün talebi olan bonservis miktarı 5 milyon euro olarak belirlendi.\n\nBeşiktaş yönetimi, transferin tamamlanmasının ardından Politano ile ilgili detayları resmi açıklama yapacak. Takımın teknik direktörü Vincenzo Italiano, yeni eklemenin taktiksel yapıya uyum sağlayacağını ifade etti.",
+      "highlights": [
+        "Beşiktaş, Matteo Politano’ya 4 milyon euro teklif etti",
+        "Napoli 5 milyon euro bonservis talep ediyor",
+        "Politano 23 maçta 3 gol 5 asist yaptı"
+      ],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-vincenzo-italiano-bizzat-istedi-italyan-yildiz-besiktasa-yesil-isik-yakti-435415",
+      "publishedAt": "2026-12-26T14:49:04.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -13437,8 +13541,12 @@
       "headline": "Tuğçe Madayanti Şen: Clint Eastwood çıtayı gerçekten çok yükseğe koydu",
       "source": "Diken",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1546734901-f88cb9da45ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8bmV3cyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk4Mjk4NzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Ilyass SEDDOUG",
+        "photographerUrl": "https://unsplash.com/@ilyasssed",
+        "unsplashUrl": "https://unsplash.com/photos/gray-microphone-cETNuFEa7f8"
+      },
       "timeAgo": "5 sa önce",
       "body": "Tuğçe Madayanti Şen: Clint Eastwood çıtayı gerçekten çok yükseğe koydu 26/12/2026 08:27 Okuma süresi: 1 dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır Okura not Günün 11’i , Türkiye medyasındaki görüş ve yorum çeşitliliğini yansıtmak amacıyla hazırlanmaktadır. Aşağıda özetini bulacağınız yazıya yer vermemiz, içeriğini onayladığımız ve/veya desteklediğimiz anlamına gelmez. Onu yalnızca bir filmin ya da karakterin içine hapsetmek haksızlık olur biliyorum. Ama Eastwood’a layık bir yalınlıkla anlatabilmek istedim. Hollywood’un en parlak yıldızlarından biri olarak kendi imgesini yaratıp onunla oynamayı, zaman zaman onu yıkmayı ve sonunda onu sınamayı göze alan bir sanatçıydı. Unforgiven ile western…",
       "highlights": [],
@@ -13446,7 +13554,8 @@
       "publishedAt": "2026-12-26T05:27:42.000Z",
       "category": "Gündem",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-26T15:24:27.468Z"
     },
     {
       "id": "https://www.yenisafak.com/gundem/ozge-kocanin-sir-olumunde-son-telefon-ortaya-cikti-abla-beni-kurtar-4886142",
@@ -13497,8 +13606,12 @@
       "headline": "Mahmut Aydoğmuş: Vergi sistemini sadeleştirmek artık ekonomik mecburiyettir",
       "source": "Diken",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1672064544015-b2616db0c2d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8TWFobXV0JTIwQXlkbyVDNCU5Rm11JUM1JTlGJTNBJTIwVmVyZ2klMjBzaXN0ZW1pbmklMjBzYWRlbGUlQzUlOUZ0aXJtZWslMjBhcnQlQzQlQjFrJTIwZWtvbm9taWslMjBtZWNidXJpeWV0dGlyfGVufDF8MHx8fDE3OTgyOTg3Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Soroush Bahramian",
+        "photographerUrl": "https://unsplash.com/@sorush_b87",
+        "unsplashUrl": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-j9JPYMMHbB0"
+      },
       "timeAgo": "5 sa önce",
       "body": "Mahmut Aydoğmuş: Vergi sistemini sadeleştirmek artık ekonomik mecburiyettir 26/12/2026 08:22 Okuma süresi: 1 dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır Okura not Günün 11’i , Türkiye medyasındaki görüş ve yorum çeşitliliğini yansıtmak amacıyla hazırlanmaktadır. Aşağıda özetini bulacağınız yazıya yer vermemiz, içeriğini onayladığımız ve/veya desteklediğimiz anlamına gelmez. Peki ne yapmalıyız? Önce sadeleştirmeliyiz. Vergi kalemlerini sayın deseniz, bir vergi uzmanı olarak ben bile zorlanırım. Bütçe içindeki payı sınırlı olan konaklama vergisi, dijital hizmet vergisi, veraset ve intikal vergisi gibi kalemleri gözden geçirelim. Damga vergisinin bugünün ekonomik dünyasında gerçekten ne kadar gerekli…",
       "highlights": [],
@@ -13506,7 +13619,8 @@
       "publishedAt": "2026-12-26T05:22:49.000Z",
       "category": "Ekonomi",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-26T15:24:27.468Z"
     },
     {
       "id": "https://www.bloomberght.com/cin-de-yapay-zeka-ile-ilgili-dikkat-ceken-hazirlik-3798980",
@@ -103219,106 +103333,6 @@
       "isBreaking": false,
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-12-22T22:59:24.718Z"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/ceyhan-belediye-baskani-sevil-aydar-yildiz-oldu-1756745",
-      "headline": "Ceyhan Belediye Başkanı Sevil Aydar Yıldız oldu",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.ntv.com.tr/images/GetFile-111963.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "NTV",
-        "sourceUrl": "https://www.ntv.com.tr/turkiye/ceyhan-belediye-baskani-sevil-aydar-yildiz-oldu-1756745"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Adana'da görevden uzaklaştırılan Kadir Aydar'ın Ceyhan Belediye Başkanlığı'ndan istifasının ardından yapılan seçimde Sevil Aydar Yıldız belediye başkanı seçildi. Adana'da Ceyhan Belediye Meclisi, Meclis Başkanvekili Cemal Gürsel İlçi'nin başkanlığında Murat Göğebakan Kültür Merkezi'ndeki Meclis Toplantı Salonu'nda belediye başkanı seçimi için toplandı. Seçimde, Yeni Parti Grubu mevcut Belediye Başkanvekili Sevil Aydar Yıldız'ı, Cumhur İttifakı Grubu ise AK Parti'li Meclis Üyesi Özkan Koç'u aday gösterdi. Oylamanın ilk iki turunda, adaylardan herhangi biri meclis üyelerinin üçte ikisinin oyunu alamadı ve seçim 3. tura gitti. Salt çoğunluğun arandığı 3. turda, 31 oyun 18'ini Yıldız, 13'ünü ise Koç aldı. Ceyhan Belediye Başkanı seçilen Sevil…",
-      "highlights": [],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/ceyhan-belediye-baskani-sevil-aydar-yildiz-oldu-1756745",
-      "publishedAt": "2026-12-22T09:59:27.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.hurriyet.com.tr/gundem/ogrenci-servisine-isabet-eden-kursun-kucuk-kizi-hayattan-kopardi-anne-babasi-cenazede-gozyaslarina-boguldu-43422817",
-      "headline": "Öğrenci servisine isabet eden kurşun küçük kızı hayattan kopardı: Anne babası cenazede gözyaşlarına boğuldu",
-      "source": "Hürriyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
-      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2a49ab9a08a601f67d5200.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Hürriyet",
-        "sourceUrl": "https://www.hurriyet.com.tr/gundem/ogrenci-servisine-isabet-eden-kursun-kucuk-kizi-hayattan-kopardi-anne-babasi-cenazede-gozyaslarina-boguldu-43422817"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Eminpaşa Mahallesi'nde kazara ateş aldığı iddia edilen av tüfeğinden çıkan saçmaların vücuduna isabet etmesi sonucu ağır yaralanan ve kaldırıldığı hastanede yaşamını yitiren Sümeyye Sancar'ın cenazesi otopsi işlemlerinin ardından ailesine teslim edildi. Akköprü Mezarlığı'ndaki morgdan alınarak İpekyolu ilçesindeki Yeni Mahalle Mezarlığı'na götürülen Sancar'ın cenazesi, kılınan namazın ardından gözyaşları arasında toprağa verildi. Sancar'ın anne ve babasının yaşadığı üzüntü cenazeye katılanlara duygusal anlar yaşattı. Olayla ilgili gözaltına alınan şüpheli S.K'nın Emniyet Müdürlüğündeki işlemlerinin devam ettiği öğrenildi. OLAY Van'ın Edremit ilçesine bağlı Eminpaşa Mahallesi'nde dün kazara ateş aldığı iddia edilen av tüfeğinden çıkan…",
-      "highlights": [],
-      "externalUrl": "https://www.hurriyet.com.tr/gundem/ogrenci-servisine-isabet-eden-kursun-kucuk-kizi-hayattan-kopardi-anne-babasi-cenazede-gozyaslarina-boguldu-43422817",
-      "publishedAt": "2026-12-22T09:58:00.000Z",
-      "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-      "headline": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1596209949429-9b6068df436b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8QXJnZW50aW5hJTIwY291cnQlMjB0byUyMGFubm91bmNlJTIwdmVyZGljdCUyMGluJTIwdHJpYWwlMjBvdmVyJTIwTWFyYWRvbmElRTIlODAlOTlzJTIwMjAyMCUyMGRlYXRofGVufDF8MHx8fDE3OTc5NDE0ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Cristian Tarzi",
-        "photographerUrl": "https://unsplash.com/@ctarzi",
-        "unsplashUrl": "https://unsplash.com/photos/people-on-green-grass-field-during-daytime-B5-bggwZWRY"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-      "highlights": [],
-      "externalUrl": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-      "publishedAt": "2026-12-22T09:56:59.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-bugun-cibona-zagrebi-konuk-edecek/4167098",
-      "headline": "Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi'nde bugün Cibona Zagreb'i konuk edecek",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_512700c061a82305d1976d29d4d9f904.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-bugun-cibona-zagrebi-konuk-edecek/4167098"
-      },
-      "timeAgo": "17 sa önce",
-      "body": "Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi B Grubu'nun altıncı ve son haftasında bugün Hırvatistan'ın Cibona Zagreb ekibini ağırlayacak.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-bugun-cibona-zagrebi-konuk-edecek/4167098",
-      "publishedAt": "2026-12-22T09:56:28.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-yarin-cibona-zagrebi-konuk-edecek/4167098",
-      "headline": "Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi'nde yarın Cibona Zagreb'i konuk edecek",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_512700c061a82305d1976d29d4d9f904.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-yarin-cibona-zagrebi-konuk-edecek/4167098"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "İSTANBUL (AA) - Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi B Grubu'nun altıncı ve son haftasında yarın Hırvatistan'ın Cibona Zagreb ekibini ağırlayacak.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basketbol-sampiyonlar-liginde-yarin-cibona-zagrebi-konuk-edecek/4167098",
-      "publishedAt": "2026-12-22T09:56:28.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
