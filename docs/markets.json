@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T23:57:47.884Z",
+  "updatedAt": "2026-12-27T04:36:49.425Z",
   "usdTry": {
     "price": 51.6098,
     "changePct": 0.0013563499460403714,
     "quoteAt": "2026-12-26T04:31:18.000Z",
-    "stale": false
+    "stale": true
   },
   "eurTry": {
     "price": 55.2169,
