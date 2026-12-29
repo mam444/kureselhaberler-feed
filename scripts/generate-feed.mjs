@@ -43,8 +43,24 @@ const RSS_FALLBACK_MAX_CHARS = 750;
 const MAX_IMAGE_BACKFILLS_PER_RUN = 2;
 const MAX_PUBLISHER_RSS_COVER_BACKFILLS_PER_RUN = 12;
 const MAX_PUBLISHER_VIDEO_EMBED_CHECKS_PER_RUN = 12;
+const MAX_PARALLEL_PUBLISHER_BODY_FETCHES = 4;
+const MAX_PUBLISHER_BODY_PREFETCH_PER_RUN = 120;
 const IMAGE_RETRY_MS = 6 * 60 * 60 * 1000;
 const VIDEO_EMBED_RETRY_MS = 6 * 60 * 60 * 1000;
+
+async function mapWithConcurrency(items, concurrency, mapper) {
+  const results = new Array(items.length);
+  let nextIndex = 0;
+  const workerCount = Math.min(items.length, Math.max(1, concurrency));
+  await Promise.all(Array.from({ length: workerCount }, async () => {
+    while (nextIndex < items.length) {
+      const index = nextIndex;
+      nextIndex += 1;
+      results[index] = await mapper(items[index], index);
+    }
+  }));
+  return results;
+}
 
 function isWithinNewsWindow(article, now = Date.now()) {
   const publishedAt = Date.parse(article.publishedAt ?? '');
@@ -457,37 +473,52 @@ async function main() {
     && !process.env.CEREBRAS_API_KEY && !process.env.NVIDIA_API_KEY && !process.env.OPENROUTER_API_KEY
     && !CLOUDFLARE_API_TOKEN;
   const processingDeadline = Date.now() + NEW_ARTICLE_PROCESSING_BUDGET_MS;
-  for (const raw of brandNewRaw) {
+  const publisherBodyPrefetch = await mapWithConcurrency(
+    brandNewRaw.slice(0, MAX_PUBLISHER_BODY_PREFETCH_PER_RUN),
+    MAX_PARALLEL_PUBLISHER_BODY_FETCHES,
+    async (raw) => {
+      try {
+        return await enrichWithPublisherBody(raw);
+      } catch {
+        return raw;
+      }
+    },
+  );
+  if (publisherBodyPrefetch.length > 0) {
+    console.log(`[article] ${publisherBodyPrefetch.length} kaynak sayfası en fazla ${MAX_PARALLEL_PUBLISHER_BODY_FETCHES} eşzamanlı istekle hazırlandı.`);
+  }
+  for (let rawIndex = 0; rawIndex < brandNewRaw.length; rawIndex += 1) {
+    const raw = brandNewRaw[rawIndex];
     if (Date.now() >= processingDeadline) {
       console.log(`[main] İşleme süresi doldu; kalan ${brandNewRaw.length - rewritten.length} aday sonraki çalışmaya bırakıldı.`);
       break;
     }
-    const videoSource = await enrichWithPublisherVideo(raw);
-    const articleSource = await enrichWithPublisherBody(videoSource);
-    articleSource.relatedSources = relatedSources(articleSource, fetched)
+    const articleSource = publisherBodyPrefetch[rawIndex] ?? raw;
+    const videoSource = await enrichWithPublisherVideo(articleSource);
+    videoSource.relatedSources = relatedSources(videoSource, fetched)
       .filter(s => String(s.body ?? '').trim().length >= MIN_SOURCE_SUMMARY_CHARS);
     if (dailyGeminiQuotaExceeded) {
-      const fallback = await createRssFallback(articleSource);
+      const fallback = await createRssFallback(videoSource);
       if (fallback) rewritten.push(fallback);
       continue;
     }
-    const result = await rewriteAndIllustrate(articleSource);
+    const result = await rewriteAndIllustrate(videoSource);
     if (result.article) rewritten.push(result.article);
     else if (result.dailyQuotaExceeded) {
       dailyGeminiQuotaExceeded = true;
-      const fallback = await createRssFallback(articleSource);
+      const fallback = await createRssFallback(videoSource);
       if (fallback) rewritten.push(fallback);
       console.warn('[fallback] Gemini günlük kotası dolu; kalan haberlerde yalnızca doğrulanmış RSS başlığı ve kısa özeti kullanılacak.');
     } else if (result.permanentlyRejected) {
       // If Gemini's rewrite is too close to its source, retain the verified
       // publisher summary instead of discarding a valid fresh report.
-      const fallback = await createRssFallback(articleSource);
+      const fallback = await createRssFallback(videoSource);
       if (fallback) rewritten.push(fallback);
       else permanentlyRejected.push(raw.id);
     } else {
       // A transient Gemini/photo error should not make a fresh story wait for
       // another ten-minute cycle when the publisher already supplied a summary.
-      const fallback = await createRssFallback(articleSource);
+      const fallback = await createRssFallback(videoSource);
       if (fallback) rewritten.push(fallback);
     }
   }
