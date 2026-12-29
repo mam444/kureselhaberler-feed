@@ -16,7 +16,7 @@ const CLOUDFLARE_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 const CLOUDFLARE_MAX_TOKENS = 4000;
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
-const GROQ_MAX_COMPLETION_TOKENS = 2500;
+const GROQ_MAX_COMPLETION_TOKENS = 3000;
 // Qwen has a much higher request ceiling than gpt-oss-120b on Cerebras' Free
 // Trial. Keep the reserved completion size reasonable for a long news story.
 const CEREBRAS_MODEL = process.env.CEREBRAS_MODEL || 'qwen-3.8-27b';
