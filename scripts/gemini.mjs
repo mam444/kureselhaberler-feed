@@ -32,7 +32,7 @@ const GROQ_DAILY_SOFT_LIMIT = 90;
 // Groq's free plan allows up to 100 requests per day for this model. Keep a
 // 10-request daily buffer while raising hourly throughput for the feed's
 // five-minute publishing schedule.
-const GROQ_HOURLY_SOFT_LIMIT = 12;
+const GROQ_HOURLY_SOFT_LIMIT = 18;
 const GROQ_MIN_REQUEST_INTERVAL_MS = 30_000;
 let groqCallsThisProcess = 0;
 let groqCallTimestamps = [];
