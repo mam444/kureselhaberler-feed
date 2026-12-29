@@ -60,7 +60,7 @@ test('uses the configured Groq key as a bounded JSON rewrite fallback', async ()
     assert.equal(request.options.headers.Authorization, 'Bearer test-groq-key');
     const payload = JSON.parse(request.options.body);
     assert.equal(payload.model, 'openai/gpt-oss-20b');
-    assert.equal(payload.max_completion_tokens, 3000);
+    assert.equal(payload.max_completion_tokens, 1800);
     assert.equal(payload.response_format.type, 'json_schema');
   } finally {
     globalThis.fetch = originalFetch;
