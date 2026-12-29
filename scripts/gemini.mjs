@@ -10,6 +10,7 @@ const FALLBACK_MODEL = 'gemini-3.6-flash';
 const geminiUrl = (model) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
 const AGNES_MODEL = 'agnes-2.0-flash';
+const CLOUDFLARE_MODEL = '@cf/zai-org/glm-4.7-flash';
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
 const NVIDIA_URL = 'https://integrate.api.nvidia.com/v1/chat/completions';
@@ -305,6 +306,45 @@ async function generateOpenRouterContent(payload, apiKey) {
   return response;
 }
 
+async function generateCloudflareContent(payload, apiToken, accountId) {
+  if (!accountId) throw new Error('Cloudflare account ID tanımlı değil');
+  const messages = [
+    { role: 'system', content: payload.systemInstruction.parts.map((part) => part.text ?? '').join('\n') },
+    ...(payload.contents ?? []).map((item) => ({
+      role: item.role === 'model' ? 'assistant' : item.role,
+      content: (item.parts ?? []).map((part) => part.text ?? '').join('\n'),
+    })),
+  ];
+  const response = await fetch(
+    `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(accountId)}/ai/v1/chat/completions`,
+    {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${apiToken}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        model: CLOUDFLARE_MODEL,
+        messages,
+        temperature: payload.generationConfig?.temperature ?? 0.2,
+        max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 4500,
+        response_format: { type: 'json_object' },
+      }),
+      signal: AbortSignal.timeout(90_000),
+    },
+  );
+  if (!response.ok) {
+    const details = (await response.text()).slice(0, 500);
+    const error = new Error(`Cloudflare Workers AI API ${response.status}: ${details}`);
+    error.status = response.status;
+    if (response.status === 429 && /3036|daily free allocation|daily.*neuron/i.test(details)) {
+      error.code = 'CLOUDFLARE_DAILY_QUOTA_EXCEEDED';
+    }
+    throw error;
+  }
+  return response;
+}
+
 export async function rewriteArticle({ headline, body, category, editorialNote }, apiKey, retries = 2) {
   const groqCallsAtStart = groqCallsThisProcess;
   const userContent = [
@@ -331,6 +371,8 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   const cerebrasApiKey = process.env.CEREBRAS_API_KEY;
   const nvidiaApiKey = process.env.NVIDIA_API_KEY;
   const openRouterApiKey = process.env.OPENROUTER_API_KEY;
+  const cloudflareApiToken = process.env.CLOUDFLARE_API_TOKEN;
+  const cloudflareAccountId = process.env.CLOUDFLARE_ACCOUNT_ID;
   const parseResponse = async (res, provider = 'Gemini') => {
     const data = await res.json();
     const choice = data?.choices?.[0];
@@ -398,7 +440,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
             || error.name === 'AbortError' || error.name === 'TimeoutError') {
           geminiUnavailable = true;
         }
-        if (!agnesApiKey && !groqApiKey && !cerebrasApiKey && !nvidiaApiKey && !openRouterApiKey) throw error;
+        if (!agnesApiKey && !groqApiKey && !cerebrasApiKey && !nvidiaApiKey && !openRouterApiKey && !cloudflareApiToken) throw error;
         console.warn(`[model] Gemini yanıt veremedi; yedek sağlayıcı deneniyor: ${error.message}`);
       }
     }
@@ -421,6 +463,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         console.warn(`[cerebras] Yedek üretim başarısız: ${error.message}`);
       }
     }
+    let groqError = null;
     if (groqApiKey) {
       try {
         return {
@@ -428,13 +471,29 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
           provider: 'Groq',
         };
       } catch (error) {
+        groqError = error;
         console.warn(`[groq] yedek üretim başarısız: ${error.message}`);
-        if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
-        throw error;
       }
     }
+    let cloudflareError = null;
+    if (cloudflareApiToken) {
+      try {
+        return {
+          article: await parseResponse(
+            await generateCloudflareContent(requestPayload, cloudflareApiToken, cloudflareAccountId),
+            'Cloudflare Workers AI',
+          ),
+          provider: 'Cloudflare Workers AI',
+        };
+      } catch (error) {
+        cloudflareError = error;
+        console.warn(`[cloudflare] son yedek sağlayıcı başarısız: ${error.message}`);
+      }
+    }
+    if (cloudflareError?.code === 'CLOUDFLARE_DAILY_QUOTA_EXCEEDED') throw cloudflareError;
     if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
-    throw agnesError ?? geminiError ?? new Error('Gemini, Agnes veya Groq API anahtarı tanımlı değil');
+    throw cloudflareError ?? groqError ?? agnesError ?? geminiError
+      ?? new Error('Gemini, Agnes, Groq veya Cloudflare Workers AI anahtarı tanımlı değil');
   };
 
   const firstResult = await requestArticle(payload);

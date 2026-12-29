@@ -3,10 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "RSS -> Gemini (yeniden yazma) -> Unsplash (görsel) -> haberler.json üreten otomasyon hattı.",
+  "description": "RSS -> Gemini/Agnes/Cloudflare Workers AI ile yeniden yazma -> Unsplash görseli -> haberler.json otomasyonu.",
   "scripts": {
     "generate": "node scripts/generate-feed.mjs",
-    "markets": "node scripts/fetch-markets.mjs"
+    "markets": "node scripts/fetch-markets.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "fast-xml-parser": "^5.12.1"

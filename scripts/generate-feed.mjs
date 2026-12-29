@@ -64,6 +64,8 @@ function normalizeHeadline(headline) {
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const AGNES_API_KEY = process.env.AGNES_API_KEY;
+const CLOUDFLARE_API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
+const CLOUDFLARE_ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID;
 const UNSPLASH_ACCESS_KEY = process.env.UNSPLASH_ACCESS_KEY;
 const ONESIGNAL_APP_ID = process.env.ONESIGNAL_APP_ID;
 const ONESIGNAL_REST_API_KEY = process.env.ONESIGNAL_REST_API_KEY;
@@ -288,7 +290,7 @@ async function rewriteAndIllustrate(raw) {
     return {
       article: null,
       permanentlyRejected: false,
-      dailyQuotaExceeded: err.code === 'GEMINI_DAILY_QUOTA_EXCEEDED',
+      dailyQuotaExceeded: ['GEMINI_DAILY_QUOTA_EXCEEDED', 'CLOUDFLARE_DAILY_QUOTA_EXCEEDED'].includes(err.code),
     };
   }
 }
@@ -336,8 +338,9 @@ async function createRssFallback(raw) {
 }
 
 async function main() {
-  if (!GEMINI_API_KEY && !AGNES_API_KEY) {
-    console.log('[main] Gemini/Agnes API anahtarı tanımlı değil — uygun RSS haberleri kısa kaynak özetiyle yayınlanacak.');
+  if (!GEMINI_API_KEY && !AGNES_API_KEY && !process.env.GROQ_API_KEY && !process.env.CEREBRAS_API_KEY
+      && !process.env.NVIDIA_API_KEY && !process.env.OPENROUTER_API_KEY && !CLOUDFLARE_API_TOKEN) {
+    console.log('[main] AI sağlayıcı anahtarı tanımlı değil — uygun RSS haberleri kısa kaynak özetiyle yayınlanacak.');
   }
 
   console.log(`[main] ${ALL_SOURCES.length} kaynak taranıyor...`);
@@ -450,7 +453,9 @@ async function main() {
   // isteklerle takılmamak için.
   const rewritten = [];
   const permanentlyRejected = [];
-  let dailyGeminiQuotaExceeded = !GEMINI_API_KEY && !AGNES_API_KEY && !process.env.GROQ_API_KEY && !process.env.CEREBRAS_API_KEY && !process.env.NVIDIA_API_KEY && !process.env.OPENROUTER_API_KEY;
+  let dailyGeminiQuotaExceeded = !GEMINI_API_KEY && !AGNES_API_KEY && !process.env.GROQ_API_KEY
+    && !process.env.CEREBRAS_API_KEY && !process.env.NVIDIA_API_KEY && !process.env.OPENROUTER_API_KEY
+    && !CLOUDFLARE_API_TOKEN;
   const processingDeadline = Date.now() + NEW_ARTICLE_PROCESSING_BUDGET_MS;
   for (const raw of brandNewRaw) {
     if (Date.now() >= processingDeadline) {
