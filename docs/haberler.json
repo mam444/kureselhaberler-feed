@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:54:54.437Z",
+  "generatedAt": "2026-12-29T17:04:26.009Z",
   "articles": [
     {
       "id": "https://tr.euronews.com/2026/12/29/bm-genel-sekreteri-guterres-abdnin-kubaya-saldirisi-uluslararasi-hukuku-ihlal-etti",
@@ -232,6 +232,30 @@
       ],
       "publishedAt": "2026-12-29T16:40:00.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "headline": "Gazze'de 10 yaşındaki Filistinli kız çocuğu İsrail ateşiyle öldürüldü",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1653157930619-c5e3ffa50ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4NTYwNjYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "George Nifakos",
+        "photographerUrl": "https://unsplash.com/@gnifakos",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
+      },
+      "videoEmbedAttemptedAt": "2026-12-29T16:55:28.138Z",
+      "timeAgo": "18 dk önce",
+      "body": "Kuzey Gazze'de yaşanan olayda 10 yaşındaki Filistinli bir kız çocuğu İsrail açılan ateş sonucu hayatını kaybetti. Hayatını kaybeden çocuğun kimliği Rawan al-Marnakh olarak açıklandı. Olayla ilgili olarak kaynak metinde başka bir ayrıntıya yer verilmedi.",
+      "highlights": [
+        "10 yaşındaki Filistinli kız çocuğu Rawan al-Marnakh hayatını kaybetti.",
+        "Ölüm nedeni Kuzey Gazze'deki İsrail ateşi olarak bildirildi."
+      ],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "publishedAt": "2026-12-29T16:39:01.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -103437,30 +103461,6 @@
       "externalUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/kanadada-hukumet-halka-siber-saldirilara-ve-dogal-afetlere-karsi-hazirlikli-olma-cagrisi-yapti/4170610",
       "publishedAt": "2026-12-25T07:21:43.000Z",
       "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.sabah.com.tr/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-7729296",
-      "headline": "Bakan Işıkhan duyurdu: 66 ilaç daha SGK'nın geri ödeme listesinde!",
-      "source": "Sabah",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sabah.com.tr",
-      "imageUrl": "https://iasbh.tmgrup.com.tr/c9016d/1200/675/0/0/1280/720?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-1798183210423.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Sabah",
-        "sourceUrl": "https://www.sabah.com.tr/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-7729296"
-      },
-      "timeAgo": "48 dk önce",
-      "body": "Çalışma ve Sosyal Güvenlik Bakanı Prof. Dr. Vedat Işıkhan, sosyal medya hesabından yaptığı açıklamada, sosyal güvenlik kurumunun geri ödeme listesinin kapsamını genişlettiğini duyurdu. Bakan, 14 diyabet ilacı, 9 kanser ilacı, 7 antipsikotik ilaç ve 5 romatoloji ilacı başta olmak üzere toplam 63 yerli üretim ilacın yanı sıra 3 yabancı ilacın da geri ödeme kapsamına alındığını belirtti. Bu eklemelerle birlikte geri ödeme listesine 66 yeni ilaç eklenmiş oldu.\n\nBakan Işıkhan, paylaşımında \"Sosyal Güvenlik Kurumumuz aracılığıyla 14 diyabet ilacı, 9 kanser ilacı, 7 antipsikotik ilaç, 5 romatoloji ilacı başta olmak üzere 63 adedi yerli üretim olan toplam 66 ilacı daha geri ödeme kapsamına aldık. Sağlık alanında yerli ve milli kapasitemizi güçlendirmeye, vatandaşlarımızın tedavi imkanlarına ulaşmasını kolaylaştırmaya devam edeceğiz. İlaçların hastalarımıza şifa olmasını temenni eder, vatandaşlarımıza sağlıklı bir ömür dilerim.\" ifadelerini kullandı.\n\nBakanın açıklamasına göre, geri ödeme listesine eklenen ilaçlar, Türkiye’de üretilen ve tıbbi ihtiyaçları karşılayan ürünlerdir. Bu adım, yerli üretimin desteklenmesi ve vatandaşların tedavi süreçlerine erişiminin kolaylaştırılması amacıyla atılmış bir adımdır.\n\nAçıklama, 25 Aralık 2026 tarihinde Prof. Dr. Vedat Işıkhan’ın Twitter hesabından yayınlandı. Paylaşımda, \"Sosyal Güvenlik Kurumumuz aracılığıyla 63'ü yerli üretim olmak üzere 66 ilacı daha geri ödeme listesine aldık.💊 Sağlık alanında yerli ve milli kapasitemizi güçlendirmeye, vatandaşlarımızın tedavi imkanlarına ulaşmasını kolaylaştırmaya devam edeceğiz. İlaçların hastalarımıza şifa olmasını diliyorum.💐\" mesajı yer aldı.\n\nBakan Işıkhan, geri ödeme listesine eklenen ilaçların hastalar için önemli bir avantaj sağlayacağını vurguladı. Geri ödeme kapsamına alınan ilaçların, hastaların tedavi maliyetlerini azaltması ve tedavi süreçlerine erişimini kolaylaştırması bekleniyor.\n\nBu gelişme, Türkiye’de sağlık sektöründe yerli üretimin desteklenmesi ve vatandaşların tedavi imkanlarının genişletilmesi çabalarının bir parçası olarak değerlendiriliyor. Bakan Işıkhan, geri ödeme listesine eklenen ilaçların, sağlık alanında yerli ve milli kapasitenin güçlendirilmesine katkı sağlayacağını belirtti.\n\nBakanın açıklaması, sosyal güvenlik kurumunun geri ödeme politikasının sürekli olarak güncellenmesi ve genişletilmesi çabalarının bir göstergesi olarak görülüyor. Geri ödeme listesine eklenen ilaçların, hastaların tedavi süreçlerine erişimini kolaylaştırması ve tedavi maliyetlerini düşürmesi bekleniyor.\n\nBakan Işıkhan, geri ödeme listesine eklenen ilaçların, Türkiye’deki sağlık sektörünün gelişimine katkı sağlayacağını ve vatandaşların tedavi süreçlerine erişimini kolaylaştıracağını ifade etti. Bu adım, yerli üretimin desteklenmesi ve sağlık alanında milli kapasitenin güçlendirilmesi hedeflerine hizmet ediyor.\n\nSonuç olarak, Çalışma ve Sosyal Güvenlik Bakanı Prof. Dr. Vedat Işıkhan’ın açıklaması, geri ödeme listesine eklenen 66 yeni ilacın, Türkiye’deki sağlık sektörüne ve vatandaşların tedavi süreçlerine önemli bir katkı sağlayacağını gösteriyor. Bu gelişme, yerli üretimin desteklenmesi ve sağlık alanında milli kapasitenin güçlendirilmesi çabalarının bir parçası olarak değerlendiriliyor.",
-      "highlights": [
-        "Geri ödeme listesine 66 yeni ilaç eklendi",
-        "İlaçlar 63'ü yerli üretim",
-        "Bakan Işıkhan sosyal güvenlik kurumunun yerli üretimi desteklediğini vurguladı"
-      ],
-      "externalUrl": "https://www.sabah.com.tr/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-7729296",
-      "publishedAt": "2026-12-25T07:21:34.000Z",
-      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     }
