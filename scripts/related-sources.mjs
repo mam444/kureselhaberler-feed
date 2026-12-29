@@ -16,5 +16,5 @@ export function relatedSources(article, candidates) {
     if (common < 5 || common / Math.max(base.size, words.size) < .75) return false;
     publishers.add(other.source);
     return true;
-  }).slice(0, 2);
+  }).slice(0, 4);
 }
