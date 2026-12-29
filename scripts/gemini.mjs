@@ -29,7 +29,10 @@ const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
 const OPENROUTER_MODEL = 'openrouter/free';
 const MAX_GROQ_CALLS_PER_PROCESS = 8;
 const GROQ_DAILY_SOFT_LIMIT = 90;
-const GROQ_HOURLY_SOFT_LIMIT = 6;
+// Groq's free plan allows up to 100 requests per day for this model. Keep a
+// 10-request daily buffer while raising hourly throughput for the feed's
+// five-minute publishing schedule.
+const GROQ_HOURLY_SOFT_LIMIT = 12;
 const GROQ_MIN_REQUEST_INTERVAL_MS = 6_500;
 let groqCallsThisProcess = 0;
 let groqCallTimestamps = [];
