@@ -78,12 +78,12 @@ jobs:
           # Rebasing two generated JSON snapshots conflicts whenever another
           # scheduled run commits first, so retry from the newest main instead.
           generated_dir="$(mktemp -d)"
-          cp docs/haberler.json docs/markets.json "$generated_dir/"
+          cp docs/haberler.json docs/markets.json docs/groq-usage.json "$generated_dir/"
           for i in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
-            cp "$generated_dir/haberler.json" "$generated_dir/markets.json" docs/
-            git add docs/haberler.json docs/markets.json
+            cp "$generated_dir/haberler.json" "$generated_dir/markets.json" "$generated_dir/groq-usage.json" docs/
+            git add docs/haberler.json docs/markets.json docs/groq-usage.json
             if git diff --cached --quiet; then
               echo "Değişiklik yok, commit atlanıyor"
               rm -rf "$generated_dir"

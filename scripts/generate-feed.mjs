@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { ALL_SOURCES } from './sources.mjs';
 import { fetchAllSources, fetchPublisherArticleBody, fetchPublisherVideoAssets } from './fetch-rss.mjs';
-import { rewriteArticle } from './gemini.mjs';
+import { getGroqUsageHistory, rewriteArticle, setGroqUsageHistory } from './gemini.mjs';
 import { findPhoto } from './unsplash.mjs';
 import { relatedSources } from './related-sources.mjs';
 import { sendNewArticleNotification } from './onesignal.mjs';
@@ -18,6 +18,7 @@ import {
 } from './turkish-headline.mjs';
 
 const FEED_PATH = path.resolve('docs/haberler.json');
+const GROQ_USAGE_PATH = path.resolve('docs/groq-usage.json');
 // Process every fresh source item across successive scheduled runs. Stop before
 // the next ten-minute slot so API latency cannot block publishing altogether.
 const NEW_ARTICLE_PROCESSING_BUDGET_MS = 8 * 60_000;
@@ -354,6 +355,15 @@ async function createRssFallback(raw) {
 }
 
 async function main() {
+  let groqUsage = [];
+  try {
+    const usageState = JSON.parse(await readFile(GROQ_USAGE_PATH, 'utf8'));
+    groqUsage = Array.isArray(usageState.timestamps) ? usageState.timestamps : [];
+  } catch {
+    // A missing first-run state starts with the provider's conservative budget.
+  }
+  setGroqUsageHistory(groqUsage);
+
   if (!GEMINI_API_KEY && !AGNES_API_KEY && !process.env.GROQ_API_KEY && !process.env.CEREBRAS_API_KEY
       && !process.env.NVIDIA_API_KEY && !process.env.OPENROUTER_API_KEY && !CLOUDFLARE_API_TOKEN) {
     console.log('[main] AI sağlayıcı anahtarı tanımlı değil — uygun RSS haberleri kısa kaynak özetiyle yayınlanacak.');
@@ -522,6 +532,10 @@ async function main() {
       if (fallback) rewritten.push(fallback);
     }
   }
+  await writeFile(GROQ_USAGE_PATH, JSON.stringify({
+    updatedAt: new Date().toISOString(),
+    timestamps: getGroqUsageHistory(),
+  }, null, 2), 'utf8');
 
   // Existing story text is preserved. Older stories can still receive
   // credited image/video metadata through the dedicated backfill paths below.

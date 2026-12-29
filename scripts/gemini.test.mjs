@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { rewriteArticle } from './gemini.mjs';
+import { getGroqUsageHistory, rewriteArticle, setGroqUsageHistory } from './gemini.mjs';
 
 test('falls from a rate-limited NVIDIA request to OpenRouter without losing the article', async () => {
   const originalFetch = globalThis.fetch;
@@ -60,6 +60,7 @@ test('uses the configured Groq key as a bounded JSON rewrite fallback', async ()
     assert.equal(request.options.headers.Authorization, 'Bearer test-groq-key');
     const payload = JSON.parse(request.options.body);
     assert.equal(payload.model, 'openai/gpt-oss-20b');
+    assert.equal(payload.max_completion_tokens, 3000);
     assert.equal(payload.response_format.type, 'json_schema');
   } finally {
     globalThis.fetch = originalFetch;
@@ -172,6 +173,34 @@ test('does not spend the remainder of a feed run retrying a failed Cerebras prov
     await assert.rejects(rewriteArticle({ headline: 'İkinci haber', body: 'Kaynak.' }, ''), /anahtarı/);
     assert.equal(calls, 1);
   } finally {
+    globalThis.fetch = previousFetch;
+    for (const [key, value] of Object.entries(previous)) {
+      if (value === undefined) delete process.env[key]; else process.env[key] = value;
+    }
+  }
+});
+
+test('keeps Groq requests within the rolling free daily budget', async () => {
+  const previousFetch = globalThis.fetch;
+  const keys = ['GEMINI_API_KEY', 'AGNES_API_KEY', 'CEREBRAS_API_KEY', 'GROQ_API_KEY',
+    'NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'CLOUDFLARE_API_TOKEN'];
+  const previous = Object.fromEntries(keys.map((key) => [key, process.env[key]]));
+  Object.assign(process.env, {
+    GEMINI_API_KEY: '', AGNES_API_KEY: '', CEREBRAS_API_KEY: '', GROQ_API_KEY: 'test-groq',
+    NVIDIA_API_KEY: '', OPENROUTER_API_KEY: '', CLOUDFLARE_API_TOKEN: '',
+  });
+  let calls = 0;
+  globalThis.fetch = async () => {
+    calls += 1;
+    return new Response('{}', { status: 500 });
+  };
+  try {
+    setGroqUsageHistory(Array(90).fill(new Date().toISOString()));
+    await assert.rejects(rewriteArticle({ headline: 'Günlük sınır', body: 'Kaynak.' }, ''), /günlük ücretsiz kullanım/);
+    assert.equal(calls, 0);
+    assert.equal(getGroqUsageHistory().length, 90);
+  } finally {
+    setGroqUsageHistory([]);
     globalThis.fetch = previousFetch;
     for (const [key, value] of Object.entries(previous)) {
       if (value === undefined) delete process.env[key]; else process.env[key] = value;

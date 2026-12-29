@@ -13,6 +13,7 @@ const AGNES_MODEL = 'agnes-2.0-flash';
 const CLOUDFLARE_MODEL = '@cf/zai-org/glm-4.7-flash';
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
+const GROQ_MAX_COMPLETION_TOKENS = 3000;
 // Qwen has a much higher request ceiling than gpt-oss-120b on Cerebras' Free
 // Trial. Keep the reserved completion size reasonable for a long news story.
 const CEREBRAS_MODEL = process.env.CEREBRAS_MODEL || 'qwen-3.8-27b';
@@ -23,8 +24,12 @@ const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
 // Automatically choose from OpenRouter's currently available free text models.
 // Per-model free endpoints can be exhausted independently, so avoid pinning one.
 const OPENROUTER_MODEL = 'openrouter/free';
-const MAX_GROQ_CALLS_PER_PROCESS = 3;
+const MAX_GROQ_CALLS_PER_PROCESS = 8;
+const GROQ_DAILY_SOFT_LIMIT = 90;
+const GROQ_HOURLY_SOFT_LIMIT = 4;
+const GROQ_MIN_REQUEST_INTERVAL_MS = 6_500;
 let groqCallsThisProcess = 0;
+let groqCallTimestamps = [];
 let nvidiaRateLimited = false;
 let openRouterRateLimited = false;
 let geminiUnavailable = false;
@@ -52,6 +57,19 @@ const GROQ_ARTICLE_RESPONSE_FORMAT = {
     },
   },
 };
+
+export function setGroqUsageHistory(timestamps = []) {
+  const cutoff = Date.now() - 24 * 60 * 60 * 1000;
+  groqCallTimestamps = timestamps
+    .map((value) => Date.parse(value))
+    .filter((value) => Number.isFinite(value) && value >= cutoff)
+    .sort((a, b) => a - b);
+  groqCallsThisProcess = 0;
+}
+
+export function getGroqUsageHistory() {
+  return groqCallTimestamps.map((timestamp) => new Date(timestamp).toISOString());
+}
 
 const SYSTEM_PROMPT = `Sen Küresel Haberler için kaynak metne sadık bir haber editörüsün. Sana bir haberin
 başlığı ve RSS kaynağının sağladığı metin veya tarama kuralları izin verdiğinde yayıncının yapılandırılmış
@@ -225,7 +243,20 @@ async function generateGroqContent(payload, apiKey) {
   if (groqCallsThisProcess >= MAX_GROQ_CALLS_PER_PROCESS) {
     throw new Error('Groq yedek çağrı sınırına ulaşıldı');
   }
+  const now = Date.now();
+  groqCallTimestamps = groqCallTimestamps.filter((timestamp) => timestamp >= now - 24 * 60 * 60 * 1000);
+  if (groqCallTimestamps.length >= GROQ_DAILY_SOFT_LIMIT) {
+    throw new Error('Groq günlük ücretsiz kullanım güvenlik bütçesi doldu');
+  }
+  if (groqCallTimestamps.filter((timestamp) => timestamp >= now - 60 * 60 * 1000).length >= GROQ_HOURLY_SOFT_LIMIT) {
+    throw new Error('Groq saatlik ücretsiz kullanım güvenlik bütçesi doldu');
+  }
+  const lastCallAt = groqCallTimestamps.at(-1);
+  if (lastCallAt && now - lastCallAt < GROQ_MIN_REQUEST_INTERVAL_MS) {
+    await sleep(GROQ_MIN_REQUEST_INTERVAL_MS - (now - lastCallAt));
+  }
   groqCallsThisProcess += 1;
+  groqCallTimestamps.push(Date.now());
   const systemText = payload.systemInstruction?.parts?.map((part) => part.text ?? '').join('\n').trim();
   const messages = [
     ...(systemText ? [{ role: 'system', content: systemText }] : []),
@@ -243,7 +274,8 @@ async function generateGroqContent(payload, apiKey) {
     body: JSON.stringify({
       model: GROQ_MODEL,
       messages,
-      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
+      max_completion_tokens: Math.min(payload.generationConfig?.maxOutputTokens ?? GROQ_MAX_COMPLETION_TOKENS,
+        GROQ_MAX_COMPLETION_TOKENS),
       reasoning_effort: 'low',
       response_format: GROQ_ARTICLE_RESPONSE_FORMAT,
       temperature: 0.2,
