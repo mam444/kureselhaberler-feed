@@ -39,6 +39,7 @@ let groqCallTimestamps = [];
 let nvidiaRateLimited = false;
 let openRouterRateLimited = false;
 let geminiUnavailable = false;
+let geminiFallbackModelActive = false;
 let agnesUnavailable = false;
 let cerebrasUnavailable = false;
 let groqUnavailable = false;
@@ -205,13 +206,19 @@ async function generateContentWithModel(payload, apiKey, retries, model) {
 }
 
 async function generateContent(payload, apiKey, retries) {
+  if (geminiFallbackModelActive) {
+    return generateContentWithModel(payload, apiKey, retries, FALLBACK_MODEL);
+  }
   try {
     return await generateContentWithModel(payload, apiKey, retries, MODEL);
   } catch (error) {
-    // A 503 means temporary model capacity pressure, not a bad API key. Try a
-    // second currently supported Gemini model with the same existing key.
-    if (![500, 502, 503, 504].includes(error.status)) throw error;
-    console.warn(`[gemini] ${MODEL} geçici olarak kullanılamıyor; ${FALLBACK_MODEL} yedek modeli deneniyor.`);
+    const dailyQuotaExceeded = error.code === 'GEMINI_DAILY_QUOTA_EXCEEDED';
+    // Model limits can differ within the same project. After a daily quota
+    // failure, switch to the already configured fallback for the rest of this
+    // process instead of paying the failed primary request on every story.
+    if (![500, 502, 503, 504].includes(error.status) && !dailyQuotaExceeded) throw error;
+    if (dailyQuotaExceeded) geminiFallbackModelActive = true;
+    console.warn(`[gemini] ${MODEL} kullanılamıyor; ${FALLBACK_MODEL} yedek modeli deneniyor.`);
     return generateContentWithModel(payload, apiKey, Math.min(retries, 2), FALLBACK_MODEL);
   }
 }

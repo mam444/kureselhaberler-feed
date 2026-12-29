@@ -207,3 +207,37 @@ test('keeps Groq requests within the rolling free daily budget', async () => {
     }
   }
 });
+
+test('switches to Gemini fallback after the primary model daily quota is exhausted', async () => {
+  const originalFetch = globalThis.fetch;
+  const keys = ['GEMINI_API_KEY', 'AGNES_API_KEY', 'CEREBRAS_API_KEY', 'GROQ_API_KEY',
+    'NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'CLOUDFLARE_API_TOKEN'];
+  const previous = Object.fromEntries(keys.map((key) => [key, process.env[key]]));
+  Object.assign(process.env, {
+    GEMINI_API_KEY: 'test-gemini-key', AGNES_API_KEY: '', CEREBRAS_API_KEY: '', GROQ_API_KEY: '',
+    NVIDIA_API_KEY: '', OPENROUTER_API_KEY: '', CLOUDFLARE_API_TOKEN: '',
+  });
+  const called = [];
+  globalThis.fetch = async (url) => {
+    called.push(String(url));
+    if (String(url).includes('/gemini-3.5-flash-lite:')) {
+      return new Response(JSON.stringify({ error: { message: 'Generate content requests per day limit exceeded' } }), { status: 429 });
+    }
+    return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({
+      headline: 'Yedek model başlığı', body: 'Doğrulanmış yedek model metni.', imageKeyword: null, highlights: [],
+    }) }] } }] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+  };
+  try {
+    const article = await rewriteArticle({ headline: 'Test başlığı', body: 'Test kaynak metni.', category: 'Dünya' }, 'test-gemini-key', 0);
+    assert.equal(article.headline, 'Yedek model başlığı');
+    assert.deepEqual(called, [
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent',
+    ]);
+  } finally {
+    globalThis.fetch = originalFetch;
+    for (const [key, value] of Object.entries(previous)) {
+      if (value === undefined) delete process.env[key]; else process.env[key] = value;
+    }
+  }
+});
