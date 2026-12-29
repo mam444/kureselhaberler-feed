@@ -42,7 +42,7 @@ test('uses Cloudflare Workers AI as the last JSON-compatible article provider', 
     assert.equal(request.url, 'https://api.cloudflare.com/client/v4/accounts/unit-test-account/ai/v1/chat/completions');
     assert.equal(request.options.headers.Authorization, 'Bearer unit-test-token');
     assert.equal(request.body.model, '@cf/meta/llama-3.3-70b-instruct-fp8-fast');
-    assert.equal(request.body.max_tokens, 2500);
+    assert.equal(request.body.max_tokens, 4000);
     assert.equal(request.body.response_format.type, 'json_object');
     assert.equal(article.headline, 'Test haberi');
     assert.deepEqual(article.highlights, ['Test özeti']);

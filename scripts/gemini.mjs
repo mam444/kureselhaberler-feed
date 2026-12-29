@@ -13,7 +13,7 @@ const AGNES_MODEL = 'agnes-2.0-flash';
 // Llama 3.3 70B is on Cloudflare's documented JSON Mode compatibility list.
 // GLM-4.7-Flash is not, which caused malformed JSON fallback responses.
 const CLOUDFLARE_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
-const CLOUDFLARE_MAX_TOKENS = 2500;
+const CLOUDFLARE_MAX_TOKENS = 4000;
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
 const GROQ_MAX_COMPLETION_TOKENS = 3000;
