@@ -13,6 +13,10 @@ const AGNES_MODEL = 'agnes-2.0-flash';
 const CLOUDFLARE_MODEL = '@cf/zai-org/glm-4.7-flash';
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
+// Qwen has a much higher request ceiling than gpt-oss-120b on Cerebras' Free
+// Trial. Keep the reserved completion size reasonable for a long news story.
+const CEREBRAS_MODEL = process.env.CEREBRAS_MODEL || 'qwen-3.8-27b';
+const CEREBRAS_MAX_COMPLETION_TOKENS = Number(process.env.CEREBRAS_MAX_COMPLETION_TOKENS) || 3000;
 const NVIDIA_URL = 'https://integrate.api.nvidia.com/v1/chat/completions';
 const NVIDIA_MODEL = 'nvidia/nemotron-3.5-bolt-e4b';
 const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
@@ -24,6 +28,10 @@ let groqCallsThisProcess = 0;
 let nvidiaRateLimited = false;
 let openRouterRateLimited = false;
 let geminiUnavailable = false;
+let agnesUnavailable = false;
+let cerebrasUnavailable = false;
+let groqUnavailable = false;
+let cloudflareUnavailable = false;
 const MIN_SOURCE_WORDS_FOR_LONG_FORM = 120;
 const MIN_SOURCE_WORDS_FOR_FINAL_EXPANSION = 550;
 const GROQ_ARTICLE_RESPONSE_FORMAT = {
@@ -257,8 +265,9 @@ async function generateCerebrasContent(payload, apiKey) {
   const response = await fetch('https://api.cerebras.ai/v1/chat/completions', {
     method: 'POST',
     headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ model: process.env.CEREBRAS_MODEL || 'gpt-oss-120b', messages,
-      max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 6500,
+    body: JSON.stringify({ model: CEREBRAS_MODEL, messages,
+      max_completion_tokens: Math.min(payload.generationConfig?.maxOutputTokens ?? CEREBRAS_MAX_COMPLETION_TOKENS,
+        CEREBRAS_MAX_COMPLETION_TOKENS),
       response_format: GROQ_ARTICLE_RESPONSE_FORMAT }),
     signal: AbortSignal.timeout(90000),
   });
@@ -445,7 +454,8 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
       }
     }
     let agnesError = null;
-    if (agnesApiKey) {
+    let cerebrasError = null;
+    if (agnesApiKey && !agnesUnavailable) {
       try {
         return {
           article: await parseResponse(await generateAgnesContent(requestPayload, agnesApiKey), 'Agnes'),
@@ -453,18 +463,21 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         agnesError = error;
+        agnesUnavailable = true;
         console.warn(`[agnes] yedek üretim başarısız: ${error.message}`);
       }
     }
-    if (cerebrasApiKey) {
+    if (cerebrasApiKey && !cerebrasUnavailable) {
       try {
         return { article: await parseResponse(await generateCerebrasContent(requestPayload, cerebrasApiKey), 'Cerebras'), provider: 'Cerebras' };
       } catch (error) {
+        cerebrasError = error;
+        cerebrasUnavailable = true;
         console.warn(`[cerebras] Yedek üretim başarısız: ${error.message}`);
       }
     }
     let groqError = null;
-    if (groqApiKey) {
+    if (groqApiKey && !groqUnavailable) {
       try {
         return {
           article: await parseResponse(await generateGroqContent(requestPayload, groqApiKey), 'Groq'),
@@ -472,11 +485,12 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         groqError = error;
+        groqUnavailable = true;
         console.warn(`[groq] yedek üretim başarısız: ${error.message}`);
       }
     }
     let cloudflareError = null;
-    if (cloudflareApiToken) {
+    if (cloudflareApiToken && !cloudflareUnavailable) {
       try {
         return {
           article: await parseResponse(
@@ -487,12 +501,13 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         };
       } catch (error) {
         cloudflareError = error;
+        cloudflareUnavailable = true;
         console.warn(`[cloudflare] son yedek sağlayıcı başarısız: ${error.message}`);
       }
     }
     if (cloudflareError?.code === 'CLOUDFLARE_DAILY_QUOTA_EXCEEDED') throw cloudflareError;
     if (geminiError?.code === 'GEMINI_DAILY_QUOTA_EXCEEDED') throw geminiError;
-    throw cloudflareError ?? groqError ?? agnesError ?? geminiError
+    throw cloudflareError ?? groqError ?? cerebrasError ?? agnesError ?? geminiError
       ?? new Error('Gemini, Agnes, Groq veya Cloudflare Workers AI anahtarı tanımlı değil');
   };
 
@@ -578,6 +593,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
   if (bestWordCount < targetWords
       && sourceWordCount >= MIN_SOURCE_WORDS_FOR_LONG_FORM
       && groqApiKey
+      && !groqUnavailable
       && groqCallsThisProcess === groqCallsAtStart) {
     try {
       const groqDraft = await parseResponse(
@@ -590,6 +606,7 @@ export async function rewriteArticle({ headline, body, category, editorialNote }
         best = groqDraft;
       }
     } catch (error) {
+      groqUnavailable = true;
       console.warn(`[groq] Uzun sürüm genişletilemedi; en uzun geçerli taslak korundu: ${error.message}`);
     }
   }
