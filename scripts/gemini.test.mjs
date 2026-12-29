@@ -208,7 +208,7 @@ test('keeps Groq requests within the rolling free daily budget', async () => {
   }
 });
 
-test('switches to Gemini fallback after the primary model daily quota is exhausted', async () => {
+test('switches through Gemini models when daily quotas are exhausted', async () => {
   const originalFetch = globalThis.fetch;
   const keys = ['GEMINI_API_KEY', 'AGNES_API_KEY', 'CEREBRAS_API_KEY', 'GROQ_API_KEY',
     'NVIDIA_API_KEY', 'OPENROUTER_API_KEY', 'CLOUDFLARE_API_TOKEN'];
@@ -220,7 +220,7 @@ test('switches to Gemini fallback after the primary model daily quota is exhaust
   const called = [];
   globalThis.fetch = async (url) => {
     called.push(String(url));
-    if (String(url).includes('/gemini-3.5-flash-lite:')) {
+    if (String(url).includes('/gemini-3.5-flash-lite:') || String(url).includes('/gemini-3.6-flash:')) {
       return new Response(JSON.stringify({ error: { message: 'Generate content requests per day limit exceeded' } }), { status: 429 });
     }
     return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify({
@@ -233,6 +233,7 @@ test('switches to Gemini fallback after the primary model daily quota is exhaust
     assert.deepEqual(called, [
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',
     ]);
   } finally {
     globalThis.fetch = originalFetch;

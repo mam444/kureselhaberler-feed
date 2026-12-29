@@ -7,6 +7,7 @@
 // project's active values in Google AI Studio: https://ai.dev/rate-limit.
 const MODEL = 'gemini-3.5-flash-lite';
 const FALLBACK_MODEL = 'gemini-3.6-flash';
+const LAST_RESORT_MODEL = 'gemini-3.8-flash';
 const geminiUrl = (model) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
 const AGNES_MODEL = 'agnes-2.0-flash';
@@ -40,6 +41,7 @@ let nvidiaRateLimited = false;
 let openRouterRateLimited = false;
 let geminiUnavailable = false;
 let geminiFallbackModelActive = false;
+let geminiLastResortModelActive = false;
 let agnesUnavailable = false;
 let cerebrasUnavailable = false;
 let groqUnavailable = false;
@@ -206,8 +208,18 @@ async function generateContentWithModel(payload, apiKey, retries, model) {
 }
 
 async function generateContent(payload, apiKey, retries) {
+  if (geminiLastResortModelActive) {
+    return generateContentWithModel(payload, apiKey, retries, LAST_RESORT_MODEL);
+  }
   if (geminiFallbackModelActive) {
-    return generateContentWithModel(payload, apiKey, retries, FALLBACK_MODEL);
+    try {
+      return await generateContentWithModel(payload, apiKey, retries, FALLBACK_MODEL);
+    } catch (error) {
+      if (error.code !== 'GEMINI_DAILY_QUOTA_EXCEEDED') throw error;
+      geminiLastResortModelActive = true;
+      console.warn(`[gemini] ${FALLBACK_MODEL} günlük kotası dolu; ${LAST_RESORT_MODEL} son yedek modeli deneniyor.`);
+      return generateContentWithModel(payload, apiKey, Math.min(retries, 2), LAST_RESORT_MODEL);
+    }
   }
   try {
     return await generateContentWithModel(payload, apiKey, retries, MODEL);
@@ -219,7 +231,14 @@ async function generateContent(payload, apiKey, retries) {
     if (![500, 502, 503, 504].includes(error.status) && !dailyQuotaExceeded) throw error;
     if (dailyQuotaExceeded) geminiFallbackModelActive = true;
     console.warn(`[gemini] ${MODEL} kullanılamıyor; ${FALLBACK_MODEL} yedek modeli deneniyor.`);
-    return generateContentWithModel(payload, apiKey, Math.min(retries, 2), FALLBACK_MODEL);
+    try {
+      return await generateContentWithModel(payload, apiKey, Math.min(retries, 2), FALLBACK_MODEL);
+    } catch (fallbackError) {
+      if (fallbackError.code !== 'GEMINI_DAILY_QUOTA_EXCEEDED') throw fallbackError;
+      geminiLastResortModelActive = true;
+      console.warn(`[gemini] ${FALLBACK_MODEL} günlük kotası dolu; ${LAST_RESORT_MODEL} son yedek modeli deneniyor.`);
+      return generateContentWithModel(payload, apiKey, Math.min(retries, 2), LAST_RESORT_MODEL);
+    }
   }
 }
 
