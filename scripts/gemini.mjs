@@ -10,7 +10,10 @@ const FALLBACK_MODEL = 'gemini-3.6-flash';
 const geminiUrl = (model) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 const AGNES_URL = 'https://apihub.agnes-ai.com/v1/chat/completions';
 const AGNES_MODEL = 'agnes-2.0-flash';
-const CLOUDFLARE_MODEL = '@cf/zai-org/glm-4.7-flash';
+// Llama 3.3 70B is on Cloudflare's documented JSON Mode compatibility list.
+// GLM-4.7-Flash is not, which caused malformed JSON fallback responses.
+const CLOUDFLARE_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+const CLOUDFLARE_MAX_TOKENS = 2500;
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const GROQ_MODEL = 'openai/gpt-oss-20b';
 const GROQ_MAX_COMPLETION_TOKENS = 3000;
@@ -368,7 +371,8 @@ async function generateCloudflareContent(payload, apiToken, accountId) {
         model: CLOUDFLARE_MODEL,
         messages,
         temperature: payload.generationConfig?.temperature ?? 0.2,
-        max_completion_tokens: payload.generationConfig?.maxOutputTokens ?? 4500,
+        max_tokens: Math.min(payload.generationConfig?.maxOutputTokens ?? CLOUDFLARE_MAX_TOKENS,
+          CLOUDFLARE_MAX_TOKENS),
         response_format: { type: 'json_object' },
       }),
       signal: AbortSignal.timeout(90_000),
