@@ -3,7 +3,9 @@ name: Generate feed
 on:
   schedule:
     # Poll publisher feeds every five minutes while recent items are available.
-    - cron: '*/5 * * * *'
+    # Keep five-minute polling off the top of each hour, where GitHub says
+    # scheduled events can be delayed under Actions load.
+    - cron: '2-57/5 * * * *'
   workflow_dispatch: {}
 
 permissions:
