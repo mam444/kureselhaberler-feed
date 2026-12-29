@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-29T19:27:52.521Z",
+  "generatedAt": "2026-12-29T19:35:12.318Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/video/dunya/trump-latin-amerikada-ne-istiyor-3516324",
+      "headline": "Trump Latin Amerika'da ne istiyor?",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b33e0a3f61514c300783af8.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/video/dunya/trump-latin-amerikada-ne-istiyor-3516324"
+      },
+      "videoEmbedUrl": "https://www.cnnturk.com/video/embed/?vid=3516324",
+      "videoEmbedAttemptedAt": "2026-12-29T19:35:08.704Z",
+      "timeAgo": "şimdi",
+      "body": "Trump Latin Amerika'da ne istiyor? Paylaş Günün Önemli Haberleri Trump Latin Amerika'da ne istiyor? 29.12.2026 - 19:35 Son Güncelleme 29.12.2026 - 19:35 { title } Sıradaki SONRAKİ VİDEO Kaynak HABER MERKEZİ Paylaş ABD'nin Küba'ya yönelik saldırısının ardında hangi stratejik ve siyasi hesaplar var? Uzmanlara göre Trump'ın asıl hedefi Latin Amerika'nın kontrolünü ele geçirmek. Fransız uzman, Trump'ın Küba'da da Venezuela benzeri bir senaryoyu hayata geçirmek istediğini savundu. Reklam Reklam Reklam Reklam Trump'ın Küba'ya yönelik saldırısının ardında hangi hesaplar var? Washington yönetimi, Havana'da iktidar değişikliği mi hedefliyor? Fransız araştırmacı Pascal Drouhaud, ABD'nin Küba'ya yönelik saldırısını ve Trump'ın Latin Amerika…",
+      "highlights": [],
+      "externalUrl": "https://www.cnnturk.com/video/dunya/trump-latin-amerikada-ne-istiyor-3516324",
+      "publishedAt": "2026-12-29T19:35:46.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.diken.com.tr/nba-all-star-oylamasi-alperen-sengun-yedinci-sirada/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=nba-all-star-oylamasi-alperen-sengun-yedinci-sirada",
+      "headline": "NBA All-Star oylaması: Alperen Şengün yedinci sırada",
+      "source": "Diken",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
+      "imageUrl": "https://images.unsplash.com/photo-1586276568683-643138eac270?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8TkJBJTIwQWxsLVN0YXIlMjBveWxhbWFzJUM0JUIxJTNBJTIwQWxwZXJlbiUyMCVDNSU5RWVuZyVDMyVCQ24lMjB5ZWRpbmNpJTIwcyVDNCVCMXJhZGF8ZW58MXwwfHx8MTc5ODU3MjkwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Mike Bosch",
+        "photographerUrl": "https://unsplash.com/@theozmaster",
+        "unsplashUrl": "https://unsplash.com/photos/man-in-white-jersey-shirt-playing-basketball-j0jc0WIdanE"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "NBA All-Star oylaması: Alperen Şengün yedinci sırada 29/12/2026 22:30 Okuma süresi: 1 dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır Amerikan Basketbol Ligi’nde (NBA) 2026-27 sezonu All-Star maçı için devam eden taraftar oylamasının ilk sonuçları açıklandı. 24 yaşındaki basketbolcu bu sezon 23 sayı, 9,2 ribaund, 7,3 asist ortalamalarıyla oynuyor. Fotoğraf: @alperen.sengun / Instagram NBA’in açıklamasına göre şu ana kadar en çok tercih edilen isimler Batı’da 1 milyon 257 bin 681 oyla San Antonio Spurs’ten Victor Wembanyama, Doğu’da 1 milyon 232 bin 560 oyla Miami Heat’ten Giannis Antetokounmpo oldu. Houston Rockets forması giyen milli basketbolcu Alperen Şengün, 518 bin 560 oyla Batı Konferansı’nda…",
+      "highlights": [],
+      "externalUrl": "https://www.diken.com.tr/nba-all-star-oylamasi-alperen-sengun-yedinci-sirada/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=nba-all-star-oylamasi-alperen-sengun-yedinci-sirada",
+      "publishedAt": "2026-12-29T19:30:27.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.ntvspor.net/basketbol/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi-iste-alperen-sengunun-siralamasi-435588",
       "headline": "Alperen Şengün'ün NBA All-Star Oylama Sıralaması Açıklandı",
@@ -66,6 +108,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.bloomberght.com/italya-ab-destekli-yapay-zeka-veri-merkezi-yarisindan-cekiliyor-3799186",
+      "headline": "İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor",
+      "source": "Bloomberg HT",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
+      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/29/ver1798572056/3799186/jpg/320x180",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Bloomberg HT",
+        "sourceUrl": "https://www.bloomberght.com/italya-ab-destekli-yapay-zeka-veri-merkezi-yarisindan-cekiliyor-3799186"
+      },
+      "timeAgo": "15 dk önce",
+      "body": "Bloomberg HT Haberler İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor Bloomberg'in haberine göre İtalya, yeterli talep oluşmayacağı endişesiyle büyük bir yapay zeka veri merkezi için AB fonuna başvurmaktan vazgeçiyor. Hükümet, Telecom Italia ve Leonardo'nun yer aldığı konsorsiyumun teklif sunmayacağı belirtiliyor. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 29 Aralık 2026, 22:21 Güncelleme : 29 Aralık 2026, 22:21 Bloomberg'in haberine göre İtalya , büyük bir yapay zeka veri merkezi kurmak amacıyla Avrupa Birliği ( AB ) fonuna başvurma planından vazgeçiyor. Kararda, yatırımı karşılayacak yeterli talebin bulunup bulunmadığına ilişkin…",
+      "highlights": [],
+      "externalUrl": "https://www.bloomberght.com/italya-ab-destekli-yapay-zeka-veri-merkezi-yarisindan-cekiliyor-3799186",
+      "publishedAt": "2026-12-29T19:20:27.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.cnnturk.com/turkiye/bakan-kurumdan-yarisi-bizden-paylasimi-3516323",
       "headline": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
       "source": "CNN Türk",
@@ -82,6 +144,26 @@
       "externalUrl": "https://www.cnnturk.com/turkiye/bakan-kurumdan-yarisi-bizden-paylasimi-3516323",
       "publishedAt": "2026-12-29T19:20:01.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/ekonomi/tayfun-blok-3-fuzesi-tsk-ya-teslim-edildi-3938786",
+      "headline": "TAYFUN Blok-3, TSK'ya teslim edildi",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798571807/3938786/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/ekonomi/tayfun-blok-3-fuzesi-tsk-ya-teslim-edildi-3938786"
+      },
+      "timeAgo": "16 dk önce",
+      "body": "Haberler Ekonomi Savunma Sanayi TAYFUN Blok-3 füzesi TSK'ya teslim edildi TAYFUN Blok-3 füzesi TSK'ya teslim edildi ROKETSAN tarafından yerli imkanlarla geliştirilen TAYFUN Blok-3 füzesinin Türk Silahlı Kuvvetleri'ne (TSK) teslimi törenle gerçekleştirildi. Milli Savunma Bakanı Yaşar Güler, \"TAYFUN füzemiz yüksek hızı, uzun menzili ve vuruş hassasiyeti ile Türk Silahlı Kuvvetlerimizin harekat imkan ve kabiliyetlerini daha da geliştirerek gücümüze güç katacaktır.\" dedi Demirören Haber Ajansı Giriş: 29 Aralık 2026 - 22:19 Güncelleme: 29 Aralık 2026 - 22:19 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın TAYFUN Blok-3, TSK'ya teslim edildi ROKETSAN Yerleşkesinde…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/ekonomi/tayfun-blok-3-fuzesi-tsk-ya-teslim-edildi-3938786",
+      "publishedAt": "2026-12-29T19:19:12.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -144,6 +226,26 @@
       "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "headline": "UN Security Council members spar over US strike on Cuba, international law",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1518859821983-6351d3874aaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8VU4lMjBTZWN1cml0eSUyMENvdW5jaWwlMjBtZW1iZXJzJTIwc3BhciUyMG92ZXIlMjBVUyUyMHN0cmlrZSUyMG9uJTIwQ3ViYSUyQyUyMGludGVybmF0aW9uYWwlMjBsYXd8ZW58MXwwfHx8MTc5ODU3MjkwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Max Wagner",
+        "photographerUrl": "https://unsplash.com/@mx_wgnr",
+        "unsplashUrl": "https://unsplash.com/photos/classic-red-vehicle-on-alley-under-gray-sky-during-daytime-2H5ZuVm3AQo"
+      },
+      "timeAgo": "20 dk önce",
+      "body": "China and Russia were among the members warning that the US was destabilising the international order with Cuba attack.",
+      "highlights": [],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "publishedAt": "2026-12-29T19:15:05.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.cnnturk.com/magazin/survivor-sahra-isiktan-soke-eden-nafaka-suclamasi-aman-idris-aybirdi-duymasin-3516318",
@@ -362,6 +464,26 @@
       "externalUrl": "https://www.haberturk.com/gundem/denizli-de-muhtar-tartistigi-kisiyi-tabancayla-oldurdu-3938785",
       "publishedAt": "2026-12-29T18:59:49.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/gundem/nusaybinde-ogrenciler-ataturk-bustunu-yagmurdan-korumaya-calisti-43431207",
+      "headline": "Nusaybin'de öğrenciler Atatürk büstünü yağmurdan korumaya çalıştı",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3402f5df0e14785d7fd28e.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/nusaybinde-ogrenciler-ataturk-bustunu-yagmurdan-korumaya-calisti-43431207"
+      },
+      "timeAgo": "36 dk önce",
+      "body": "Mardin'in Nusaybin ilçesindeki Nisibis İlkokulunda öğrenciler, okula giriş saatinde etkili olan yağmur sırasında bahçedeki Atatürk büstünün çevresinde toplandı. Sınıflarına geçmeden önce Atatürk büstünün yanına gelen öğrencilerden bazıları, şemsiyelerini açarak büstü yağmurdan korumaya çalıştı. Bazı öğrenciler ise büstün üzerinde biriken yağmur sularını elleriyle sildi. Nisibis İlkokulu yönetimi, öğrencilerin davranışından duydukları memnuniyeti dile getirerek “Biz çocuklarımıza sadece okumayı ve yazmayı değil; sevmeyi, saygı duymayı, vefayı ve değerlerimize sahip çıkmayı da öğretiyoruz. Bugün minik elleriyle gerçekleştirdikleri bu davranış, yüreklerindeki Atatürk sevgisinin en güzel göstergesidir. Onlarla gurur duyuyoruz.” ifadelerini…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/nusaybinde-ogrenciler-ataturk-bustunu-yagmurdan-korumaya-calisti-43431207",
+      "publishedAt": "2026-12-29T18:59:00.000Z",
+      "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -103307,126 +103429,6 @@
       "externalUrl": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
       "publishedAt": "2026-12-25T11:33:43.000Z",
       "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/",
-      "headline": "WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor",
-      "source": "Webrazzi",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=webrazzi.com",
-      "imageUrl": "https://cdn.webrazzi.com/uploads/2026/12/whatsapp-kapak-3-607_240x135.png",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Webrazzi",
-        "sourceUrl": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/"
-      },
-      "timeAgo": "23 sa önce",
-      "body": "Dijital WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor Yeni koruma, bugün kaydedilen mesajların gelecekte daha gelişmiş kuantum bilgisayarlar tarafından çözülebilmesi riskini azaltmayı hedefliyor. Candeğer Muradoğlu 22 saat önce 1 Paylaş Facebook Twitter Linkedin Paylaş 1 E-posta gönder Bağlantıyı kopyala WhatsApp , bire bir sohbetlerde uçtan uca şifrelemeyi güçlendirmek için hibrit kuantum sonrası korumayı kullanıma sunmaya başladı. Meta tarafından duyurulan güncelleme , mevcut şifreleme yöntemlerini gelecekte kuantum bilgisayarların oluşturabileceği tehditlere karşı dayanıklı olacak şekilde tasarlanan yeni yöntemlerle birleştiriyor. Yeni koruma, bugün kaydedilen mesajların gelecekte daha gelişmiş kuantum…",
-      "highlights": [],
-      "externalUrl": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/",
-      "publishedAt": "2026-12-25T11:30:00.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/dunya/son-dakika-israilde-sicak-dakikalar-eisenkot-ile-netanyahu-gorustu-7790224",
-      "headline": "İsrail'de sıcak dakikalar! Eisenkot ile Netanyahu görüştü",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2e5213867cb6cf0cf82211.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/dunya/son-dakika-israilde-sicak-dakikalar-eisenkot-ile-netanyahu-gorustu-7790224"
-      },
-      "timeAgo": "23 sa önce",
-      "body": "İsrail Başbakanlık Ofisi'nden yapılan açıklamada, Eisenkot'un ABD Başkanı Donald Trump ile başta İran olmak üzere çok sayıda konuyu ele aldığı görüşmeye ilişkin Netanyahu'yu bilgilendirdiği toplantının sona erdiği belirtildi. Eisenkot-Netanyahu arasındaki görüşmede Başbakanlık Askeri Sekreteri Tuğgeneral Amir Farhi'nin de hazır bulunduğu aktarıldı. NE OLMUŞTU? Başbakan Eisenkot, ABD'ye 13 saatlik bir ziyaret gerçekleştirmiş ve Başkan Trump ile Miami'deki Mar-a-Lago'da bir araya gelmişti. Görüşmede İran başta olmak üzere çok sayıda konunun ele alındığını aktaran Eisenkot, İsrail'e dönmüştü. İsrail'e döndükten sonra koalisyon liderlerini Trump ile görüşmesinin detayları konusunda bilgilendiren Eisenkot, Savunma Bakanı Avigdor Liberman ile de…",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/dunya/son-dakika-israilde-sicak-dakikalar-eisenkot-ile-netanyahu-gorustu-7790224",
-      "publishedAt": "2026-12-25T11:24:12.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/windows-11-e-yerel-nvme-destegi-yolda-ssd-performansi-artabilir--214642",
-      "headline": "Windows 11'e yerel NVMe desteği geliyor: SSD performansı artabilir",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214642/1200x675windows-11-e-yerel-nvme-destegi-yolda-ssd-performansi-artabilir.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/windows-11-e-yerel-nvme-destegi-yolda-ssd-performansi-artabilir--214642"
-      },
-      "timeAgo": "23 sa önce",
-      "body": "Yapay Zeka Özeti: Oynat 2 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Microsoft, Windows 11'e yerel NVMe desteği getiriyor. Güncelleme sayesinde SSD performansının artması hedefleniyor. Yeni mimari, eski çeviri katmanını kaldırarak işletim sisteminin SSD'lerle doğrudan iletişim kurmasını sağlıyor. İşlemci yükünü ve erişim gecikmesini azaltan bu altyapı, yapılan testlerde okuma performansında yüzde 34'lük bir artış sağladı. Testleri süren özelliğin, 2027 yılının başlarında kullanıcılara sunulması bekleniyor. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Yorumların Özetini Seslendir 9 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler…",
-      "highlights": [],
-      "externalUrl": "https://www.donanimhaber.com/windows-11-e-yerel-nvme-destegi-yolda-ssd-performansi-artabilir--214642",
-      "publishedAt": "2026-12-25T11:22:00.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.webtekno.com/fantastik-edebiyattan-gerilime-farkli-kategorilerden-kitap-tavsiyeleri-h231232.html",
-      "headline": "Fantastik Edebiyattan Gerilime: Farklı Kategorilerden Kitap Tavsiyeleri",
-      "source": "Webtekno",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=webtekno.com",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/704594/704594-640xauto.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Webtekno",
-        "sourceUrl": "https://www.webtekno.com/fantastik-edebiyattan-gerilime-farkli-kategorilerden-kitap-tavsiyeleri-h231232.html"
-      },
-      "timeAgo": "23 sa önce",
-      "body": "Yeni çıkan romanlardan bilim kurgu dünyasının dikkat çeken eserlerine, sürükleyici polisiye kitaplardan fantastik edebiyat örneklerine kadar birçok öneri bu listede yer alıyor. Eğer siz de kitaplığınızda farklı türlere yer vermekten hoşlanıyorsanız içeriğimize göz atabilir, kendinize en uygun kitabı seçebilirsiniz. Satın aldığınız ürünlerde satıcılardan kaynaklanan sorunlardan Webtekno sorumlu değildir. Bu içerik marka iş birliği içeriyor. Yeni Çıkanlar: Hem yeni yazarları keşfetmeyi seviyor hem de sevilen yazarların son çalışmalarını merak ediyorsanız bu kategori tam size göre. Son aylarda yayımlanan ve kısa sürede geniş okuyucu kitlelerine ulaşan eserler şöyle: Polonyalı- J.M. Coetzee Kaybedenlerin Öfkesi: Bir Komiser Haritos Polisiyesi…",
-      "highlights": [],
-      "externalUrl": "https://www.webtekno.com/fantastik-edebiyattan-gerilime-farkli-kategorilerden-kitap-tavsiyeleri-h231232.html",
-      "publishedAt": "2026-12-25T11:19:08.000Z",
-      "category": "Kültür & Sanat",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bloomberght.com/yased-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-3798914",
-      "headline": "YASED: Türkiye'yi dışlamak AB'ye 21 milyar euroya mal olabilir",
-      "source": "Bloomberg HT",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
-      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/25/ver1798197465/3798914/jpg/320x180",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Bloomberg HT",
-        "sourceUrl": "https://www.bloomberght.com/yased-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-3798914"
-      },
-      "timeAgo": "23 sa önce",
-      "body": "Bloomberg HT Haberler YASED: Türkiye’yi dışlamak AB’ye 21 milyar euroya mal olabilir YASED: Türkiye'yi dışlamak AB'ye 21 milyar euroya mal olabilir YASED Başkanı, Türkiye'nin Avrupa Birliği'nin rekabet gücünü koruması, tedarik güvenliğini sağlaması ve yeşil dönüşüm hedeflerine ulaşması açısından vazgeçilmez bir ortak olduğunu vurguladı. Türkiye'nin dışlanması sonucunda araç ve bileşen maliyetlerinde yüzde 4 ila yüzde 9 arasında artışa yol açabileceği uyarısında bulunan Orhonoğlu, yüksek yatırım maliyetlerine ve üretime geçiş sürelerinin uzamasına da dikkat çekti. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 25 Aralık 2026, 14:18 Güncelleme : 25 Aralık 2026, 14:18 Uluslararası Yatırımcılar Derneği (YASED) Başkanı…",
-      "highlights": [],
-      "externalUrl": "https://www.bloomberght.com/yased-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-3798914",
-      "publishedAt": "2026-12-25T11:17:14.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html",
-      "headline": "Yunanistan'da grip ve COVID19 vakalarındaki artış nedeniyle hastaneler alarma geçti",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1550000/koronaviruscovid-1551218.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html"
-      },
-      "timeAgo": "23 sa önce",
-      "body": "Yunanistan'da grip ve COVID-19 vakalarındaki artış nedeniyle hastanelerde yoğunluk yaşanırken uzmanlar, salgının Noel ve yılbaşı tatilinin ardından zirveye ulaşabileceği uyarısında bulundu. 25/12/2026 14:17 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html",
-      "publishedAt": "2026-12-25T11:17:00.000Z",
-      "category": "Sağlık",
       "isBreaking": false,
       "lang": "tr"
     }
