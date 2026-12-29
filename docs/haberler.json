@@ -1,6 +1,459 @@
 {
-  "generatedAt": "2026-12-29T15:51:01.248Z",
+  "generatedAt": "2026-12-29T16:11:09.181Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/openai-chatgpt-ye-ses-uretme-ozelligi-ekledi--214800",
+      "headline": "ChatGPT artık ses efekti, müzik ve konuşma üretebiliyor",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214800/1200x675openai-chatgpt-ye-ses-uretme-ozelligi-ekledi.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/openai-chatgpt-ye-ses-uretme-ozelligi-ekledi--214800"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "Yapay zeka teknolojilerindeki hızlı gelişmeler kapsamında, kullanıcı deneyimini zenginleştirmek amacıyla sürekli yeni özellikler ekleyen OpenAI, son olarak ChatGPT ve Codex sistemlerine ses üretme yeteneği kazandırdığını duyurdu. Bu yeni güncelleme, yapay zeka asistanlarının sadece metin üretmekle kalmayıp, işitsel içerikler de yaratabilmesini sağlayarak kullanım alanlarını genişletiyor. Kullanıcılar artık istedikleri ses türlerini tarif ederek, videolarında, animasyonlarında veya oyunlarında kullanabilecekleri çeşitli ses efektleri, ortam sesleri, enstrümantal müzikler ve hatta yapay konuşmalar oluşturabiliyor.\n\nSistem, geleneksel ses düzenleme programlarına ihtiyaç duymadan çalışacak şekilde tasarlandı. Özellikle video ve oyun içerik üreticileri için büyük bir kolaylık sağlayan bu özellik, kullanıcıların farklı kaynaklardan ses aramak zorunda kalmadan doğrudan yapay zeka üzerinden ses dosyaları üretmelerini mümkün kılıyor. Kullanıcılar, oluşturulan sesleri tek bir parça halinde değil, farklı katmanlara ayırarak ve bunların zamanlamasını ayrı ayrı belirleyerek kullanabiliyor. Bu sayede seslerin birbirleriyle uyumlu hale getirilmesi ve projenin ihtiyaç duyduğu spesifik akışa göre düzenlenmesi çok daha esnek bir hale geliyor.\n\nYeni özellik, kullanıcıların ses üretimi için teknik bilgiye veya karmaşık bir yazılıma ihtiyaç duymadan işlemlerini gerçekleştirmelerini sağlıyor. Örneğin bir videoya yağmur sesi eklemek isteyen bir kullanıcı, yalnızca hafif bir yağmur sesinin video boyunca devam etmesini talep edebiliyor. Aynı kullanıcı, videoda şimşek çaktığı anlarda gök gürültüsünün duyulmasını da isteyebiliyor. Daha da ileri seviyede, gök gürültüsünün şimşekten birkaç saniye sonra gelmesini sağlayarak iki ses arasındaki zamanlamayı ve ritmi kontrol edebiliyor. Bu özellik, seslerin görsel unsurlarla mükemmel bir şekilde senkronize olmasını sağlıyor.\n\nKullanıcıların oluşturulan sesleri sonradan verdikleri komutlarla değiştirmesi de mümkün. Bir ses efektinin daha yüksek veya daha düşük duyulmasını sağlamak, belirli bir noktada başlaması veya daha geç devreye girmesi gibi düzenlemeler, doğrudan yapay zeka üzerinden yapılabilir. Böylece kullanıcıların her bir sesin zamanlamasını ve seviyesini ayrı ayrı düzenleyebildiği katmanlı bir ses yapısı oluşturulabiliyor. Bu özellik, özellikle oyun ve video hazırlayan içerik üreticileri için büyük bir avantaj sağlıyor; çünkü artık uygun ses efektlerini bulmak ve bunları bir ses düzenleme programında bir araya getirmek zorunda kalmadan doğrudan yapay zeka üzerinden çalışabilmeleri mümkün oluyor.\n\nOpenAI, bu yeni özelliğin özellikle GPT-6.3 Astra modeliyle birlikte kullanıldığında daha iyi sonuçlar verdiğini belirtiyor. Görsel ve işitsel içerikleri birlikte analiz edebilen GPT-6.3 Astra, en uygun seslerin üretilmesi ve en doğru şekilde videoya entegre edilmesi konusunda daha iyi analiz yapabiliyor. Bu model, sesin görsel içerikle uyumunu sağlamak için daha derinlemesine bir anlayış sunuyor.\n\nAncak bu özellik, müzik üretme araçlarıyla karıştırılmamalıdır. Kullanıcılar bu yeni özellik sayesinde enstrümantal müzikler oluşturabilseler de, vokal içeren şarkılar, şarkı sözleri veya bağımsız müzik eserleri üretme yeteneğine sahip değillerdir. Ayrıca belirli bir sanatçının müzik tarzını taklit etmek veya gerçek bir kişinin sesini kopyalamak da desteklenmiyor. Konuşma ve anlatım sesleri yalnızca yapay seslerle oluşturulabiliyor. Kullanıcıların mevcut ses dosyalarını sisteme yükleyerek bunları düzenleyememesi veya referans olarak kullanamaması da bu özellikle ilgili sınırlamalardan biri. Dolayısıyla arka plan gürültüsünü temizlemek ya da yüklenen bir ses kaydındaki ses karakterini taklit etmek şimdilik mümkün değil.\n\nOpenAI, oluşturulan seslerin kötüye kullanılmasını önlemek için ciddi güvenlik önlemleri alıyor. Sistem, hem kullanıcının verdiği komutları hem de üretilen sesleri güvenlik filtrelerinden geçiriyor. Bu sayede dolandırıcılık amacıyla kullanılabilecek sahte banka aramaları gibi içeriklerin üretilmesinin önüne geçilmesi hedefleniyor. Ayrıca araçla oluşturulan tüm ses dosyalarına, insanlar tarafından duyulamayan bir dijital filigran da ekleniyor. Bu filigran, seslerin yapay zeka tarafından üretildiğini tespit etmeyi kolaylaştırıyor.\n\nYeni özellik, dünya genelinde web ve masaüstü sürümlerinde ücretli ChatGPT abonelerine sunulmaya başlandı. Kullanıcılar bu özelliğe ChatGPT'de \"Work modunu\" ve \"yüksek akıl yürütme seviyesini\" kullanarak erişebiliyor. \"Instant modunda\" ise ses üretimi henüz desteklenmiyor. Özellik, OpenAI'ın kodlama asistanı Codex üzerinden de kullanılabiliyor. Ancak hem ChatGPT hem de Codex tarafında ses üretimi şu an için API üzerinden sunulmuyor. Ayrıca kullanıcıların yararlanabileceği üretim miktarı için belirli kullanım limitleri bulunuyor.",
+      "highlights": [
+        "ChatGPT ve Codex'e ses üretme özelliği eklendi.",
+        "Kullanıcılar sesleri katmanlara ayırıp zamanlamasını ve seviyesini ayrı ayrı düzenleyebiliyor.",
+        "Sistem, dolandırıcılık içeriklerini engellemek için güvenlik filtreleri ve dijital filigran kullanıyor."
+      ],
+      "externalUrl": "https://www.donanimhaber.com/openai-chatgpt-ye-ses-uretme-ozelligi-ekledi--214800",
+      "publishedAt": "2026-12-29T16:03:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-ingiliz-basini-son-gelismeleri-aktardi-baris-alper-yilmaz-galatasaraydan-ayriliyor-mu-435579",
+      "headline": "İngiliz basını son gelişmeleri aktardı: Barış Alper Yılmaz, Galatasaray'dan ayrılıyor mu?",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/615x345-126048.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-ingiliz-basini-son-gelismeleri-aktardi-baris-alper-yilmaz-galatasaraydan-ayriliyor-mu-435579"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Galatasaray'ın üst üste yaşadığı 4 Süper Lig şampiyonluğunda takımın kilit oyuncularından olan Barış Alper Yılmaz, tüm kulvarlarda oynadığı oyunla göz doldurmaya devam ediyor. Yıldız oyuncu için Premier Lig ekiplerinden Crystal Palace devreye girdi. Premier Lig'de kümede kalma savaşı veren Crystal Palace devre arasında mutlaka kanat transferi yapmak istiyor. Sky Sports'un haberine göre İngiliz ekibi, Barış Alper Yılmaz'ı kadrosuna katmak istiyor. Haberde yer alan bilgiye göre transferin gerçekleşmesinin zor olduğu belirtildi. 2028 yılına kadar Galatasaray'da sözleşmesi bulunan Barış Alper Yılmaz, bonuslarla birlikte yıllık 6 milyon euroya yakın kazanıyor. Galatasaray'da 226 maça çıkan Barış Alper Yılmaz, 44 gol atarken 40 asist yaptı.",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-ingiliz-basini-son-gelismeleri-aktardi-baris-alper-yilmaz-galatasaraydan-ayriliyor-mu-435579",
+      "publishedAt": "2026-12-29T15:59:42.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/ekonomi/google-gemini-modellerine-ait-kodlar-siber-saldirida-ele-gecirildi-3938755",
+      "headline": "Gemini modellerine siber saldırı",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798559926/3938755/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/ekonomi/google-gemini-modellerine-ait-kodlar-siber-saldirida-ele-gecirildi-3938755"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Haberler Ekonomi Teknoloji Yapay Zeka Google: Gemini modellerine ait kodlar siber saldırıda ele geçirildi Google: Gemini modellerine ait kodlar siber saldırıda ele geçirildi Google, Gemini yapay zeka modellerinin barındırıldığı bağımsız bir bulut test ortamına düzenlenen siber saldırıda, iki modelin kodlarının kopyalarının ele geçirildiğini açıkladı Anadolu Ajansı Giriş: 29 Aralık 2026 - 18:59 Güncelleme: 29 Aralık 2026 - 19:00 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Gemini modellerine siber saldırı Google 'ın paylaştığı blog yazısında, bağımsız bir test ortamına yetkisiz erişim sağlandığı belirtilerek, konuya ilişkin bilgi verildi. AA'nın haberine göre…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/ekonomi/google-gemini-modellerine-ait-kodlar-siber-saldirida-ele-gecirildi-3938755",
+      "publishedAt": "2026-12-29T15:59:38.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919",
+      "headline": "NHTSA, Tesla'nın kapı kollarına yönelik soruşturmasını genişletti",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_edb1c8a6aa8d47918eb4253b68a23c83.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "ABD Ulusal Karayolu Trafik Güvenliği İdaresi (NHTSA), Tesla'nın elektronik kapı kollarına yönelik yürütülen soruşturmayı şirketin 3,7 milyon aracını kapsayacak şekilde genişlettiğini bildirdi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919",
+      "publishedAt": "2026-12-29T15:57:25.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://shiftdelete.net/iphone-18e-kamera-denetimi-tusu",
+      "headline": "iPhone 18e Kamera Denetimi tuşuyla gelebilir",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/29/iphone-16-serisi-renkler-kapak-2912.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/iphone-18e-kamera-denetimi-tusu"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "Uygun fiyatlı iPhone 18e'nin yeniden tasarlanan kasasıyla ilk kez kamera tuşu alabileceği öne sürüldü. Apple bu tuşu iPhone 16e ve iPhone 17e'de kullanmamıştı.",
+      "highlights": [],
+      "externalUrl": "https://shiftdelete.net/iphone-18e-kamera-denetimi-tusu",
+      "publishedAt": "2026-12-29T15:57:23.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "headline": "Poland’s Tusk Warns of Russian Attempts to Divide NATO with Airspace Violations",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/5589e254-039d-11f2-969a-59ec80bf33d0/w:1024/p:16x9/AP26342503840475.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
+      },
+      "timeAgo": "13 dk önce",
+      "body": "Poland’s Prime Minister Donald Tusk, speaking on Tuesday, warned that Moscow was trying to sow division among NATO allies by treating them differently after President Vladimir Putin expressed regret over a similar airspace violation in Finland. Tusk said Polish investigators had confirmed that a drone that fell in Poland over Christmas was Russian, rejecting Putin’s claim that Warsaw’s allegations of an airspace violation were untrue.\n\nTusk stated that his services had \"unequivocally\" confirmed the drone’s Russian origin and showed photographs that he said proved the drone’s provenance. He contrasted Russia’s expression of regret towards Finland with its stance towards Poland, noting that the former was a “different” approach.\n\nLater that day, Tusk said he would inform the leaders of NATO member states about the dangers posed by Russian authorities’ attempts to divide and differentiate among NATO members. He added that the planned attacks on Ukraine and Russia’s increasingly aggressive behaviour in the region were a cause for concern.\n\nThe Prime Minister also warned that Poland must work to ensure the United States remained engaged in European security, amid concerns that Washington’s military action against Cuba could signal a shift in its focus towards the Western Hemisphere. He said that for Poland it was vital that the Americans remain present in Europe – above all in Poland – and that their activities in the Western Hemisphere do not signal a complete withdrawal of interest from Europe or the situation in Ukraine.\n\nThe Russian embassy in Warsaw did not immediately respond to an emailed request for comment.\n\nThe incident comes after a Russian drone crashed in Poland’s airspace over Christmas. Polish investigators confirmed the drone’s Russian origin, while Moscow denied the claim. The drone’s fall was part of a broader pattern of Russian airspace violations that have raised concerns among NATO allies.\n\nTusk’s remarks come at a time when NATO is grappling with the threat of Russian aggression in the region. The Prime Minister’s warning that Russia is attempting to divide NATO by treating its members differently is a reminder that the alliance must remain united in the face of external threats.\n\nThe Prime Minister’s comments also highlight the importance of maintaining strong ties with the United States. The United States remains a key partner for Poland in terms of security and defense, and the Prime Minister’s remarks underscore the need for continued cooperation.\n\nThe incident also underscores the importance of maintaining a robust air defense system in Poland. The country has been investing in its air defense capabilities in recent years, and the Prime Minister’s comments suggest that the country is taking the threat of Russian airspace violations seriously.\n\nThe incident also highlights the importance of maintaining a robust air defense system in Poland. The country has been investing in its air defense capabilities in recent years, and the Prime Minister’s comments suggest that the country is taking the threat of Russian airspace violations seriously.",
+      "highlights": [
+        "Poland’s Prime Minister Donald Tusk confirmed a Russian drone crashed in Poland over Christmas",
+        "Tusk warned that Russia is trying to divide NATO by treating members differently",
+        "Poland stresses the need for continued U.S. presence in Europe"
+      ],
+      "externalUrl": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "publishedAt": "2026-12-29T15:54:55.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179",
+      "headline": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
+      "source": "Bloomberg HT",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
+      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/29/ver1798559659/3799179/jpg/320x180",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Bloomberg HT",
+        "sourceUrl": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179"
+      },
+      "timeAgo": "17 dk önce",
+      "body": "Bloomberg HT Enerji Haberler Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz gelirlerinin bütçe hedefinin yaklaşık 12,1 milyar dolar altında kalmasını beklediklerini açıkladı. Siluanov, enerji dışı gelirlerin ise tahminleri aştığını belirtti. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 29 Aralık 2026, 18:54 Güncelleme : 29 Aralık 2026, 18:55 Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin bu yıl petrol ve doğalgazdan elde edeceği bütçe gelirlerinin hedefin 1 trilyon ruble, (yaklaşık 12,1 milyar dolar) altında kalacağını açıkladı. Moskova'da gazetecilere konuşan…",
+      "highlights": [],
+      "externalUrl": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179",
+      "publishedAt": "2026-12-29T15:53:48.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/sakarya-serdivanda-kira-tartismasi-cinayetle-bitti-ev-sahibi-kiracisini-tabancayla-oldurdu-7833555",
+      "headline": "Sakarya Serdivan'da kira tartışması cinayetle bitti! Ev sahibi kiracısını tabancayla öldürdü",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b33d6526258ff0818daa6d3.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/sakarya-serdivanda-kira-tartismasi-cinayetle-bitti-ev-sahibi-kiracisini-tabancayla-oldurdu-7833555"
+      },
+      "timeAgo": "20 dk önce",
+      "body": "Olay, saat 16.30 sıralarında Kemalpaşa Mahallesi Belediye Caddesi üzerindeki bir apartmanın giriş katında meydana geldi. İlginizi Çekebilir Süt çiftliği işletmeciliği yaptığı öğrenilen H.E. ile kiracısı Kayhan Can arasında kira borcu nedeniyle tartışma çıktı. Apartman girişinde devam eden tartışma sırasında ateşlenen tabancadan çıkan kurşunla Kayhan Can vuruldu. HAYATINI KAYBETTİ Çevredekilerin ihbarı üzerine olay yerine sağlık ve çok sayıda polis ekibi sevk edildi. Sağlık ekiplerinin yaptığı kontrolde Can'ın hayatını kaybettiği belirlendi. \"SİLAH ONUNDU\" İDDİASI Olayın ardından polise teslim olan H.E., tabancanın kiracısına ait olduğunu ve kendisine doğrultması üzerine elinden almaya çalışırken ateş aldığını öne sürdü. Can'ın cenazesi,…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/sakarya-serdivanda-kira-tartismasi-cinayetle-bitti-ev-sahibi-kiracisini-tabancayla-oldurdu-7833555",
+      "publishedAt": "2026-12-29T15:51:25.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
+      "headline": "Hasina'nın Bangladeş'e giriş girişimiyle ne başardı?",
+      "source": "DW English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
+      "imageUrl": "https://images.unsplash.com/photo-1552898823-cd90f44f5e9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8U2hlaWtoJTIwSGFzaW5hfGVufDF8MHx8fDE3OTg1NjA2NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Joker Tago",
+        "photographerUrl": "https://unsplash.com/@j0keer",
+        "unsplashUrl": "https://unsplash.com/photos/man-wearing-taqiyah-cap-Rfjk793vAqg"
+      },
+      "timeAgo": "20 dk önce",
+      "body": "Bangladeş'in eski Başbakanı Şeyh Hasina, Bangladeş'e giriş yapma girişiminde bulundu. Çarşamba günü Benapole-Petrapole sınırı üzerindeki Hindistan tarafına ulaştı ancak Hindistan güvenlik güçleri tarafından geri çevrildi. 2024 Ağustos'ta öğrenci liderliğindeki kitlesel ayaklanma sonucu iktidardan uzaklaştırılan Hasina, Hindistan'a kaçtı. UN raporuna göre ayaklanma sırasında 1.400 kişinin öldürülebileceği tahmin ediliyor. Hasina, ayaklanmayı bastırmak için emir vermediğini iddia ediyor. Başarısız girişiminden sonra gazetecilere konuşan Hasina, \"Bu benim ülkem. Babam ülkeyi kurtardı. Şimdi yetkili olanlar, yani aslında illegal yetkili olanlar beni gitmemi engelledi\" dedi. Hasina'nın oğlu, bunun yeni bir hükümetin kurulmasını beklemeyi gerektirebileceğini belirtti.\n\nAnalistler, Hasina'nın bu görünümünün partisinin liderliği ve Hindistan'la olan ilişkisini korumak istediğini gösterdiğini söylüyor. \"Şeyh Hasina, sadık takipçilerine ve destekçilerine hayatta olduğunu ikna edebildi,\" Dhaka Üniversitesi hukuk profesörü ve geçici hükümetin hukuk danışmanı olan Asif Nazrul, DW'ye konuştu. \"Görünüşünün bu bir başarı olarak görüleceğini düşünüyorum. Bunun dışında sınırda görünmesinden başka bir başarı yok,\" diye ekledi. Jahangirnagar Üniversitesi uluslararası ilişkiler profesörü Shahab Enam Khan, Şeyh Hasina'nın partisini hala kontrol ettiğini ve New Delhi'nin siyasi yörüngesinde kaldığını göstermek istediğini savunuyor. \"Kendi parti üyelerini heyecanlandırmak istedi, böylece siyasette relevan kalmalarını sağlamak istedi,\" Khan, DW'ye konuştu.\n\nGopalganj'daki parti lideri Mohammad Farhan Alam, sosyal medyada Hasina'nın dönüş girişiminin başarısızlığı üzerine büyük bir hayal kırıklığı yaşandığını belirtti. Ancak Alam, partinin faaliyetlerine karşı getirilen terörizm yasası kapsamında partiye karşı yasağın yürürlükte olduğunu, ancak destekçilerin Hasina'nın dönüşünü sağlamak ve yasağı kaldırmak için sokağa çıkma eylemlerine devam edeceğini söyledi. \"Bir kez gelirse, kabul etmediğimiz mahkumiyet kararına itiraz edecek ve o kararın aleyhine yasal olarak savaşacak,\" Alam, DW'ye konuştu.\n\nBangladeş Dışişleri Bakanlığı, olayın Hindistan tarafından kolaylaştırılabileceğini belirterek endişe duydu. \"Bu dikkatle planlanan olayın kapsamı, özellikle Hindistan tarafındaki yetkililerin katkısı, Bangladeş için ciddi bir endişe kaynağıdır,\" bakanlık, bir açıklamada dedi. Reuters'e göre Çarşamba günü Awami League destekçileri, rakip siyasi aktivistler ve güvenlik güçleri arasında ölümcül çatışmalar yaşandı. Yetkililer ve yerel medyaya göre Hasina'nın Awami League partisinin birkaç ofisi ve liderlerinin evleri vandalize edildi ve yaktı. Hasina'nın dönüş isteğini açıkladığından bu yana Bangladeş, şiddetle boğuşuyor.\n\n\"Şeyh Hasina'nın psikolojik olarak elde etmek istediği fayda büyük ölçüde zayıfladı, çünkü bu olay başarısız oldu,\" Khan dedi. \"Ne yazık ki, birçok Awami League destekçisi bu tiyatralara —yani bu tiyatraların tuzağına— düştü, bu da onlara gelecek aylarda yasal masraflar doğuracak.\"\n\nHasina'nın Bangladeş'e girişi neden engellendi? Bangladeş hükümeti, Hindistan ile olan iade anlaşması kapsamında Şeyh Hasina'yı iade etmesini istedi, ancak Bangladeş'e gönüllü olarak girmesine izin verilmedi, böylece tutuklanabilirdi. Reuters'e göre Hindistan, Hasina'nın Bangladeş'e gönüllü olarak dönmesini istediğini ve bunun izlenmesi gereken açık yol olduğunu belirtti. Bunun yerine, yetkililer güvenlik güçlerini konuşlandırdı, sınır geçişini çuvallarla güçlendirdi ve kamyon setleri dikerek onu geri dönmeye zorladı.\n\nSiyasi analizciler, onun Bangladeş'e girişinin neden engellendiğine dair farklı açıklamalar sunuyor. Dhaka merkezli eski diplomat Saquib Ali, hükümetin Hasina girişirse olayı kontrol etme konusunda güveninin olmadığını söylüyor. \"Hükümet, son haftalarda onun dönüşüyle ilgili kaosu tam olarak kontrol edebilseydi, onu sınırdan tutuklayıp Dhaka'ya götürmeyi ve hiçbir sorun olmadan ona mahkeme önüne sunmayı umuyordu,\" dedi. Ancak Nazrul, analist, hükümetin onu \"cesur bir kahraman\" olarak değil \"yargılanmış bir suçlu\" olarak geri getirmek istediğini savunuyor. \"Onu istediği gibi geri getirmek, seyahat belgelerini kullanmak ve ardından tutuklamak, son üç ay boyunca propagandasını sürdürdüğü bir kahraman olduğunu kanıtlamak demek olurdu,\" Nazrul dedi. \"Buna psikolojik baskıya boyun eğmek, aslında hükümetin yenilgisi demek olurdu.\"\n\nHasina'nın başarısız girişimiyle siyasi gerilimlerin hafifleyip hafiflemeyeceği sorusu devam ediyor. Nazrul, Hasina'nın başarısız girişiminin anında bir etkisi olduğunu, Gopalganj'de —Hasina'nın Bangladeş'teki güçlü bir limanı— \"tamamen sakin\" olduğunu belirtiyor. Ancak Alam, partili üyelerinin Şeyh Hasina'nın Bangladeş'e dönene kadar hareketine devam etmeye kararlı olduğunu söylüyor. Siyasi analist Khan, Hasina'nın destekçilerinin heyecanının hemen kaybolmayacağına inanıyor. \"Tabii ki, moral bozulan parti üyeleri çok görülebilir,\" dedi. \"Ancak Hasina, partinin reform ihtiyacı olduğunu ve parti liderliğinin değiştirilmesi gerektiğini düşünürse, parti liderliğinin değişmesini beklemeyeceklerini kesinlikle söyleyebiliriz.\"",
+      "highlights": [
+        "Hasina, Monday, Benapole-Petrapole sınırında Hindistan güvenlik güçleri tarafından geri çevrildi.",
+        "Analistler, Hasina'nın partisini yönetebildiğini ve Hindistan'la ilişkisini korumak istediğini göstermek istediğini savunuyor.",
+        "Bangladeş Dışişleri Bakanlığı, olayın Hindistan tarafından kolaylaştırılabileceğini belirterek endişe duydu."
+      ],
+      "externalUrl": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
+      "publishedAt": "2026-12-29T15:51:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/spor/mason-greenwood-umarim-bu-calismalari-sahaya-yansitir-ve-kupanin-sahibi-biz-oluruz-3938754",
+      "headline": "\"Umarım kupanın sahibi biz oluruz!\"",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798559259/3938754/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/spor/mason-greenwood-umarim-bu-calismalari-sahaya-yansitir-ve-kupanin-sahibi-biz-oluruz-3938754"
+      },
+      "timeAgo": "22 dk önce",
+      "body": "Haberler Spor Futbol Süper Lig Fenerbahçe Mason Greenwood: Umarım bu çalışmaları sahaya yansıtır ve kupanın sahibi biz oluruz Mason Greenwood: Umarım bu çalışmaları sahaya yansıtır ve kupanın sahibi biz oluruz Fenerbahçe'nin İngiliz yıldızı Mason Greenwood, Antalya'da sıkı çalışma yaptıklarını belirterek, \"Tüm odağımız Süper Kupa'da oynayacağımız maçlar. Umarım bu çalışmaları, en iyi şekilde o maçlara yansıtırız ve kupanın sahibi biz oluruz\" dedi. İhlas Haber Ajansı Giriş: 29 Aralık 2026 - 18:48 Güncelleme: 29 Aralık 2026 - 18:48 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın \"Umarım kupanın sahibi biz oluruz!\" Fenerbahçe , sezonun ikinci yarısı öncesi verilen…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/spor/mason-greenwood-umarim-bu-calismalari-sahaya-yansitir-ve-kupanin-sahibi-biz-oluruz-3938754",
+      "publishedAt": "2026-12-29T15:48:31.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/video/gundem/adanada-patenli-8-gencin-tehlikeli-yolculugu-seyir-halindeki-kamyonetin-arkasina-tutundular-4887032",
+      "headline": "Adana’da patenli 8 gencin tehlikeli yolculuğu: Seyir halindeki kamyonetin arkasına tutundular",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/29/a3c997db-adanada-patenli-8-gencin-tehlikeli-yolculugu-seyir.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/video/gundem/adanada-patenli-8-gencin-tehlikeli-yolculugu-seyir-halindeki-kamyonetin-arkasina-tutundular-4887032"
+      },
+      "videoEmbedAttemptedAt": "2026-12-29T16:11:00.252Z",
+      "timeAgo": "23 dk önce",
+      "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 18:48, 29/12/2026 , Salı İHA Adana’da patenli 8 gencin tehlikeli yolculuğu: Seyir halindeki kamyonetin arkasına tutundular Adana’nın Seyhan ilçesinde seyir halindeki bir kamyonetin arkasına tutunan patenli 8 gencin tehlikeli yolculuğu, arkadan gelen sürücüler tarafından cep telefonu kamerasıyla kaydedildi. Hem kendi canlarını hem de trafik güvenliğini hiçe sayan gençler, bir süre ilerledikten sonra aracı bırakarak gözden kayboldu. Olay, Adana’nın Seyhan ilçesine bağlı Alparslan Türkeş Bulvarı’nda meydana geldi. Bulvar üzerinde seyir halinde olan bir kamyonetin arkasına…",
+      "highlights": [],
+      "externalUrl": "https://www.yenisafak.com/video/gundem/adanada-patenli-8-gencin-tehlikeli-yolculugu-seyir-halindeki-kamyonetin-arkasina-tutundular-4887032",
+      "publishedAt": "2026-12-29T15:48:30.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.diken.com.tr/siber-saldiri-gemini-4-modellerinin-kodlari-calindi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=siber-saldiri-gemini-4-modellerinin-kodlari-calindi",
+      "headline": "Siber saldırı: Gemini 4 modellerinin kodları çalındı",
+      "source": "Diken",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
+      "imageUrl": "https://images.unsplash.com/photo-1562408590-e32931084e23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8dGVjaG5vbG9neSUyMGNvbXB1dGVyJTIwY2hpcHxlbnwxfDB8fHwxNzk4NTYwNjYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Umberto",
+        "photographerUrl": "https://unsplash.com/@umby",
+        "unsplashUrl": "https://unsplash.com/photos/blue-circuit-board-jXd2FSvcRr8"
+      },
+      "timeAgo": "24 dk önce",
+      "body": "Siber saldırı: Gemini 4 modellerinin kodları çalındı 29/12/2026 18:47 Okuma süresi: 1 dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır Google, Noel tatili sırasında bulut tabanlı test ortamına sızan bir saldırganın Gemini 4 Hydrogen ve Gemini 4 Carbon modellerinin kod kopyalarını ele geçirdiğini açıkladı. Reuters’a göre bu olay, Silikon Vadisi’nin önde gelen şirketlerinden birinde yapay zeka teknolojisinin çalındığının kamuoyuna açıklanan ilk örneği oldu. Şirket, saldırganın bir çalışanın kimlik bilgilerini içeren güvenlik açığından yararlanarak Gemini modellerinin barındırıldığı bulut tabanlı test ortamına sızdığını ve kodları ele geçirdiğini belirtti Google, çalınan verilerin kapsamına ilişkin ayrıntı…",
+      "highlights": [],
+      "externalUrl": "https://www.diken.com.tr/siber-saldiri-gemini-4-modellerinin-kodlari-calindi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=siber-saldiri-gemini-4-modellerinin-kodlari-calindi",
+      "publishedAt": "2026-12-29T15:47:19.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862",
+      "headline": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1627856905289-241d258ab2fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4NTYwNjYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Xavier Li",
+        "photographerUrl": "https://unsplash.com/@xlnyc",
+        "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
+      },
+      "timeAgo": "25 dk önce",
+      "body": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region Cameroon's defense ministry says 12 soldiers were killed in a weekend ambush by Islamist militants in the Lake Chad region By NALOVA AKUA Associated Press December 29, 2026, 10:15 AM Share Follow ABC News on Google YAOUNDE, Cameroon -- YAOUNDE, Cameroon (AP) — Cameroon's defense ministry on Tuesday said 12 soldiers were killed in a weekend ambush by Islamist militants in the Lake Chad region. The ministry in a statement said an army patrol in the Tumbum-Ali district near the Nigerian border was attacked by “the terrorist group Boko Haram and the Islamic State in West Africa Province” on Dec. 26. Seven soldiers were rescued, the ministry said. Both militant…",
+      "highlights": [],
+      "externalUrl": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862",
+      "publishedAt": "2026-12-29T15:46:11.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://abcnews.com/International/wireStory/spains-king-nominates-feijo-prime-minister-after-wrapping-139235952",
+      "headline": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
+      "source": "ABC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=abcnews.go.com",
+      "imageUrl": "https://images.unsplash.com/photo-1566232392379-afd9298e6a46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8U3BhaW4lRTIlODAlOTlzJTIwa2luZyUyMG5vbWluYXRlcyUyMEZlaWolQzMlQjNvJTIwZm9yJTIwcHJpbWUlMjBtaW5pc3RlciUyMGFmdGVyJTIwd3JhcHBpbmclMjB1cCUyMHBvbGl0aWNhbCUyMGNvbnN1bHRhdGlvbnN8ZW58MXwwfHx8MTc5ODU2MDY2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Daniel Prado",
+        "photographerUrl": "https://unsplash.com/@stratoprado",
+        "unsplashUrl": "https://unsplash.com/photos/flag-on-pole-beside-building-during-day-2COX4tG0tc0"
+      },
+      "timeAgo": "25 dk önce",
+      "body": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations Spain’s King Felipe VI has nominated conservative Popular Party leader Alberto Núñez Feijóo as a candidate for prime minister after completing consultations with political parties following the Nov. 29 election By ALICIA LEÓN Associated Press December 29, 2026, 10:17 AM Share MADRID -- Spain’s King Felipe VI on Tuesday nominated conservative Popular Party leader Alberto Núñez Feijóo as a candidate for prime minister following an election that ended more than eight years of Socialist rule under Pedro Sánchez. Lower house speaker Cayetana Álvarez de Toledo announced the decision after the king completed consultations with political parties following…",
+      "highlights": [],
+      "externalUrl": "https://abcnews.com/International/wireStory/spains-king-nominates-feijo-prime-minister-after-wrapping-139235952",
+      "publishedAt": "2026-12-29T15:46:10.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+      "headline": "Cuba : Protests against US strikes held around the world",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/7c8b6b24-0399-11f2-86b4-b345180e84f4/w:1024/p:16x9/cuba-00-00-09-07-Still001.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world"
+      },
+      "timeAgo": "26 dk önce",
+      "body": "To display this content from YouTube, you must enable advertisement tracking and audience measurement. Accept Manage my choices One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site. Try again Cover image: Cuba : Protests against US strikes held around the world © France 24 01:16 Video content Video Cuba : Protests against US strikes held around the world Issued on: 29/12/2026 - 16:45 Share #Demonstrators across several countries condemned #US strikes on #Cuba, voiced solidarity with the Cuban people and defended the island’s sovereignty. Keywords for this article Cuba Read more Read less Add France 24 to your favorites on Google to see France 24…",
+      "highlights": [],
+      "externalUrl": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+      "publishedAt": "2026-12-29T15:45:19.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.ekonomidunya.com/borsa-ve-altinda-gun-sonu-iste-kapanis-rakamlari/116819",
+      "headline": "Borsa ve altında gün sonu! İşte kapanış rakamları",
+      "source": "Ekonomi Dünya",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ekonomidunya.com",
+      "imageUrl": "https://images.ekonomidunya.com/media/2026/12/post116819_6b33d50333bcb.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Ekonomi Dünya",
+        "sourceUrl": "https://www.ekonomidunya.com/borsa-ve-altinda-gun-sonu-iste-kapanis-rakamlari/116819"
+      },
+      "timeAgo": "26 dk önce",
+      "body": "Piyasalarda gün sonu Gün içinde en düşük 11.070,16 puanı, en yüksek 11.475,92 puanı gören BIST 100 endeksi, günü önceki kapanışa göre yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı Altının kilogram fiyatı, önceki kapanışa göre yüzde 0,13 azalarak 6 milyon 12 bin lira oldu BIST 100 endeksi, güne 26,82 puan ve yüzde 0,24 artarak 11.070,16 puandan başladı. Gün içinde en düşük 11.070,16 puanı, en yüksek 11.475,92 puanı gören BIST 100 endeksi, günü önceki kapanışa göre yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı. BIST 30 endeksi ise önceki kapanışa göre 586,88 puan ve yüzde 4,20 artışla 14.570,13 puandan kapandı. Önceki kapanışa göre teknoloji endeksi yüzde 8,13, hizmetler endeksi yüzde 3,17, mali endeks yüzde 2,95 ve sanayi…",
+      "highlights": [],
+      "externalUrl": "https://www.ekonomidunya.com/borsa-ve-altinda-gun-sonu-iste-kapanis-rakamlari/116819",
+      "publishedAt": "2026-12-29T15:45:07.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html",
+      "headline": "İstanbul 2 No'lu Barosu 5 bin üyeye ulaştı",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1504000/istanbul-adalet-sarayi-1505627.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html"
+      },
+      "timeAgo": "26 dk önce",
+      "body": "İstanbul 2 No'lu Barosu, akademisyen Prof. Dr. Mahmut Koca'nın üyeliğiyle 5 bininci üyesine ulaştı. 29/12/2026 18:45 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/yapay-zeka-destekli-trafik-isiklari-trafigi-felc-etti--214798",
+      "headline": "Yapay zeka destekli trafik ışıkları trafiği felç etti",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214798/1200x675yapay-zeka-destekli-trafik-isiklari-trafigi-felc-etti.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/yapay-zeka-destekli-trafik-isiklari-trafigi-felc-etti--214798"
+      },
+      "timeAgo": "28 dk önce",
+      "body": "Yapay Zeka Özeti: Oynat 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Kanada'da yapay zeka destekli trafik ışıkları Noel alışverişi yoğunluğuna dayanamayarak kilitlendi. Saint-Jerome kentindeki NoTraffic sistemi, aşırı araç hacmini yönetemeyince saatlerce süren kuyruklara yol açtı. Yoğun kavşakta yaşanan krizin ardından belediye yetkilileri halktan özür dileyerek yapay zeka sisteminde yeni düzenlemeler yapıldığını bildirdi. Sistem başka şehirlerde bekleme süresini azaltmış olsa da yüksek yoğunlukta yetersiz kaldı. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler yapay zeka ile oluşturulmuştur. Kanada 'nın Quebec…",
+      "highlights": [],
+      "externalUrl": "https://www.donanimhaber.com/yapay-zeka-destekli-trafik-isiklari-trafigi-felc-etti--214798",
+      "publishedAt": "2026-12-29T15:43:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/gundem/sagopa-kajmerin-eski-menajerinin-evine-silahli-saldiri-5-supheli-tutuklandi-4887030",
+      "headline": "Sagopa Kajmer ifade verdi: Sarıyer'deki silahlı saldırıda dikkat çeken gelişme, beş şüpheli cezaevine gönderildi",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/29/fdf28a35-istanbul-sagopa-kajmerin-eski-menajerinin-evine.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/gundem/sagopa-kajmerin-eski-menajerinin-evine-silahli-saldiri-5-supheli-tutuklandi-4887030"
+      },
+      "timeAgo": "31 dk önce",
+      "body": "Sagopa Kajmer ifade verdi: Sarıyer'deki silahlı saldırıda dikkat çeken gelişme, beş şüpheli cezaevine gönderildi 18:39, 29/12/2026 , Salı DHA Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et Sagopa Kajmer'in eski menajerinin evine silahlı saldırıyla ilgili 5 şüpheli tutuklandı. \"Sagopa Kajmer\" adıyla tanınan rapçi Yunus Özyavuz'un eski menajeri Alican Parlak'ın Sarıyer'deki evine düzenlenen silahlı saldırıyla ilgili 5 şüpheli gözaltına alındı. Şüphelilerden birinin 18 yaşından küçük olduğu belirtilirken, sanatçı Özyavuz'un da olayla ilgili ifadesine başvurulduğu öğrenildi. Emniyetteki işlemlerinin ardından adliyeye sevk…",
+      "highlights": [],
+      "externalUrl": "https://www.yenisafak.com/gundem/sagopa-kajmerin-eski-menajerinin-evine-silahli-saldiri-5-supheli-tutuklandi-4887030",
+      "publishedAt": "2026-12-29T15:39:58.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/magazin/menekse-nin-yeni-bolum-tanitimi-yayinlandi-3938752",
+      "headline": "\"Benim oğlum yanlış yapmaz!\"",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798558750/3938752/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/magazin/menekse-nin-yeni-bolum-tanitimi-yayinlandi-3938752"
+      },
+      "timeAgo": "32 dk önce",
+      "body": "Haberler Televizyon 'Menekşe'nin yeni bölüm tanıtımı yayınlandı 'Menekşe'nin yeni bölüm tanıtımı yayınlandı SHOW TV'nin ilgiyle takip edilen günlük dizisi 'Menekşe'nin 18'inci bölüm tanıtımı izleyiciyle buluştu Habertürk Giriş: 29 Aralık 2026 - 18:39 Güncelleme: 29 Aralık 2026 - 18:39 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın \"Benim oğlum yanlış yapmaz!\" SHOW TV ' nin Limon Yapım imzalı, başrollerini Güz Bozkurt ile Batuhan Demir' in paylaştığı günlük dizisi ' Menekşe ' nin 18'inci bölüm tanıtımı yayınlandı. 'Menekşe', hafta içi her gün saat 16.30'da SHOW TV'de! ÖNERİLEN VİDEO #menekşe #show tv #dizi Şurada Paylaş! facebook twitter-x nsosyal linkedin…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/magazin/menekse-nin-yeni-bolum-tanitimi-yayinlandi-3938752",
+      "publishedAt": "2026-12-29T15:39:22.000Z",
+      "category": "Kültür & Sanat",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/dunya/trump-duyurdu-yeni-yila-yetisecek-sekilde-evlerine-donmeleri-bekleniyor-7833553",
+      "headline": "Trump duyurdu: Yeni yıla yetişecek şekilde evlerine dönmeleri bekleniyor",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b33d3ec6258ff0818daa6ca.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/dunya/trump-duyurdu-yeni-yila-yetisecek-sekilde-evlerine-donmeleri-bekleniyor-7833553"
+      },
+      "timeAgo": "32 dk önce",
+      "body": "Trump, Truth Social hesabından yaptığı paylaşımda, Rusya ile Ukrayna arasında yapılacak esir takasının detaylarına yer verdi. İlginizi Çekebilir ABD Başkanı, \"Ekibimin Abu Dabi'de Rusya ve Ukrayna arasında müzakere ettiği anlaşma kapsamındaki son 1400 savaş esiri (her iki taraftan 700'er kişi), 30 ve 31 Aralık tarihlerinde Belarus'ta takas edilerek serbest bırakılacak ve yeni yıla yetişecek şekilde evlerine dönmeleri bekleniyor.\" ifadelerini kullandı. Bunun, iki ülke arasındaki savaşta \"şimdiye kadarki en büyük esir takası\" olacağını belirten Trump, takasın gerçekleşmesine katkıda bulunan Belarus Cumhurbaşkanı Aleksandr Lukaşenko'ya, Rusya Devlet Başkanı Vladimir Putin'e ve Ukrayna Devlet Başkanı Volodimir Zelenskiy'e teşekkür etti. Trump,…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/dunya/trump-duyurdu-yeni-yila-yetisecek-sekilde-evlerine-donmeleri-bekleniyor-7833553",
+      "publishedAt": "2026-12-29T15:38:51.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/dunya/putin-ve-diaz-canel-den-kritik-gorusme-3938749",
+      "headline": "Putin ve Diaz-Canel'den kritik görüşme",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798558270/3938749/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/dunya/putin-ve-diaz-canel-den-kritik-gorusme-3938749"
+      },
+      "timeAgo": "33 dk önce",
+      "body": "Haberler Dünya Putin ve Diaz-Canel'den kritik görüşme Putin ve Diaz-Canel'den kritik görüşme Rusya Devlet Başkanı Vladimir Putin, Küba Devlet Başkanı Miguel Diaz-Canel Bermudez ile ABD'nin Küba'ya yönelik askeri müdahalesini görüştü. Putin, Küba halkıyla güçlü dayanışma içinde olduklarını vurguladı Anadolu Ajansı Giriş: 29 Aralık 2026 - 18:31 Güncelleme: 29 Aralık 2026 - 18:37 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Putin ve Diaz-Canel'den kritik görüşme Kremlin'den yapılan açıklamada, Putin ile Diaz-Canel'in telefon görüşmesi gerçekleştirdiği belirtildi. AA'nın haberine göre, açıklamada, \"Rus tarafı, ABD'nin uluslararası hukukun temel ilke ve normlarını…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/dunya/putin-ve-diaz-canel-den-kritik-gorusme-3938749",
+      "publishedAt": "2026-12-29T15:38:02.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://shiftdelete.net/turk-telekom-faturasiz-paket-zam-yalin-5-gb",
       "headline": "Türk Telekom faturasız paketlerine zam geldi",
@@ -48,6 +501,46 @@
       "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/bakan-ciftciden-van-depremi-aciklamasi-190-milyon-tl-kaynak-aktardik-7833540",
+      "headline": "Bakan Çiftçi'den Van depremi açıklaması: 190 milyon TL kaynak aktardık",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b33d37bc0312ab24ed27533.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/bakan-ciftciden-van-depremi-aciklamasi-190-milyon-tl-kaynak-aktardik-7833540"
+      },
+      "timeAgo": "34 dk önce",
+      "body": "İçişleri Bakanı Mustafa Çiftçi, 2026 yılı faaliyetlerinin değerlendirildiği ve 2027 yılı hedeflerinin ele alındığı AFAD İl Müdürleri Toplantısına katıldı. AFAD Başkanlığında düzenlenen toplantıda konuşan Bakan Çiftçi, en öncelikli meseleleri arasında afet yönetimin olduğunu ifade ederek, \"Ülkemiz, sahip olduğu coğrafi konum itibarıyla büyük stratejik imkanlara sahip olmakla birlikte jeolojik, topografik ve iklimsel özellikleri bakımından çok çeşitli afet riskleriyle karşı karşıyadır. Depremler, seller, heyelanlar, orman yangınları, çığlar ve iklim değişikliğinin beraberinde getirdiği yeni riskler, afet yönetimini devletimizin en öncelikli meselelerinden biri haline getirmektedir. Afet yönetimi, milli güvenliğimizin, ekonomik kalkınmamızın,…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/bakan-ciftciden-van-depremi-aciklamasi-190-milyon-tl-kaynak-aktardik-7833540",
+      "publishedAt": "2026-12-29T15:36:41.000Z",
+      "category": "Teknoloji",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.rfi.fr/en/france/20261229-france-s-oldest-person-madeleine-dellamonica-dies-aged-114",
+      "headline": "France's oldest person, Madeleine Dellamonica, dies aged 114",
+      "source": "RFI English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
+      "imageUrl": "https://s.rfi.fr/media/display/97b61632-038b-11f2-a7ea-59ec80bf33d0/w:1024/p:16x9/Autumn-in-the-town-of-Le-V%C3%A9sinet-west-of-Paris-AFP-20211012-Bruno-de-Hogues.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "RFI English",
+        "sourceUrl": "https://www.rfi.fr/en/france/20261229-france-s-oldest-person-madeleine-dellamonica-dies-aged-114"
+      },
+      "timeAgo": "37 dk önce",
+      "body": "Obituary France's oldest person, Madeleine Dellamonica, dies aged 114 Madeleine Dellamonica, recognised as France's oldest person, died on Monday at the age of 114, according to the mayor of Le Vésinet, where she lived all her life. She was also known in academic circles for her research into ancient Egypt. Add RFI to your favorites on Google to see RFI content appear first in your search results. Issued on: 29/12/2026 - 16:33 1 min Reading time Autumn colours in Le Vésinet, a town in the Yvelines department of Ile de France, west of Paris. It was home to Madeleine Dellamonica, France's oldest woman, who died on 28 December, 2026, aged 114. Only France via AFP - BRUNO DE HOGUES By: RFI Advertising Read more \"It is with great sadness that I…",
+      "highlights": [],
+      "externalUrl": "https://www.rfi.fr/en/france/20261229-france-s-oldest-person-madeleine-dellamonica-dies-aged-114",
+      "publishedAt": "2026-12-29T15:33:44.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.ntv.com.tr/turkiye/galeri-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-uc-kisi-hastaneye-kaldirildi-1757840",
@@ -152,6 +645,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.yenisafak.com/galeri/gundem/yurt-disina-kacarken-tir-dorsesinde-yakalanmisti-provokator-arif-kocabiyik-hakkinda-yeni-karar-4887028",
+      "headline": "Yurt dışına kaçarken TIR dorsesinde yakalanmıştı: Provokatör Arif Kocabıyık hakkında yeni karar",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/29/8a4700eb-9yybw4lo9aaipjtgrhaxoo.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/galeri/gundem/yurt-disina-kacarken-tir-dorsesinde-yakalanmisti-provokator-arif-kocabiyik-hakkinda-yeni-karar-4887028"
+      },
+      "timeAgo": "40 dk önce",
+      "body": "Bulgaristan'a çıkış yapmak üzere 31 Ağustos günü Edirne'de Kapıkule Sınır Kapısı'na gelen Muhterem Altıntaş yönetimindeki 42 BHK 513 plakalı çekici ile 42 AKC 930 dorse plakalı TIR, gümrük muhafaza ekipleri tarafından aramaya alındı. Aramada, dorsenin altında gizlenen 2 kişi tespit edildi. Ekipler tarafından bulundukları yerden çıkarılan kişilerin sanal medya ünlüsü Arif Kocabıyık ile İran vatandaşı Shayan Peiman Samadi olduğu belirlendi. Sorgulamada, Kocabıyık hakkında Antalya 35'inci Asliye Ceza Mahkemesi'nce 'Cumhurbaşkanına hakaret' suçundan yürütülen dava kapsamında yurt dışına çıkış yasağı kararı bulunduğu tespit edildi. İşlemlerinin ardından adliyeye sevk edilen Kocabıyık ile TIR şoförü Altıntaş, çıkarıldıkları nöbetçi hakimlikçe…",
+      "highlights": [],
+      "externalUrl": "https://www.yenisafak.com/galeri/gundem/yurt-disina-kacarken-tir-dorsesinde-yakalanmisti-provokator-arif-kocabiyik-hakkinda-yeni-karar-4887028",
+      "publishedAt": "2026-12-29T15:30:33.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171",
       "headline": "Piyasa özeti: 29 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
       "source": "Bloomberg HT",
@@ -196,6 +709,27 @@
       "externalUrl": "https://www.donanimhaber.com/renault-nun-menzil-uzatici-planlari-uc-model-kapsam-disi--214797",
       "publishedAt": "2026-12-29T15:30:00.000Z",
       "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogana-anlamli-hediye-540-kilometre-irtifadan-cekilen-kabe-i-muazzama-goruntusu-takdim-edildi-4887027",
+      "headline": "Cumhurbaşkanı Erdoğan’a anlamlı hediye: 540 kilometre irtifadan çekilen Kâbe-i Muazzama görüntüsü takdim edildi",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/29/879b9719-cumhurbaskani-erdogana-anlamli-hediye-540.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogana-anlamli-hediye-540-kilometre-irtifadan-cekilen-kabe-i-muazzama-goruntusu-takdim-edildi-4887027"
+      },
+      "videoEmbedAttemptedAt": "2026-12-29T16:11:01.044Z",
+      "timeAgo": "42 dk önce",
+      "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 18:28, 29/12/2026 , Salı AA Cumhurbaşkanı Erdoğan’a anlamlı hediye: 540 kilometre irtifadan çekilen Kâbe-i Muazzama görüntüsü takdim edildi Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi’nde düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni’ne katıldı. Konuşmasının ardından Cumhurbaşkanı Erdoğan’a, TÜBİTAK tarafından geliştirilen yüksek çözünürlüklü uydu kamerasıyla 540 kilometre irtifadan çekilen Kâbe-i Muazzama görüntüsü hediye edildi. Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi’nde gerçekleştirilen “2026…",
+      "highlights": [],
+      "externalUrl": "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogana-anlamli-hediye-540-kilometre-irtifadan-cekilen-kabe-i-muazzama-goruntusu-takdim-edildi-4887027",
+      "publishedAt": "2026-12-29T15:28:59.000Z",
+      "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -276,6 +810,26 @@
       "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-world-4025-xml-mrss",
+      "headline": "Who decides which African stories gain global visibility?",
+      "source": "DW English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
+      "imageUrl": "https://images.unsplash.com/photo-1509099955921-f0b4ed0c175c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8V2hvJTIwZGVjaWRlcyUyMHdoaWNoJTIwQWZyaWNhbiUyMHN0b3JpZXMlMjBnYWluJTIwZ2xvYmFsJTIwdmlzaWJpbGl0eSUzRnxlbnwxfDB8fHwxNzk4NTYwNjYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Annie Spratt",
+        "photographerUrl": "https://unsplash.com/@anniespratt",
+        "unsplashUrl": "https://unsplash.com/photos/tilt-shift-photography-of-people-Sn04BHfa2AY"
+      },
+      "timeAgo": "46 dk önce",
+      "body": "https://p.dw.com/p/5Qz6A Prefer DW on Google For some African writers, global audience expectations can influence how they tell their stories Image: Sunday Alamba/AP Photo/picture alliance Advertisement For some African writers, pressure to make their work accessible to international audiences does not always come through direct editorial instructions. It can also emerge from anticipating how unfamiliar readers might respond. Ghanaian poet Emmanuel Papa-Quansah says he sometimes considers how readers from different cultural backgrounds might interpret the indigenous spiritual beliefs and cultural references in his poetry. But he believes writers should not feel responsible for making every aspect of African experience comfortable for their…",
+      "highlights": [],
+      "externalUrl": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-world-4025-xml-mrss",
+      "publishedAt": "2026-12-29T15:25:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://www.haberturk.com/gundem/samsun-da-kacak-avlanan-10-ton-midye-ele-gecirildi-3938750",
@@ -521,6 +1075,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html",
+      "headline": "Kahramankazan'da 'Geleneksel köy odası eğlenceleri ve ferfene geceleri' düzenlenecek",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ferfene-gecesi-depophotos-2513746.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html"
+      },
+      "timeAgo": "59 dk önce",
+      "body": "Ankara'nın Kahramankazan ilçesinde \"Geleneksel köy odası eğlenceleri ve ferfene geceleri\" etkinlikleri düzenlenecek. Etkinliklerde ferfene yemekleri, Dede Korkut hikayelerinin okunması, geleneksel köy odası oyunları, meddah gösterileri ve seymen gösterilerine yer verilmesi planlanıyor 29/12/2026 18:12 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html",
+      "publishedAt": "2026-12-29T15:12:00.000Z",
+      "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.diken.com.tr/gazeteci-selahattin-gunday-icin-aymye-ikinci-basvuru/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gazeteci-selahattin-gunday-icin-aymye-ikinci-basvuru",
       "headline": "Gazeteci Selahattin Günday için AYM'ye ikinci başvuru",
       "source": "Diken",
@@ -740,6 +1314,26 @@
       "highlights": [],
       "externalUrl": "https://medyascope.tv/2026/12/29/bugun-bilmeniz-gerekenler-29-aralik-2026/",
       "publishedAt": "2026-12-29T15:00:42.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/kelebek/televizyon/kalabalik-ailede-ne-gelenekler-varmis-biraz-soyunup-karin-icine-dalariz-43427902",
+      "headline": "Kalabalık ailede ne gelenekler varmış: Biraz soyunup karın içine dalarız!",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fb1a6052c311acfb617c0.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/kelebek/televizyon/kalabalik-ailede-ne-gelenekler-varmis-biraz-soyunup-karin-icine-dalariz-43427902"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Bu tür bir ailede büyüyen ünlülerden biri de Kate Hudson. Yani, Goldie Hawn ile Bill Hudson'ın evliliğinden doğan, ama küçüklüğünden beri üvey babası Kurt Russell tarafından büyütülen ünlü oyuncu. BÜYÜK AİLE HER ZAMAN BİRLİKTEKendisi de farklı ilişkilerinden üç çocuk sahibi olan yani geniş ailesini kuran 47 yaşındaki Kate Hudson, People dergisine verdiği demeçte Noel ve yeni yıl tatilinde neler yaptıklarını anlattı. 2017 yılından bu yana Danny Fujikawa ile nişanlı olan Kate Hudson, büyük bir aile olarak zaten zamanlarının çoğunu birlikte geçirdiklerini söyledi. Anlattığına göre yine de özel günlerde birlikte yaptıkları bazı şeyler de var. Bunlardan biri de dayanıklılık ölçmek. Her Noel ve yılbaşında bütün aile bir araya gelip yemek pişirip…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/kelebek/televizyon/kalabalik-ailede-ne-gelenekler-varmis-biraz-soyunup-karin-icine-dalariz-43427902",
+      "publishedAt": "2026-12-29T15:00:29.000Z",
       "category": "Gündem",
       "isBreaking": false,
       "lang": "tr"
@@ -978,6 +1572,26 @@
       "externalUrl": "https://www.dw.com/tr/abd-nin-saldırısı-sonrası-küba-ekonomisini-ne-bekliyor/a-80315872?maca=tur-rss-tur-all-1495-xml-mrss",
       "publishedAt": "2026-12-29T14:56:00.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.sabah.com.tr/dunya/rusyadan-kubaya-destek-telefonu-putin-miguel-diaz-canel-ile-gorustu-7732180",
+      "headline": "Rusya'dan Küba'ya destek telefonu: Putin, Miguel Diaz-Canel ile görüştü!",
+      "source": "Sabah",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sabah.com.tr",
+      "imageUrl": "https://iasbh.tmgrup.com.tr/d3c9fb/1200/675/0/0/569/320?u=https://isbh.tmgrup.com.tr/sbh/2026/12/29/rusyadan-kubaya-dayanisma-telefonu-putin-kuba-baskani-diaz-ile-gorustu-1798555828578.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sabah",
+        "sourceUrl": "https://www.sabah.com.tr/dunya/rusyadan-kubaya-destek-telefonu-putin-miguel-diaz-canel-ile-gorustu-7732180"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "ABD Başkanı Trump, ABD ordusunun Küba'nın 'insansız hava aracı ve füze programını ortadan kaldırmak için' saldırı düzenlediğini duyurmuştu. ULUSLARARASI HUKUKUN AÇIK İHLALİ Küba ise saldırının uluslararası hukukun ve BM Şartı'nın açık ihlali olduğunu bildirmişti. TRUMP MÜZAKERE ÇAĞRISI YAPMIŞTI Trump, misilleme olmaması halinde ilave saldırı düşünmediklerini belirtti, iki tarafın da müzakereye hazır olduğunu söyledi. PUTİN'DEN DESTEK TELEFONU Kremlin'den yapılan açıklamada, Putin ile Diaz-Canel'in telefon görüşmesi gerçekleştirdiği belirtildi. Açıklamada, 'Rus tarafı, ABD'nin uluslararası hukukun temel ilke ve normlarını ihlal ederek Birleşmiş Milletler (BM) üyesi egemen ve bağımsız bir devlete karşı gerçekleştirdiği askeri eyleme ilişkin…",
+      "highlights": [],
+      "externalUrl": "https://www.sabah.com.tr/dunya/rusyadan-kubaya-destek-telefonu-putin-miguel-diaz-canel-ile-gorustu-7732180",
+      "publishedAt": "2026-12-29T14:54:22.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -16531,8 +17145,12 @@
       "headline": "İstanbul'da yılbaşı tedbirleri: Sekiz ilçede bazı araçlara kısıtlama",
       "source": "Diken",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1763965368246-5e89755e4455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8SXN0YW5idWwlMjBUdXJrZXklMjBza3lsaW5lfGVufDF8MHx8fDE3OTg1NjA2Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Spenser Sembrat",
+        "photographerUrl": "https://unsplash.com/@spensersembrat",
+        "unsplashUrl": "https://unsplash.com/photos/mosque-by-the-water-at-sunset-with-bridge-O1n-f15L668"
+      },
       "timeAgo": "8 sa önce",
       "body": "İstanbul'da yılbaşı tedbirleri: Sekiz ilçede bazı araçlara kısıtlama 29/12/2026 09:38 Okuma süresi: 1 dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır İstanbul Valiliği yılbaşı tedbirleri için 52 bin 239 personelin çalışacağını, sekiz ilçeye ağır tonlu araçlarla iş makinelerinin sokulmayacağını duyurdu. İstanbul’da yılbaşı. Fotoğraf: AA (Arşiv) Alışveriş merkezi, havalimanı, otogar, toplu taşıma aracı istasyonuyla yeni yılın kutlanacağı meydanlar, alanlar ve eğlence yerleri dahil kent genelinde tüm kurumların hazırlıkları tamamlanmış: “Yılbaşı tedbirleri kapsamında emniyet, jandarma ve sahil güvenlik birimlerimiz, 1667 noktada, 8 bin 18 kara aracı, 24 deniz unsuru, dört helikopter, 13 dron ve toplam 52…",
       "highlights": [],
@@ -16540,7 +17158,8 @@
       "publishedAt": "2026-12-29T06:38:35.000Z",
       "category": "Türkiye",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-29T16:05:54.887Z"
     },
     {
       "id": "https://www.aa.com.tr/tr/dunya/israil-askerlerinin-gazzede-actigi-ates-sonucu-yaralanan-filistinli-kiz-cocugu-hayatini-kaybetti/4174161",
@@ -17191,8 +17810,12 @@
       "headline": "Avrupa şehirleri: aşırı sıcak, yağış ve deniz yükselmesi riski artıyor",
       "source": "Euronews",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1602052577122-f73b9710adba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8c2NpZW5jZSUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5ODU2MDY2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Trnava University",
+        "photographerUrl": "https://unsplash.com/@trnavskauni",
+        "unsplashUrl": "https://unsplash.com/photos/laboratory-workbench-with-microscope-and-equipment-_9xRHrMOjeg"
+      },
       "timeAgo": "8 sa önce",
       "body": "By&nbsp Liam Gilliver Yayınlanma Tarihi 29 Aralık 2026 - 7:02 GMT+1 Paylaş Facebook Twitter Flipboard Linkedin Send Bluesky Telegram Threads Whatsapp Bilim insanları, hızla büyüyen kentlerde aşırı sıcak, şiddetli yağış ve deniz seviyesinin yükselmesine maruz kalmanın artacağı uyarısında bulundu. İnsan kaynaklı iklim değişikliği ile hızla büyüyen kentsel nüfuslar birbiriyle çarpışabilir. Bu durum, kent sakinlerini gelecekte çok daha aşırı hava koşullarına maruz bırakabilir. REKLAM REKLAM Bilim insanları, hızla büyüyen şehirlerde aşırı sıcaklara, şiddetli yağışlara ve deniz seviyesindeki yükselişe maruziyetin artabileceği konusunda uyararak, emisyonların azaltılması ve soğutma, gölge alanlar, erken uyarı sistemleri ile bina tasarımı gibi…",
       "highlights": [],
@@ -17200,7 +17823,8 @@
       "publishedAt": "2026-12-29T06:02:48.000Z",
       "category": "Bilim",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-29T16:05:54.887Z"
     },
     {
       "id": "https://www.yenisafak.com/galeri/gundem/kis-sofralarinin-vazgecilmezlerinden-6-saatte-hazirlaniyor-6-dakikada-yeniyor-4886828",
@@ -19940,7 +20564,7 @@
         "photographerUrl": "https://unsplash.com/@einarr05",
         "unsplashUrl": "https://unsplash.com/photos/white-concrete-building-under-white-clouds-during-daytime-9zIS1MPrh0c"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "2 sa önce",
       "body": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
       "highlights": [],
@@ -20725,7 +21349,7 @@
         "photographerUrl": "https://unsplash.com/@mohammed_ibrahim_mi",
         "unsplashUrl": "https://unsplash.com/photos/smoke-billows-from-a-factory-in-a-city-jrcvHflmKvg"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "5 sa önce",
       "body": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
       "highlights": [],
@@ -20846,7 +21470,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/ozgur-ozel-tukurdugunu-yaladi-kilicdaroglunun-adayligina-karsi-ciktim-dedi-2022deki-sozleri-kendini-yalanladi-4886773"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "5 sa önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 00:46, 29/12/2026 , Salı G: Güncelleme: 00:48, 29/12/2026 , Salı Yeni Şafak Özgür Özel tükürdüğünü yaladı: 'Kılıçdaroğlu'nun adaylığına karşı çıktım' dedi, 2022'deki sözleri kendini yalanladı Yeni Parti Genel Başkanı Özgür Özel, katıldığı Karar TV canlı yayınında, 2023 seçimlerinde cumhurbaşkanı adayı olan CHP Genel Başkanı Kemal Kılıçaroğlu'nun adaylığına karşı çıktığını anlattı. \"Ekrem İmamoğlu’nun ve Mansur Yavaş’ın aday gösterilmemesine son ana kadar direnen birisiyim.\" diyen Özel, \"Defalarca 'Kazanacak aday' vurgusu yaptım.\" diye konuştu. Özel'in bu sözleri 1 Kasım…",
       "highlights": [],
@@ -21571,7 +22195,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/celik-ve-kaynaktan-yilbasi-kulturune-bencillik-ve-tuketim-vurgusuyla-tepki-noele-direnmek-ozgurluktur-4886762"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "6 sa önce",
       "body": "Yeni Şafak'ın sevilen serisi 'in 144'üncü bölümü ekranlara geldi.Gazeteci ve Stratejist , Türkiye'de ve dünyada yaşanan güncel ve önemli gelişmeleri ele alarak derinlemesine irdeledi.Öte yandan Çelik ve Kaynak'ın üstünde durduğu diğer bir konu ise yılbaşı ve Noel kültürüne dair tartışmalar oldu.2026'nın geride kalacağı bu günlerde yılbaşı ve Noel kültürüne dair tartışmaların, kültürel kodlara yatırımın öneminin ele alındığı bölümde Kaynak, medyada yılbaşında servis edilen yaşam biçiminde bir tek hayırlı konuşma, başkasının derdini paylaşma derdinin olmadığını; 'vur patlasın çal oynasın sadece nefsim' diyen insanların çıldırmasının yer aldığını vurguladı.Yılbaşı kutlamalarını yalnızca bir eğlence anlayışı olarak değerlendirmediğini, konunun…",
       "highlights": [],
@@ -22063,7 +22687,7 @@
         "photographerUrl": "https://unsplash.com/@xlnyc",
         "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "8 dk önce",
       "body": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
       "highlights": [],
@@ -23163,7 +23787,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/kirsehirde-feci-kaza-kamerada-tirin-carptigi-otomobildeki-ayni-aileden-4-kisi-yasamini-yitirdi-4886757"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "4 dk önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 22:01, 28/12/2026 , Pazartesi DHA Kırşehir’de feci kaza kamerada: TIR’ın çarptığı otomobildeki aynı aileden 4 kişi yaşamını yitirdi Kırşehir’in Mucur ilçesi yakınlarında, Ankara-Kayseri kara yolunda bir TIR’ın otomobile çarpması sonucu aynı aileden 4 kişi hayatını kaybetti. Kazayı yara almadan atlatan TIR sürücüsü gözaltına alınırken, feci çarpışma anı yakınındaki bir işletmenin güvenlik kamerasına saniye saniye yansıdı. Başlıklar : TIR Kırşehir Mucur Twitter (X) Facebook Telegram Whatsapp Yorumlar Sırala: Tarihe Göre En popüler En yeniler En eskiler 0 Yorum Gönder…",
       "highlights": [],
@@ -23614,7 +24238,7 @@
         "photographerUrl": "https://unsplash.com/@einarr05",
         "unsplashUrl": "https://unsplash.com/photos/white-concrete-building-under-white-clouds-during-daytime-9zIS1MPrh0c"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "15 dk önce",
       "body": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
       "highlights": [],
@@ -24269,7 +24893,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/plakasiz-motosikletle-kacip-kiyafet-degistirmeye-calisti-polis-dronunu-hesaba-katmadi-4886749"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "12 dk önce",
       "body": "Olay, 21 Aralık’ta Sancaktepe Abdurrahmangazi Mahallesi’nde meydana geldi. İstanbul Emniyet Müdürlüğü Sancaktepe İlçe Emniyet Müdürlüğü ekipleri, denetimler sırasında plakasız olduğu görülen bir motosikletin sürücüsüne \"dur\" ihtarında bulundu. İhtara uymayan sürücü kaçmaya başlayınca ekipler, şüpheliyi dron desteğiyle takibe aldı.Sancaktepe’den Sultanbeyli’ye kadar süren takipte sürücünün motosikletini Hasanpaşa Mahallesi’ndeki evine sakladığı tespit edildi. Adrese düzenlenen çalışmada Y.C.G., kıyafetlerini değiştirmeye çalıştığı sırada polis ekipleri tarafından yakalandı.Yapılan incelemelerde sürücünün kaçış sırasında art arda şerit değiştirdiği, ters yönde ilerlediği, kırmızı ışık ihlali yaptığı ve yayalara ayrılan alanlarda motosiklet…",
       "highlights": [],
@@ -24500,7 +25124,7 @@
         "photographerUrl": "https://unsplash.com/@sp3v",
         "unsplashUrl": "https://unsplash.com/photos/two-cars-parked-outside-building-4MTSE39Oqro"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "23 dk önce",
       "body": "ABD Başkanı Donald Trump, Kuba'nın silahlı programının Amerika Birleşik Devletleri'nin güvenliği için bir tehdit oluşturduğunu söyledi.\n\nKuba bu iddiası reddetti.",
       "highlights": [
@@ -24752,7 +25376,7 @@
         "photographerUrl": "https://unsplash.com/@lunarhelio",
         "unsplashUrl": "https://unsplash.com/photos/a-rainy-day-on-a-highway-with-traffic-lights-nfqhSPbc3Do"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "28 dk önce",
       "body": "İstanbul’da bir 11 katlı binanın kontrollü yıkım işlemi sırasında yapısal çöküş yaşandı ve binanın parçaları otoban üzerinde çöktü. Olay, şehir içi trafik akışını geçici olarak etkiledi. Yıkım sürecinde binanın üst katları, planlanan yıkım sırasına göre kademeli olarak boşaltılmıştı. Ancak, beklenmeyen bir yapısal zayıflık nedeniyle binanın bir kısmı otobana düşerek yolun bir bölümünü geçici olarak kapatmaya yol açtı. Yetkililer, yıkım ekiplerinin güvenlik protokollerini gözden geçirdiğini ve olayın ardından inceleme başlattığını belirtti. Olayın tam olarak ne zaman gerçekleştiği ve yolun hangi kısmının etkilenmiş olduğu konusunda henüz kesin bir bilgi verilmemiştir. Trafik yönetimi, etkilenen bölgeye alternatif güzergahlar belirleyerek sürücüleri bilgilendirdi. Olayla ilgili soruşturma devam ediyor.\n\nYıkım sürecinde kullanılan ekipman ve yöntemler, İstanbul Büyükşehir Belediyesi’nin düzenli denetimlerine tabi tutulmaktadır. Yetkililer, bu tür kazaların önlenmesi için yıkım planlarının ve güvenlik önlemlerinin sıkı bir şekilde uygulanması gerektiğini vurguladı. Olayın ardından, benzer yapıların yıkım süreçlerinde ek önlemler alınması planlanıyor. Olayın yol üzerindeki etkisi, trafik akışının yeniden düzenlenmesiyle hafifletilmeye çalışılıyor. Olayla ilgili daha fazla bilgi ve gelişmeler, yetkililerin açıklamalarıyla güncellenecek.\n\nOlayın ardından, binanın bulunduğu bölgedeki diğer yapıların güvenliği de gözden geçirildi. Yapı denetim ekipleri, benzer risk taşıyan diğer binaları da incelemeye aldı. Bu kapsamda, İstanbul’da yıkım işlemlerinin güvenli bir şekilde yürütülmesi için yeni standartlar geliştirilmesi gündemde. Olayın ardından, yıkım ekipleri ve belediye yetkilileri, benzer kazaların önlenmesi için işbirliği içinde çalışacaklarını belirtti.",
       "highlights": [
@@ -24881,7 +25505,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/baskomiser-yasar-cakici-corluda-son-yolculuguna-ugurlandi-cocuklari-polis-uniformasiyla-veda-etti-4886744"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "6 dk önce",
       "body": "Tatvan İlçe Emniyet Müdürlüğünde görevli olan 41 yaşındaki Başkomiser Yaşar Çakıcı, geçirdiği akciğer enfeksiyonu sebebiyle tedavi gördüğü Tatvan Devlet Hastanesinde vefat etti.\n\nHayatını kaybeden emniyet mensubu Çakıcı için ilk olarak Bitlis İl Emniyet Müdürlüğünde resmi bir tören düzenlendi. Bu törenin ardından Türk bayrağına sarılı cenazesi, memleketi olan Tekirdağ'ın Çorlu ilçesine nakledildi.\n\nÇorlu Merkez Garaj Camii'nde gerçekleştirilen cenaze törenine ilçe kaymakamları, askeri erkan, belediye başkanı, emniyet teşkilatı mensupları, hayatını kaybeden polisin ailesi, yakınları ve pek çok vatandaş iştirak etti.\n\nEvli ve iki çocuk sahibi olan Başkomiser Yaşar Çakıcı'nın cenaze merasimindeki en hüzünlü sahnelerden biri evlatlarının vedası sırasında yaşandı. Babalarının mesleğini temsil eden polis üniformalarını giyen Kutay ve Miray isimli çocuklar, Türk bayrağına sarılı tabutun başında gözyaşlarını tutamadı.\n\nİki kardeşin babalarına ettikleri son veda, törene katılan herkesin derin bir üzüntü yaşamasına neden oldu.\n\nCami avlusunda kılınan cenaze namazının akabinde Başkomiser Yaşar Çakıcı'nın naaşı, Emlak Konutları Mezarlığı'na götürülerek burada dualar eşliğinde defnedildi.",
       "highlights": [
@@ -28396,7 +29020,7 @@
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
       "imageUrl": null,
       "imageCredit": null,
-      "videoEmbedAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoEmbedAttemptedAt": "2026-12-29T16:05:54.887Z",
       "timeAgo": "31 dk önce",
       "body": "Bir öğretmenin Araplar ve hükümete karşı protestolar hakkında yaptığı açıklamalar, İsrail’deki bir sınıfta öğrenci kavgasına yol açtı. Öğretmenin sözleri, sınıf ortamında siyasi görüş ayrılıklarını tetikledi ve öğrenciler arasında fiziksel bir çatışma başlattı. Olay, okul yönetimi tarafından derhal müdahale edildi ve öğrenciler ayrı ayrı izole edildi. Öğretmen, açıklamalarının sınıfın huzurunu bozduğunu kabul etti. Olayın ardından okul yetkilileri, öğrencilerin ve öğretmenlerin duyarlı konularda daha dikkatli olmaları için bir uyarı mektubu göndermeyi planlıyor.",
       "highlights": [
@@ -28409,7 +29033,7 @@
       "category": "Eğitim",
       "isBreaking": false,
       "lang": "tr",
-      "videoCoverAttemptedAt": "2026-12-29T10:00:39.152Z",
+      "videoCoverAttemptedAt": "2026-12-29T16:05:54.887Z",
       "imageSearchAttemptedAt": "2026-12-29T10:00:39.152Z"
     },
     {
@@ -102866,652 +103490,6 @@
       "isBreaking": false,
       "lang": "tr",
       "imageSearchAttemptedAt": "2026-12-26T18:14:21.922Z"
-    },
-    {
-      "id": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france",
-      "headline": "Macron, İran Cumhurbaşkanı Pezeshkian’dan Fransa’ya karşı ‘düşmanlık eylemlerini’ durdurmasını talep etti",
-      "source": "RFI English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
-      "imageUrl": "https://s.rfi.fr/media/display/6bb8ac8c-0672-11f1-be3b-005056bf30b7/w:1024/p:16x9/tempImageSW6lqV.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "RFI English",
-        "sourceUrl": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Fransız Cumhurbaşkanı Emmanuel Macron, Perşembe günü İran Cumhurbaşkanı Masoud Pezeshkian’a telefonla ulaşarak Fransa’ya yönelik ‘düşmanlık eylemlerini’ sonlandırmasını istedi. Bu çağrı, Paris’in Teheran’ı bu yılın Ekim ayında süpermarketlerdeki soğutma sistemlerini hedef alan büyük ölçekli siber saldırılarla suçlamasının ardından geldi.\n\nMacron, X platformunda (eski adıyla Twitter) yazdığı mesajda, \"Fransa’nın en temel devlet ilişkisi kurallarını ihlal eden İran’ın Fransa’ya karşı yürüttüğü düşmanlık eylemlerini derin bir öfkeyle kınadık ve derhal durdurulması gerektiğini belirttik\" diyerek çağrısının kapsamını geniş bir şekilde ifade etti. Mesajda, hangi eylemlere atıfta bulunduğu belirtilmedi.\n\nPezeshkian, telefon görüşmesinde Fransız iddialarını \"temelsiz ve dayanıksız\" olarak nitelendirdi. İran Cumhurbaşkanlığı makamının açıklamasına göre, Pezeshkian, \"Fransa’nın İran’a karşı yönelttiği siber saldırı iddialarını kesinlikle reddediyor ve bu tür eylemlerde bulunmadığını, gelecekte de bulunmayacağını belirtti\".\n\nGörüşme, ABD‑İsrail çatışmasının artış döneminde gerçekleşti. Avrupa’da İran’ın siber saldırılarla ilgili artan suçlamalar arasında, Fransa’nın Ekim ayında 100’ün üzerinde süpermarketi hedef alan, soğutma sistemlerini bozan ve bu sayede binlerce dolarlık bozulabilir gıda kaybına yol açan bir operasyon yer alıyor. Bu saldırı, Fransa’nın yanı sıra Belçika, Almanya, İspanya ve Hollanda gibi en az 11 Avrupa ülkesinde benzer olayların rapor edilmesine yol açtı.\n\nFransa, İran’ın Kızıl Şafak Kalkanı (IRGC) tarafından yürütüldüğünü iddia etti. İran ise bu suçlamaları tamamen reddetti ve siber saldırıların İran’a ait olmadığını belirtti. Fransa, İran’da şüpheli kişilere karşı tutuklama kararnamesi talep etti.\n\nPezeshkian, görüşme sırasında Fransız Dışişleri Bakanı Jean‑Noël Barrot’u \"var olan çatlakları derinleştirdiği\" ve \"etkileşim yolunu daha da karmaşıklaştırdığı\" şeklinde eleştirdi. Barrot, Fransa’nın uluslararası yaptırımların kaldırılmasını, İran’ın nükleer silah peşinde koşmadığı ve diğer istikrarsız faaliyetlerden vazgeçtiği sürece desteklemediğini belirtti.\n\nMacron, aynı gün Pezeshkian’a \"Orta Doğu çatışmasına kalıcı bir çözüm bulma konusunda müzakereleri sürdürme taahhüdüm\" olduğunu da iletti. Pezeshkian, \"Hormuz Boğazı’nda tam denizcilik özgürlüğünün yeniden sağlanması\" ve \"Uluslararası Atom Enerjisi Ajansı (IAEA) denetimlerinin yeniden başlatılması\" gerektiğini vurgulayarak, İran’ın nükleer silah elde etmesini önlemek için bir çözümün bu unsurları içermesi gerektiğini söyledi.\n\nİran, Hormuz Boğazı’nda blokaj uygulamaya devam ediyor. ABD, İran limanlarına paralel bir blokaj uygulamış durumda. Savaşın sona ermesi için müzakereler uzun süredir duraksamış durumda.\n\nPezeshkian, diplomasiye olan güçlü bir ilgiyi sürdürürken, ABD ile yapılan görüşmelerde derin bir güvensizlik duygusuna sahip olduğunu belirtti. İran, nükleer silah peşinde koşmadığını ve diplomasiye açık olduğunu yineledi.\n\nFransa, Teheran’da Fransızca dil merkezinin kapatılması nedeniyle iki ülke arasında gerginlik yaşanmasına da değindi. Pezeshkian, \"sağlıklı ilişkilerin, güç, tehdit ve yaptırım dilinden vazgeçilmesi ve karşılıklı saygı temelinde İran ile etkileşim gerektirdiğini\" ifade etti.\n\nBu gelişmeler, Fransa‑İran ilişkilerinin mevcut durumunu ve Orta Doğu’daki geniş çaplı siyasi gerilimleri yansıtıyor. Fransa’nın siber saldırı iddiaları ve İran’ın bu iddiaları reddetmesi, iki ülke arasındaki diplomatik diyalogda yeni bir döneme işaret ediyor.\n\nPazartesi günü, Fransa’nın Teheran’daki büyükelçiliği, İran’ın siber saldırı iddialarını “temelsiz” olarak nitelendiren bir açıklama yayınladı. Bu açıklama, iki ülke arasındaki gerilimin devam edeceğini gösteriyor.\n\nMacron’un çağrısı, Fransa’nın uluslararası arenada siber güvenlik konusundaki konumunu güçlendirmeyi amaçlıyor. İran ise diplomasiye olan bağlılığını sürdürürken, Fransa’nın yaptırım ve tehdit dilini eleştiriyor.\n\nSonuç olarak, Fransa ve İran arasındaki bu telefon görüşmesi, iki ülkenin karşılıklı güven ve işbirliği konusundaki zorluklarını ortaya koyuyor. Fransa, siber saldırı iddialarını ciddi bir tehdit olarak görüyor; İran ise bu iddiaları tamamen reddederek diplomasiye olan bağlılığını vurguluyor.\n\nBu gelişmeler, Orta Doğu’daki siyasi dengelerin ve uluslararası ilişkilerin dinamiklerini etkileyen önemli bir olay olarak kayda geçiyor.",
-      "highlights": [
-        "Macron, İran Cumhurbaşkanı Pezeshkian’dan Fransa’ya karşı ‘düşmanlık eylemlerini’ durdurmasını istedi",
-        "Fransa, Ekim ayında süpermarketlerdeki soğutma sistemlerini hedef alan siber saldırıları İran’a bağladı",
-        "Pezeshkian, siber saldırı iddialarını temelsiz ve dayanıksız olarak nitelendirdi"
-      ],
-      "externalUrl": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france",
-      "publishedAt": "2026-12-25T06:28:08.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html",
-      "headline": "Tüketici hakem heyetlerine başvurularda parasal limit 237 bin liraya çıkarıldı",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1502000/tuketici-alisveris-1502279.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Tüketici hakem heyetlerine 2027 yılında yapılacak başvurular için parasal limit 237 bin liraya yükseltildi. 25/12/2026 09:28 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html",
-      "publishedAt": "2026-12-25T06:28:00.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bloomberght.com/japonya-da-kabine-rekor-butceyi-onayladi-3798805",
-      "headline": "Japonya'da kabine rekor bütçeyi onayladı",
-      "source": "Bloomberg HT",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
-      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/25/ver1798180097/3798805/jpg/320x180",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Bloomberg HT",
-        "sourceUrl": "https://www.bloomberght.com/japonya-da-kabine-rekor-butceyi-onayladi-3798805"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Bloomberg HT Haberler Japonya'da kabine rekor bütçeyi onayladı Japonya'da kabine rekor bütçeyi onayladı Japonya Başbakanı Sanae Takaiçi'nin kabinesi, gelecek mali yıl için rekor düzeyde 937 milyar dolarlık bütçeyi onayladı. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 25 Aralık 2026, 09:32 Güncelleme : 25 Aralık 2026, 09:32 Nisan ayında başlayacak mali yıl için hazırlanan harcama planı, toplam 151,7 trilyon yen (937 milyar dolar) olup, mevcut mali yıla göre yüzde 24 artışa denk geliyor. Bütçedeki 99,8 trilyon yenlik rekor düzeydeki vergi gelirleri ve diğer finansman kaynakları, hükümetin Takaiçi ’nin daha önce işaret ettiği yeni tahvil ihracını 39,5 trilyon yen seviyesinde tutmasına olanak sağlayacak. Takaiçi,…",
-      "highlights": [],
-      "externalUrl": "https://www.bloomberght.com/japonya-da-kabine-rekor-butceyi-onayladi-3798805",
-      "publishedAt": "2026-12-25T06:27:17.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.technopat.net/2026/12/25/ikinci-el-arac-satis-kurali-degisti/",
-      "headline": "İkinci el araç satışında 6 bin kilometre şartı kalktı, süre 4 aya indi",
-      "source": "Technopat",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=technopat.net",
-      "imageUrl": "https://www.technopat.net/www.technopat.net/wp-content/uploads/2026/12/ikinci-el-arac-satisijpg.webp",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Technopat",
-        "sourceUrl": "https://www.technopat.net/2026/12/25/ikinci-el-arac-satis-kurali-degisti/"
-      },
-      "timeAgo": "3 gün önce",
-      "body": "Ticaret Bakanlığı, ikinci el ara&ccedil; ticaretinde uygulanan 6 bin kilometre şartını kaldırdı ve ilk tescilden sonra beklenmesi gereken s&uuml;reyi 6 aydan 4 aya indirdi. Motorlu Kara Taşıtlarının Ticareti Hakkında Y&ouml;netmelik&rsquo;te yapılan değişiklik, 25 Aralık 2026 tarihli ve 33471 sayılı Resm&icirc; Gazete&rsquo;de yayımlanarak y&uuml;r&uuml;rl&uuml;ğe girdi. Satış ve pazarlama kısıtlaması ile ikinci el ara&ccedil; ilanlarına uygulanan fiyat sınırının s&uuml;resi 1 Temmuz 2027&rsquo;ye kadar uzatıldı. D&ouml;rt aylık s&uuml;re ilk tescil tarihinde başlıyor İkinci el motorlu kara taşıtı ticareti yapanlar, ilk tescil tarihinden itibaren 4 ay dolmadan motosiklet, otomobil ve arazi taşıtlarını doğrudan veya dolaylı olarak…",
-      "highlights": [],
-      "externalUrl": "https://www.technopat.net/2026/12/25/ikinci-el-arac-satis-kurali-degisti/",
-      "publishedAt": "2026-12-25T06:26:46.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/dunya/brent-petrol-noel-tatili-nedeniyle-9059-dolarda-sabit-kaldi-967840.html",
-      "headline": "Brent petrol, Noel tatili nedeniyle 90,59 dolarda sabit kaldı",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2448000/petrol-2449522.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/dunya/brent-petrol-noel-tatili-nedeniyle-9059-dolarda-sabit-kaldi-967840.html"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Brent petrolün varil fiyatı, Noel tatili nedeniyle 90,59 dolarda sabit kaldı. 25/12/2026 09:22 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/dunya/brent-petrol-noel-tatili-nedeniyle-9059-dolarda-sabit-kaldi-967840.html",
-      "publishedAt": "2026-12-25T06:22:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-      "headline": "Ukrayna Savaşında Tatil Ateşkesine Rağmen Zaporijya'da Saldırılar Sürüyor",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Rusya ile Ukrayna arasında kış tatili dönemi için varılan ilk ateşkesin son gününde, Zaporijya bölgesine düzenlenen saldırılarda dört kişinin yaralandığı bildirildi. Bölgesel yetkililer, son 24 saat içinde gerçekleşen olaylarda sivillerin zarar gördüğünü ve konutların hasar aldığını aktardı.\n\nBölgesel yetkili Ivan Fedorov, cuma günü Telegram mesajlaşma uygulaması üzerinden yaptığı açıklamada, Ukrayna'nın güneyindeki bu bölgeye yönelik dron, topçu ve füze saldırıları düzenlendiğini belirtti. Fedorov'un paylaştığı bilgilere göre, son 24 saatlik süre zarfında Zaporijya şehri ve çevresindeki 47 yerleşim birimine toplam 516 saldırı gerçekleştirildi. Bu saldırılar sonucunda çok sayıda ev, apartman ve aracın hasar gördüğü kaydedildi.\n\nYaşanan bu gelişmeler, Rusya ve Ukrayna'nın kış tatili dönemi için üç ayrı ateşkesin ilki üzerinde anlaşmaya varmasının ardından geldi. Perşembe günü başlayan ve büyük çaplı saldırı ya da taarruzların rapor edilmediği sürecin ardından, taraflar birbirlerini ateşkes ihlalleriyle suçladı. Rusya, Ukrayna tarafının Noel ateşkesinin Cuma günü sona erecek süresinin uzatılması yönündeki çağrısını reddetti.\n\nDiğer taraftan, Rus hükümeti tarafından yapılan açıklamada, Rusya'yı Kırım'a bağlayan Kırım köprüsünde araç trafiğinin geçici bir düzenleme kapsamında cuma sabahı yeniden başladığı bildirildi. Hükümet başbakan yardımcısı Marat Khusnullin, MAX platformundaki paylaşımında trafik akışının yeniden sağlandığını duyurdu. Kırım köprüsünün daha önce bir dizi Ukrayna saldırısı neticesinde hasar gördüğü biliniyor.\n\nSavaşın sahadaki yansımaları sürerken, Ukrayna Silahlı Kuvvetleri'ne bağlı 65. Ayrı Mekanize Tugay'a ait askerlerin cephe hattındaki mevzilerinde M109 Paladin kundağı motorlu obüsü kamuflajla gizleme çalışmaları da görüntülere yansıdı. Taraflar arasındaki karşılıklı suçlamalar ve çatışmalar, tatil dönemindeki geçici sükûnete rağmen devam ediyor.",
-      "highlights": [
-        "Rusya, Ukrayna'nın Noel ateşkesini uzatma çağrısını reddetti.",
-        "Zaporijya'da son 24 saatte düzenlenen saldırılarda dört kişi yaralandı.",
-        "Kırım köprüsünde araç trafiği geçici bir şemayla yeniden açıldı."
-      ],
-      "externalUrl": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-      "publishedAt": "2026-12-25T06:18:22.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://tr.euronews.com/2026/12/25/reuters-turkiye-s-400leri-endonezyaya-gondermeye-hazirlaniyor",
-      "headline": "Reuters: Türkiye, S-400'leri Endonezya'ya göndermeye hazırlanıyor",
-      "source": "Euronews",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": "https://images.unsplash.com/photo-1759173214279-61d177954a40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8SXN0YW5idWwlMjBUdXJrZXklMjBza3lsaW5lfGVufDF8MHx8fDE3OTgzMDg5Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Pourya Gohari",
-        "photographerUrl": "https://unsplash.com/@_pourya_",
-        "unsplashUrl": "https://unsplash.com/photos/cityscape-with-mosques-and-boats-on-the-water-5gxl1xt-dSw"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "By&nbsp Euronews Yayınlanma Tarihi 25 Aralık 2026 - 7:18 GMT+1 , Son güncelleme 7:45 Paylaş Facebook Twitter Flipboard Linkedin Send Bluesky Telegram Threads Whatsapp Reuters'a göre Türkiye, Rusya'dan satın aldığı S-400 hava savunma sistemlerini Endonezya'ya göndermek için hazırlıklara başladı. Milli Savunma Bakanlığı da dün S-400'lerin sahipliğinden çıkma sürecinin başlatıldığını açıklamıştı. Bu adım, Türkiye'nin F-35 almasının önünü açabilir. Türkiye'nin Rusya'dan satın aldığı S-400 hava savunma sistemlerini Endonezya'ya göndermeye hazırlandığı bildirildi. REKLAM REKLAM Reuters'ın biri ABD'li bir yetkili olmak üzere konu hakkında bilgi sahibi iki kaynağa dayandırdığı perşembe günkü haberine göre, S-400'lerin fiili sevkiyatının saatler…",
-      "highlights": [],
-      "externalUrl": "https://tr.euronews.com/2026/12/25/reuters-turkiye-s-400leri-endonezyaya-gondermeye-hazirlaniyor",
-      "publishedAt": "2026-12-25T06:18:21.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr",
-      "imageSearchAttemptedAt": "2026-12-26T18:14:21.922Z"
-    },
-    {
-      "id": "https://shiftdelete.net/steam-2026-en-cok-kazanan-oyunlar",
-      "headline": "Steam'de 2026'nın en çok kazananları açıklandı",
-      "source": "ShiftDelete",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
-      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/25/steam-2026-en-cok-kazanan-oyunlar-forza-horizon-6-kapak-2512.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "ShiftDelete",
-        "sourceUrl": "https://shiftdelete.net/steam-2026-en-cok-kazanan-oyunlar"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Steam'de 2026 yılının en çok kazananları belli oldu.\n\nPaylaşılan bilgilere göre satış adedinde zirvede saklambaç oyunu MECCHA CHAMELEON yer alıyor.\n\nHenüz çıkış yapmamış oyunlar arasında ise istek listelerinin birinci sırasında Fable bulunuyor.",
-      "highlights": [
-        "Satış adedinde zirvede saklambaç oyunu MECCHA CHAMELEON yer alıyor",
-        "Henüz çıkmamış oyunlarda istek listelerinin birincisi Fable"
-      ],
-      "externalUrl": "https://shiftdelete.net/steam-2026-en-cok-kazanan-oyunlar",
-      "publishedAt": "2026-12-25T06:18:10.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-      "headline": "Mısır'ın Asyut vilayetinde binanın çöktüğü anlar kamerada",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1621077742331-2df96a07cca7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8YnVpbGRpbmclMjBjb2xsYXBzZXxlbnwxfDB8fHwxNzk4MTg2MzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Jose Antonio Gallego Vázquez",
-        "photographerUrl": "https://unsplash.com/@joseantoniogall",
-        "unsplashUrl": "https://unsplash.com/photos/gray-and-yellow-concrete-buildings-under-white-clouds-during-daytime-q5DNjRaAJo4"
-      },
-      "videoEmbedAttemptedAt": "2026-12-29T15:34:13.459Z",
-      "timeAgo": "2 sa önce",
-      "body": "Mısır'ın Asyut vilayetinde üç katlı bir konut binasının çöktüğü anlar bir güvenlik kamerası tarafından kaydedildi. Olayla ilgili olarak kaynakta başka bir ayrıntı yer almamaktadır.",
-      "highlights": [
-        "Mısır'ın Asyut vilayetinde üç katlı bir konut binası çöktü.",
-        "Çökme anı bir güvenlik kamerasına yansıdı."
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-      "publishedAt": "2026-12-25T06:17:18.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti--214634",
-      "headline": "İkinci el araçta 6 ay 6 bin kilometre şartı değişti: 4 aya indirildi",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214634/1200x675ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti--214634"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Yapay Zeka Özeti: Oynat 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat İkinci el araç satışındaki altı ay ve altı bin kilometre kuralında değişikliğe gidildi. Resmi Gazete'de yayımlanan yönetmeliğe göre araç satışındaki bekleme süresi altı aydan dört aya düşürüldü, altı bin kilometre şartı ise tamamen kaldırıldı. Ayrıca ikinci el araçların güncel sıfır fiyatının üzerinde ilan edilmesini önleyen düzenleme 1 Temmuz 2027 tarihine kadar uzatıldı. Yeni karar yayımlanmasıyla birlikte hemen yürürlüğe girdi. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Yorumların Özetini Seslendir 6 2 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler yapay zeka…",
-      "highlights": [],
-      "externalUrl": "https://www.donanimhaber.com/ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti--214634",
-      "publishedAt": "2026-12-25T06:16:48.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.rfi.fr/en/international/20261225-pope-hopes-peace-of-christmas-will-spread-around-the-world",
-      "headline": "Papa Leo XIV, Noel'in barışının tüm dünyaya yayılması için dua etti",
-      "source": "RFI English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
-      "imageUrl": "https://s.rfi.fr/media/display/9b561702-0024-11f2-8c9f-c96e65c7c051/w:1024/p:16x9/AP26358831581501.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "RFI English",
-        "sourceUrl": "https://www.rfi.fr/en/international/20261225-pope-hopes-peace-of-christmas-will-spread-around-the-world"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Papa Leo XIV, 25 Aralık Cuma günü gerçekleştirilecek geleneksel Urbi et Orbi lütuf töreni öncesinde, bir akşam ayininde \"Noel'in barışının\" tüm dünyaya yayılması için dua etti. Bu sırada savaşlarla geçen yılların ardından daha iyi bir gelecek umuduyla kutlama yapan eğlence düşkünleri Beytüllahim'de bir araya geldi.\n\nNoel dönemi, Moskova ile Kiev'in tatil dönemi boyunca planlanan üç kısa ateşkesin ilki'ne uymasıyla birlikte Ukrayna'daki çatışmalara da geçici bir ara getirilmesini sağladı. Dünya üzerindeki 1,4 milyar Katoliğin lideri olan Papa Leo, Vatikan Şehri'ndeki Aziz Petrus Bazilikası'nda Perşembe gecesi düzenlenen ayin sırasında, \"Bugün bu Noel barışı büyüsün ve tüm dünyaya yayılsın\" dedi. Papa, Noel Günü öğle saatlerinde Urbi et Orbi lütuf mesajını bu bazilikadan verecekti.\n\nİsa Mesih'in doğduğu yer olarak kabul edilen Filistin kasabası Beytüllahim'de, Kudüs'ün Latin Patriği Kardinal Pierbattista Pizzaballa da Saint Catherine Kilisesi'nde bir ayin yönetti. Kilisede tüm oturma yerlerinin dolu olduğu ve ibadet edenlerin koridorlara kadar taştığı görüldü. Günler önce savaşın yıktığı Gazze'deki Filistinli Hristiyanları ziyaret eden Pizzaballa, \"Sürekli bir belirsizlik ve güvence altında yaşıyoruz\" ifadelerini kullandı.\n\nPizzaballa, savaşların ne zaman sona ereceğini ve gençlerin geleceğinin ne getireceğini bilmediklerini belirtti. Bununla birlikte, korkunun, yorgunluğun ve geçmiş yılların yaralarının geleceğimizi belirleyen tek şey olmasına izin veremeyecekleri konusunda ısrarcı oldu.\n\nTören öncesinde, Filistinli Hristiyan topluluklarına bağlı izciler, davul ve tulumlar eşliğinde Noel müzikleri çalarak işgal altındaki Batı Şeria şehrinin Manger Meydanı'na doğru yürüyüş yaptı. Bu sırada arkalarından Müslümanların ezan sesi duyuluyordu. Süs Agacının yanından geçen kalabalık, Noel öncesinde oyuncakların ikinci bir hayat bulmasını sağlayan Fransız programına da sahne oldu.\n\nGece çökerken çocuklar balonlar ve pamuk şekerler eşliğinde şenlik ışıkları altında koşturdu. Çevredeki kafeler yavaş yavaş dolarken, şehrin bir zamanlar alışkın olduğu uluslararası turist sayısının daha az olduğu gözlendi. Komşu bir kasabadan ziyarete gelen Mariana Ishaq, Batı Şeria'da şiddetin tırmandığı ve Gazze ile Orta Doğu'daki savaşların sürdüğü bir yılın ardından, güvenliklerinden korkmadan Noel'i kutlamayı umduklarını söyledi. Ishaq, \"Barışın hakim olmasını ve gerçek anlamda neşe hissedebilmeyi umuyoruz\" dedi.\n\nNoel kutlamaları, İsrail'de Başbakan Gadi Eisenkot liderliğinde yeni bir hükümetin iş başına gelmesinden iki hafta sonrasına denk geldi. Başbakan Eisenkot, Batı Şeria'daki yerleşimcilerin Filistinlilere yönelik şiddet olaylarıyla mücadele edeceğine söz vermişti. Ay başlarında yerleşimcilerin üç kiliseyi veya diğer Hristiyan ibadethanelerini tahrip etmesi uluslararası alanda büyük tepki çekmişti. Beytüllahim Belediye Başkanı Hanna Hanania ise Eisenkot yönetiminde büyük bir değişiklik beklenmemesi gerektiğini, yalnızca hayatı biraz daha kolaylaştıracak ufak adımlar atılabileceğini ifade etti.\n\nKudüs'teki bir Noel sergisini ziyaret eden İsrail Devlet Başkanı Isaac Herzog ise Hristiyanları toplumun temel bir parçası olarak nitelendirdi ve azınlık topluluğunu koruma sözü verdi. Yakınlardaki Lübnan'da ise yetkililer, başkenti sarsan Hizbullah yanlısı protestolar sırasında yakılan eski ağacın yerine Beyrut'un merkezindeki Şehitler Meydanı'nda yeni bir Noel ağacını ışıklandırdı.\n\nProtestoların arkasındaki organizasyon komitesi, Hizbullah destekçilerinin olaylara karışmadığını reddetti ve grup Noel için gösterilere ara verildiğini duyurdu. Avustralya'da ise Sidney sakinleri, Antipodean yazının zirvesinde plajda barbekü ve deniz ürünleri ile yapılan tipik kutlamalardan farklı olarak, yılların en soğuk Noel gününü geçirdi. Buna rağmen Noel Baba şapkaları ve mayoları giyen bazı yüzücüler, şiddetli rüzgarlara ve büyük dalgalara rağmen doğudaki Sidney'in Bronte Plajı'ndaki korkuluklara tutunarak denize girdi.\n\nKötü hava koşulları kış mevsimini yaşayan Amerika Birleşik Devletleri ve Kanada'yı da etkisi altına aldı. Dünya genelinde Noel Baba'nın kızak yolculuğunu neşeli bir şekilde takip eden Kuzey Amerika Hava Savunma Komutanlığı (NORAD), çocuklara hediyelerinin zamanında teslim edileceği konusunda güvence vermeye çalıştı. Kanadalı Hava Kuvvetleri Tümgenerali ve NORAD Komutan Yardımcısı Iain Huddleston, Noel arifesinde AFP'ye yaptığı açıklamada, Noel Baba'nın havayı önemsemediğini ve gördükleri en iyi havacılardan biri olduğunu belirterek, hava koşullarından bağımsız olarak mucizevi bir şekilde her konuma ulaşabildiğini söyledi.\n\nABD Başkanı Donald Trump da çocukların telefonlarına yanıt vererek onlara mutlu Noeller diledi ve bir grup kardeşe Noel Baba'nın şu anda Avrupa üzerinde olduğunu ancak yakında evlerini ziyaret ederek doğrudan bacalarından içeri gireceğini söyledi. Ukrayna'da ise Amerika Birleşik Devletleri'nin arabuluculuğunda sağlanan nadir bir ateşkes yürürlükte kaldı. Zaporijya sakinlerinden Olga Teriokhina, bu ateşkes konusunda çok olumlu olduğunu belirterek, köprülerden güvenli bir şekilde geçebileceklerini ve bunun gerçekten ölüm kalım meselesi olduğunu ifade etti.\n\nAteşkesin 24-26 Aralık, 31 Aralık - 2 Ocak ve birçok Ortodoks Hristiyan'ın Noel'i kutladığı 6-8 Ocak olmak üzere üç dönem halinde uygulanması planlanıyor. İki ateşkes dönemi arasında kesintisiz devam etmesi çağrısında bulunan Ukrayna Devlet Başkanı Volodimir Zelenski, \"Rusya bile Noel'imizi çalamaz\" diyerek kararlı bir mesaj verdi.\n\nDünya dışında ise astronotlar Uluslararası Uzay İstasyonu'nda kendi kutlamalarını gerçekleştirdi. İstasyonda, arızalı bir soğutma pompasını değiştirmek amacıyla Noel Arifesi'nde bir uzay yürüyüşü yapıldı. Kanadalı astronot Joshua Kutryk, Dünya gezegenindeki tüm insanlığa çok mutlu bir Noel diledi.",
-      "highlights": [
-        "Papa Leo XIV, Aziz Petrus Bazilikası'nda düzenlenen akşam ayininde Noel barışının dünyaya yayılması için dua etti.",
-        "Moskova ile Kiev'in tatil dönemi boyunca planlanan üç kısa ateşkesin ilkine uymasıyla Ukrayna'daki çatışmalara geçici olarak ara verildi.",
-        "Kudüs'ün Latin Patriği Kardinal Pierbattista Pizzaballa, Beytüllahim'de düzenlediği ayinde sürekli bir belirsizlik ve güvencesizlik içinde yaşandığını belirtti."
-      ],
-      "externalUrl": "https://www.rfi.fr/en/international/20261225-pope-hopes-peace-of-christmas-will-spread-around-the-world",
-      "publishedAt": "2026-12-25T06:12:11.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/dunya/son-dakika-ulkede-futbol-karsilasmasi-faciayla-bitti-sahaya-yildirim-dustu-hayatini-kaybeden-futbolcular-var-7768362",
-      "headline": "Ülkede futbol karşılaşması faciayla bitti! Sahaya yıldırım düştü: Hayatını kaybeden futbolcular var",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2e05f5be3be1c185011ef3.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/dunya/son-dakika-ulkede-futbol-karsilasmasi-faciayla-bitti-sahaya-yildirim-dustu-hayatini-kaybeden-futbolcular-var-7768362"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "HABER MERKEZİ / Her şey bir anda değişti. Amatör futbol karşılaşmasını izleyenler, aniden bastıran yağmurdan korunmak için bir ağacın altına sığındı. Ancak kısa süre sonra yaşananlar faciaya dönüştü. Yıldırımın düştüğü olayda aralarında futbolcuların da olduğu 6 kişi hayatını kaybetti, en az 11 kişi yaralandı. Güney Afrika Cumhuriyeti'nin Limpopo eyaletindeki Raphahlelo köyünde düzenlenen futbol karşılaşması, korkunç bir olayla yarıda kaldı. 23 Aralık Çarşamba günü meydana gelen olayda yıldırımın düşmesiyle futbolcular ve seyirciler büyük tehlike atlattı. Belediye yetkilileri, olayda 6 kişinin yaşamını yitirdiğini, en az 11 kişinin yaralandığını açıkladı. Associated Press (AP), hayatını kaybedenler arasında amatör futbolcuların da…",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/dunya/son-dakika-ulkede-futbol-karsilasmasi-faciayla-bitti-sahaya-yildirim-dustu-hayatini-kaybeden-futbolcular-var-7768362",
-      "publishedAt": "2026-12-25T06:12:09.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://tr.euronews.com/2026/12/25/avrupada-noel-yiyecekleri-balik-ve-dana-eti-zamlandi-tereyagi-ucuzladi",
-      "headline": "Avrupa'da Noel sofrasında hangi gıdalar pahalandı, hangileri ucuzladı?",
-      "source": "Euronews",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": "https://images.unsplash.com/photo-1653157930619-c5e3ffa50ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4MTg2Mzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "George Nifakos",
-        "photographerUrl": "https://unsplash.com/@gnifakos",
-        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "By&nbsp Servet Yanatma Yayınlanma Tarihi 25 Aralık 2026 - 7:08 GMT+1 , Son güncelleme 10:28 Paylaş Facebook Twitter Flipboard Linkedin Send Bluesky Telegram Threads Whatsapp Eurostat verilerine göre AB'de Noel öncesinde balık fiyatları yıllık bazda yüzde 5,2, sığır eti fiyatları ise yüzde 3,2 arttı. İncelenen 10 ürün arasında yüzde 13 ile en fazla ucuzlayan tereyağı olurken çikolata fiyatları değişmedi. İster Noel'i kutlasınlar ister yalnızca tatilin tadını birlikte çıkarsınlar, ailelerin ve arkadaşların aynı sofrada bir araya geldiği yılın o dönemi geldi. REKLAM REKLAM Sofralardaki menüler ülkeden ülkeye değişiyor. Pek çok evde ana yemek olarak fırında pişirilmiş kümes hayvanları, domuz ya da sığır eti tercih ediliyor. Bazıları ise balık…",
-      "highlights": [],
-      "externalUrl": "https://tr.euronews.com/2026/12/25/avrupada-noel-yiyecekleri-balik-ve-dana-eti-zamlandi-tereyagi-ucuzladi",
-      "publishedAt": "2026-12-25T06:08:48.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/turkiye/izmirde-kacak-kazi-yapan-7-supheli-gozaltina-alindi-967839.html",
-      "headline": "İzmir'de kaçak kazı yapan 7 şüpheli gözaltına alındı",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2322000/jandarma-kacak-kazi-iha-2323320.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/turkiye/izmirde-kacak-kazi-yapan-7-supheli-gozaltina-alindi-967839.html"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "İzmir'in Çeşme ilçesindeki sit alanında kaçak kazı yaparken yakalanan 7 şüpheli gözaltına alındı. 25/12/2026 09:07 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/turkiye/izmirde-kacak-kazi-yapan-7-supheli-gozaltina-alindi-967839.html",
-      "publishedAt": "2026-12-25T06:07:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/turkiye/inegolde-uyusturucu-operasyonunda-2-supheli-yakalandi-967837.html",
-      "headline": "İnegöl'de uyuşturucu operasyonunda 2 şüpheli yakalandı",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2466000/bursa-uyusturucu-operasyonudha-2467319.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/turkiye/inegolde-uyusturucu-operasyonunda-2-supheli-yakalandi-967837.html"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Bursa'nın İnegöl ilçesinde düzenlenen uyuşturucu operasyonunda 2 zanlı gözaltına alındı. 25/12/2026 08:58 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/turkiye/inegolde-uyusturucu-operasyonunda-2-supheli-yakalandi-967837.html",
-      "publishedAt": "2026-12-25T05:58:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "headline": "Papa Leo XIV, Ukrayna ve Rusya ateşkesi sürerken 'Noel barışı' için dua etti",
-      "source": "BBC News",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC News",
-        "sourceUrl": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "Papa Leo XIV, Vatikan'da gerçekleştirdiği Noel Gecesi Ayini sırasında tüm dünyada \"Noel barışı\" için dua etti. Perşembe günü pontif, mevcut savaşlardan ve çatışmalardan doğrudan bahsetmeden, \"Umarım bu Noel barışı bugün tüm dünyada büyür ve yayılır\" ifadelerini kullandı. Bu açıklama, Rusya ile Ukrayna arasında ilan edilen ve son gününe giren 48 saatlik Noel ateşkesinin büyük ölçüde yürürlükte kaldığı bir dönemde geldi.\n\nUkrayna Devlet Başkanı Volodimir Zelenskiy, büyük çaplı Rus hava saldırılarının yaşanmadığını belirtti; ancak daha küçük çaplı dron saldırıları, topçu atışları ve ateş açılması sonucunda \"ölü ve yaralıların\" olduğunu aktardı. Rusya Devlet Başkanı Vladimir Putin ise yaptığı açıklamada, \"Bazı küçük ihlaller var, ancak bunların önemli bir sonucu yok\" değerlendirmesinde bulundu. Bu ayın başlarında ABD aracılığıyla Noel, Yılbaşı gecesi ve günü ile 7 Ocak'taki Ortodoks Noeli ile uyumlu olacak şekilde üç kısa ateşkes üzerinde anlaşma sağlanmıştı. Rusya, Şubat 2022'de Ukrayna'ya karşı tam kapsamlı bir işgal başlatmış olup, Moskova şu anda Ukrayna topraklarının yaklaşık yüzde 20'sini kontrol etmektedir.\n\nAziz Petrus Bazilikası'ndaki vaazında Papa Leo XIV, \"insanlığın kendi hatalarının, adaletsizliklerinin ve aldatmacalarının yol açtığı yaraları iyileştirmekte defalarca güçsüz kaldığı pek çok anı\" ele aldı. ABD doğumlu pontif, daha önce Ukrayna, Gazze ve İran'daki savaşların sona ermesi için defalarca kamuoyuna çağrıda bulunmuştu. Papa'nın Cuma günü Noel Gecesi Ayini'ni kutlaması ve geleneksel Urbi et Orbi (şehre ve dünyaya) mesajını vermesi bekleniyor.\n\nRusya ile Ukrayna arasındaki mevcut ateşkes Çarşamba günü saat 21:00 GMT'de başladı ve Cuma günü saat 21:01 GMT'de sona erecek. Zelenskiy Perşembe günü, ABD'ye Noel ve Yılbaşı tatillerinde \"sessizlik dönemini mümkün kılan\" ateşkes anlaşması için teşekkür etti. Cephe hattındaki durumu büyük ölçüde \"sakin\" olarak nitelendiren Zelenskiy, yine de Rus \"dron saldırılarının, topçu atışlarının ve hafif silah kullanımının\" görüldüğünü ifade etti.\n\nUkrayna ordusu Perşembe akşamı yaptığı açıklamada, son 24 saat içinde 99 Rus saldırısının rapor edildiğini bildirdi. Cuma sabahı, Ukrayna'nın güneyindeki Zaporijya bölgesinden kıdemli bir yetkili, Rus saldırılarında dört kişinin yaralandığını açıkladı. Ivan Fedorov ayrıca son 24 saat içinde 47 bölge yerleşimine yönelik 516 Rus saldırısı gerçekleştiğini bildirdi.\n\nÖte yandan Putin, Perşembe günü Rus devlet medyasına yaptığı açıklamada, \"Ne Rusya topraklarının derinliklerine ne de Ukrayna topraklarının derinliklerine yönelik topçu saldırıları, füze saldırıları veya hava saldırıları gerçekleştirilmiyor\" dedi ve ekledi: \"Bundan sonra ne olacağını göreceğiz.\" Rusya savunma bakanlığı Perşembe günü geç saatlerde ülkenin silahlı kuvvetlerinin ateşkesi \"kesin bir şekilde gözlemlediğini\" bildirdi.\n\nGünün erken saatlerinde, Rusya'nın Rostov bölgesinin valisi gece yarısı düzenlenen Ukrayna dron saldırılarında iki kişinin hayatını kaybettiğini, Bryansk bölgesindeki mevkidaşı ise bir kişinin yaşamını yitirdiğini bildirdi. Ukrayna'ya sınırı olan bu iki bölgede bildirilen saldırıların ateşkes yürürlüğe girmeden önce mi yoksa sonra mı gerçekleştiği belirsizliğini koruyor. Moskova, Perşembe gününe bağlanan gece 346 ihlal kaydedildiğini öne sürerek Ukrayna'yı ateşkesi bozmakla suçlamıştı.\n\nİngiltere, Fransa, Almanya, İtalya ve Polonya dahil olmak üzere Ukrayna'nın Avrupa'daki müttefikleri, Noel dönemleri arasında karada, gökte ve denizde \"tam ve sürekli bir ateşkes\" çağrısında bulundu. Perşembe günü yapılan ortak açıklamada, çatışmalara verilen bireysel araların \"dün bir kez daha sivilleri öldüren ve Ukrayna'da enerji ve su altyapısını hedef alan korkunç Rus saldırılarına son vermesini\" umdukları belirtildi. Açıklamada ayrıca bu anın \"daha kalıcı bir barışa doğru ilerlemek için eşsiz bir fırsat temsil ettiği\" ifade edildi. Kremlin, mevcut ateşkesin uzatılmasının tartışılmadığını bildirdi.\n\nUkraynalılar ilk ateşkesin başlangıcını bir rahatlama ve şüphecilik karışımıyla karşıladı. Başkent Kıyiv'de yaşayan Victoria, Perşembe günü BBC'ye ateşkesin insanların \"biraz dinlenmesini\" ve \"huzurlu bir şekilde\" kutlama yapmasını sağlayacağını söyledi. \"Sadece iki günden uzun sürmesini dileriz\" diyen Victoria, ateşkesin ihlal edilmemesini umduğunu ekledi. Kıyiv'de yaşayan bir başka sakin olan Olha ise BBC'ye günü arkadaşlarıyla geçirmeyi ve uyku eksikliğini gidermeyi planladığını, ancak kısa süreli aranın daha uzun bir barış dönemi getireceğine ikna olmadığını belirtti. Olha, \"Dürüst olmak gerekirse savaşın yakında biteceğine inanmıyorum ve buna inanan hiçbir arkadaşım da yok\" dedi.\n\nUkrayna, ateşkes öncesindeki süreçte düzenlenen Rus füze ve dron saldırılarında en az 16 kişinin hayatını kaybettiğini açıkladı. Bu kayıplar arasında Zaporijya şehrinde bir anne ve iki kızı dahil dokuz kişi, Kıyiv'de Uluslararası Kızılhaç Komitesi'nin (ICRC) ofislerinin ateşe verildiği saldırıda ise altı kişi yer aldı. Merkezi Dnipro şehrinde ise 58 yaşında bir kadın yaşamını yitirdi. ABD'li pontif Papa Leo XIV'ün yönettiği ayin ve yapılan diplomatik temaslar sürerken, taraflar sahadaki gelişmeleri ve ihlal iddialarını yakından takip ediyor.",
-      "highlights": [
-        "Papa Leo XIV, Vatikan'daki Noel Gecesi Ayini'nde \"Noel barışı\" için dua etti.",
-        "Rusya ile Ukrayna arasında ABD aracılığıyla varılan 48 saatlik Noel ateşkesi son gününe girdi.",
-        "Zelenskiy büyük çaplı hava saldırısı olmadığını belirtirken, Putin küçük ihlallerin önemli sonuçları olmadığını söyledi."
-      ],
-      "externalUrl": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T05:56:40.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-      "headline": "Jake Paul, Dubai'de Noel Arifesinde Cedric Doumbe'ye Nakavt Oldu",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1575747515871-2e323827539e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8Ym94aW5nJTIwbWF0Y2h8ZW58MXwwfHx8MTc5ODE4NjM0MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "David Guliciuc",
-        "photographerUrl": "https://unsplash.com/@hypefilms",
-        "unsplashUrl": "https://unsplash.com/photos/brown-and-gray-boxing-stage-o2zrjlM5s5o"
-      },
-      "timeAgo": "2 sa önce",
-      "body": "YouTuber'lıktan boksörlüğe geçiş yapan Jake Paul, bir yıllık aranın ardından çıktığı ringde Cedric Doumbe'ye karşı sert bir yenilgi yaşadı.\n\nDubai'de Noel Arifesinde gerçekleştirilen müsabakada Paul, rakibi Doumbe karşısında nakavt olmaktan kurtulamadı.\n\nBu karşılaşma, Paul'ün uzun bir aradan sonra ringlere döndüğü mücadele olarak kayıtlara geçti.\n\nYaşanan bu mağlubiyet, boks kariyerinde aldığı sert yenilgilerden biri olarak dikkat çekti.",
-      "highlights": [
-        "Jake Paul, Dubai'de Cedric Doumbe ile karşılaştı.",
-        "Mücadele Noel Arifesinde gerçekleşti.",
-        "Paul, bir yıllık aranın ardından çıktığı maçta nakavt oldu."
-      ],
-      "externalUrl": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-      "publishedAt": "2026-12-25T05:55:39.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.hurriyet.com.tr/aile/galeri-aralikta-zirve-yapti-turkiyede-vakalar-cok-yogun-tani-konanlarin-ise-ortak-bir-ozelligi-var-43425005",
-      "headline": "Aralıkta zirve yaptı! Türkiye'de vakalar çok yoğun... Tanı konanların ise ortak bir özelliği var",
-      "source": "Hürriyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
-      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ccccd9a08a601f67d5c3d.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Hürriyet",
-        "sourceUrl": "https://www.hurriyet.com.tr/aile/galeri-aralikta-zirve-yapti-turkiyede-vakalar-cok-yogun-tani-konanlarin-ise-ortak-bir-ozelligi-var-43425005"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Dünya Sağlık Örgütünün 16 Aralık'ta yayımladığı son rapora göre küresel olarak influenza test pozitifliğinin yüzde 10'un üzerine çıktığını aktaran Ertuğrul, bazı ülkelerde bu oranın yüzde 30'u aştığını, Covid-19 etkeni olan SARS-CoV-2'nin test pozitifliğinin de dünya genelinde yaklaşık yüzde 10 düzeyine yükseldiğini kaydetti. Prof. Dr. Ertuğrul, şu anda Türkiye'deki sürveyans verilerinde ve dünya genelinde öne çıkan influenza alt tipinin, 2009 pandemisinden tanınan ve artık mevsimsel grip etkenlerinden biri olan A(H1N1)pdm09 virüsü yani halk arasında bilinen adıyla 'domuz gribi' olduğunu belirtti. Avrupa'da da benzer bir tablonun bulunduğunu dile getiren Ertuğrul, aralık ayının ilk haftasında ağır akut solunum yolu enfeksiyonu nedeniyle…",
-      "highlights": [],
-      "externalUrl": "https://www.hurriyet.com.tr/aile/galeri-aralikta-zirve-yapti-turkiyede-vakalar-cok-yogun-tani-konanlarin-ise-ortak-bir-ozelligi-var-43425005",
-      "publishedAt": "2026-12-25T05:50:00.000Z",
-      "category": "Sağlık",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-      "headline": "Ukraynalı bir asker Noel'de barış için dua ediyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1736813224503-2322128091cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8VWtyYWluaWFuJTIwc29sZGllcnxlbnwxfDB8fHwxNzk4MTg2MzkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Evgeny Opanasenko",
-        "photographerUrl": "https://unsplash.com/@n3gve",
-        "unsplashUrl": "https://unsplash.com/photos/a-group-of-tanks-driving-down-a-street-jrGazf6iIFI"
-      },
-      "videoEmbedAttemptedAt": "2026-12-29T15:34:13.459Z",
-      "timeAgo": "2 sa önce",
-      "body": "37 yaşında ve çağrı adı \"Loki\" olan bir Ukrayna askeri, en büyük Noel dileğinin savaşın sona ermesi olduğunu ifade etti. Asker, bu özel dönemde barış temennisini dile getirdi.",
-      "highlights": [
-        "37 yaşındaki Ukraynalı bir asker çağrı adının Loki olduğunu belirtti.",
-        "Askerin en büyük Noel dileği savaşın sona ermesidir."
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-      "publishedAt": "2026-12-25T05:47:58.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.hurriyet.com.tr/lezizz/galeri-patatesli-yemekler-kahvaltidan-aksam-yemegine-en-lezzetli-29-patatesli-tarif-43426227",
-      "headline": "Patatesli yemekler: Kahvaltıdan akşam yemeğine en lezzetli 29 patatesli tarif",
-      "source": "Hürriyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
-      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2e04d8052c311acfb60b68.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Hürriyet",
-        "sourceUrl": "https://www.hurriyet.com.tr/lezizz/galeri-patatesli-yemekler-kahvaltidan-aksam-yemegine-en-lezzetli-29-patatesli-tarif-43426227"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "1 Fırında tavuk bonfile ve patates tarifi Yoğurtlu ve baharatlı sosla dinlendirilen ince dilimlenmiş tavuk bonfileler, fırında kızaran elma dilimi patateslerle doyurucu bir ana yemek sunuyor. İ&ccedil;i yumuşacık pişen tavuk etleri, pişirme s&uuml;resinin sonunda eklenen kapari turşusuyla enfes bir tat kazanıyor. Dışı &ccedil;ıtır i&ccedil;i yumuşak patateslerle birlikte sıcak sıcak servis edilen bu nefis yemek, mutfakta pratik bir şekilde hazırlanıyor. TARİF İÇİN TIKLAYIN 2 Patatesli rulo buzluk böreği tarifi Habersiz gelen misafirlerin ve &ccedil;ay saatlerinin en pratik kurtarıcısı patatesli rulo buzluk b&ouml;reği! Bol bol yapıp buzlukta saklayın, ister akşam yemeğinde ister kahvaltıda isterseniz &ccedil;ayın yanında keyfinize bakın.…",
-      "highlights": [],
-      "externalUrl": "https://www.hurriyet.com.tr/lezizz/galeri-patatesli-yemekler-kahvaltidan-aksam-yemegine-en-lezzetli-29-patatesli-tarif-43426227",
-      "publishedAt": "2026-12-25T05:45:00.000Z",
-      "category": "Yaşam",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://shiftdelete.net/oppo-find-n7-oneplus-n7-lite-batarya-sizintisi",
-      "headline": "Find N7 ve OnePlus N7 Lite modellerinin olası batarya ve şarj özellikleri",
-      "source": "ShiftDelete",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
-      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/25/oppo-find-n6-renkler-kapak-2512.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "ShiftDelete",
-        "sourceUrl": "https://shiftdelete.net/oppo-find-n7-oneplus-n7-lite-batarya-sizintisi"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "Katlanabilir telefon pazarında yeni gelişmeler yaşanmaya devam ederken, Find N7 ve OnePlus N7 Lite modellerine dair bazı beklentiler gündeme geldi. Ortaya atılan bilgilere göre, yeni katlanabilir modelin batarya kapasitesinde selefine kıyasla belirgin bir artış yaşanabileceği ifade ediliyor.\n\nPaylaşılan detaylara göre, Find N7 modelinin bataryasının bir önceki sürüm olan Find N6'ya kıyasla yaklaşık 1.000 mAh daha büyük olabileceği öngörülüyor. Bu durum, cihazın enerji kapasitesi açısından selefine göre önemli bir artış sunabileceğine işaret ediyor.\n\nDiğer yandan OnePlus markasının uygun fiyatlı yeni modeli olan N7 Lite için de bazı teknik beklentiler dile getiriliyor. Bu modelde 45W şarj desteğinin yer alması bekleniyor.\n\nAyrıca OnePlus N7 Lite modelinin beklenen özellikleri arasında 5G desteği de bulunuyor. Bu sayede cihazın güncel ağ teknolojileriyle uyumlu olacağı tahmin ediliyor.\n\nHer iki cihaza dair bu ayrıntılar şimdilik beklenti aşamasında kalırken, üreticilerin resmi açıklamaları ve cihazların tanıtım tarihleri merakla bekleniyor.",
-      "highlights": [
-        "Find N7 bataryası Find N6'ya göre yaklaşık 1.000 mAh büyüyebilir.",
-        "Oneplus'ın uygun fiyatlı yeni modelinde 45W şarj bekleniyor.",
-        "Oneplus'ın yeni modelinde 5G desteği bekleniyor."
-      ],
-      "externalUrl": "https://shiftdelete.net/oppo-find-n7-oneplus-n7-lite-batarya-sizintisi",
-      "publishedAt": "2026-12-25T05:42:26.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bloomberght.com/reuters-s-400ler-endonezya-yolcusu-3798803",
-      "headline": "Reuters: S-400'ler Endonezya yolcusu",
-      "source": "Bloomberg HT",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
-      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/25/ver1798177363/3798803/jpg/320x180",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Bloomberg HT",
-        "sourceUrl": "https://www.bloomberght.com/reuters-s-400ler-endonezya-yolcusu-3798803"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Bloomberg HT Haberler Reuters: S-400’ler Endonezya yolcusu Reuters: S-400'ler Endonezya yolcusu Reuters, Türkiye'nin S-400 hava savunma sistemlerinin Endonezya'ya sevkiyatına başlamasının beklendiğini bildirdi. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 25 Aralık 2026, 08:43 Güncelleme : 25 Aralık 2026, 09:47 Reuters, gece yarısı yayımladığı ve biri ABD’li yetkili olmak üzere konu hakkında bilgi sahibi iki kaynağa dayandırdığı haberinde, Türkiye’nin Rus yapımı S-400 hava savunma sistemlerinin Endonezya ’ya sevkiyatına saatler içinde başlamasının beklendiğini bildirdi. Kaynaklar, sevkiyat hazırlıkları kapsamında sistemin parçalarının perşembe günü paketlenmeye başlandığını söyledi. Milli Savunma Bakanlığı…",
-      "highlights": [],
-      "externalUrl": "https://www.bloomberght.com/reuters-s-400ler-endonezya-yolcusu-3798803",
-      "publishedAt": "2026-12-25T05:42:05.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-      "headline": "Fotoğraflarla: Noel Baba bu yıl dünyanın dört bir yanında beklenmedik yerlerde ortaya çıktı",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "Noel öncesinde, dünyanın farklı bölgelerinde Noel Baba kılığına giren kişilerin katıldığı ilginç etkinlikler ve maceralar dikkat çekti. Geleneksel kızagini bu kez farklı araçlarla değiştiren veya çeşitli etkinliklerde boy gösteren Noel Baba figürleri, dünyanın dört bir yanında kameralara yansıdı. FRANCE 24'ün derlediği görüntülerde, Noel Baba'nın ve benzer figürlerin katıldığı birbirinden farklı maceralar yer aldı.\n\nGüney Kore'nin başkenti Seul'deki Bukhansan dağında, 20 Aralık 2026 tarihinde tırmanışçılar Noel Baba kıyafetleri giyerek bir araya geldi. Bu kişiler, 2027 yılı için güvenli tırmanış dileğinde bulunulan bir dua töreni sırasında poz verdi. Etkinlik, dağcılık sezonu ve yeni yıl dilekleri kapsamında renkli görüntülere sahne oldu.\n\nHindistan'ın Chennai kentinde ise 20 Aralık 2026 tarihinde kutlanan Noel etkinlikleri sırasında ilginç anlar yaşandı. Noel Baba kostümlü bir kişi, Hz. İsa'nın doğum sahnelerini (Nativity) yeniden canlandıran gençlerle birlikte özçekim (selfie) yaptı.\n\nKosova'nın başkenti Priştine'de de 20 Aralık 2026 tarihinde benzer bir etkinlik düzenlendi. Kırmızı ve beyaz kıyafetler giyen çok sayıda vatandaş, geleneksel Noel Baba koşusuna katılarak sokaklarda renkli görüntüler oluşturdu.\n\nRusya'nın Saint Petersburg şehrinde, Noel Baba ile yakın ilişkisi bulunan ve daha çok yeni yıl ile özdeşleştirilen Slav figürü Ded Moroz, 18 Aralık 2026 tarihinde tarihi bir etkinliğe imza attı. Peter ve Paul Kalesi'nde bulunan geleneksel öğle vakti topunu ateşleyen Ded Moroz, şehirdeki kutlamalara farklı bir hava kattı.\n\nYunanistan'ın Selanik kentinde düzenlenen yıllık geleneksel Santa SUP (ayakta kürek sörfü) etkinliği kapsamında, SUP ekibinin üyeleri Noel Baba kıyafetleriyle açık denizde kürek çekti. 20 Aralık 2026 tarihinde gerçekleştirilen bu etkinlik, deniz kıyısındaki izleyicilerin ilgi odağı oldu.\n\nOrta Doğu'da da Noel Baba figürü sokaklarda yerini aldı. Filistinli diplomat Issa Kassissieh, Noel Baba kıyafeti giyerek 17 Aralık 2026 tarihinde Kudüs'ün Eski Şehir bölgesinde gençlerle birlikte poz verdi.\n\nJaponya'nın Chiba Eyaleti'ne bağlı Noda şehrinde ise oldukça sevimli bir yarışma düzenlendi. 13 Aralık 2026 tarihinde pug cinsi köpeklerin sahipleriyle birlikte katıldığı Noel temalı etkinlikte, Noel Baba kostümü giydirilen bir pug köpeği de yarışmada yer aldı.\n\nMeksika'daki Guadalajara Hayvanat Bahçesi'nde ise su altı kutlamaları gerçekleşti. 20 Aralık 2026 tarihinde bir dalgıç, Noel Baba kıyafeti giyerek hayvanat bahçesindeki akvaryumun içerisinde yüzdü ve ziyaretçilere ilginç bir görsel sundu.\n\nAlmanya'nın başkenti Berlin'de 12 Aralık 2026 tarihinde motorsikletli bir grup dikkat çekti. Noel Baba kostümleri giyen motosikletliler, şehirdeki evsizlere ve yardıma muhtaç diğer kişilere bağışlar dağıtarak dayanışma örneği sergiledi.\n\nSon olarak Mısır'da, antik Giza piramitlerinin bulunduğu alanda spor etkinlikleri düzenlendi. 12 Aralık 2026 tarihinde Noel Baba kıyafeti giyen bir koşucu, tarihi piramitlerin gölgesinde gerçekleştirilen yarı maratona katılarak bu küresel kutlamalara Afrika kıtasından dahil oldu.",
-      "highlights": [
-        "Noel Baba kostümlü dağcilar Güney Kore'deki Bukhansan dağında 2027 yılı için güvenli tırmanış duası etti.",
-        "Rusya'nın Saint Petersburg kentindeki Peter ve Paul Kalesi'nde Ded Moroz geleneksel öğle vakti topunu ateşledi.",
-        "Yunanistan'ın Selanik kentinde SUP ekibi üyeleri Noel Baba kıyafetleriyle denizde kürek çekti."
-      ],
-      "externalUrl": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-      "publishedAt": "2026-12-25T05:42:05.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/galeri/son-dakika-papa-14-leo-vatikanda-noel-ayinini-yonetti-dikkat-ceken-goruntuler-7766752",
-      "headline": "Papa 14. Leo, Vatikan'da Noel ayinini yönetti! Dikkat çeken görüntüler",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2e00aabe3be1c185011ee7.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/galeri/son-dakika-papa-14-leo-vatikanda-noel-ayinini-yonetti-dikkat-ceken-goruntuler-7766752"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Hristiyanlıkta Hazreti İsa'nın doğumunun kutlandığı Noel Yortusu dolayısıyla Vatikan Devlet Başkanı ve Katolik Kilisesi'nin başı Papa 14. Leo, geleneksel Noel ayinini yönetti. İşte dikkat çeken görüntüler...",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/galeri/son-dakika-papa-14-leo-vatikanda-noel-ayinini-yonetti-dikkat-ceken-goruntuler-7766752",
-      "publishedAt": "2026-12-25T05:39:30.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bloomberght.com/kuresel-piyasalarda-tatil-atmosferi-3798802",
-      "headline": "Küresel piyasalarda tatil atmosferi",
-      "source": "Bloomberg HT",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
-      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/25/ver1798176731/3798802/jpg/320x180",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Bloomberg HT",
-        "sourceUrl": "https://www.bloomberght.com/kuresel-piyasalarda-tatil-atmosferi-3798802"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Bloomberg HT Piyasalar Küresel piyasalarda tatil atmosferi Küresel piyasalarda tatil atmosferi Noel nedeniyle ABD, Kanada, Avrupa'nın büyük bölümü ve bazı Asya ülkelerinde piyasalar bugün kapalı olacak. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 25 Aralık 2026, 08:34 Güncelleme : 25 Aralık 2026, 08:34 ABD borsaları, yapay zeka hisselerindeki toparlanmanın sürmesiyle perşembe günü yükseldi. S&P 500 Endeksi yüzde 0,7 artışla yaklaşık altı haftanın en yüksek seviyesinde kapanırken, Eylül başından bu yana ilk kez üst üste iki haftayı yükselişle tamamladı. ABD ekonomisinin üçüncü çeyrekte yıllıklandırılmış yüzde 4,3 ile son üç yılın en güçlü büyümesini kaydetmesi, Çin ile ticaret ateşkesinin uzatılması ve petrol…",
-      "highlights": [],
-      "externalUrl": "https://www.bloomberght.com/kuresel-piyasalarda-tatil-atmosferi-3798802",
-      "publishedAt": "2026-12-25T05:31:35.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/dunya/son-dakika-kalkisa-dakikalar-kala-buyuk-sok-havalimaninda-ucaklar-carpisti-7766143",
-      "headline": "Kalkışa dakikalar kala büyük şok! Havalimanında uçaklar çarpıştı",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2dfeabbe3be1c185011ed3.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/dunya/son-dakika-kalkisa-dakikalar-kala-buyuk-sok-havalimaninda-ucaklar-carpisti-7766143"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Havalimanında yaşanan bir temas, uzun mesafeli bir uçuşu başlamadan bitirdi. Kapıdan geri itilen bir yolcu uçağının kanat ucunun park halindeki başka bir uçağa çarpması üzerine seferlerden biri iptal edilirken, yolcular uçaktan indirilmek zorunda kaldı. CBC News'ün haberine göre olay, Kanada'nın Vancouver Uluslararası Havalimanı'nda (YVR) meydana geldi. Londra Heathrow Havalimanı'na gitmek üzere kapıdan geri itilen Air Canada'ya ait uçak, park halindeki Air New Zealand uçağına temas etti. Air Canada sözcüsü Sean Davidson, AC860 sefer sayılı uçağın geri itildiği sırada kanat ucunun park halindeki uçağa çarptığını açıkladı. Çarpışmanın ardından Air Canada uçağında hafif hasar meydana geldi ve uçak inceleme yapılması amacıyla hizmet dışı…",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/dunya/son-dakika-kalkisa-dakikalar-kala-buyuk-sok-havalimaninda-ucaklar-carpisti-7766143",
-      "publishedAt": "2026-12-25T05:31:16.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-      "headline": "Sudan'daki Savaşın Ardından Hartum'daki Hristiyanlar Kilisede Umut Arıyor",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1710070213761-acefc882bba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4MTg2Mzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Tim  Dennert",
-        "photographerUrl": "https://unsplash.com/@tim_denn",
-        "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "Sudan'ın başkenti Hartum'a dönen Hristiyanlar, cemaatlerin dağınık olması nedeniyle yeniden birlikte ibadet etmekte zorlanıyorlar.",
-      "highlights": [
-        "Hristiyanlar Sudan'ın başkenti Hartum'a dönüyor",
-        "Dağınık cemaatler birlikte ibadet etmeyi zorlaştırıyor"
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-      "publishedAt": "2026-12-25T05:28:55.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bloomberght.com/tokyoda-enflasyon-hizlandi-3798801",
-      "headline": "Tokyo'da enflasyon hızlandı",
-      "source": "Bloomberg HT",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
-      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/25/ver1798175826/3798801/jpg/320x180",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Bloomberg HT",
-        "sourceUrl": "https://www.bloomberght.com/tokyoda-enflasyon-hizlandi-3798801"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "Bloomberg HT Ekonomik Veriler ve Gündem Tokyo’da enflasyon hızlandı Tokyo'da enflasyon hızlandı Japonya'nın başkenti Tokyo'da enflasyonun aralıkta enerji maliyetlerinin etkisiyle yılın en yüksek seviyesine ulaşması, Japonya Merkez Bankası'nın 2027'de faiz artırımlarını sürdüreceği beklentisini güçlendirdi. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 25 Aralık 2026, 08:17 Güncelleme : 25 Aralık 2026, 08:17 Tokyo ’da enflasyon aralık ayında yılın en yüksek seviyesine ulaşırken, bu veri Japonya Merkez Bankası’nın ( BOJ ) faiz artırımlarını sürdüreceği yönündeki beklentileri destekledi. Tokyo’da taze gıda hariç tüketici fiyatları Aralık'ta yıllık yüzde 3,1 arttı. Kasım ayında yüzde 2,8 olan enflasyon, Haziran…",
-      "highlights": [],
-      "externalUrl": "https://www.bloomberght.com/tokyoda-enflasyon-hizlandi-3798801",
-      "publishedAt": "2026-12-25T05:16:33.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://shiftdelete.net/pebble-guncellemesi-karanlik-mod-eklenti-telefonumu-bul",
-      "headline": "Pebble güncellemesi ile karanlık mod geldi",
-      "source": "ShiftDelete",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
-      "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/25/pebble-yazilim-guncellemesi-kapak-2512.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "ShiftDelete",
-        "sourceUrl": "https://shiftdelete.net/pebble-guncellemesi-karanlik-mod-eklenti-telefonumu-bul"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "Yeni Telefonumu Bul uygulaması, kullanıcıların telefonlarını titreşim modunda dahi olsalar çaldırabilmesine olanak tanımaktadır. Bu yenilik, uygulama üzerinden telefonların daha kolay bulunmasını sağlamak amacıyla sunulmuştur. Öte yandan, Pebble 2 Duo modelinin ortalama pil ömrü yapılan güncellemeler ve geliştirmeler sonucunda 35,4 güne yükselmiştir. Bu pil performansı artışı, cihazın kullanım süresini belirgin bir şekilde uzatmaktadır.",
-      "highlights": [
-        "Yeni Telefonumu Bul uygulaması telefonu titreşim modunda bile çaldırıyor.",
-        "Pebble 2 Duo'nun ortalama pil ömrü 35,4 güne çıktı."
-      ],
-      "externalUrl": "https://shiftdelete.net/pebble-guncellemesi-karanlik-mod-eklenti-telefonumu-bul",
-      "publishedAt": "2026-12-25T05:08:56.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/dunya/son-dakika-israilde-buyuyen-f-35-korkusu-turkiyeye-karsi-hazirlik-diyerek-duyurdular-b-plani-sizdi-7763003",
-      "headline": "İsrail'de büyüyen F-35 korkusu! 'Türkiye'ye karşı hazırlık' diyerek duyurdular: 'B planı sızdı'",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b2df4b6be3be1c185011ec2.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/dunya/son-dakika-israilde-buyuyen-f-35-korkusu-turkiyeye-karsi-hazirlik-diyerek-duyurdular-b-plani-sizdi-7763003"
-      },
-      "timeAgo": "1 gün önce",
-      "body": "HABER MERKEZİ / Milli Savunma Bakanlığı, Perşembe günü düzenlenen haftalık basın bilgilendirme toplantısında, S-400 hava savunma sistemlerinin mevcut durumu ve F-35 tedarikine ilişkin durumun sorulması üzerine \"Sayın Bakanımızın ABD ziyaretinde ifade ettiği üzere S-400'lerin sahipliğinden çıkma sürecini başlattık. S-400 hava savunma sistemlerinin devir işlemlerinin tamamlanmasının ardından, CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki hukuki engellerin aşılmasına yönelik süreç eş zamanlı olarak yürütülebilecektir\" ifadelerini kullanmıştı. Ardından ABD merkezli haber ajansları Rus yapımı S-400 hava savunma sistemlerinin Endonezya'ya nakil işlemlerine gece saatlerinde başlanacağını duyururken sevkiyat öncesinde sistem…",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/dunya/son-dakika-israilde-buyuyen-f-35-korkusu-turkiyeye-karsi-hazirlik-diyerek-duyurdular-b-plani-sizdi-7763003",
-      "publishedAt": "2026-12-25T05:04:27.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
