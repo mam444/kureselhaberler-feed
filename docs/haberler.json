@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-30T16:07:50.689Z",
+  "generatedAt": "2026-12-30T16:20:02.198Z",
   "articles": [
+    {
+      "id": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+      "headline": "Fransız Başbakanı Lecornu, AI'nin Yönettiği 'Dalga' Saldırılarını Eleştirdi",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/15c0324c-0468-11f2-8cbb-595a5dbdf734/w:1024/p:16x9/AFP-20261230-HL-JMBARRERE-3430616-v1-MidRes-CyberattackHackingNationalAssembly.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Fransız Başbakanı Sébastien Lecornu, ülkenin son zamanlarda yaşadığı siber saldırı dalgasını yapay zeka (AI) destekli bir tehdit olarak nitelendirdi. Saldırıların, 30 Aralık 2026 Çarşamba günü, Paris'teki Ulusal Meclis (Assemblée nationale) web sitesinin kapatılmasıyla daha da belirginleşti. Site, gece yarısı saldırı sonrası siyah bir sayfa ve \"Defaced by 0xRuby\" mesajı ile birlikte pembe saçlı bir karakterin çizimini gösterdi.\n\nLecornu, sosyal medya üzerinden yaptığı açıklamada, \"Fransa, ölçek ve şiddet bakımından benzeri görülmemiş bir siber saldırı dalgasıyla karşı karşıya\" olduğunu belirtti. AI'nin, saldırganların \"endüstriyel ölçek\"te operasyonlar yürütmelerine olanak tanıdığı ve bu durumun hem Fransa’nın hem de uluslararası ortaklarının siber savunma kabiliyetlerini ciddi şekilde zorladığını vurguladı.\n\nSaldırıların hedefi yalnızca Ulusal Meclis değil, aynı zamanda www.elections-legislatives.fr gibi seçimle ilgili siteler de oldu. Bu site, parlamenter seçimler hakkında bilgi veren bir platform olarak hizmet veriyor ve aynı gün offline oldu.\n\nSiber güvenlik uzmanları, AI destekli araçların siber savunma yeteneklerini geride bıraktığını ve kamu kurumları ile şirketlerin savunmasız kaldığını belirtiyor. Bu bağlamda, Fransa’nın 2026’da yapılacak çok aşamalı başkanlık ve parlamento seçimlerine hazırlık sürecinde siber güvenlik konusunun kritik bir öneme sahip olduğu öne çıkıyor.\n\nSaldırıların etkisi yalnızca kamu kurumlarına sınırlı kalmadı. 22 Aralık'ta, Fransız gazetecilere basın kartı veren kurum, yaklaşık 157.000 kişiyle ilgili verilerin sızdırıldığını açıkladı. Bir gün sonra ise devlet mülk kayıtlarından 81 milyon kayıt çalındı; bu kayıtlar arasında 35 milyon kişi ve yaklaşık 3,5 milyon şirketin giriş bilgileri bulunuyordu.\n\nLecornu’nun açıklamasına paralel olarak, MoDem partisine ait dijital konularda uzman bir yasama üyesi Philippe Latombe, \"Hemen bir haftadır kamu kurumlarını hedef alan büyük bir saldırı dalgasıyla karşı karşıyayız\" dedi.\n\nFransızBreaches adlı siber saldırı izleme sitesine göre, Ulusal Meclis sitesine yönelik saldırı, vergi kayıtları çalınmasına yönelik saldırıyı gerçekleştiren kişi veya grup tarafından yapılmış gibi görünüyor. Bu durum, aynı saldırganın içişleri, sağlık ve işçi bakanlıkları gibi diğer kamu kurumlarını da hedeflediğini gösteriyor.\n\nÖzel sektör de etkileniyor. Monoprix perakende zinciri, müşterilerin sadakat hesaplarında saklanan kişisel verilerin potansiyel olarak tehlikeye girdiğini belirtti. Ayrıca, Ekim ayında, ülke genelindeki yüzlerce süpermarketteki dondurucu ve buzdolabı cihazlarının termostatları uzaktan değiştirildi; bu da gıdaların bozulmasına ve atılmasına yol açtı.\n\nParis, İran’ın İslam Devrim Savunma Gücü (IRGC) üzerine suçlama yöneltti, ancak Teheran bu iddiaları \"temelsiz\" olarak nitelendirdi. Cesin adlı büyük Fransız şirketlerinin siber güvenlik uzmanlarını bir araya getiren bir kuruluşun başkan yardımcısı Alain Bouillé, \"Siber saldırılarda yazışma, özellikle yazılım hataları ve zayıf güvenlik önlemleri nedeniyle, yazılım hataları ve zayıf güvenlik önlemleri nedeniyle yazılım hataları ve zayıf güvenlik önlemleri nedeniyle\" bir \"eksen büyüme\" olduğunu söyledi.\n\nÇarşamba günü, Google da iki AI modelinin (Gemini 4 Hydrogen ve Carbon) kodlarının bir hacker tarafından erişilip kopyalandığını açıkladı. Bu olay, AI modellerinin bulut tabanlı test ortamlarında bile güvenlik açıklarına sahip olabileceğini gösteriyor.\n\nLecornu’nun açıklamaları, Fransa’nın siber güvenlik stratejisini yeniden gözden geçirme ihtiyacını vurguluyor. AI destekli saldırıların yaygınlaşması, ulusal ve uluslararası siber savunma sistemlerinin güncellenmesi gerektiğini gösteriyor. Bu bağlamda, Fransa’nın siber güvenlik altyapısını güçlendirmek için yeni politikalar ve yatırımların gündeme alınması bekleniyor.\n\nSonuç olarak, Fransa’da yaşanan siber saldırı dalgası, AI teknolojisinin kötüye kullanımının bir örneği olarak karşımıza çıkıyor. Başbakan Lecornu’nun uyarıları, ülkenin siber savunma kapasitesini artırma gerekliliğini bir kez daha gündeme taşıdı.",
+      "highlights": [
+        "Fransız Başbakanı AI destekli siber saldırıları eleştirdi",
+        "Ulusal Meclis sitesi 30 Aralık 2026’da saldırıya uğradı",
+        "Google, AI modellerinin kodlarını çalan hackerı açıkladı"
+      ],
+      "externalUrl": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+      "publishedAt": "2026-12-30T16:12:07.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085",
+      "headline": "Kia, gösterge paneli arızası nedeniyle ABD'de yaklaşık 93 bin aracını geri çağırıyor",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/30/thumbs_b_c_a07a62fd4b7f388951002e3f2c6cfc86.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085"
+      },
+      "timeAgo": "18 dk önce",
+      "body": "Güney Kore merkezli otomobil üreticisi Kia'nın, gösterge panelindeki sorun nedeniyle ABD'de 92 bin 940 aracını geri çağırma kararı aldığı bildirildi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085",
+      "publishedAt": "2026-12-30T16:01:46.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.yenisafak.com/galeri/gundem/kocaeli-derincede-kaldirim-cokmesi-faciasi-murat-karslinin-son-goruntuleri-ortaya-cikti-4887315",
       "headline": "İki dakika sonra hayatını kaybetti: Kaldırım faciasında kahreden tesadüf, son görüntüleri ortaya çıktı",
@@ -18,6 +62,46 @@
       "externalUrl": "https://www.yenisafak.com/galeri/gundem/kocaeli-derincede-kaldirim-cokmesi-faciasi-murat-karslinin-son-goruntuleri-ortaya-cikti-4887315",
       "publishedAt": "2026-12-30T15:59:57.000Z",
       "category": "Sağlık",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bloomberght.com/nrg-den-veri-merkezi-icin-3-2-milyar-dolarlik-dogalgaz-santrali-3799262",
+      "headline": "NRG'den veri merkezi için 3,2 milyar dolarlık doğalgaz santrali",
+      "source": "Bloomberg HT",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bloomberght.com",
+      "imageUrl": "https://geoim.bloomberght.com/l/2026/12/30/ver1798646373/3799262/jpg/320x180",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Bloomberg HT",
+        "sourceUrl": "https://www.bloomberght.com/nrg-den-veri-merkezi-icin-3-2-milyar-dolarlik-dogalgaz-santrali-3799262"
+      },
+      "timeAgo": "21 dk önce",
+      "body": "Bloomberg HT Haberler NRG'den veri merkezi için 3,2 milyar dolarlık doğalgaz santrali NRG'den veri merkezi için 3,2 milyar dolarlık doğalgaz santrali ABD merkezli enerji şirketi NRG Energy, Texas'ta veri merkezlerinin elektrik ihtiyacını karşılamak üzere 3,2 milyar dolarlık yatırımla 1,2 gigavat kapasiteli doğalgaz santrali kurmayı planlıyor. Türkiye'nin ekonomi platformu Bloomberg HT'yi Google listesine ekleyin 30 Aralık 2026, 18:59 Güncelleme : 30 Aralık 2026, 19:00 ABD merkezli enerji şirketi NRG Energy , Texas'ta veri merkezlerinin elektrik ihtiyacını karşılamak amacıyla yaklaşık 3,2 milyar dolarlık yatırımla 1,2 gigavat kapasiteli doğalgaz santrali kurmayı planladığını açıkladı. Şirketten yapılan açıklamada, yaklaşık 1 gigavatlık yeni…",
+      "highlights": [],
+      "externalUrl": "https://www.bloomberght.com/nrg-den-veri-merkezi-icin-3-2-milyar-dolarlik-dogalgaz-santrali-3799262",
+      "publishedAt": "2026-12-30T15:58:55.000Z",
+      "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084",
+      "headline": "Snap gençlerin güvenliğine yönelik uzlaşma kapsamında yaklaşık 350 milyon dolar ödeme yapacak",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/30/thumbs_b_c_093f3edb7f9b819186776e0846f3e4f2.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084"
+      },
+      "timeAgo": "23 dk önce",
+      "body": "ABD merkezli sosyal medya şirketi Snap, Snapchat platformunda gençlerin güvenliğini artırmak ve ebeveynlere daha fazla kontrol imkanı sağlamak amacıyla başsavcılarla uzlaşmaya vardığını, bu kapsamda yaklaşık 350 milyon dolar ödeme yapacağını duyurdu.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084",
+      "publishedAt": "2026-12-30T15:56:58.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -42,6 +126,46 @@
       "externalUrl": "https://www.haberturk.com/spor/fenerbahce-de-matteo-guendouzi-den-super-kupa-sozleri-ve-trabzonspor-itirafi-3939037",
       "publishedAt": "2026-12-30T15:56:42.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "headline": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1601625441064-906de3ba0537?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8SG93JTIwY2xvc2UlMjBpcyUyMElyYXElMjB0byUyMGdhaW5pbmclMjBjb250cm9sJTIwb3ZlciUyMElyYW4tYWxpZ25lZCUyMEthdGFpYiUyMEhlemJvbGxhaCUzRnxlbnwxfDB8fHwxNzk4NjQ3NTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "أخٌ‌في‌الله",
+        "photographerUrl": "https://unsplash.com/@mhrezaa",
+        "unsplashUrl": "https://unsplash.com/photos/people-standing-on-brown-sand-with-flags-during-daytime-zkpfrcQHTNs"
+      },
+      "timeAgo": "23 dk önce",
+      "body": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "highlights": [],
+      "externalUrl": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "publishedAt": "2026-12-30T15:56:32.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.sabah.com.tr/gundem/2026/12/30/14-ilde-yeni-bitkilendirme-calismalari-gerceklestirildi-bakan-kurum-duyurdu-2-milyon-metrekareden-fazla-alani-fidanla-bulusturduk",
+      "headline": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+      "source": "Sabah",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sabah.com.tr",
+      "imageUrl": "https://iasbh.tmgrup.com.tr/20c596/1200/675/0/0/800/450?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/14-ilde-yeni-bitkilendirme-calismalari-gerceklestirildi-bakan-kurum-duyurdu-2-milyon-metrekareden-fazla-alani-1798646054796.jpeg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Sabah",
+        "sourceUrl": "https://www.sabah.com.tr/gundem/2026/12/30/14-ilde-yeni-bitkilendirme-calismalari-gerceklestirildi-bakan-kurum-duyurdu-2-milyon-metrekareden-fazla-alani-fidanla-bulusturduk"
+      },
+      "timeAgo": "24 dk önce",
+      "body": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, sosyal medya hesabından yaptığı paylaşımda ağaçlandırma çalışmalarına ilişkin verilerini açıkladı. Bakan Kurum, 'Her fidan her yeşil alan geleceğe bıraktığımız en güzel miras. 2026 yılında 14 şehrimizde 2 milyon metrekareden fazla alanı fidanlarla buluşturduk. 2021'den bu yana 11 milyon metrekareyi aşan karbon yutak alanımızla doğamızı koruduk' dedi. 14 İLDE YENİ BİTKİLENDİRME ÇALIŞMALARI GERÇEKLEŞTİRİLDİ Bakanlıktan yapılan açıklamaya göre; Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'na bağlı Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü (ÇEM) orman sınırları dışında kalan, bitkilendirmeye uygun hazine arazileri yeni karbon yutak alanlarına dönüştürüyor. 2021 yılından bu…",
+      "highlights": [],
+      "externalUrl": "https://www.sabah.com.tr/gundem/2026/12/30/14-ilde-yeni-bitkilendirme-calismalari-gerceklestirildi-bakan-kurum-duyurdu-2-milyon-metrekareden-fazla-alani-fidanla-bulusturduk",
+      "publishedAt": "2026-12-30T15:55:27.000Z",
+      "category": "Bilim",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -342,6 +466,26 @@
       "externalUrl": "https://www.haberturk.com/spor/club-brugge-da-alfred-schreuder-donemi-kasimpasa-tazminat-alacak-3939032",
       "publishedAt": "2026-12-30T15:35:11.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/gundem/tubitak-bigg-yatirim-2026-yili-2-cagrisi-sonuclandi-girisimcilere-1-milyon-350-bin-lira-yatirim-destegi-43432390",
+      "headline": "TÜBİTAK BİGG Yatırım 2026 yılı 2. çağrısı sonuçlandı... Girişimcilere 1 milyon 350 bin lira yatırım desteği",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b352612703e955cfaebb6f2.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/tubitak-bigg-yatirim-2026-yili-2-cagrisi-sonuclandi-girisimcilere-1-milyon-350-bin-lira-yatirim-destegi-43432390"
+      },
+      "timeAgo": "45 dk önce",
+      "body": "Bakan Kacır, NSosyal hesabından yaptığı paylaşımda, yenilikçi iş fikirlerinin girişime, girişimlerin ise katma değere dönüşmesini desteklemeye devam ettiklerini belirterek, program kapsamında bugüne kadar 2 bin 758 girişimcinin şirketlerini kurarak iş fikirlerini hayata geçirdiğini ifade etti. Kacır, 2026 yılının ikinci çağrısı sonucunda 103 girişimcinin Mükemmeliyet Mührü almaya hak kazandığını belirterek, girişimcilerin şirketlerini kurduklarında yüzde 3 hisse karşılığında TÜBİTAK BİGG Fonu'ndan 1 milyon 350 bin lira yatırım alabileceğini kaydetti. Kacır, paylaşımında şu ifadeleri kullandı: “2026 yılı tamamlanmak üzere… Biz ise girişimcilerimize desteklerimize devam ediyoruz. TÜBİTAK BiGG Yatırım Programı ile yenilikçi fikirlerin…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/tubitak-bigg-yatirim-2026-yili-2-cagrisi-sonuclandi-girisimcilere-1-milyon-350-bin-lira-yatirim-destegi-43432390",
+      "publishedAt": "2026-12-30T15:35:00.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -727,6 +871,26 @@
       "externalUrl": "https://www.aa.com.tr/tr/gundem/cimere-2026da-7-milyon-525-bin-basvuru-yapildi/4176041",
       "publishedAt": "2026-12-30T15:23:56.000Z",
       "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-simeoneyi-atletico-madridden-alabilmek-icin-servet-odemeye-razilar-435632",
+      "headline": "Simeone'yi Atletico Madrid'den alabilmek için servet ödemeye razılar",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/diego-simeone-2-311978.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-simeoneyi-atletico-madridden-alabilmek-icin-servet-odemeye-razilar-435632"
+      },
+      "timeAgo": "56 dk önce",
+      "body": "Atletico Madrid'i 16 yılda İspanya'nın en büyük 3, Avrupa'nın ise sayılı kulüplerinden birine dönüştüren Diego Simeone'nin sözleşmesi Haziran 2027'de sona eriyor. Arjantinli çalıştırıcı, kulübüyle henüz sözleşme uzatmak için görüşme gerçekleştirmedi. Suudi Arabistan ekiplerinden Al Hilal, Diego Simeone'yi ikna etmek için bir serveti gözden çıkardı. MD Arabian'ın haberine göre Al Hilal, Simeone'ye yıllığı 50 milyon eurodan 4 yıllık sözleşme teklif edecek. 2011 yılından beri Atletico Madrid'i çalıştıran Diego Simeone, 2 LaLiga, 2 UEFA Süper Kupası, 2 UEFA Avrupa Ligi, İspanya Kupası ve İspanya Süper Kupası kazandı. İspanyol ekibinde 825 maçta gören alan Simeone, 485 galibiyet, 172 beraberlik ve 168 mağlubiyet yaşadı.",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-simeoneyi-atletico-madridden-alabilmek-icin-servet-odemeye-razilar-435632",
+      "publishedAt": "2026-12-30T15:23:43.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -4626,6 +4790,26 @@
       "highlights": [],
       "externalUrl": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
       "publishedAt": "2026-12-30T13:30:27.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
+      "id": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
+      "headline": "African states condemn US strikes on Cuba",
+      "source": "DW English",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
+      "imageUrl": "https://images.unsplash.com/photo-1653157930619-c5e3ffa50ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4NTYwMjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "George Nifakos",
+        "photographerUrl": "https://unsplash.com/@gnifakos",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
+      },
+      "timeAgo": "3 sa önce",
+      "body": "https://p.dw.com/p/5R0jD Prefer DW on Google From the US to Africa, voices of solidarity with Cuba are growing (archive photo) Image: Ihsaan Haffejee/Anadolu Agency/picture alliance Advertisement Decades after Cuban soldiers fought alongside African liberation forces against apartheid and colonial domination, governments across Africa are rallying behind the Caribbean nation following US military strikes on Havana , warning that military aggression against sovereign states sets a dangerous international precedent. The African Union (AU), South Africa, Namibia, Angola, Kenya, Ghana and Nigeria have all voiced concern or condemnation following Monday's attack, which US President Donald Trump justified on national security grounds. Trump…",
+      "highlights": [],
+      "externalUrl": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
+      "publishedAt": "2026-12-30T13:29:00.000Z",
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
@@ -14347,6 +14531,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433",
+      "headline": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/30/thumbs_b_c_ffbd7e3a12fe702e69957bc9499fef7b.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433"
+      },
+      "timeAgo": "8 sa önce",
+      "body": "İstanbul Havalimanı'nda görev yapan köprü operatörleri, yolcu biniş köprülerini uçak kapılarına hassas manevralarla yanaştırarak yolcuların terminal ile uçak arasında güvenli ve konforlu şekilde geçiş yapmasını sağlıyor.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433",
+      "publishedAt": "2026-12-30T08:04:45.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.webtekno.com/google-gemini-4-kodlari-calindi-h231415.html",
       "headline": "Google’ın En Gelişmiş Yapay Zekâ Modellerinden İkisine Ait Kodlar Çalındı",
       "source": "Webtekno",
@@ -16986,8 +17190,12 @@
       "headline": "Gram altın güne nasıl başladı? – 30 Aralık 2026",
       "source": "Diken",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1725790370897-7b3e48796b4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8Mnx8R3JhbSUyMGFsdCVDNCVCMW4lMjBnJUMzJUJDbmUlMjBuYXMlQzQlQjFsJTIwYmElQzUlOUZsYWQlQzQlQjElM0YlMjAlRTIlODAlOTMlMjAzMCUyMEFyYWwlQzQlQjFrJTIwMjAyNnxlbnwxfDB8fHwxNzk4NjQ3NjAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Roman Manshin",
+        "photographerUrl": "https://unsplash.com/@rmanshin",
+        "unsplashUrl": "https://unsplash.com/photos/a-close-up-of-a-coin-on-a-table-2lSx3sr_ly0"
+      },
       "timeAgo": "9 sa önce",
       "body": "Gram altın güne nasıl başladı? – 30 Aralık 2026 30.12.2026 Diken Bir gram altın (9:00 itibarıyla) 5.925,839 liradan işlem görüyor. The post Gram altın güne nasıl başladı? – 30 Aralık 2026 appeared first on #site_linkat 30.12.2026 .",
       "highlights": [],
@@ -16995,7 +17203,8 @@
       "publishedAt": "2026-12-30T06:01:13.000Z",
       "category": "Ekonomi",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-30T16:14:20.754Z"
     },
     {
       "id": "https://www.hurriyet.com.tr/gundem/diyarbakirda-suc-ve-kacakciliga-gecit-yok-108-hukumlu-yakalandi-kilolarca-esrar-ve-binlerce-kacak-urun-ele-gecirildi-43431365",
@@ -17022,8 +17231,12 @@
       "headline": "Euronews Travel'ın 2026'da en çok okunan 10 haberi: Güneş tutulmalarından tren rotalarına",
       "source": "Euronews",
       "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=euronews.com",
-      "imageUrl": null,
-      "imageCredit": null,
+      "imageUrl": "https://images.unsplash.com/photo-1778239009427-eab809ce0be1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8RXVyb25ld3MlMjBUcmF2ZWwlMjclQzQlQjFuJTIwMjAyNiUyN2RhJTIwZW4lMjAlQzMlQTdvayUyMG9rdW5hbiUyMDEwJTIwaGFiZXJpJTNBJTIwRyVDMyVCQ25lJUM1JTlGJTIwdHV0dWxtYWxhciVDNCVCMW5kYW4lMjB0cmVuJTIwcm90YWxhciVDNCVCMW5hfGVufDF8MHx8fDE3OTg2NDc2MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Alex Ghiurau",
+        "photographerUrl": "https://unsplash.com/@alexghiurau",
+        "unsplashUrl": "https://unsplash.com/photos/people-gathered-outside-an-exchange-building-with-turkish-flag-Lv5kMK3BsJQ"
+      },
       "timeAgo": "9 sa önce",
       "body": "By&nbsp Fakhriya M. Suleiman Yayınlanma Tarihi 30 Aralık 2026 - 7:00 GMT+1 Paylaş Facebook Twitter Flipboard Linkedin Send Bluesky Telegram Threads Whatsapp 2026'da hangi hikâyeler okuyucuların ilgisini çekti? Euronews Travel, astroturizmin, hava yolu aksaklıklarının ve pasaport sıralamalarının yılın en popüler manşetleri haline geldiği döneme geri bakıyor. Güneş tutulmalarından ve Avrupa'nın en az ziyaret edilen destinasyonlarından hava yolu aksaklıklarına ve \"Hel\"e gidiş dönüş beklenmedik bir yolculuğa kadar, 2026'da Euronews Travel'da yazacak çok şey vardı. REKLAM REKLAM Yıl sona yaklaşırken, okurlarımızın ilgisini en çok çeken ilk 10 habere yeniden göz atıyoruz. Related Seyahat haberleri 2026'da seyahati sarsan gelişmeler: İran savaşı,…",
       "highlights": [],
@@ -17031,7 +17244,8 @@
       "publishedAt": "2026-12-30T06:00:57.000Z",
       "category": "Yaşam",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2026-12-30T16:14:20.754Z"
     },
     {
       "id": "https://www.diken.com.tr/dolar-ve-avro-gune-nasil-basladi-30-aralik-2026/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dolar-ve-avro-gune-nasil-basladi-30-aralik-2026",
@@ -96860,7 +97074,7 @@
         "photographerUrl": "https://unsplash.com/@rosssneddon",
         "unsplashUrl": "https://unsplash.com/photos/man-in-black-jacket-and-black-pants-walking-on-sidewalk-during-daytime-x09zDKHVDc0"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T14:54:22.303Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "3 sa önce",
       "body": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
       "highlights": [],
@@ -97523,7 +97737,7 @@
         "sourceName": "BBC News",
         "sourceUrl": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T14:54:22.303Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "3 sa önce",
       "body": "Watch: Landslide captured on CCTV in Indonesia Watch: Landslide captured on CCTV in Indonesia Close CCTV footage captured a landslide in Indonesia's West Sumatra province on Christmas Day. The video shows the event from two different angles in the Mandeh area, as people flee the scene. Power outages and damage to vehicles were reported after the landslide, as well as blocking road access in the Pandan View resort. The landslide was confirmed by the National Disaster Management Agency of Indonesia, amid wider flooding and extreme weather alerts across the broader region in the lead-up to Christmas. Subsection Asia Published 3 hours ago Share close panel Share page Copy link About sharing Related topics Indonesia Follow Indonesia Read…",
       "highlights": [],
@@ -97966,7 +98180,7 @@
         "sourceName": "CNN Türk",
         "sourceUrl": "https://www.cnnturk.com/video/finans-haberler/emeklilik-dilekcesinde-takvim-hesabi-bu-tarihte-veren-daha-avantajli-olabilir-3513983"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "şimdi",
       "body": "Emeklilik dilekçesinin verileceği tarih, emekli aylığının hesaplanmasında belirleyici oluyor. AYBÜ Öğretim Görevlisi Tarkan Zengin, ücretini ayın 1'inde alan kamu ve özel sektör işçilerinin 31 Aralık 2026'ya, ayın 15'inde alan kamu işçilerinin ise 14 Ocak 2027'ye kadar dilekçe vermeleri halinde 2026 emeklisi sayılacağını belirtti. Zengin'e göre 2026'da emekli olmak yaklaşık yüzde 2-3 avantaj sağlayabiliyor. Detaylar CNN TÜRK Muhabiri Nisan Korkmaz'ın haberinde.",
       "highlights": [],
@@ -98570,7 +98784,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/eray-gucluer-dunyanin-en-iyi-ucagini-uretmisler-dedi-ve-ekledi-goruntulerdeki-kaan-detayina-dikkat-cekti-4886287"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "4 dk önce",
       "body": "Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas teşkil edecek ilk prototipi ilk uçuşunu başarıyla gerçekleştirdi.Uçuşu olarak nitelendiren Güçlüer, görüntüler üzerinden yaptığı değerlendirmede yeni prototipte gövde ve kuyruk bölümlerinde tasarım değişiklikleri gördüğünü söyledi.P1’in önceki prototip P0’dan farklılaştığını belirten Güçlüer, gövdenin aerodinamik yapısının geliştirildiğini, arka kanat ve flaplarda da biçim değişiklikleri bulunduğunu ifade etti.Uçuş görüntülerindeki termal kayıtlara da değinen Güçlüer, ısınmanın motor bölgesiyle sınırlı görünmesini motor ve gövde arasındaki uyum açısından önemli bulduğunu belirtti.Bu değerlendirmeyi kendisine aktarılan teknik görüşlere dayandıran Güçlüer, ifadelerini…",
       "highlights": [],
@@ -99687,7 +99901,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogandan-izmirde-taksicilere-surpriz-ziyaret-talepleri-dinleyip-not-aldirdi-4886276"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "3 dk önce",
       "body": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir programı kapsamında Adnan Menderes Havalimanı Taksi Durağı’nı ziyaret ederek taksi esnafıyla bir araya geldi. Yaklaşık 10 dakika süren sohbette taksicilerin sorunlarını ve beklentilerini dinleyen Erdoğan, iletilen taleplerin tek tek not alınmasını istedi.İzmir Şoförler ve Otomobilciler Esnaf Odası Başkanı Erkan Özkan, buluşmada taksicilerin sorun ve taleplerini doğrudan Cumhurbaşkanı Erdoğan’a aktardıklarını belirtti. Özkan, Erdoğan’ın esnafı dinleyerek iletilen başlıkları not aldırdığını söyledi.Ziyaret sırasında Erdoğan, taksicilere incir ikramında bulundu. Özkan, buluşmanın gerçekleşmesine katkı sağlayan AK Parti İzmir İl Başkanı Bilal Saygılı’ya teşekkür ederken, esnafı dinleyip kendilerine…",
       "highlights": [],
@@ -100118,7 +100332,7 @@
         "photographerUrl": "https://unsplash.com/@focuspro",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-men-in-colorful-costumes-standing-next-to-each-other-QRwASe-606A"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "21 dk önce",
       "body": "Chumbivilcas topluluğunun 25 Aralık günü (Kristiyan Bayramı / Çeryele Günü) Takanakuy adlı bir etkinliği düzenleyerek yerli halkının sorunlarını çözmeye çalıştığı bir olay gerçekleştirilmiştir.\n\nBu etkinlik, topluluk üyelerinin kendi içinde yaşadığı çatışmaları ve anlaşmazlıklarını kapatmak amacıyla volontär bir çatışma ile karşı karşıya kaldıklarını gösteriyor.\n\nTopluluk üyeleri, bu günün kutlamasını sürdürüp, savaşlar yapmayı tercih ettiğini belirttiği için bu olay, resmi güç müdahalesi olmadan gerçekleşmiştir.\n\nAçıklama kaynaklarında bu tür volansif çatışmaların topluluk kültürüne ait olduğunu ve yerel bir çözüm mekanizması olarak işlev gördüklerini belirtmektedir. Ayrıca, etkinliğin sadece topluluk içinde sınırlı olduğu ve dış kuruluşların veya güvenlik servislerinin katılımına gerek kalmadığı vurgulanmaktadır.",
       "highlights": [
@@ -100183,7 +100397,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/diyarbakirda-alevlerin-arasinda-nefes-kesen-kurtarma-o-anlar-kask-kamerasinda-4886272"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "6 dk önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 20:19, 26/12/2026 , Cumartesi AA Diyarbakır’da alevlerin arasında nefes kesen kurtarma: O anlar kask kamerasında Diyarbakır Bağlar’daki yangında mahsur kalan yaklaşık 40 kişi tahliye edildi; itfaiye erlerinin müdahalesi kask kamerasına yansıdı. Diyarbakır’ın Bağlar ilçesinde 7 katlı bir binanın 5. katında çıkan yangında, yoğun duman apartmanı sardı. Binada mahsur kalan yaklaşık 40 kişi için itfaiye ekipleri harekete geçti. ALEVLER ARASINDA TAHLİYE Bağcılar Mahallesi 1208. Sokak’ta dün akşam çıkan yangına müdahale eden itfaiye erlerinden birinin kask kamerası, söndürme ve…",
       "highlights": [],
@@ -100652,7 +100866,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/kemal-kilicdaroglundan-veda-sinyali-gemiyi-guvenli-limana-getirecegiz-4886271"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "4 dk önce",
       "body": "CHP Genel Başkanı Kemal Kılıçdaroğlu, partisinin Adana İl Başkanlığında basın mensuplarının sorularını yanıtladı. Partiyi yakın zamanda kurultaya götürüp genel başkanlığı bırakacağını belirten Kılıçdaroğlu, aktif siyasete veda edeceği sürece ilişkin “güvenli liman” mesajı verdi.Geminin limana ulaşmasının ardından aktif siyaseti bırakacağını söyleyen Kılıçdaroğlu, CHP’li kimliğiyle parti içinde kalmaya devam edeceğini ifade etti. Partinin gerektiğini savunan Kılıçdaroğlu, iradeyi satın alan güçlerin tasfiye edilmesi gerektiğini dile getirdi. Kılıçdaroğlu, “ dedi.Türkiye’de henüz seçim atmosferinin oluşmadığını belirten Kılıçdaroğlu, bu sürecin ilerleyen dönemde başlayacağını söyledi.CHP lideri, ifadelerini kullandı.",
       "highlights": [],
@@ -101777,7 +101991,7 @@
         "photographerUrl": "https://unsplash.com/@tim_denn",
         "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "34 dk önce",
       "body": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
       "highlights": [],
@@ -101858,7 +102072,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/hayat/bartinda-gurur-gunu-hafizligini-tamamlayan-94-ogrenci-icazet-aldi-4886262"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "8 sa önce",
       "body": "Bartın Ömertepesi Kapalı Spor Salonu’nda hafızlık icazet töreni düzenlendi. Programa Bartın Valisi Ali Çalgan, AK Parti Bartın Milletvekili Yusuf Ziya Aldatmaz, Diyanet İşleri Başkan Yardımcısı Dr. Hüseyin Hazırlar, il protokolü, hafızlar, aileleri ve vatandaşlar katıldı.Kur’an-ı Kerim tilavetiyle başlayan törende hafızlar, ellerinde güllerle salona girdi. Kendileri için ayrılan sandalyelere oturan hafızlar, program boyunca aileleri ve davetlilerle birlikte büyük heyecan yaşadı.Açılış konuşmalarında Bartın İl Müftüsü Mehmet Çelebi ile Vali Ali Çalgan, hafızları ve eğitim sürecinde onlara destek olan ailelerini kutladı.İlahilerin okunduğu ve duaların edildiği törende, Hendekyanı Erkek Hafızlık Kur’an Kursu’nda eğitim gören 30 erkek ile…",
       "highlights": [],
@@ -101919,7 +102133,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/hayat/nevsehirde-gurur-gunu-hafizligini-tamamlayan-94-ogrenci-icazet-aldi-4886262"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "10 dk önce",
       "body": "Bartın Ömertepesi Kapalı Spor Salonu’nda hafızlık icazet töreni düzenlendi. Programa Bartın Valisi Ali Çalgan, AK Parti Bartın Milletvekili Yusuf Ziya Aldatmaz, Diyanet İşleri Başkan Yardımcısı Dr. Hüseyin Hazırlar, il protokolü, hafızlar, aileleri ve vatandaşlar katıldı.Kur’an-ı Kerim tilavetiyle başlayan törende hafızlar, ellerinde güllerle salona girdi. Kendileri için ayrılan sandalyelere oturan hafızlar, program boyunca aileleri ve davetlilerle birlikte büyük heyecan yaşadı.Açılış konuşmalarında Bartın İl Müftüsü Mehmet Çelebi ile Vali Ali Çalgan, hafızları ve eğitim sürecinde onlara destek olan ailelerini kutladı. İlahilerin okunduğu ve duaların edildiği törende, Hendekyanı Erkek Hafızlık Kur’an Kursu’nda eğitim gören 30 erkek ile…",
       "highlights": [],
@@ -102208,7 +102422,7 @@
         "photographerUrl": "https://unsplash.com/@bornil",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-stage-_7bA5iM0wPE"
       },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
+      "videoEmbedAttemptedAt": "2026-12-30T16:14:20.754Z",
       "timeAgo": "22 dk önce",
       "body": "Bangladeş'te devrik Başbakan Şeyh Hasina'nın Hindistan'dan dönmesi beklenirken destekçileri toplandı. Kaynak başlığında ülkede araçların ateşe verildiği belirtiliyor.",
       "highlights": [
@@ -102299,216 +102513,6 @@
       "externalUrl": "https://www.haberturk.com/ekonomi/cumhurbaskani-erdogan-konusuyor-3938051",
       "publishedAt": "2026-12-26T15:08:14.000Z",
       "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.rfi.fr/en/france/20261226-french-judge-charges-man-accused-of-throwing-twin-babies-out-of-window",
-      "headline": "Bir Paris banliyösünde üçüncü kat bir pencere üzerinden iki bebek ikizini atarak birini öldürüp diğerini ciddi şekilde yaralayan bir adamın, Paris’in kuzeydoğusundaki…",
-      "source": "RFI English",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=rfi.fr",
-      "imageUrl": "https://s.rfi.fr/media/display/80e9f5e6-1607-11ea-9860-005056a99247/w:1024/p:16x9/7-Surveillance_axe_routier.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "RFI English",
-        "sourceUrl": "https://www.rfi.fr/en/france/20261226-french-judge-charges-man-accused-of-throwing-twin-babies-out-of-window"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "Bir Paris banliyösünde üçüncü kat bir pencere üzerinden iki bebek ikizini atarak birini öldürüp diğerini ciddi şekilde yaralayan bir adamın, Paris’in kuzeydoğusundaki Pantin’deki bir mahkemede resmi olarak suçlanması, Paris polisinin ve adli makamların dikkatini çekti. 48 yaşındaki şüpheli, sadece Aboubacar G. olarak adlandırılmış, olayın gerçekleştiği Çarşamba günü, birincil tanıkların ifadelerine rağmen suçlamayı reddetti.\n\nOlayın ardından, Paris’in bir araştırma hâkimi, şüphelinin önceden tutuklanması için sorumlu hâkime bir tutuklama emri talebinde bulundu. Bu karar, Çarşamba akşamı polis tarafından yapılan gözlem ve tanık ifadeleriyle desteklendi. Hâkim, 26 Aralık 2026’da bir dinlenme sürecine karar vererek, şüphelinin önceki tutuklama sürecine alınmasını talep etti. Dinlenme sürecinin ardından, bir hafta içinde bir duruşma planlanmıştı.\n\nŞüphelinin suçlamaları, bir çocuk ölüme, bir çocuğa karşı deneme ölüme, bir partnere karşı şiddete ve bir çocuğa karşı şiddete ilişkin suçlamaları içeriyordu. Tanıklar, Aboubacar G.’nin, eski partnerinin evinde bulunan iki üç aylık kız çocuğunu pencere üzerinden atmaya çalıştığını iddia etti. Tanıkların ifadelerine göre, şüpheli, Çarşamba sabahı eski partnerinin evine gittiğinde, evde iki yeni çocuk olduğunu fark etti. Bu durumda, önce partnerini pencere üzerinden atmaya çalıştıktan sonra, iki bebekle ilgilendiğini iddia eden bir rapor hazırlandı.\n\nAboubacar G., Burkina Faso kökenli ve İtalya’da ikamet eden bir kişi olarak tanımlanıyor. Şüpheli, ikizlerin babası değildi, ancak eski partneriyle birlikte 11 ve 14 yaşında iki çocuk sahibi olduğunu iddia eden bir rapor var. Şüpheli, uzun yıllardır partneriyle ayrı yaşamış, ancak çocuklarıyla iletişimde kalmıştı. Tanıklar, şüphelinin, Çarşamba sabahı eski partnerinin evine gittiğini ve evde iki yeni çocuk olduğunu fark ettiğini belirtti.\n\nOlay sırasında, şüpheli, eski partnerinin evinde bulunan iki üç aylık kız çocuğunu pencere üzerinden atmaya çalıştı. Tanıklar, şüphelinin, 14 yaşındaki oğlunu da dövmeye çalıştığını iddia etti. Tanıklar, şüphelinin evden atılmaya çalışıldığını ve polis tarafından tutuklanmadan önce hastaneye kaldırıldığını belirtti.\n\nOlayın ardından, polis, olayla ilgili olarak bir acil psikolojik destek hücresi kurdu. Bu hücre, olayın şahitleri için psikolojik destek sağlamak amacıyla kuruldu. Olayın ardından, polis, olayla ilgili olarak bir acil psikolojik destek hücresi kurdu. Olayın ardından, polis, olayla ilgili olarak bir acil psikolojik destek hücresi kurdu.\n\nOlayın ardından, polis, olayla ilgili olarak bir acil psikolojik destek hücresi kurdu. Olayın ardından, polis, olayla ilgili olarak bir acil psikolojik destek hücresi kurdu.",
-      "highlights": [
-        "48 yaşındaki şüpheli, Paris’in kuzeydoğusundaki Pantin’deki bir mahkemede resmi olarak suçlandı",
-        "Olayda iki üç aylık kız çocuğu pencere üzerinden atıldı",
-        "Şüpheli, 14 yaşındaki oğlunu da dövmeye çalıştı"
-      ],
-      "externalUrl": "https://www.rfi.fr/en/france/20261226-french-judge-charges-man-accused-of-throwing-twin-babies-out-of-window",
-      "publishedAt": "2026-12-26T15:07:45.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/kurumsal-ve-resmi-yeni-yil-mesajlari-2027-e-posta-ve-linkedin-icin-sirket-yeni-yil-mesaji-ornekleri-kisa-kurumsal-ve-saygili-yeni-3513948",
-      "headline": "KURUMSAL VE RESMİ YENİ YIL MESAJLARI 2027 | E-Posta ve Linkedın İçin Şirket Yeni Yıl Mesajı Örnekleri - Kısa, Kurumsal ve Saygılı Yeni Yıl Dilekleri",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b2fa7f01f1bc5be1794e476.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/turkiye/kurumsal-ve-resmi-yeni-yil-mesajlari-2027-e-posta-ve-linkedin-icin-sirket-yeni-yil-mesaji-ornekleri-kisa-kurumsal-ve-saygili-yeni-3513948"
-      },
-      "timeAgo": "şimdi",
-      "body": "KURUMSAL VE RESMİ YENİ YIL MESAJLARI 2027 | E-Posta ve Linkedın İçin Şirket Yeni Yıl Mesajı Örnekleri - Kısa, Kurumsal ve Saygılı Yeni Yıl Dilekleri Paylaş Günün Önemli Haberleri KURUMSAL VE RESMİ YENİ YIL MESAJLARI 2027 | E-Posta ve Linkedın İçin Şirket Yeni Yıl Mesajı Örnekleri - Kısa, Kurumsal ve Saygılı Yeni Yıl Dilekleri 26.12.2026 - 14:45 Son Güncelleme 26.12.2026 - 15:06 Kaynak HABER MERKEZİ Paylaş 2027 yılına sayılı günler kala kurumsal yeni yıl mesajları, iş dünyasında en çok merak edilen konular arasında yer alıyor. Çalışanlarına, yöneticilerine, müşterilerine ve iş ortaklarına yeni yıl dileklerini iletmek isteyenler için kısa, resmi ve anlamlı kutlama mesajlarını derledik. İşte e-posta, LinkedIn ve WhatsApp üzerinden…",
-      "highlights": [],
-      "externalUrl": "https://www.cnnturk.com/turkiye/kurumsal-ve-resmi-yeni-yil-mesajlari-2027-e-posta-ve-linkedin-icin-sirket-yeni-yil-mesaji-ornekleri-kisa-kurumsal-ve-saygili-yeni-3513948",
-      "publishedAt": "2026-12-26T15:06:32.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://medyascope.tv/2026/12/26/2026nin-kelimeleri-bir-yilin-hafizasi/",
-      "headline": "Ercan Jan Aktaş yazdı | 2026’nın kelimeleri: Bir yılın hafızası",
-      "source": "Medyascope",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": "https://images.unsplash.com/photo-1794598130570-8e9b0bd43161?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NHx8RXJjYW4lMjBKYW4lMjBBa3RhJUM1JTlGJTIweWF6ZCVDNCVCMSUyMCU3QyUyMDIwMjYlRTIlODAlOTluJUM0JUIxbiUyMGtlbGltZWxlcmklM0ElMjBCaXIlMjB5JUM0JUIxbCVDNCVCMW4lMjBoYWYlQzQlQjF6YXMlQzQlQjF8ZW58MXwwfHx8MTc5ODI5ODE3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Josef Kali",
-        "photographerUrl": "https://unsplash.com/@josefkali",
-        "unsplashUrl": "https://unsplash.com/photos/elderly-man-walking-past-painted-wall-SCIgRpQlMfQ"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "Bir yılı geride bırakırken bazen yaşadıklarımızı hatırlamak için takvime, fotoğraflara ya da geride bıraktığımız olaylara bakarız. Oysa bir yılı anlamanın başka bir yolu daha var. O yıl en çok hangi kelimeleri kullandığımıza bakmak. Çünkü kelimeler yalnızca düşüncelerimizi ifade etmez; neye itiraz ettiğimizi, neyin özlemini duyduğumuzu, hangi hayallerin peşinden gittiğimizi ve nasıl bir gelecek istediğimizi de […] Ercan Jan Aktaş yazdı | 2026’nın kelimeleri: Bir yılın hafızası Medyascope",
-      "highlights": [],
-      "externalUrl": "https://medyascope.tv/2026/12/26/2026nin-kelimeleri-bir-yilin-hafizasi/",
-      "publishedAt": "2026-12-26T15:05:32.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "headline": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1522735856-4f1dc00fb0f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8bWlsaXRhcnklMjB0cmFpbmluZ3xlbnwxfDB8fHwxNzk4Mjk4MTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Chuanchai Pundej",
-        "photographerUrl": "https://unsplash.com/@haru1",
-        "unsplashUrl": "https://unsplash.com/photos/soldiers-on-top-of-battle-tanks-0imZsFe41zM"
-      },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
-      "timeAgo": "11 dk önce",
-      "body": "Bir İsrail rezervli asker, eğitimcilerinin dört yaşına kadar olan Filistin çocuklarını vurmak için hazır olmaları gerektiğini belirten bir videoda görülüyor. Görüntü, askerlerin bir eğitim sınıfında konuşurken kaydedildi. Asker, katılımcılara Filistin çocuklarını hedef almanın bir zorunluluk olduğunu ifade etti. Bu açıklama, uluslararası toplumda büyük tepki yarattı. Askerin kimliği ve tam olarak hangi birimde görev yaptığı belirtilmedi. Video, sosyal medya üzerinden yayıldı ve çeşitli haber kanalları tarafından rapor edildi. Yetkililer henüz resmi bir açıklama yapmadı. Bu olay, bölgedeki gerilimin artmasına yol açtı. Askerin sözleri, insan hakları örgütleri tarafından kınandı. İlgili makamlar, olayın detaylarını araştırmak için soruşturma başlattı. Bu gelişme, İsrail-Filistin çatışmasının yeni bir boyutunu gündeme getirdi.",
-      "highlights": [
-        "İsrail rezervli asker, Filistin çocuklarını vurmak için hazır olmayı öğütledi",
-        "Video sosyal medya üzerinden yayıldı",
-        "İnsan hakları örgütleri olayın kınamasını yaptı"
-      ],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "publishedAt": "2026-12-26T15:05:29.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/turkiye/akincidan-sahin-som-b1-seyir-fuzesi-ile-tam-isabet-3513950",
-      "headline": "AKINCI’dan ŞAHİN-SOM-B1 seyir füzesi ile tam isabet!",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b2fac713671a651ce2f08db.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "CNN Türk",
-        "sourceUrl": "https://www.cnnturk.com/turkiye/akincidan-sahin-som-b1-seyir-fuzesi-ile-tam-isabet-3513950"
-      },
-      "timeAgo": "1 dk önce",
-      "body": "AKINCI’dan ŞAHİN-SOM-B1 seyir füzesi ile tam isabet! Paylaş Günün Önemli Haberleri AKINCI’dan ŞAHİN-SOM-B1 seyir füzesi ile tam isabet! 26.12.2026 - 15:01 Son Güncelleme 26.12.2026 - 15:04 Kaynak HABER MERKEZİ Paylaş Baykar’ın milli ve özgün olarak geliştirdiği Türkiye’nin taarruzi insansız hava aracı AKINCI, test programı kapsamında ŞAHİN-SOM-B1 seyir füzesi ile gerçekleştirdiği ilk atış testini tam isabet bularak başarıyla tamamladı. Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Google’da tercih edilen kaynak olarak ekleyin Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Reklam Reklam Reklam Reklam Baykar tarafından milli ve özgün olarak geliştirilen AKINCI TİHA (Taarruzi İnsansız Hava…",
-      "highlights": [],
-      "externalUrl": "https://www.cnnturk.com/turkiye/akincidan-sahin-som-b1-seyir-fuzesi-ile-tam-isabet-3513950",
-      "publishedAt": "2026-12-26T15:04:24.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "headline": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1524414621493-7dec026782c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8U291dGglMjBTdWRhbmVzZSUyMHJlZnVnZWUlMjBob25vdXJlZCUyMGFzJTIwJUUyJTgwJTk4UG9ldCUyMG9mJTIwdGhlJTIwWWVhciVFMiU4MCU5OSUyMGluJTIwS2VueWF8ZW58MXwwfHx8MTc5ODI5ODE2OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "John McArthur",
-        "photographerUrl": "https://unsplash.com/@snowjam",
-        "unsplashUrl": "https://unsplash.com/photos/two-women-holding-hands-each-other-Ue5kuMVmIhU"
-      },
-      "videoEmbedAttemptedAt": "2026-12-29T15:04:22.944Z",
-      "timeAgo": "12 dk önce",
-      "body": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
-      "highlights": [],
-      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "publishedAt": "2026-12-26T15:04:20.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/yarisi-bizden-kampanyasi-izmir-e-mi-geliyor-2026-kentsel-donusum-destegi-basladi-hibe-ve-kredi-tutarlari-ne-kadar-3938052",
-      "headline": "Kentsel dönüşüm desteği başladı!",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/26/ver1798297067/3938052/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/yarisi-bizden-kampanyasi-izmir-e-mi-geliyor-2026-kentsel-donusum-destegi-basladi-hibe-ve-kredi-tutarlari-ne-kadar-3938052"
-      },
-      "timeAgo": "13 dk önce",
-      "body": "Haberler Bilgi Yarısı Bizden kampanyası İzmir'e mi geliyor? 2026 kentsel dönüşüm desteği başladı! Hibe ve kredi tutarları ne kadar? Yarısı Bizden kampanyası İzmir'e mi geliyor? 2026 kentsel dönüşüm desteği başladı! Hibe ve kredi tutarları ne kadar? Yarısı Bizden kampanyası İzmir'de uygulanacak mı, kentsel dönüşüm desteğinden kimler yararlanabilecek? İstanbul'da riskli yapıların yenilenmesi için başlatılan kampanya İzmir'i de kapsayacak şekilde genişletildi. Konut ve iş yeri sahiplerine verilecek hibe, kredi ve taşınma desteğinin tutarları ile başvuru koşulları belli oldu. Peki, İzmir Yarısı Bizden kampanyası başvuruları nasıl yapılacak, hangi şartlar aranacak? İşte, 2026 İzmir Yarısı Bizden kampanyası son durum… Habertürk Giriş: 26 Aralık…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/yarisi-bizden-kampanyasi-izmir-e-mi-geliyor-2026-kentsel-donusum-destegi-basladi-hibe-ve-kredi-tutarlari-ne-kadar-3938052",
-      "publishedAt": "2026-12-26T15:02:46.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
-      "headline": "Cumhurbaşkanı Erdoğan: Suni gündemlerle sanal krizlerle vakit kaybedemeyiz",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.ntv.com.tr/images/Ekrang%C3%B6r%C3%BCnt%C3%BCs%C3%BC2026-12-26180125-336394.png",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "NTV",
-        "sourceUrl": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387"
-      },
-      "timeAgo": "3 dk önce",
-      "body": "İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, \"Suni gündemlerle sanal krizlerle vakit kaybedemeyiz\" dedi. Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir İş Dünyası Toplantısı'nda konuştu. Cumhurbaşkanı Erdoğan, “İzmir'in yıllardır onu aşağı çeken ikilikten kurtulması iş dünyasına da olumlu yansıyacaktır. İzmir eşrafının omuz omuza vererek şehrimizi kalkındıracağına inanıyorum.” dedi. 2026 yılının bölge için zorlu sınamalara tabi olduğunu belirten Cumhurbaşkanı Erdoğan, “Rusya-Ukrayna savaşı ve İran merkezli kriz başta olmak üzere çatışmalar ekonomiden enerjiye, ticarete kadar birçok soruna yol açtı. Petrol fiyatları tırmandı, küresel faizler son 25 yılın zirvesine…",
-      "highlights": [],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
-      "publishedAt": "2026-12-26T15:02:24.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/kulagimdan-cikarmadigim-tws-anker-soundcore-aeroclip-2--214659",
-      "headline": "Kulağımdan çıkarmıyorum, gerçekten iyi mi? ''Anker Soundcore Aeroclip 2 / Türkiye'de ilk inceleme''",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214659/1200x675kulagimdan-cikarmadigim-tws-anker-soundcore-aeroclip-2.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/kulagimdan-cikarmadigim-tws-anker-soundcore-aeroclip-2--214659"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "Gerçekten satın almaya değer mi? Klipsli tasarımı sayesinde neredeyse 7/24 kulağımdaki bu kablosuz kulaklığın ses kalitesini, mikrofon performansını ve günlük kullanım deneyimimi sizlerle paylaştık. Gerçekten satın almaya değer mi? Kulak kanalına girmeyen klipsli tasarımı sayesinde neredeyse 7/24 kulağımdaki bu kablosuz kulaklığın ses kalitesini, mikrofon performansını ve günlük kullanım deneyimimi sizlerle paylaştık. Guinness Dünya Rekoru'nu elinde bulunduran görüşme kalitesi, Anker Thus yapay zekâ çipi, LDAC, Hi-Res Audio, IP57 dayanıklılık ve şarj kutusuyla 32 saate varan pil ömrüyle dikkat çeken Soundcore AeroClip 2, klasik kulak içi kulaklıklara iyi bir alternatif olabilir mi? Özellikle kulak içi kulaklıklardan rahatsız oluyorsanız,…",
-      "highlights": [],
-      "externalUrl": "https://www.donanimhaber.com/kulagimdan-cikarmadigim-tws-anker-soundcore-aeroclip-2--214659",
-      "publishedAt": "2026-12-26T15:00:43.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
-      "headline": "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214694/1200x675samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "Yapay Zeka Özeti: Oynat 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Samsung, Galaxy Store için yapay zeka destekli yeni bir uygulama özeti özelliği geliştiriyor. One UI betasında ortaya çıkan bu sistem, uzun geliştirici açıklamalarını kısa ve anlaşılır metinlere dönüştürüyor. Mağazadaki derecelendirmenin altında beliren özel bir kart sayesinde kullanıcılar, uygulamanın temel işlevlerini zaman kaybetmeden hızlıca inceleyebilecek. Şimdilik test aşamasında olan yeniliğin 2027 yılında Galaxy S27 serisiyle sunulması bekleniyor. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler yapay zeka ile oluşturulmuştur. a').click();…",
-      "highlights": [],
-      "externalUrl": "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
     }
