@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:40:38.924Z",
+  "generatedAt": "2026-12-31T17:51:21.733Z",
   "articles": [
     {
       "id": "https://www.yenisafak.com/video/gundem/istanbulda-buyuleyen-gun-batimi-taksim-camisi-manzarasi-esliginde-gorsel-solen-4887590",
@@ -211,6 +211,30 @@
       "externalUrl": "https://www.aa.com.tr/tr/ekonomi/epdkden-akilli-sayac-alimlarina-iliskin-duzenleme/4177347",
       "publishedAt": "2026-12-31T17:18:43.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-besiktasta-surpriz-kanat-hamlesi-italianoyla-gol-olup-yagmisti-yeniden-bulusabilirler-435711",
+      "headline": "Beşiktaş'tan Sağ Kanat Hamlesi: Riccardo Orsolini İddiası",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/vincenzoitaliano-327128.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-besiktasta-surpriz-kanat-hamlesi-italianoyla-gol-olup-yagmisti-yeniden-bulusabilirler-435711"
+      },
+      "timeAgo": "27 dk önce",
+      "body": "Ara transfer döneminde teknik direktör Vincenzo Italiano'nun raporu doğrultusunda transfer çalışmalarını sürdüren Beşiktaş'ın sağ kanat takviyesi için yeni bir ismi gündemine aldığı ileri sürüldü.\n\nİtalyan gazeteci Gianluca Di Marzio'nun haberine göre siyah-beyazlılar, daha önce Napoli'den Matteo Politano ile ilgilenmesinin ardından rotasını Bologna forması giyen Riccardo Orsolini'ye çevirdi ve İtalyan futbolcuyu transfer listesine ekledi.\n\nRiccardo Orsolini ile Vincenzo Italiano'nun yolları daha önce Bologna'da kesişmişti. 29 yaşındaki İtalyan kanat oyuncusu, Italiano yönetiminde geçen iki sezonda 91 karşılaşmada görev alırken 31 gol ve 6 asistlik bir performans sergilemişti.\n\nBu sezon Bologna formasıyla 10 maçta toplam 458 dakika sahada kalan Orsolini, söz konusu karşılaşmalarda 2 kez gol sevinci yaşadı.\n\nKulübü Bologna ile 2031 yazına kadar sözleşmesi devam eden İtalyan futbolcunun piyasa değerinin 12 milyon euro olduğu belirtiliyor.",
+      "highlights": [
+        "Gianluca Di Marzio'nun haberine göre Beşiktaş, Bologna forması giyen Riccardo Orsolini'yi transfer listesine aldı.",
+        "Orsolini, Vincenzo Italiano döneminde Bologna formasıyla çıktığı 91 maçta 31 gol ve 6 asist üretti.",
+        "29 yaşındaki İtalyan oyuncunun Bologna ile 2031 yılına kadar sözleşmesi ve 12 milyon euro piyasa değeri bulunuyor."
+      ],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-besiktasta-surpriz-kanat-hamlesi-italianoyla-gol-olup-yagmisti-yeniden-bulusabilirler-435711",
+      "publishedAt": "2026-12-31T17:16:28.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -99893,7 +99917,7 @@
         "photographerUrl": "https://unsplash.com/@yer_a_wizard",
         "unsplashUrl": "https://unsplash.com/photos/a-large-crowd-of-people-holding-flags-and-flags-eADQs40WywY"
       },
-      "videoEmbedAttemptedAt": "2026-12-30T15:34:23.830Z",
+      "videoEmbedAttemptedAt": "2026-12-31T17:41:07.229Z",
       "timeAgo": "4 sa önce",
       "body": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
       "highlights": [],
@@ -101722,7 +101746,7 @@
         "photographerUrl": "https://unsplash.com/@gnifakos",
         "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-large-city-with-a-very-tall-building-XA_bqwrCltw"
       },
-      "videoEmbedAttemptedAt": "2026-12-30T15:34:23.830Z",
+      "videoEmbedAttemptedAt": "2026-12-31T17:41:07.229Z",
       "timeAgo": "1 sa önce",
       "body": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
       "highlights": [],
@@ -102655,26 +102679,6 @@
       "externalUrl": "https://www.cnnturk.com/yerel-haberler/konya/konyanin-derebucak-ilcesinde-kar-nedeniyle-egitime-bir-gun-ara-verildi-3514392",
       "publishedAt": "2026-12-27T22:25:43.000Z",
       "category": "Eğitim",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.cnnturk.com/yerel-haberler/bingol/bingolde-gazzede-yasananlar-fotograf-sergisi-video-gosterimi-ve-sanal-gerceklikle-anlatildi-3514389",
-      "headline": "Bingöl'de Gazze'de yaşananlar fotoğraf sergisi, video gösterimi ve sanal gerçeklikle anlatıldı",
-      "source": "CNN Türk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
-      "imageUrl": "https://images.unsplash.com/photo-1554907984-15263bfd63bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8YXJ0JTIwbXVzZXVtfGVufDF8MHx8fDE3OTg0MjIxODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Andrew Neel",
-        "photographerUrl": "https://unsplash.com/@andrewtneel",
-        "unsplashUrl": "https://unsplash.com/photos/assorted-picture-frames-on-wall-acowe0pCVBg"
-      },
-      "timeAgo": "3 sa önce",
-      "body": "Bingöl'de Gazze'de yaşananlar fotoğraf sergisi, video gösterimi ve sanal gerçeklikle anlatıldı Paylaş Günün Önemli Haberleri Bingöl'de Gazze'de yaşananlar fotoğraf sergisi, video gösterimi ve sanal gerçeklikle anlatıldı 27.12.2026 - 22:12 Son Güncelleme 27.12.2026 - 22:25 Paylaş Bingöl'de Gazze'de yaşananlar fotoğraf sergisi, video gösterimi ve sanal gerçeklikle anlatıldı Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Google’da tercih edilen kaynak olarak ekleyin Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Reklam Reklam Reklam Reklam BİNGÖL (AA) - Bingöl'ün Solhan ilçesinde İsrail'in Gazze'ye yönelik saldırıları ve bölgede yaşanan insanlık dramı, fotoğraf ve resim sergisi, video gösterimi…",
-      "highlights": [],
-      "externalUrl": "https://www.cnnturk.com/yerel-haberler/bingol/bingolde-gazzede-yasananlar-fotograf-sergisi-video-gosterimi-ve-sanal-gerceklikle-anlatildi-3514389",
-      "publishedAt": "2026-12-27T22:25:43.000Z",
-      "category": "Kültür & Sanat",
       "isBreaking": false,
       "lang": "tr"
     }
