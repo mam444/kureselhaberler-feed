@@ -1,6 +1,190 @@
 {
-  "generatedAt": "2027-01-01T14:25:23.340Z",
+  "generatedAt": "2027-01-01T14:35:24.491Z",
   "articles": [
+    {
+      "id": "https://www.ntv.com.tr/turkiye/istanbulda-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-1758300",
+      "headline": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+      "source": "NTV",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
+      "imageUrl": "https://images.ntv.com.tr/images/AW867121_01-896151.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV",
+        "sourceUrl": "https://www.ntv.com.tr/turkiye/istanbulda-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-1758300"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "İstanbul'da yeni yılın ilk saatlerinde yasadışı silah imalatı ve ticaretine yönelik operasyonda, Tuzla'da gizli atölye deşifre edildi. 103 tabanca ele geçirildi 2 şüpheli gözaltına alındı. İstanbul İl Emniyet Müdürlüğü Organize Suçlarla Mücadele Şube Müdürlüğü polisleri, Anadolu Cumhuriyet Başsavcılığı tarafından yürütülen soruşturmada, İstihbarat Şube Müdürlüğü ile müşterek yürütülen çalışmalarda, Tuzla'da silah imalatı amacıyla kullanıldığı belirlenen bir depoya operasyon düzenlendi. Tuzla Orhanlı Mahallesi'nde bulunan bir sanayi sitesindeki söz konusu depoya sabah saatlerinde düzenlenen operasyonda 2 şüpheli yakalanarak gözaltına alındı. Baskın yapılan depoda yapılan aramalarda 103 tabanca ile 132 namlu, 224 sürgü, 256 polimer gövde,…",
+      "highlights": [],
+      "externalUrl": "https://www.ntv.com.tr/turkiye/istanbulda-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-1758300",
+      "publishedAt": "2027-01-01T14:33:46.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+      "headline": "Google'ın en gelişmiş yapay zeka modellerinin kodları çalındı",
+      "source": "France 24",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
+      "imageUrl": "https://s.france24.com/media/display/1609402c-0521-11f2-8b9a-59ec80bf33d0/w:1024/p:16x9/geminitheft.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "France 24",
+        "sourceUrl": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Google, salı günü yaptığı açıklamada, en gelişmiş yapay zeka modellerinden ikisine ait kod kopyalarının korsanlar tarafından ele geçirildiğini duyurdu. Yapay zeka sektöründe bir ilk olan bu olay, hırsızlığın ölçeği ve potansiyel güvenlik sonuçları hakkında soru işaretlerine yol açtı.\n\nAlphabet, Google'ın çatı şirketi, 29 Aralık'ta yaptığı açıklamada korsanların bir çalışan kimlik bilgisine ait güvenlik açığını kötüye kullanarak Noel arifesi ve Noel günü iki gelişmiş yapay zeka modeline ait kod kopyalarını çaldığını bildirdi. ABD Menkul Kıymetler ve Borsa Komisyonu'na yapılan açıklamada, saldırganların tasarımcıların yapay zeka modellerinin yeteneklerini gözlemlediği sanal bir yapay zeka test ortamına sızmayı başardığı ifade edildi.\n\nGoogle saldırıyı engellemeyi başardığını iddia etse de, korsanların Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kod kopyalarını aldığını kabul etti. WatchGuard Technologies Fransa teknik direktörü Jérémie Schram, bunların şu anda mevcut en gelişmiş modellerden ikisi olduğunu belirtti. Bu olay, yapay zeka devlerinin modellerinin bu şekilde korsanlığa uğradığı ilk olay olarak kayıtlara geçti.\n\nGoogle'ın açıklamasındaki detay eksikliği endişeleri artırdı. HarfangLab direktör yardımcısı Anouck Teiller, basın bülteninin çok kısa olduğunu ve çok az bilgi içerdiğini, bu nedenle tam olarak neyin çalındığının belirsiz olduğunu belirtti.\n\nOlayla ilgili olarak iki ana teori bulunuyor. İlk teoriye göre korsanlar sadece iki modelin kodunu ele geçirdi. Schram bu kodu modellerin yapısını ve görevleri nasıl yönetip gerçekleştirdiğini anlamaya yarayan yapının eşdeğeri olarak tanımlarken, Teiller bunun saldırganlara Gemini 4 Hydrogen ve Carbon üzerinde yönetici erişimi sağlamayacağını vurguladı.\n\nİkinci teori ise King's College London'dan bağımsız araştırmacı Lukasz Olejnik tarafından dile getirildi. Olejnik, açıklamanın saldırganların modellerin ağırlıklarını da çalıp çalamadığının belirsiz bırakacak şekilde yazıldığını ve bunun herkes için çok daha tehlikeli olabileceğini ifade etti.\n\nSchram, ağırlıkların yapay zekanın Google'ın veritabanları ile eğitilerek olgunluğa ulaşmasını sağlayan unsurlar olduğunu belirtti. Eğer ağırlıklar çalındıysa, bu durum saldırganların sistemin derinliklerine indiği anlamına gelebilir.\n\nUzmanlar, çalınan modellerin güvenlik önlemlerinin kaldırılması durumunda kritik altyapıların ve devlet sırlarının tehlikeye girebileceğini, ancak bağımsız olarak bu yapay zekaları yeniden modellemenin önemli miktarda işlem gücü gerektireceğini ifade ediyor. Ayrıca Teiller, bu kısıtlamaların kaldırılmasının modellerin halüsinasyon görme eğilimini de artırabileceğini ekledi.\n\nAlman sivil toplum kuruluşu Interface'den Sven Herpig, koruması olmayan açık kaynaklı yapay zekaların zaten piyasada bulunduğunu belirterek, asıl endişe verici durumun dünyanın en iyi güvenlik ekiplerinden birine sahip olan Google'ın başına bunun gelmiş olması olduğunu vurguladı.",
+      "highlights": [
+        "Google, iki gelişmiş yapay zeka modeline ait kod kopyalarının çalındığını açıkladı.",
+        "Saldırganların modellerin kodlarını mı yoksa ağırlıklarını mı çaldığı henüz netlik kazanmadı.",
+        "Olay, yapay zeka sektöründe güvenlik önlemleri ve siber açıklar konusunda endişelere yol açtı."
+      ],
+      "externalUrl": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+      "publishedAt": "2027-01-01T14:33:31.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen",
+      "headline": "Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/static/img/content/27-01/01/galaxy-s26-ultra-kamera-halkalari-yakin-0101.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Beyaz Ultra ve siyah Pro maketleri, iPhone 18 Pro Max'in yanında Samsung'un yeni tasarım yönünü gösteriyor. Tek tek kamera halkalarının yerini arka yüzü boydan boya kaplayan bir ada alıyor.",
+      "highlights": [],
+      "externalUrl": "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen",
+      "publishedAt": "2027-01-01T14:31:41.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/taksi-soforune-dehseti-yasatti-silah-ceken-supheli-yakalandi-7837696",
+      "headline": "Taksi şoförüne dehşeti yaşattı! Silah çeken şüpheli yakalandı",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b37b87fc0312ab24ed28111.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/taksi-soforune-dehseti-yasatti-silah-ceken-supheli-yakalandi-7837696"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "İstanbul Emniyet Müdürlüğü ekipleri, Hamidiye Mahallesi'nde yılbaşı gecesi taksi şoförü ile müşteri arasında yaşanan olaya ilişkin çalışma başlattı. Yapılan incelemelerde, müşterinin taksiye kusması üzerine temizlik ücreti nedeniyle taraflar arasında tartışma çıktığı, tartışmanın büyümesi üzerine müşterinin şoförü silahla tehdit ettiği belirlendi. İstanbul’da şoke eden operasyon! Gizli silah atölyesine baskın Kimliği tespit edilen şüpheli S.E. (51), polis ekiplerince ikametinde yakalandı. Yapılan aramalarda 2 ruhsatsız tabanca ve 104 fişek ele geçirildi. Emniyetteki işlemlerinin ardından şüpheli, \"kasten yaralama\", \"mala zarar verme\", \"tehdit\" ve \"hakaret\" suçlarından adliyeye sevk edildi. Öte yandan, araç güvenlik kamerasınca kaydedilen…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/taksi-soforune-dehseti-yasatti-silah-ceken-supheli-yakalandi-7837696",
+      "publishedAt": "2027-01-01T14:30:40.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.donanimhaber.com/dh-takipcilerine-yakit-alisverislerinde-yuzde-5-aninda-iade-firsati-ba--214908",
+      "headline": "DH takipçilerine yakıt alışverişlerinde %5 anında iade fırsatı başladı!",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214908/1200x675dh-takipcilerine-yakit-alisverislerinde-yuzde-5-aninda-iade-firsati-ba.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/dh-takipcilerine-yakit-alisverislerinde-yuzde-5-aninda-iade-firsati-ba--214908"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "a').click(); event.preventDefault();\"> Tam Boyutta Gör Akaryakıt harcamalarında banka kartlarının karmaşık bonus, chip-para veya harcama hedefi gibi zorlu kampanya koşullarıyla uğraşmadan indirim kazanmak isteyenler için çok daha pratik bir dönem başlıyor. DonanımHaber ve Yakıt Cüzdan iş birliği ile Türkiye genelindeki 1.000'in üzerinde anlaşmalı istasyonda yakıt alımlarında anında %5 nakit iade fırsatı sunuyoruz. Yakıt Cüzdan isimli mobil uygulama, kullanıcılarına her yakıt alışverişinde para iadesi sağlayan bir platform olarak öne çıkıyor. Klasik kart kampanyalarındaki karmaşık şartların aksine, avantajdan yararlanmak için tek koşul anlaşmalı istasyonlardan yakıt almak. DH’ye özel her yakıt alımında %5 nakit iade kampanyasından…",
+      "highlights": [],
+      "externalUrl": "https://www.donanimhaber.com/dh-takipcilerine-yakit-alisverislerinde-yuzde-5-aninda-iade-firsati-ba--214908",
+      "publishedAt": "2027-01-01T14:30:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://shiftdelete.net/google-ai-modu-nedir-nasil-kullanilir",
+      "headline": "Google AI Modu nedir, nasıl açılır, ücretsiz mi?",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/2025/07/Google-AI.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/google-ai-modu-nedir-nasil-kullanilir"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Google'ın yapay zekalı arama deneyimi Türkçe kullanılabiliyor. AI Modu'nu açmanın yolları, ücretli modeller ve geçmişi silme adımları bu rehberde.",
+      "highlights": [],
+      "externalUrl": "https://shiftdelete.net/google-ai-modu-nedir-nasil-kullanilir",
+      "publishedAt": "2027-01-01T14:29:52.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/dunya/galatadaki-filistine-destek-yuruyusune-katilan-gazzeliye-sorduk-turklerin-yaptigi-bu-yuruyus-ne-anlam-ifade-ediyor-4887769",
+      "headline": "Galata'daki Filistin'e destek yürüyüşüne katılan Gazzeli'ye sorduk: Türklerin yaptığı bu yürüyüş ne anlam ifade ediyor?",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/piri/ys/img/2027/01/01/e1380a13-galatadaki-filistine-destek-yuruyusune-katilan.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/dunya/galatadaki-filistine-destek-yuruyusune-katilan-gazzeliye-sorduk-turklerin-yaptigi-bu-yuruyus-ne-anlam-ifade-ediyor-4887769"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "İstanbul yılın ilk sabahında Galata Köprüsünde Filistin'in sesi haykırıldı. Türkiye’nin dört bir yanından ve farklı ülkelerden katılımcılar aynı davada buluştu. Programa Ankara’dan gelerek katılan Filistinli Abdurrahman ile Yemenli arkadaşları Amir ve Abdullah, Türkiye’deki dayanışmadan duydukları memnuniyeti ve özgür Filistin umutlarını Yeni Şafak'a anlattı.",
+      "highlights": [],
+      "externalUrl": "https://www.yenisafak.com/dunya/galatadaki-filistine-destek-yuruyusune-katilan-gazzeliye-sorduk-turklerin-yaptigi-bu-yuruyus-ne-anlam-ifade-ediyor-4887769",
+      "publishedAt": "2027-01-01T14:29:24.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/gundem/bozcaada-feribot-seferlerine-firtina-engeli-3939457",
+      "headline": "Bozcaada feribot seferleri iptal edildi",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2027/01/01/ver1798813658/3939457/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/gundem/bozcaada-feribot-seferlerine-firtina-engeli-3939457"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Haberler Gündem Güncel Bozcaada feribot seferlerine fırtına engeli Bozcaada feribot seferlerine fırtına engeli Çanakkale'nin Bozcaada ilçesine yarın yapılması planlanan bazı feribot seferleri, olumsuz hava şartları nedeniyle iptal edildi İhlas Haber Ajansı Giriş: 01 Ocak 2027 - 17:27 Güncelleme: 01 Ocak 2027 - 17:27 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Bozcaada feribot seferleri iptal edildi Çanakkale Boğazı ile adalar hattında yolcu ve araç taşımacılığı yapan Gestaş Deniz Ulaşım A.Ş., Kuzey Ege Denizi’ndeki olumsuz hava şartları nedeniyle Bozcaada hattında 2 Ocak günü yapılması planlanan bazı feribot seferlerinin iptal edildiğini duyurdu. Buna göre…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/gundem/bozcaada-feribot-seferlerine-firtina-engeli-3939457",
+      "publishedAt": "2027-01-01T14:27:45.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/gundem/zonguldak-ta-50-yillik-balikci-yilbasi-gecesini-denizde-gecirdi-3939451",
+      "headline": "Yeni yıla balık tutarak girdiler",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2027/01/01/ver1798812252/3939451/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/gundem/zonguldak-ta-50-yillik-balikci-yilbasi-gecesini-denizde-gecirdi-3939451"
+      },
+      "timeAgo": "13 dk önce",
+      "body": "Haberler Gündem Zonguldak'ta 50 yıllık balıkçı yılbaşı gecesini denizde geçirdi Zonguldak'ta 50 yıllık balıkçı yılbaşı gecesini denizde geçirdi Zonguldak'ta 50 yıldır balıkçılık yapan 60 yaşındaki Şükrü Sedef ve arkadaşları, yılbaşı gecesini denizde geçirerek 2027'nin ilk avına çıktı. Balıkçıların ağlarına 300 kilo sarıkanat, 50 kilo mezgitin yanı sıra barbun, istavrit ve lüfer takıldı Demirören Haber Ajansı Giriş: 01 Ocak 2027 - 17:22 Güncelleme: 01 Ocak 2027 - 17:22 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Yeni yıla balık tutarak girdiler Zonguldak 'ta 50 yıldır balıkçılık yapan Şükrü Sedef ve arkadaşları, yılbaşı gecesini denizde geçirdi. 2027 yılının…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/gundem/zonguldak-ta-50-yillik-balikci-yilbasi-gecesini-denizde-gecirdi-3939451",
+      "publishedAt": "2027-01-01T14:22:14.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/istanbulda-soke-eden-operasyon-gizli-silah-atolyesine-baskin-7837693",
       "headline": "İstanbul’da şoke eden operasyon! Gizli silah atölyesine baskın",
@@ -18,6 +202,26 @@
       "externalUrl": "https://www.milliyet.com.tr/gundem/istanbulda-soke-eden-operasyon-gizli-silah-atolyesine-baskin-7837693",
       "publishedAt": "2027-01-01T14:22:05.000Z",
       "category": "Türkiye",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/gundem/tuzlada-kacak-silah-imalathanesine-operasyon-968800.html",
+      "headline": "Tuzla'da kaçak silah imalathanesine operasyon",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kacak-silah-imalat-2514379.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/gundem/tuzlada-kacak-silah-imalathanesine-operasyon-968800.html"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "Tuzla'da bir depoya düzenlenen operasyonda 103 ruhsatsız tabanca ele geçirildi, 2 şüpheli gözaltına alındı. 01/01/2027 17:21 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/gundem/tuzlada-kacak-silah-imalathanesine-operasyon-968800.html",
+      "publishedAt": "2027-01-01T14:21:00.000Z",
+      "category": "Gündem",
       "isBreaking": true,
       "lang": "tr"
     },
@@ -285,6 +489,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.hurriyet.com.tr/gundem/amasyada-minibuste-uygunsuz-kosullarda-tasinan-400-kilo-et-ele-gecirildi-toplam-87-bin-390-tl-idari-para-cezasi-43434617",
+      "headline": "Amasya'da minibüste uygunsuz koşullarda taşınan 400 kilo et ele geçirildi! Toplam 87 bin 390 TL idari para cezası",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37b0dc1c2d572c1e29ed72.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/amasyada-minibuste-uygunsuz-kosullarda-tasinan-400-kilo-et-ele-gecirildi-toplam-87-bin-390-tl-idari-para-cezasi-43434617"
+      },
+      "timeAgo": "36 dk önce",
+      "body": "İl Emniyet Müdürlüğü ekipleri, kent girişindeki uygulama noktasında Sivas'ın Suşehri ilçesinden İstanbul'a gittiği belirlenen B.E.K. yönetimindeki 34 GAR 334 plakalı minibüsü durdurdu. Ekiplerin minibüste yaptığı kontrolde, bagaj kısmında parçalanmış halde büyükbaş hayvana ait etler olduğu görüldü. Bunun üzerine bölgeye İl Tarım ve Orman Müdürlüğü ekipleri sevk edildi. Ekiplerin yaptığı incelemede, 2 büyükbaşa ait olduğu ve yaklaşık 400 kilo ağırlığında bulunduğu değerlendirilen etlerin mevzuata aykırı ve uygunsuz koşullarda taşındığı tespit edildi. İnsan sağlığı açısından risk oluşturabileceği belirlenen etler, incelenmek üzere muhafaza altına alındı. Olayla ilgili olarak sürücü B.E.K. ve araç sahibine ayrı ayrı 33 bin 695'er TL, nakli…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/amasyada-minibuste-uygunsuz-kosullarda-tasinan-400-kilo-et-ele-gecirildi-toplam-87-bin-390-tl-idari-para-cezasi-43434617",
+      "publishedAt": "2027-01-01T13:59:32.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.ntvspor.net/futbol/galeri-emre-belozoglu-kararini-verdi-orta-sahaya-3-yerli-aday-435738",
       "headline": "Emre Belözoğlu kararını verdi: Orta sahaya 3 yerli aday",
       "source": "NTV Spor",
@@ -321,6 +545,26 @@
       "externalUrl": "https://www.ntvspor.net/futbol/galeri-semih-kilicsoyun-canina-tak-etti-ve-kariyerini-degistirecek-karari-aldi-435737",
       "publishedAt": "2027-01-01T13:59:30.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/dunya/abdnin-yeni-hedefi-milyarlarca-dolarlik-can-simidine-kiskac-43434582",
+      "headline": "ABD'nin yeni hedefi! Milyarlarca dolarlık can simidine kıskaç",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37a8e3201735047a86eda1.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/dunya/abdnin-yeni-hedefi-milyarlarca-dolarlik-can-simidine-kiskac-43434582"
+      },
+      "timeAgo": "37 dk önce",
+      "body": "Küba ekonomisinin en önemli döviz kaynaklarından biri olan yurt dışındaki sağlık hizmetleri, ABD yönetiminin baskısıyla karşı karşıya kaldı. Havana yönetimi, yıllardır doktorlarını farklı ülkelere göndererek milyarlarca dolar gelir elde ediyor. Ancak Washington, ülkeleri Küba ile yaptıkları anlaşmaları sona erdirmeye ve doktorlarla doğrudan sözleşme imzalamaya zorluyor. Bu baskı, Küba'nın önemli gelir kaynaklarından birini tehdit ediyor. ABD, KÜBA'NIN SAĞLIK ANLAŞMALARINI HEDEF ALDI Küba, doktorlarını yurt dışına göndermek için ev sahibi ülkelerle anlaşmalar yapıyor. Bu sistemde ilgili ülkeler, doktorların hizmetleri karşılığında ödenen ücretin büyük bölümünü Havana yönetimine aktarıyor. Bazı ülkeler ödemeyi doğrudan işverenlerden alırken…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/dunya/abdnin-yeni-hedefi-milyarlarca-dolarlik-can-simidine-kiskac-43434582",
+      "publishedAt": "2027-01-01T13:58:00.000Z",
+      "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -102250,246 +102494,6 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
-    },
-    {
-      "id": "https://www.hurriyet.com.tr/dunya/dunyadan-pes-pese-tepkiler-43430000",
-      "headline": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
-      "source": "Hürriyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
-      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32958c9a7be0d9c9faee70.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Hürriyet",
-        "sourceUrl": "https://www.hurriyet.com.tr/dunya/dunyadan-pes-pese-tepkiler-43430000"
-      },
-      "timeAgo": "36 dk önce",
-      "body": "Türkiye Cumhuriyeti Dışişleri Bakanlığı, Küba'da yaşanan gelişmelerin yakından takip edildiğini, gelişmelerin uluslararası güvenliği olumsuz etkilememesi gerektiğini ve Türkiye'nin sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesini desteklediğini bildirdi. Bakanlık, Küba'da yaşanan gelişmeler hakkında yazılı açıklama yaptı. Açıklamada, Küba'daki gelişmelerin yakından takip edildiği belirtilerek, Türkiye, bölgesel istikrarın korunmasına ve Küba halkının huzur ve esenliğine önem atfetmektedir. Gelişmelerin uluslararası güvenliği olumsuz etkilememesi gerektiğini vurguluyor, sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesini destekliyoruz. ifadeleri kullanıldı. Ayrıca açıklamada, Türkiye'nin Havana…",
-      "highlights": [],
-      "externalUrl": "https://www.hurriyet.com.tr/dunya/dunyadan-pes-pese-tepkiler-43430000",
-      "publishedAt": "2026-12-28T17:00:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html",
-      "headline": "Kahramanmaraş'ta 7 bin 655 konutun kurası çekildi",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kura-cekimi-aa-2513568.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html"
-      },
-      "timeAgo": "16 dk önce",
-      "body": "Toplu Konut İdaresi (TOKİ) Başkanı Mustafa Levent Sungur, yatay mimari anlayışını esas alan, insan odaklı ve şehirlerin kimliğine değer katan projeler geliştirdiklerini belirterek, \"Toplamda 1 milyon 770 bin konut ve 72 bin sosyal donatıyı ülkemize kazandırdık\" dedi. 28/12/2026 20:00 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html",
-      "publishedAt": "2026-12-28T17:00:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://medyascope.tv/2026/12/28/prof-mehmet-ozkan-anlatiyor-turkiyenin-grand-stratejisi/",
-      "headline": "Prof. Mehmet Özkan anlatıyor: Türkiye’nin Grand Stratejisi",
-      "source": "Medyascope",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
-      "imageUrl": "https://images.unsplash.com/photo-1755001977950-9b8c437d93d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8UHJvZi4lMjBNZWhtZXQlMjAlQzMlOTZ6a2FuJTIwYW5sYXQlQzQlQjF5b3IlM0ElMjBUJUMzJUJDcmtpeWUlRTIlODAlOTluaW4lMjBHcmFuZCUyMFN0cmF0ZWppc2l8ZW58MXwwfHx8MTc5ODQ3ODE1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Gabriel Schumacher",
-        "photographerUrl": "https://unsplash.com/@gabriels501",
-        "unsplashUrl": "https://unsplash.com/photos/large-white-building-on-a-hill-overlooking-water-J3zh8aaY3hI"
-      },
-      "timeAgo": "16 dk önce",
-      "body": "Prof. Mehmet Özkan, Türkiye'nin dış politikadaki üç kimliğini, Maarif Vakfı'nın nüfuzunu, çözüm sürecini ve İsrail'le ilişkileri yorumladı. Prof. Mehmet Özkan anlatıyor: Türkiye’nin Grand Stratejisi Medyascope",
-      "highlights": [],
-      "externalUrl": "https://medyascope.tv/2026/12/28/prof-mehmet-ozkan-anlatiyor-turkiyenin-grand-stratejisi/",
-      "publishedAt": "2026-12-28T17:00:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-      "headline": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1579525612525-053cd3e8cbd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4NDQ4MzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Nick Fewings",
-        "photographerUrl": "https://unsplash.com/@jannerboy62",
-        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-v3F5gFBRwCA"
-      },
-      "timeAgo": "17 dk önce",
-      "body": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
-      "highlights": [],
-      "externalUrl": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-      "publishedAt": "2026-12-28T16:58:49.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.ntv.com.tr/turkiye/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti-1757671",
-      "headline": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-      "source": "NTV",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntv.com.tr",
-      "imageUrl": "https://images.ntv.com.tr/images/KIRSEHIR%E2%80%99DE-TIR--OTOMOBILE-CARPTI-4-OLU_1682316_500204-883484(2).jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "NTV",
-        "sourceUrl": "https://www.ntv.com.tr/turkiye/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti-1757671"
-      },
-      "timeAgo": "7 dk önce",
-      "body": "Kırşehir'de TIR'ın çarptığı otomobilde bulunan 4 kişi hayatını kaybetti. Kırşehir'in Mucur ilçesi yakınlarında Mehmet Uluağaç yönetimindeki TIR, Mehmet Meşe idaresindeki otomobile çarptı. Kaza ihbarı üzerine bölgeye jandarma, sağlık ve AFAD ekipleri sevk edildi. Sağlık ekiplerinin yaptığı kontrolde, otomobil sürücüsü Mehmet Meşe ile araçta bulunan Dağıstan Meşe, Zekiye Meşe ve Sultan Meşe’nin hayatını kaybettiği belirlendi. Yaşamını yitiren 4 kişinin cenazeleri, otopsi yapılmak üzere Kırşehir Eğitim ve Araştırma Hastanesi morguna kaldırıldı. Kazayı yara almadan atlatan TIR sürücüsü Mehmet Uluağaç gözaltına alındı. “4 VATANDAŞIMIZ HAYATINI KAYBETTİ” Kaza yerine gelerek incelemelerde bulunan Kırşehir Valisi Turan Ergün, “Akşam saat 17.30…",
-      "highlights": [],
-      "externalUrl": "https://www.ntv.com.tr/turkiye/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti-1757671",
-      "publishedAt": "2026-12-28T16:58:43.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.hurriyet.com.tr/gundem/kirsehirde-tir-ile-otomobil-carpisti-4-olu-43430001",
-      "headline": "Kırşehir'de tır ile otomobil çarpıştı: 4 ölü",
-      "source": "Hürriyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
-      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32952e9a08a601f67d75bc.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Hürriyet",
-        "sourceUrl": "https://www.hurriyet.com.tr/gundem/kirsehirde-tir-ile-otomobil-carpisti-4-olu-43430001"
-      },
-      "timeAgo": "38 dk önce",
-      "body": "Edinilen bilgiye göre, Kırşehir-Kayseri kara yolu Obruk mevkii yakınlarında meydana gelen trafik kazasında, Kayseri'den Kırşehir istikametine giden M.U. yönetimindeki 38 SU 300 plakalı tır ile Mehmet Meşe yönetimindeki 40 EE 442 plakalı otomobil çarpıştı. İhbar üzerine bölgeye çok sayıda sağlık, polis, jandarma, itfaiye ve AFAD ekibi sevk edildi. Polis ekipleri yolda güvenlik önlemi alırken, sağlık ekipleri otomobilde bulunan Dağıstan Meşe, Zekiye Meşe, Sultan Meşe ve sürücü Mehmet Meşe'nin hayatını kaybettiğini belirledi.Kırşehir Valisi Turan Ergün de bölgeye gelerek, kazayla ilgili görevlilerden bilgi aldı. Vali Ergün yaptığı açıklamada, Akşam saat 17.30 sıralarında Kayseri’den Ankara istikametine giden bir tır ile Mucur ilçesi…",
-      "highlights": [],
-      "externalUrl": "https://www.hurriyet.com.tr/gundem/kirsehirde-tir-ile-otomobil-carpisti-4-olu-43430001",
-      "publishedAt": "2026-12-28T16:58:26.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/turkiye-de-enerji-depolamada-2027-hedefi-3-5-milyar-dolar--214766",
-      "headline": "Türkiye'de enerji depolamada 2027 hedefi 3,5 milyar dolar",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214766/1200x675turkiye-de-enerji-depolamada-2027-hedefi-3-5-milyar-dolar.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/turkiye-de-enerji-depolamada-2027-hedefi-3-5-milyar-dolar--214766"
-      },
-      "timeAgo": "9 dk önce",
-      "body": "Yapay Zeka Özeti: Oynat 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Türkiye'de enerji depolama yatırımları hız kazanıyor. Enerji Depolama Sistemleri Derneği'nin tahminlerine göre, devreye alınacak hibrit güneş ve rüzgar santralleriyle birlikte toplam depolama kapasitesinin 2027 yılı sonuna kadar 5 gigavatsaate, toplam yatırım hacminin ise 3,5 milyar dolara ulaşması bekleniyor. Bu süreçte yerli üretim ve finansmana erişim kritik önem taşıyor. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler yapay zeka ile oluşturulmuştur. a').click(); event.preventDefault();\"> Tam Boyutta Gör Türkiye'de batarya enerji depolama…",
-      "highlights": [],
-      "externalUrl": "https://www.donanimhaber.com/turkiye-de-enerji-depolamada-2027-hedefi-3-5-milyar-dolar--214766",
-      "publishedAt": "2026-12-28T16:57:00.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.ntvspor.net/futbol/galeri-cristiano-ronaldo-ovgusunde-arda-gulere-de-yer-verdi-onlar-futbolun-gelecegi-435522",
-      "headline": "Övgüsünde Arda Güler'e de yer verdi",
-      "source": "NTV Spor",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
-      "imageUrl": "https://images.ntvspor.net/images/ronaldo1-487488(2).JPG",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "NTV Spor",
-        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-cristiano-ronaldo-ovgusunde-arda-gulere-de-yer-verdi-onlar-futbolun-gelecegi-435522"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "Golden Soccer Awards bu yıl 17. kez Dubai'de düzenlendi. Portekizli süper star Cristiano Ronaldo törende açıklamalarda bulundu. 41 yaşındaki oyuncu seviyesini korumak için çok çalıştığını ifade ederken, \"Baskı olmadan hayatın anlamı yok. Neredeyse 42 yaşındayım ve hala baskı hissediyorum. Bu güzel bir şey. Seviyemi korumak için çok çalışıyorum.” dedi. “FUTBOLUN GELECEĞİ…” Cristiano Ronaldo, kendi neslindeki futbolcuların artık emekli olduğunu ve yeni yıldızların futbol dünyası için önemli olduğunu vurguladı. Portekizli süper star, \"Bizim jenerasyon, ben, Messi… Çok yakında futbolu bırakacağız. Mbappé, Lamine Yamal, Arda Güler ve Joao Félix gibi oyuncular futbolun geleceği. Çocuklar ve futbolseverler onları örnek alacak.\" ifadelerini…",
-      "highlights": [],
-      "externalUrl": "https://www.ntvspor.net/futbol/galeri-cristiano-ronaldo-ovgusunde-arda-gulere-de-yer-verdi-onlar-futbolun-gelecegi-435522",
-      "publishedAt": "2026-12-28T16:54:26.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/imei-kayit-ucreti-2027-yurt-disi-telefon-kayit-ucreti-ne-kadar-oldu-imei-kaydetme-kac-tl-3937234",
-      "headline": "2027'de IMEI kayıt ücreti ne kadar olacak?",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/23/ver1798021344/3937234/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/imei-kayit-ucreti-2027-yurt-disi-telefon-kayit-ucreti-ne-kadar-oldu-imei-kaydetme-kac-tl-3937234"
-      },
-      "timeAgo": "12 dk önce",
-      "body": "Haberler Bilgi 2027 Yurt dışı telefon kayıt ücreti ne kadar oldu? Yeni yılda IMEI kayıt ücreti belli oldu 2027 Yurt dışı telefon kayıt ücreti ne kadar oldu? Yeni yılda IMEI kayıt ücreti belli oldu Yurt dışından telefon alıp getirenler için IMEI kayıt ücreti yenileniyor. Yeniden değerlendirme oranıyla birlikte yurt dışından getirilen cep telefonlarının Türkiye'de kullanılabilmesi için ödenen kayıt harcında da artış yaşandı. Peki, 2027 IMEI kayıt ücreti ne kadar? Yurt dışı telefon kayıt ücreti ne kadar oldu, IMEI kaydetme kaç TL? Habertürk Giriş: 23 Aralık 2026 - 13:34 Güncelleme: 28 Aralık 2026 - 19:54 facebook twitter-x nsosyal linkedin whatsapp mail copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın 1 Şurada Paylaş!…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/imei-kayit-ucreti-2027-yurt-disi-telefon-kayit-ucreti-ne-kadar-oldu-imei-kaydetme-kac-tl-3937234",
-      "publishedAt": "2026-12-28T16:54:12.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-      "headline": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1739879353789-41554220f9c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8QSUyMGhhcHB5JTIwbWVtb3J5JTIwdHVybmVkJTIwaW50byUyMGFuJTIwb2JpdHVhcnklM0ElMjBUaGUlMjB3ZWRkaW5nJTIwcGhvdG9zJTIwb2YlMjBHYXphfGVufDF8MHx8fDE3OTg0NzgxNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Mohammed Ibrahim",
-        "photographerUrl": "https://unsplash.com/@mohammed_ibrahim_mi",
-        "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-next-to-a-pile-of-rubble-703Sobdug5o"
-      },
-      "timeAgo": "23 dk önce",
-      "body": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
-      "highlights": [],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-      "publishedAt": "2026-12-28T16:53:12.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://www.haberturk.com/spor/galatasaray-futbolla-yetinmedi-voleybol-ve-basketbolda-3-kupa-3938474",
-      "headline": "Galatasaray futbolla yetinmedi: Voleybol ve basketbolda 3 kupa",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798476673/3938474/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/spor/galatasaray-futbolla-yetinmedi-voleybol-ve-basketbolda-3-kupa-3938474"
-      },
-      "timeAgo": "14 dk önce",
-      "body": "Haberler Spor Futbol Süper Lig Galatasaray Galatasaray futbolla yetinmedi: Voleybol ve basketbolda 3 kupa Galatasaray futbolla yetinmedi: Voleybol ve basketbolda 3 kupa Galatasaray, son yıllarda futbolda elde ettiği başarılara bu sezon basketbol ve voleybolu da ekledi. Son olarak Kadınlar Basketbol Türkiye Kupası'nı müzesine götüren sarı-kırmızılılar 8 ayı aşkın sürede basketbol ve voleybolda üç kupa kazandı. Çağatay Çelik ccelik@haberturk.com Giriş: 28 Aralık 2026 - 19:52 Güncelleme: 28 Aralık 2026 - 19:52 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Galatasaray futbolla yetinmedi: Voleybol ve basketbolda 3 kupa Futboldaki başarılarıyla öne çıkan…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/spor/galatasaray-futbolla-yetinmedi-voleybol-ve-basketbolda-3-kupa-3938474",
-      "publishedAt": "2026-12-28T16:52:14.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/kimlik-yenilemede-son-gun-ne-zaman-2027-zamli-kimlik-yenileme-ucreti-ne-kadar-olacak-3938475",
-      "headline": "2027 zamlı kimlik yenileme ücreti ne kadar olacak?",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798476589/3938475/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/kimlik-yenilemede-son-gun-ne-zaman-2027-zamli-kimlik-yenileme-ucreti-ne-kadar-olacak-3938475"
-      },
-      "timeAgo": "15 dk önce",
-      "body": "Haberler Bilgi Kimlik yenilemede son gün ne zaman? 2027 Zamlı kimlik yenileme ücreti ne kadar olacak? Kimlik yenilemede son gün ne zaman? 2027 Zamlı kimlik yenileme ücreti ne kadar olacak? Yeni yıla yaklaşırken kimlik yenilemek isteyen vatandaşlar son tarihi merak ediyor. Hazine ve Maliye Bakanlığı tarafından 24 Kasım'da Resmî Gazete'de yayımlanan tebliğle yeniden değerleme oranı yüzde 27,83 olarak belirlendi. Açıklanan oranın aynen uygulanması halinde 1 Ocak 2027'den itibaren ehliyet, kimlik, pasaport ücretleri zamlanacak. Peki, kimlik yenilemede son gün ne zaman? 2027 Zamlı kimlik yenileme ücreti ne kadar olacak? Habertürk Giriş: 28 Aralık 2026 - 19:50 Güncelleme: 28 Aralık 2026 - 19:50 facebook twitter-x nsosyal linkedin whatsapp mail…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/kimlik-yenilemede-son-gun-ne-zaman-2027-zamli-kimlik-yenileme-ucreti-ne-kadar-olacak-3938475",
-      "publishedAt": "2026-12-28T16:50:51.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -103456,6 +103460,8 @@
     "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-rize-valiligini-ziyaret-etti-43434531",
     "https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-52-bin-hane-elektriksiz-kaldi/4178084",
     "https://www.aa.com.tr/tr/gundem/milli-havaciligin-yildizlari-yilin-fotografi-icin-yarisiyor/4178064",
-    "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-rizede-valilik-ve-belediyeye-ziyarette-bulundu/4178035"
+    "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-rizede-valilik-ve-belediyeye-ziyarette-bulundu/4178035",
+    "https://www.aa.com.tr/tr/spor/trabzonsporun-yeni-transferi-richarlison-trabzonda/4178065",
+    "https://www.milliyet.com.tr/gundem/son-dakika-istanbulda-korkutan-kaza-aracta-mahsur-kaldilar-7837691"
   ]
 }
