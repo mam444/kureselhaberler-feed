@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:05:34.160Z",
+  "updatedAt": "2027-01-01T15:15:24.483Z",
   "usdTry": {
     "price": 51.8364,
     "changePct": 0.01369881514894878,
@@ -22,6 +22,6 @@
     "price": 11762.39,
     "changePct": 2.131563181064347,
     "quoteAt": "2026-12-31T15:10:11.000Z",
-    "stale": false
+    "stale": true
   }
 }
