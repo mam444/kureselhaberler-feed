@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2027-01-01T16:30:39.643Z",
+  "generatedAt": "2027-01-01T16:35:48.505Z",
   "articles": [
+    {
+      "id": "https://www.donanimhaber.com/openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir--214917",
+      "headline": "OpenAI, Einstein evrenini sarsabilir: Kara delikler her şeyi gizleyemiyor mu?",
+      "source": "DonanımHaber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214917/1200x675openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "DonanımHaber",
+        "sourceUrl": "https://www.donanimhaber.com/openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir--214917"
+      },
+      "timeAgo": "6 dk önce",
+      "body": "a').click(); event.preventDefault();\"> Tam Boyutta Gör OpenAI , 2026'nın son gününde fizik ve matematiğin en zorlu problemlerinden bazılarına yönelik 55 araştırma makalesi yayımladı. Çalışmalar arasında, kara deliklerin uzay-zamandaki tekillikleri her zaman gizleyemeyeceğini öne süren ve Einstein'ın genel görelilik kuramıyla bağlantılı 57 yıllık kozmik sansür varsayımına meydan okuyan bir araştırma özellikle dikkat çekiyor. OpenAI'ın dahili ve henüz kamuoyuna açıklanmayan bir yapay zeka modeli tarafından üretilen araştırmalar, aynı başlangıç koşullarından birden fazla farklı geleceğin ortaya çıkabileceği bir uzay-zaman senaryosu da tanımlıyor. OpenAI'ın GitHub deposuna 31 Aralık'ta eklediği 55 makale genel görelilik, akışkanlar mekaniği ,…",
+      "highlights": [],
+      "externalUrl": "https://www.donanimhaber.com/openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir--214917",
+      "publishedAt": "2027-01-01T16:30:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
     {
       "id": "https://www.aa.com.tr/tr/ekonomi/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-transferlerinde-onlem-aldi/4178199",
       "headline": "Binance Wallet, güvenlik olayı sonrası blokzincirler arası kripto transferlerinde önlem aldı",
@@ -102432,26 +102452,6 @@
       "category": "Ekonomi",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.yenisafak.com/gundem/kirsehirde-feci-kaza-ayni-aileden-dort-kisi-hayatini-kaybetti-4886755",
-      "headline": "Kırşehir'de feci kaza: Aynı aileden dört kişi hayatını kaybetti",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/28/2433dbf6-kirsehirde-feci-kaza-ayni-aileden-dort-kisi.webp",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Yeni Şafak",
-        "sourceUrl": "https://www.yenisafak.com/gundem/kirsehirde-feci-kaza-ayni-aileden-dort-kisi-hayatini-kaybetti-4886755"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "'in Mucur ilçesinde otomobil ile tırın çarpışması sonucu aynı aileden 4 kişi hayatını kaybetti.Mehmet Meşe'nin kullandığı 40 EE 442 plakalı otomobil, Kırşehir-Nevşehir kara yolu Obruk köyü mevkisinde M.U. idaresindeki 38 SU 300 plakalı tırla çarpıştı.İhbar üzerine olay yerine jandarma, sağlık ve itfaiye ekipleri sevk edildi.Sağlık ekiplerinin yaptığı kontrolde, otomobil sürücüsü Mehmet Meşe ile araçta bulunan aynı aileden Dağıstan, Zekiye ve Sultan Meşe'nin hayatını kaybettiği belirlendi.Cenazeler incelemenin ardından Mucur Devlet Hastanesi morguna kaldırıldı.Kırşehir Valisi Turan Ergün, olay yerine gelerek kazaya ilişkin yetkililerden bilgi aldı.Vali Ergün, basın mensuplarına yaptığı açıklamada, kazada 4 kişinin vefat ettiğini…",
-      "highlights": [],
-      "externalUrl": "https://www.yenisafak.com/gundem/kirsehirde-feci-kaza-ayni-aileden-dort-kisi-hayatini-kaybetti-4886755",
-      "publishedAt": "2026-12-28T18:48:11.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -103426,6 +103426,7 @@
     "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
     "https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-01-ocak-2027/4178051",
     "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-    "https://www.aa.com.tr/tr/gundem/sinop-ta-2026-da-uyusturucu-operasyonlarinda-62-supheli-tutuklandi/4178153"
+    "https://www.aa.com.tr/tr/gundem/sinop-ta-2026-da-uyusturucu-operasyonlarinda-62-supheli-tutuklandi/4178153",
+    "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss"
   ]
 }
