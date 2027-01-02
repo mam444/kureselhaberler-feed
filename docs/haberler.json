@@ -1,6 +1,126 @@
 {
-  "generatedAt": "2027-01-02T12:06:40.442Z",
+  "generatedAt": "2027-01-02T12:16:41.058Z",
   "articles": [
+    {
+      "id": "https://www.trthaber.com/haber/dunya/riyadda-onlenen-fuzelerden-dusen-parcalar-nedeniyle-12-kisi-oldu-13-kisi-yaralandi-968992.html",
+      "headline": "Riyad'da önlenen füzelerden düşen parçalar nedeniyle 12 kişi öldü, 13 kişi yaralandı",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/riyad-havalimani-2494842.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/riyadda-onlenen-fuzelerden-dusen-parcalar-nedeniyle-12-kisi-oldu-13-kisi-yaralandi-968992.html"
+      },
+      "timeAgo": "7 dk önce",
+      "body": "Suudi Arabistan Sivil Savunması, Riyad'da önlenen füzelerden düşen parçalar nedeniyle 12 kişinin öldüğünü, 13 kişinin yaralandığını açıkladı. 02/01/2027 15:10 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/riyadda-onlenen-fuzelerden-dusen-parcalar-nedeniyle-12-kisi-oldu-13-kisi-yaralandi-968992.html",
+      "publishedAt": "2027-01-02T12:10:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/istanbuldaki-barajlarin-doluluk-orani-gecen-yilin-ayni-donemine-gore-yaklasik-4-katina-cikti/4179953",
+      "headline": "İstanbul'daki barajların doluluk oranı geçen yılın aynı dönemine göre yaklaşık 4 katına çıktı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_596eb1ca60978d95bdecc67da2667507.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/istanbuldaki-barajlarin-doluluk-orani-gecen-yilin-ayni-donemine-gore-yaklasik-4-katina-cikti/4179953"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "İstanbul'a su sağlayan barajların doluluk oranı, geçen yılın aynı dönemine göre yaklaşık 4 katına çıkarak yüzde 74,15'e ulaştı.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/istanbuldaki-barajlarin-doluluk-orani-gecen-yilin-ayni-donemine-gore-yaklasik-4-katina-cikti/4179953",
+      "publishedAt": "2027-01-02T12:08:43.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-48-saatte-23-filistinli-hayatini-kaybetti/4179948",
+      "headline": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda son 48 saatte 23 Filistinli hayatını kaybetti",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_69c8baeaf0f812656a6b6b0c42280be0.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-48-saatte-23-filistinli-hayatini-kaybetti/4179948"
+      },
+      "timeAgo": "10 dk önce",
+      "body": "İsrail ordusunun ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda son 48 saatte 23 kişi yaşamını yitirdi, 40 kişi yaralandı.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-48-saatte-23-filistinli-hayatini-kaybetti/4179948",
+      "publishedAt": "2027-01-02T12:06:08.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.yenisafak.com/gundem/bakan-uraloglu-hava-yolu-ulasiminda-tum-tedbirleri-hizlica-aldik-4887924",
+      "headline": "Bakan Uraloğlu: Hava yolu ulaşımında tüm tedbirleri hızlıca aldık",
+      "source": "Yeni Şafak",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
+      "imageUrl": "https://img.piri.net/resim/imagecrop/2026/04/01/09/50/tr_son_dakika_530x530.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Yeni Şafak",
+        "sourceUrl": "https://www.yenisafak.com/gundem/bakan-uraloglu-hava-yolu-ulasiminda-tum-tedbirleri-hizlica-aldik-4887924"
+      },
+      "timeAgo": "11 dk önce",
+      "body": "Bakan Uraloğlu: Hava yolu ulaşımında tüm tedbirleri hızlıca aldık 15:05, 02/01/2027 , Cumartesi G: Güncelleme: 15:07, 02/01/2027 , Cumartesi DHA Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, bölgedeki gelişmeler nedeniyle Irak, Suriye, Kuveyt ve Birleşik Arap Emirlikleri'nde toplam 12 Türk uçağının yerde bulunduğunu açıkladı. Uraloğlu, hava yolu ulaşımının güvenli şekilde sürdürülmesi için gerekli tüm tedbirlerin alındığını bildirdi. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'nun açıklamaları şu şekilde; \"ABD ve İsrail’in İran’a yönelik hava saldırılarının ardından…",
+      "highlights": [],
+      "externalUrl": "https://www.yenisafak.com/gundem/bakan-uraloglu-hava-yolu-ulasiminda-tum-tedbirleri-hizlica-aldik-4887924",
+      "publishedAt": "2027-01-02T12:05:08.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/spor/rafael-benitez-ipswich-town-un-teknik-direktoru-oldu-3939626",
+      "headline": "Rafael Benitez, Premier Lig'e geri döndü!",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2027/01/02/ver1798891447/3939626/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/spor/rafael-benitez-ipswich-town-un-teknik-direktoru-oldu-3939626"
+      },
+      "timeAgo": "12 dk önce",
+      "body": "Haberler Spor Futbol İngiltere Rafael Benitez, Ipswich Town'un teknik direktörü oldu! Rafael Benitez, Ipswich Town'un teknik direktörü oldu! İspanyol teknik adam Rafael Benitez, İngiliz ekibi Ipswich Town'un yeni teknik direktörü oldu. İhlas Haber Ajansı Giriş: 02 Ocak 2027 - 15:04 Güncelleme: 02 Ocak 2027 - 15:04 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Rafael Benitez, Premier Lig'e geri döndü! Premier Lig takımlarından Ipswich Town, teknik direktörlük görevine Rafael Benitez ’in getirildiğini açıkladı. Kulübün resmi internet sitesinden konuyla ilgili yapılan açıklamada, Benitez ile 2026 yılının yazına kadar anlaşmaya varıldığı bildirildi. Tecrübeli…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/spor/rafael-benitez-ipswich-town-un-teknik-direktoru-oldu-3939626",
+      "publishedAt": "2027-01-02T12:04:14.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/gundem/bakan-uraloglu-hava-ulasiminda-gerekli-tum-tedbirleri-aldik-968991.html",
+      "headline": "Bakan Uraloğlu: Hava ulaşımında gerekli tüm tedbirleri aldık",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2504000/abdulkadir-uralogluaa-2505810.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/gundem/bakan-uraloglu-hava-ulasiminda-gerekli-tum-tedbirleri-aldik-968991.html"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, ABD ve İsrail'in İran'a yönelik hava saldırılarının ardından bölgedeki hava yolu ulaşımının emniyetli şekilde sürdürülmesi için tüm tedbirlerin hızlıca alındığını belirterek, İran, Irak ve İsrail hava sahalarının kapalı olduğunu, bölgede 12 Türk uçağının yerde bulunduğunu bildirdi. 02/01/2027 15:03 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/gundem/bakan-uraloglu-hava-ulasiminda-gerekli-tum-tedbirleri-aldik-968991.html",
+      "publishedAt": "2027-01-02T12:03:00.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.milliyet.com.tr/gundem/orta-doguda-hava-sahalari-kapandi-bakan-uraloglu-12-turk-ucagi-yerde-bekliyor-7838193",
       "headline": "Orta Doğu'da hava sahaları kapandı! Bakan Uraloğlu: 12 Türk uçağı yerde bekliyor",
@@ -42,6 +162,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.technopat.net/2027/01/02/airjet-mini-g3-fansiz-sogutucu/",
+      "headline": "Dizüstü bilgisayarlarda fanların yerini alabilecek AirJet Mini G3 tanıtıldı",
+      "source": "Technopat",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=technopat.net",
+      "imageUrl": "https://www.technopat.net/www.technopat.net/wp-content/uploads/2027/01/airjet-mini-g3-dizustujpg.webp",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Technopat",
+        "sourceUrl": "https://www.technopat.net/2027/01/02/airjet-mini-g3-fansiz-sogutucu/"
+      },
+      "timeAgo": "17 dk önce",
+      "body": "Kaliforniya merkezli Frore Systems, diz&uuml;st&uuml; bilgisayarlar i&ccedil;in geliştirdiği &uuml;&ccedil;&uuml;nc&uuml; nesil katı h&acirc;l soğutma mod&uuml;l&uuml; AirJet Mini G3&rsquo;&uuml; 30 Aralık 2026&rsquo;da tanıttı. D&ouml;nen fan kanatları kullanmadan 10 W&rsquo;a kadar ısı uzaklaştıran mod&uuml;l, 7 gram ağırlığında ve 2,75 mm kalınlığında. Frore Systems, mod&uuml;l&uuml;n kullanıldığı yeni ince diz&uuml;st&uuml; bilgisayar tasarımlarını 6-9 Ocak&rsquo;ta Las Vegas&rsquo;ta d&uuml;zenlenecek CES 2027&rsquo;de sergileyecek. AirJet Mini G3, ultrasonik membranlarla hava akışı sağlıyor Mod&uuml;l&uuml;n i&ccedil;indeki mikroskobik membranlar ultrasonik frekanslarda titreşerek serin havayı i&ccedil;eri &ccedil;ekiyor. Bu…",
+      "highlights": [],
+      "externalUrl": "https://www.technopat.net/2027/01/02/airjet-mini-g3-fansiz-sogutucu/",
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.donanimhaber.com/cin-asml-ye-alternatif-yeni-litografi-teknolojisi-gelistiriyor--214924",
       "headline": "Çin'den ASML'ye alternatif yeni litografi teknolojisi: 4 nm çip üretimi hedefleniyor",
       "source": "DonanımHaber",
@@ -62,6 +202,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.trthaber.com/haber/dunya/azerbaycan-bolgedeki-gerilimden-endise-duydugunu-ve-irana-insani-yardim-gondermeye-hazir-oldugunu-bildirdi-968990.html",
+      "headline": "Azerbaycan bölgedeki gerilimden endişe duyduğunu ve İran'a insani yardım göndermeye hazır olduğunu bildirdi",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1984000/azerbaycan-iran-1985829.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/azerbaycan-bolgedeki-gerilimden-endise-duydugunu-ve-irana-insani-yardim-gondermeye-hazir-oldugunu-bildirdi-968990.html"
+      },
+      "timeAgo": "18 dk önce",
+      "body": "Azerbaycan Dışişleri Bakanlığı, İran ve çevresinde askeri gerilimin yeniden tırmanmasından derin endişe duyduğunu belirterek ülkenin İran'da zarar gören sivil halka insani yardım sağlamaya hazır olduğunu bildirdi. 02/01/2027 14:59 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/azerbaycan-bolgedeki-gerilimden-endise-duydugunu-ve-irana-insani-yardim-gondermeye-hazir-oldugunu-bildirdi-968990.html",
+      "publishedAt": "2027-01-02T11:59:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.diken.com.tr/iran-97-kisi-sehit-389-kisi-yarali/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-97-kisi-sehit-389-kisi-yarali",
       "headline": "İran: 97 kişi şehit, 389 kişi yaralı",
       "source": "Diken",
@@ -79,6 +239,46 @@
       "publishedAt": "2027-01-02T11:58:37.000Z",
       "category": "Gündem",
       "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/gundem/turkiye-nin-tahran-buyukelciligi-nden-iran-daki-turk-vatandaslarina-yonelik-guvenlik-duyurusu-3939624",
+      "headline": "İran'daki Türk vatandaşlarına uyarı",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2027/01/02/ver1798891061/3939624/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/gundem/turkiye-nin-tahran-buyukelciligi-nden-iran-daki-turk-vatandaslarina-yonelik-guvenlik-duyurusu-3939624"
+      },
+      "timeAgo": "18 dk önce",
+      "body": "Haberler Gündem Güvenlik Türkiye'nin Tahran Büyükelçiliği'nden İran'daki Türk vatandaşlarına yönelik güvenlik duyurusu Türkiye'nin Tahran Büyükelçiliği'nden İran'daki Türk vatandaşlarına yönelik güvenlik duyurusu Türkiye'nin Tahran Büyükelçiliği, İran'daki Türk vatandaşlarını uyardı. Duyuruda, \"İran'da bulunan vatandaşlarımızın güvenli bölgelerde kalmaları, askeri alanlardan uzak durmaları ve gerekmedikçe dışarı çıkmaktan imtina etmeleri tavsiye edilmektedir\" denildi Anadolu Ajansı Giriş: 02 Ocak 2027 - 14:58 Güncelleme: 02 Ocak 2027 - 14:58 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın İran'daki Türk vatandaşlarına uyarı Türkiye 'nin Tahran Büyükelçiliği,…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/gundem/turkiye-nin-tahran-buyukelciligi-nden-iran-daki-turk-vatandaslarina-yonelik-guvenlik-duyurusu-3939624",
+      "publishedAt": "2027-01-02T11:58:19.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/dunya/gazzede-son-48-saatte-23-filistinli-hayatini-kaybetti-968987.html",
+      "headline": "Gazze'de son 48 saatte 23 Filistinli hayatını kaybetti",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514544.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/gazzede-son-48-saatte-23-filistinli-hayatini-kaybetti-968987.html"
+      },
+      "timeAgo": "19 dk önce",
+      "body": "Soykırımcı İsrail ordusunun ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda son 48 saatte 23 kişi yaşamını yitirdi, 40 kişi yaralandı. 02/01/2027 14:58 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/gazzede-son-48-saatte-23-filistinli-hayatini-kaybetti-968987.html",
+      "publishedAt": "2027-01-02T11:58:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
       "lang": "tr"
     },
     {
@@ -182,6 +382,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.trthaber.com/haber/gundem/tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-duyurusu-968989.html",
+      "headline": "Tahran Büyükelçiliğinden İrandaki Türk vatandaşlarına güvenlik duyurusu",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1476000/turk-bayragi-1476097.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/gundem/tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-duyurusu-968989.html"
+      },
+      "timeAgo": "23 dk önce",
+      "body": "Türkiye'nin Tahran Büyükelçiliği, İran'da bulunan Türk vatandaşlarının güvenli bölgelerde kalmaları, askeri alanlardan uzak durmaları ve gerekmedikçe dışarı çıkmaktan kaçınmaları tavsiyesinde bulundu. 02/01/2027 14:54 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/gundem/tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-duyurusu-968989.html",
+      "publishedAt": "2027-01-02T11:54:00.000Z",
+      "category": "Gündem",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.trthaber.com/haber/dunya/israil-ordusu-iranin-natanz-nukleer-tesisine-genis-capli-saldirilar-duzenledigini-duyurdu-968985.html",
       "headline": "İsrail ordusu, İran'ın Natanz Nükleer Tesisine geniş çaplı saldırılar düzenlediğini duyurdu",
       "source": "TRT Haber",
@@ -237,6 +457,26 @@
       "highlights": [],
       "externalUrl": "https://www.trthaber.com/haber/dunya/italya-basbakani-meloni-iran-ve-kubayi-gorusmek-icin-ab-toplantisi-istedi-968984.html",
       "publishedAt": "2027-01-02T11:53:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/dunya/israil-gazzedeki-cocuklara-yasam-hakki-tanimiyor-968986.html",
+      "headline": "İsrail Gazze'deki çocuklara yaşam hakkı tanımıyor",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-2514543.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/israil-gazzedeki-cocuklara-yasam-hakki-tanimiyor-968986.html"
+      },
+      "timeAgo": "25 dk önce",
+      "body": "Dünya yeni yılı umutlarla karşılarken Katil İsrail'in Gazze Şeridi'nde düzenlediği saldırılar, 3 Filistinli çocuğu hayattan kopardı, ailelerini yasa boğdu. 02/01/2027 14:52 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/israil-gazzedeki-cocuklara-yasam-hakki-tanimiyor-968986.html",
+      "publishedAt": "2027-01-02T11:52:00.000Z",
       "category": "Dünya",
       "isBreaking": true,
       "lang": "tr"
@@ -614,6 +854,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.ntvspor.net/futbol/fenerbahcede-trabzonspor-maci-hazirliklari-suruyor-435781",
+      "headline": "Fenerbahçe'de Trabzonspor maçı hazırlıkları sürüyor",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/mason-greenwood-655687.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/fenerbahcede-trabzonspor-maci-hazirliklari-suruyor-435781"
+      },
+      "timeAgo": "41 dk önce",
+      "body": "Resmi 02.01.2027 15:05 Son Güncelleme: 02.01.2027 15:12 Fenerbahçe, Turkcell Süper Kupa'da Trabzonspor'la oynayacağı maçın hazırlıklarına bugün yaptığı ilk antrenmanla devam etti. Turkcell Süper Kupa'da Trabzonspor'la karşılaşacak Fenerbahçe'de hazırlıklar sürüyor Sarı-lacivertli kulübün açıklamasına göre, lige verilen arada hazırlıklarına Antalya'da devam eden Fenerbahçe, günün ilk antrenmanını sabah saatlerinde gerçekleştirdi. Teknik direktör Emre Belözoğlu yönetiminde kamp yapılan otelin sahasında gerçekleştirilen idman; koşu, ısınma ve koordinasyon hareketleriyle başladı. Pas çalışmalarıyla devam eden antrenman, taktiksel ve bireysel uygulamalarla sona erdi. Öte yandan antrenmanı ziyaret eden Antalya Fenerbahçeliler Derneği,…",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/fenerbahcede-trabzonspor-maci-hazirliklari-suruyor-435781",
+      "publishedAt": "2027-01-02T11:35:38.000Z",
+      "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.ntvspor.net/futbol/galeri-italyadan-istediler-muglaspor-kapti-1-ligde-olay-transfer-435779",
       "headline": "İtalya'dan istediler, Muğlaspor kaptı! 1. Lig'de olay transfer",
       "source": "NTV Spor",
@@ -630,6 +890,26 @@
       "externalUrl": "https://www.ntvspor.net/futbol/galeri-italyadan-istediler-muglaspor-kapti-1-ligde-olay-transfer-435779",
       "publishedAt": "2027-01-02T11:35:38.000Z",
       "category": "Spor",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/gundem/turkiyeden-irandaki-vatandaslara-guvenlik-uyarisi-askeri-alanlardan-uzak-durun-43435251",
+      "headline": "Türkiye'den İran'daki vatandaşlara güvenlik uyarısı: Askeri alanlardan uzak durun",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b38e1171b607ce7384f0ff5.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/gundem/turkiyeden-irandaki-vatandaslara-guvenlik-uyarisi-askeri-alanlardan-uzak-durun-43435251"
+      },
+      "timeAgo": "43 dk önce",
+      "body": "Türkiye'nin Tahran Büyükelçiliği, sosyal medya hesaplarından İran'daki Türk vatandaşlarına yönelik güvenlik duyurusu paylaştı. Duyuruda, İran'da bulunan vatandaşlarımızın güvenli bölgelerde kalmaları, askeri alanlardan uzak durmaları ve gerekmedikçe dışarı çıkmaktan imtina etmeleri tavsiye edilmektedir. ifadesi kullanıldı. İran hava sahasının kapandığı bilgisinin alındığı kaydedilen duyuruda, Değişiklik olduğu takdirde duyurulacaktır. Türkiye-İran kara sınır kapıları (Esendere, Kapıköy, Gürbulak) açık olup, vatandaşlarımızın kara yoluyla ülkemize intikal etmeleri mümkündür. değerlendirmesine yer verildi. Duyuruda, gelişmelere dair olabilecek duyuruların, Dışişleri Bakanlığı ile Türkiye'nin İran'daki temsilciliklerinin resmi web…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/gundem/turkiyeden-irandaki-vatandaslara-guvenlik-uyarisi-askeri-alanlardan-uzak-durun-43435251",
+      "publishedAt": "2027-01-02T11:34:00.000Z",
+      "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -1176,6 +1456,26 @@
       "publishedAt": "2027-01-02T11:12:23.000Z",
       "category": "Spor",
       "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/dunya/irakta-42-kisi-hayatini-kaybetti-165-kisi-yaralandi-968970.html",
+      "headline": "Irak'ta 42 kişi hayatını kaybetti, 165 kişi yaralandı",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2374000/fuze-saldirisi-irak-aa-2375655.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/irakta-42-kisi-hayatini-kaybetti-165-kisi-yaralandi-968970.html"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "Irak'ta 10 vilayette 25 noktayı hedef alan saldırılarda 42 kişi hayatını kaybetti, 165 kişi yaralandı 02/01/2027 14:12 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/irakta-42-kisi-hayatini-kaybetti-165-kisi-yaralandi-968970.html",
+      "publishedAt": "2027-01-02T11:12:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
       "lang": "tr"
     },
     {
@@ -102268,306 +102568,6 @@
       "publishedAt": "2026-12-29T13:26:32.000Z",
       "category": "Ekonomi",
       "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/magazin/foto/michael-jackson-in-96-yasindaki-annesi-katherine-jackson-son-haliyle-goruntulendi-3938692",
-      "headline": "Annesi son haliyle görüntülendi",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798549656/3938692/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/magazin/foto/michael-jackson-in-96-yasindaki-annesi-katherine-jackson-son-haliyle-goruntulendi-3938692"
-      },
-      "timeAgo": "46 dk önce",
-      "body": "Haberler Dünyadan Michael Jackson'ın 96 yaşındaki annesi Katherine Jackson son haliyle görüntülendi Michael Jackson'ın 96 yaşındaki annesi Katherine Jackson son haliyle görüntülendi Michael Jackson'ın gözlerden uzak bir hayat yaşayan 96 yaşındaki annesi Katherine Jackson, oğullarından Jackie ve torunlarıyla bir arada görüntülendi Habertürk Giriş: 29 Aralık 2026 - 16:03 Güncelleme: 29 Aralık 2026 - 16:25 facebook twitter-x nsosyal linkedin whatsapp mail copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Şurada Paylaş! Michael Jackson'ın annesi Katherine Jackson, oğlu Jackie ve ikiz torunlarıyla birlikte Noel'i kutladıkları anı gösteren bir ev videosunda görüldü. Sosyal medyada paylaşılan görüntülerde, 96 yaşındaki anne…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/magazin/foto/michael-jackson-in-96-yasindaki-annesi-katherine-jackson-son-haliyle-goruntulendi-3938692",
-      "publishedAt": "2026-12-29T13:25:06.000Z",
-      "category": "Kültür & Sanat",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.dw.com/tr/danıştay-dan-şahap-kavcıoğlu-kararı/a-80314148?maca=tur-rss-tur-all-1495-xml-mrss",
-      "headline": "Danıştay'dan Şahap Kavcıoğlu kararı",
-      "source": "DW Türkçe",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
-      "imageUrl": "https://images.unsplash.com/photo-1579525612525-053cd3e8cbd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4NDc5OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Nick Fewings",
-        "photographerUrl": "https://unsplash.com/@jannerboy62",
-        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-v3F5gFBRwCA"
-      },
-      "timeAgo": "48 dk önce",
-      "body": "https://p.dw.com/p/5QzNU Google'da DW'yi tercih edin Hazine ve Maliye Bakanı Mehmet Şimşek, eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma başlatılmasına izin vermişti. Fotoğraf: DHA Reklam İstanbul Cumhuriyet Başsavcılığı, fon soruşturması kapsamında hakkında iddialar olan eski Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) Başkanı Şahap Kavcıoğlu ile eski BDDK Başkan Yardımcısı Murat Yönaç, BDDK Başkan Yardımcısı Muhammet Erişen, BDDK Daire Başkanı Mustafa Alper Taş ve BDDK Uygulama III. Daire Başkanı Bilal Soysal hakkında Hazine ve Maliye Bakanlığından soruşturma izni talep etti. 18 Kasım 2026 tarihli savcılık yazısında Kavcıoğlu'na, Katılımevim'in Pusula'dan Tera Grubu'na devri sürecinde Tera'ya ilave kredi sağlanması amacıyla…",
-      "highlights": [],
-      "externalUrl": "https://www.dw.com/tr/danıştay-dan-şahap-kavcıoğlu-kararı/a-80314148?maca=tur-rss-tur-all-1495-xml-mrss",
-      "publishedAt": "2026-12-29T13:24:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/gundem/vanda-yaralar-sariliyor-616-konteyner-kuruldu-968305.html",
-      "headline": "Vanda yaralar sarılıyor: 616 konteyner kuruldu",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-deprem-aa-2513739.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/gundem/vanda-yaralar-sariliyor-616-konteyner-kuruldu-968305.html"
-      },
-      "timeAgo": "48 dk önce",
-      "body": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından iyileştirme çalışmaları kapsamında bölgeye sevk edilen 1200 yaşam konteynerinden 616'sının kurulumu tamamlandı. 29/12/2026 16:24 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/gundem/vanda-yaralar-sariliyor-616-konteyner-kuruldu-968305.html",
-      "publishedAt": "2026-12-29T13:24:00.000Z",
-      "category": "Gündem",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/kimlik-ve-ehliyetinde-bu-tarih-yazanlar-dikkat-665-bin-kisi-icin-sure-doluyor-7833419",
-      "headline": "Bakanlıktan 8 milyon 665 bin kişi için çağrı! Kimlik ve ehliyetinde bu tarih yazanlar dikkat",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b33aebd6258ff0818daa660.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/gundem/kimlik-ve-ehliyetinde-bu-tarih-yazanlar-dikkat-665-bin-kisi-icin-sure-doluyor-7833419"
-      },
-      "timeAgo": "47 dk önce",
-      "body": "Kimlik kartının geçerlilik süresi yeni yılla birlikte dolacak 312 bin 487 kişinin 214 bin 398'i kartını değiştirdi. Kartını henüz yenilemeyenlerin sayısı 98 bin 89 oldu. Son geçerlilik tarihi 2026 olan sürücü belgesine sahip 2 milyon 561 bin 145 kişiden 1 milyon 993 bin 532'si ehliyetini yeniledi. 567 bin 613 kişi ise sürücü belgesini henüz yenilemedi. Geçerlilik süresi dolmuş ehliyetle araç kullananlara cezai işlem uygulanıyor. Kimlik kartlarının ön yüzünde yer alan son geçerlilik tarihi geçtiğinde kartın çipi okutularak yapılan doğrulama işlemi tamamlanamıyor. 2027'DE 8,6 MİLYONU AŞKIN KİMLİK KARTININ SÜRESİ DOLACAK İçişleri Bakanı Mustafa Çiftçi, dün yaptığı açıklamada, 2016'da verilmeye başlanan yeni nesil kimlik kartlarının 10 yıl…",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/kimlik-ve-ehliyetinde-bu-tarih-yazanlar-dikkat-665-bin-kisi-icin-sure-doluyor-7833419",
-      "publishedAt": "2026-12-29T13:23:46.000Z",
-      "category": "Gündem",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745",
-      "headline": "İletişim Başkanı Duran: Türkiye, Suriye'nin egemenliğini ve toprak bütünlüğünü kararlılıkla desteklemeye devam edecek",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_346b8725127726f1adb36018afeee8ed.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745"
-      },
-      "timeAgo": "49 dk önce",
-      "body": "İletişim Başkanı Duran \"Türkiye'nin, Suriye'nin egemenliğini ve toprak bütünlüğünü kararlılıkla desteklemeye ve Suriye halkının kendi geleceğini özgürce tayin etme iradesine sahip çıkmasına destek vermeye devam edeceğini ifade etmek isterim\" dedi.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745",
-      "publishedAt": "2026-12-29T13:23:46.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-dijital-saglik-altyapisi-verilerini-paylasti/4174742",
-      "headline": "Bakan Memişoğlu, dijital sağlık altyapısı verilerini paylaştı",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_22097da2c7775dd7a12e8a96c3cba0ce.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-dijital-saglik-altyapisi-verilerini-paylasti/4174742"
-      },
-      "timeAgo": "50 dk önce",
-      "body": "Sağlık Bakanı Kemal Memişoğlu, Merkezi Hekim Randevu Sistemi (MHRS) üzerinden 458 milyon randevu alındığını bildirdi.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-dijital-saglik-altyapisi-verilerini-paylasti/4174742",
-      "publishedAt": "2026-12-29T13:22:33.000Z",
-      "category": "Sağlık",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/kira-artis-orani-ne-zaman-aciklanacak-tefe-tufe-tuik-ocak-2027-kira-artis-zammi-nasil-hesaplanir-3938700",
-      "headline": "Kira artış oranı ne zaman açıklanacak?",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798547678/3938700/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/kira-artis-orani-ne-zaman-aciklanacak-tefe-tufe-tuik-ocak-2027-kira-artis-zammi-nasil-hesaplanir-3938700"
-      },
-      "timeAgo": "49 dk önce",
-      "body": "Haberler Bilgi KİRA ARTIŞ ORANI NE ZAMAN AÇIKLANACAK VE HANGİ GÜN? TEFE TÜFE TÜİK Ocak 2027 kira artış zammı nasıl hesaplanır? KİRA ARTIŞ ORANI NE ZAMAN AÇIKLANACAK VE HANGİ GÜN? TEFE TÜFE TÜİK Ocak 2027 kira artış zammı nasıl hesaplanır? Milyonlarca ev sahibi ve kiracı kira artış oranı için geri sayıma geçti. Enflasyon verilerinin duyurulmasıyla birlikte ocak ayında konut ve çatılı iş yerlerine uygulanabilecek yasal kira artış üst sınırı belli olacak. Her ay TÜİK tarafından açıklanan enflasyon rakamları, kira artış oranının belirlenmesinde önemli rol oynuyor. Peki kira artış oranı ne zaman açıklanacak? TEFE TÜFE TÜİK Ocak 2027 kira artış zammı nasıl hesaplanır? Habertürk Giriş: 29 Aralık 2026 - 15:35 Güncelleme: 29 Aralık 2026 - 16:22…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/kira-artis-orani-ne-zaman-aciklanacak-tefe-tufe-tuik-ocak-2027-kira-artis-zammi-nasil-hesaplanir-3938700",
-      "publishedAt": "2026-12-29T13:22:20.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.donanimhaber.com/ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi--214792",
-      "headline": "PS4 için Discord sesli sohbet ve 120Hz modu yayınlandı",
-      "source": "DonanımHaber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=donanimhaber.com",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214792/1200x675ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "DonanımHaber",
-        "sourceUrl": "https://www.donanimhaber.com/ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi--214792"
-      },
-      "timeAgo": "49 dk önce",
-      "body": "Yapay Zeka Özeti: Oynat 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat PlayStation 4 için geliştirilen yeni modlar konsola önemli özellikler kazandırdı. Jailbreak yapılmış cihazlar için yayınlanan eklenti, 120Hz ekran çıkışı ve yapay zeka destekli kare oluşturma sunuyor. Yapılan testlerde Red Dead Redemption 2 oyunu 110 FPS hıza ulaşmayı başardı. Ayrıca konsola arka planda çalışan sesli Discord sohbet desteği de eklendi. Sony onaylı olmayan bu yenilikler yalnızca kırılmış konsollarda kullanılabiliyor. Bu habere ait diğer ses dosyaları: Haberi Seslendir 00:00 15 00:00 / 00:00 15 1x Otomatik Oynat Podcast Formatında Dinle 00:00 15 00:00 / 00:00 15 1x Seslendirme ve özetler yapay zeka ile oluşturulmuştur. a').click(); event.preventDefault();\">…",
-      "highlights": [],
-      "externalUrl": "https://www.donanimhaber.com/ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi--214792",
-      "publishedAt": "2026-12-29T13:21:58.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.hurriyet.com.tr/kelebek/televizyon/dort-ay-once-evlendigi-karisi-ricaci-oldu-sekiz-gol-daha-atip-emekli-ol-daha-cok-yanimda-kal-43430281",
-      "headline": "Dört ay önce evlendiği karısı ricacı oldu: 'Sekiz gol daha atıp emekli ol... Daha çok yanımda kal'",
-      "source": "Hürriyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
-      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b335e9c9a08a601f67d7850.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Hürriyet",
-        "sourceUrl": "https://www.hurriyet.com.tr/kelebek/televizyon/dort-ay-once-evlendigi-karisi-ricaci-oldu-sekiz-gol-daha-atip-emekli-ol-daha-cok-yanimda-kal-43430281"
-      },
-      "timeAgo": "49 dk önce",
-      "body": "Dokuz yıl birlikte olduğu Georgina Rodriguez ile geçtiğimiz ağustos ayında gözlerden uzak bir şekilde evlenen Ronaldo, birçok kişinin hayallerindeki hayatı yaşıyor işin aslını söylemek gerekirse. KARISI ARTIK EMEKLİ OLMASINI İSTİYOR41 yaşına gelmesine rağmen mesleğini başarıyla sürdürüp servetine servet katıyor. Diğer yandan gerçekten ruh eşi olan 32 yaşındaki Georgina Rodriguez ve beş çocuğunun kendisini beklediği sıcak yuvasına koşuyor işi bittiğinde. Portekizli Ronaldo, önceki gün Dubai'de düzenlenen bir törende Globe Soccer Awards 2026'daydı. Ödül törenine damgasını vuran Cristiano Ronaldo, gecede The Greatest Ödülü'nü aldı. Törene, karısı Rodriguez ile birlikte katılan Ronaldo, ödülünü aldıktan sonra ilginç bir konuşma yaptı. Yıldız…",
-      "highlights": [],
-      "externalUrl": "https://www.hurriyet.com.tr/kelebek/televizyon/dort-ay-once-evlendigi-karisi-ricaci-oldu-sekiz-gol-daha-atip-emekli-ol-daha-cok-yanimda-kal-43430281",
-      "publishedAt": "2026-12-29T13:21:29.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/toki-istanbul-kiralik-konut-kura-tarihi-belli-oldu-mu-1-071-sosyal-konut-icin-hak-sahipligi-kurasi-ne-zaman-cekilecek-3938688",
-      "headline": "TOKİ İstanbul kiralık konut kura tarihi belli oldu mu?",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798545473/3938688/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/toki-istanbul-kiralik-konut-kura-tarihi-belli-oldu-mu-1-071-sosyal-konut-icin-hak-sahipligi-kurasi-ne-zaman-cekilecek-3938688"
-      },
-      "timeAgo": "50 dk önce",
-      "body": "Haberler Bilgi TOKİ 1.071 sosyal konut için hak sahipliği kurası ne zaman çekilecek? TOKİ İstanbul kiralık konut kura tarihi belli oldu mu? TOKİ 1.071 sosyal konut için hak sahipliği kurası ne zaman çekilecek? TOKİ İstanbul kiralık konut kura tarihi belli oldu mu? TOKİ İstanbul kiralık sosyal konut projesinde 1.071 konut için başvuru sürecinin tamamlanmasının ardından kura tarihi araştırılmaya başladı. Üç yıl süreyle kiraya verilecek konutlarda hak sahiplerinin belirlenmesi, anahtar teslimi ve kura sonuçlarının açıklanacağı tarihe ilişkin son gelişmeler neler? İşte TOKİ kiralık konut projesinde merak edilenler... Habertürk Giriş: 29 Aralık 2026 - 14:59 Güncelleme: 29 Aralık 2026 - 16:21 facebook twitter-x nsosyal linkedin whatsapp mail…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/toki-istanbul-kiralik-konut-kura-tarihi-belli-oldu-mu-1-071-sosyal-konut-icin-hak-sahipligi-kurasi-ne-zaman-cekilecek-3938688",
-      "publishedAt": "2026-12-29T13:21:01.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/yillara-gore-milli-piyango-buyuk-ikramiyesi-hangi-illere-cikti-2022-2026-yilbasi-cekilisinde-buyuk-ikramiye-kazanan-numaralar-netlesti-3938621",
-      "headline": "Yılbaşı çekilişinde büyük ikramiye kazanan numaralar belli oldu",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798534080/3938621/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/yillara-gore-milli-piyango-buyuk-ikramiyesi-hangi-illere-cikti-2022-2026-yilbasi-cekilisinde-buyuk-ikramiye-kazanan-numaralar-netlesti-3938621"
-      },
-      "timeAgo": "50 dk önce",
-      "body": "Haberler Bilgi 2022-2026 yılbaşı çekilişinde büyük ikramiye kazanan numaralar belli oldu! Yıllara göre milli piyango büyük ikramiyesi hangi illere çıktı? 2022-2026 yılbaşı çekilişinde büyük ikramiye kazanan numaralar belli oldu! Yıllara göre milli piyango büyük ikramiyesi hangi illere çıktı? Milli Piyango yılbaşı özel çekilişlerinde büyük ikramiyeyi kazandıran numaralar ve şanslı biletlerin satıldığı iller, yeni çekiliş öncesinde yeniden gündeme geliyor. Geçmiş yılların sonuçlarında İstanbul öne çıkarken, bazı yıllarda büyük ikramiye farklı şehirlerden alınan birden fazla bilete, bazı yıllarda ise internet üzerinden satılan biletlere isabet etti. Peki, son 5 yılda Milli Piyango büyük ikramiyesi hangi illere çıktı, kazandıran numaralar…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/yillara-gore-milli-piyango-buyuk-ikramiyesi-hangi-illere-cikti-2022-2026-yilbasi-cekilisinde-buyuk-ikramiye-kazanan-numaralar-netlesti-3938621",
-      "publishedAt": "2026-12-29T13:20:44.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://hthayat.haberturk.com/emma-watson-oxford-universitesinden-yuksek-lisans-diplomasi-aldi-1088599",
-      "headline": "Emma Watson'dan Oxford diploması ve yeni rota",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798550209/3938712/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://hthayat.haberturk.com/emma-watson-oxford-universitesinden-yuksek-lisans-diplomasi-aldi-1088599"
-      },
-      "timeAgo": "52 dk önce",
-      "body": "Giriş: 29 Aralık 2026, Salı 15:45 Güncelleme: 29 Aralık 2026, Salı 16:21 Oyuncu Emma Watson, Oxford Üniversitesi’ndeki Yaratıcı Yazarlık yüksek lisans programını resmen tamamladığını duyurdu. Instagram hesabında “Eve dönmek, bu yüksek lisans programını okumak ve sadece bir öğrenci olmak benim için bir hayaldi.” notunu düşen Watson, The Shift platformu için gazeteci Sophia Li’ye bir sonraki kariyer adımını açıkladı. Şiir severler için de Substack hesabı açtığını duyuran ve “Orada kelimelerim için küçük bir yuva kuruyorum!” diye ifade eden Harry Potter yıldızı, paylaşımında Şair Mary Oliver’ın şu dizelerine yer verdi. “Dikkat kesil. Hayret et. Bunları anlat.” — Mary Oliver REKLAM Emma Watson Oxford yüksek lisans programı tamamladı Harry…",
-      "highlights": [],
-      "externalUrl": "https://hthayat.haberturk.com/emma-watson-oxford-universitesinden-yuksek-lisans-diplomasi-aldi-1088599",
-      "publishedAt": "2026-12-29T13:18:39.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret",
-      "headline": "Şahap Kavcıoğlu ve BDDK yöneticileri soruşturma iznine itiraz etmişti: Danıştay'dan ret",
-      "source": "Diken",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1676588160170-778542c7072b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8Z2xvYmFsJTIwZWNvbm9teSUyMG1hcmtldHxlbnwxfDB8fHwxNzk4NTUzNDUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Gabriel Vasiliu",
-        "photographerUrl": "https://unsplash.com/@gabimedia",
-        "unsplashUrl": "https://unsplash.com/photos/a-blue-and-orange-globe-with-a-pink-background-Ggzvx3gZGDk"
-      },
-      "timeAgo": "53 dk önce",
-      "body": "Şahap Kavcıoğlu ve BDDK yöneticileri soruşturma iznine itiraz etmişti: Danıştay'dan ret 29/12/2026 16:17 Okuma süresi: 2 dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır Danıştay, eski Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) başkanı Şahap Kavcıoğlu ve dört kurumun yöneticisinin soruşturma izni itirazlarını reddetti. Şahap Kavcıoğlu. Fotoğraf: AA Merkez Banaksı (MB) başkanlığından alınarak Haziran 2023’te BDDK’nın başına getirilen Kavcıoğlu fon soruşturması sürerken 11 Kasım’da Cumhurbaşkanı Tayyip Erdoğan’dan ‘affını istemiş ‘, gerekçesini ‘kurumu daha fazla yıpratmamak’ diye açıklamıştı. Kavcıoğlu’nun istifası Adalet Bakanı Akın Gürlek’in fon soruşturmasında ‘kapsamlı suç yapısı’ saptandığını…",
-      "highlights": [],
-      "externalUrl": "https://www.diken.com.tr/sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sahap-kavcioglu-ve-bddk-yoneticileri-sorusturma-iznine-itiraz-etmisti-danistaydan-ret",
-      "publishedAt": "2026-12-29T13:17:53.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-katarli-mevkidasiyla-gorustu-968304.html",
-      "headline": "İçişleri Bakanı Çiftçi, Katarlı mevkidaşıyla görüştü",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ciftci-katarli-mevkidasi-trt-2513738.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-katarli-mevkidasiyla-gorustu-968304.html"
-      },
-      "timeAgo": "55 dk önce",
-      "body": "İçişleri Bakanı Mustafa Çiftçi, Katar İçişleri Bakanı ve İç Güvenlik Kuvvetleri Komutanı Şeyh Halife bin Hamed Al Sani ve beraberindeki heyetle Bakanlıkta bir araya geldi. 29/12/2026 16:17 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-katarli-mevkidasiyla-gorustu-968304.html",
-      "publishedAt": "2026-12-29T13:17:00.000Z",
-      "category": "Gündem",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html",
-      "headline": "İsrail'de İran adına casusluk yaptığı öne sürülen kişiye 5,5 yıl hapis cezası verildi",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2164000/israil-casusluk-operasyonu-dha-2164368.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html"
-      },
-      "timeAgo": "55 dk önce",
-      "body": "İsrail'de bir mahkemenin, İran adına casusluk yaptığı öne sürülen İsrail vatandaşı Daniel Chitov'u 5,5 yıl hapis cezasına çarptırdığı bildirildi. 29/12/2026 16:17 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html",
-      "publishedAt": "2026-12-29T13:17:00.000Z",
-      "category": "Dünya",
-      "isBreaking": true,
       "lang": "tr"
     }
   ],
