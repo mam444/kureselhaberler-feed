@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:05:50.028Z",
+  "generatedAt": "2027-01-02T07:09:49.510Z",
   "articles": [
     {
       "id": "https://www.diken.com.tr/jale-ozgenturk-kadikoy-ve-dolapderenin-tezgahlarinda-ekonominin-resmi-tablolarina-sigmayan-bir-turkiye-var/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=jale-ozgenturk-kadikoy-ve-dolapderenin-tezgahlarinda-ekonominin-resmi-tablolarina-sigmayan-bir-turkiye-var",
@@ -79,6 +79,46 @@
       "publishedAt": "2027-01-02T07:00:30.000Z",
       "category": "Dünya",
       "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://medyascope.tv/2027/01/02/sofya-alagas-medyascopea-konustu-erdogani-erdogan-yapan-siirttir-video/",
+      "headline": "Sofya Alağaş Medyascope’a konuştu: “Erdoğan’ı Erdoğan yapan Siirt’tir”",
+      "source": "Medyascope",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
+      "imageUrl": "https://images.unsplash.com/photo-1531168301421-0f2e507f2d2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8SXN0YW5idWwlMjBUdXJrZXklMjBza3lsaW5lfGVufDF8MHx8fDE3OTg4MDMzMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Meriç Dağlı",
+        "photographerUrl": "https://unsplash.com/@meric",
+        "unsplashUrl": "https://unsplash.com/photos/a-seagull-sitting-on-top-of-a-rock-overlooking-a-city-QftSqhkLWrw"
+      },
+      "timeAgo": "10 dk önce",
+      "body": "Sofya Alağaş, Siirt Belediyesi’ne dönüşünü, çözüm sürecinden beklentileri ve muhalefet partileri arasındaki dayanışmayı değerlendirdi. Sofya Alağaş Medyascope’a konuştu: “Erdoğan’ı Erdoğan yapan Siirt’tir” Medyascope",
+      "highlights": [],
+      "externalUrl": "https://medyascope.tv/2027/01/02/sofya-alagas-medyascopea-konustu-erdogani-erdogan-yapan-siirttir-video/",
+      "publishedAt": "2027-01-02T07:00:00.000Z",
+      "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://medyascope.tv/2027/01/02/siyasi-mahpus-kurt-kadinlar-anlatiyor-1-sadiye-manap-ile-soylesi/",
+      "headline": "Siyasi mahpus Kürt kadınlar anlatıyor (1) – Şadiye Manap: “Cezaevinde dört kuşak birlikte yaşıyorduk”",
+      "source": "Medyascope",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=medyascope.tv",
+      "imageUrl": "https://images.unsplash.com/photo-1538449327350-43b4fcfd35ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8bmV3cyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk4ODczNTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Joao Cruz",
+        "photographerUrl": "https://unsplash.com/@jcruzweb",
+        "unsplashUrl": "https://unsplash.com/photos/shallow-focus-photo-of-black-corded-microphone-IkEpl3JkVqU"
+      },
+      "timeAgo": "10 dk önce",
+      "body": "Şadiye Manap, Cevat Düşün’e cezaevi sürecini, işkence iddialarını, tahliye günü gözaltına alınmasını ve kadın mahpusların yaşamını anlattı. Siyasi mahpus Kürt kadınlar anlatıyor (1) – Şadiye Manap: “Cezaevinde dört kuşak birlikte yaşıyorduk” Medyascope",
+      "highlights": [],
+      "externalUrl": "https://medyascope.tv/2027/01/02/siyasi-mahpus-kurt-kadinlar-anlatiyor-1-sadiye-manap-ile-soylesi/",
+      "publishedAt": "2027-01-02T07:00:00.000Z",
+      "category": "Gündem",
+      "isBreaking": false,
       "lang": "tr"
     },
     {
@@ -624,7 +664,8 @@
       "publishedAt": "2027-01-02T06:45:25.000Z",
       "category": "Sağlık",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2027-01-02T07:06:14.854Z"
     },
     {
       "id": "https://medyascope.tv/2027/01/02/analiz-trump-iceride-guc-kaybederken-disarida-savasi-buyutuyor/",
@@ -700,7 +741,8 @@
       "publishedAt": "2027-01-02T06:40:58.000Z",
       "category": "Teknoloji",
       "isBreaking": false,
-      "lang": "tr"
+      "lang": "tr",
+      "imageSearchAttemptedAt": "2027-01-02T07:06:14.854Z"
     },
     {
       "id": "https://www.diken.com.tr/koray-durkal-futbol-10a-10-oynanmali-onerisi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=koray-durkal-futbol-10a-10-oynanmali-onerisi",
@@ -15911,7 +15953,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/ersin-celikten-galata-koprusunde-dikkat-ceken-mesaj-gazze-rahata-erene-kadar-bu-nobet-surecek-4887732"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T17:34:24.453Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "9 dk önce",
       "body": "Yeni Şafak İnternet Genel Yayın Yönetmeni Ersin Çelik, Galata Köprüsü’nde TVNET yayınına katılarak Filistin’e destek amacıyla düzenlenen buluşmaları değerlendirdi. Gazze için meydanlarda bir araya gelmenin yalnızca yıllık bir etkinlik olmadığını vurgulayan Çelik, bu buluşmaları bir nöbet olarak nitelendirdi.Çelik, “Yıl saymak falan değil. Nöbet tutulur, sayılmaz. Gazze ne zaman rahata erer o zaman herhalde bu buluşma bitecek. Öyle gözüküyor. Ve oraya doğru gidiyoruz” ifadelerini kullandı. Bu buluşmaların insanlık adına bir sorumluluk olduğunu belirten Çelik, “Buraya kimse kendini tatmin etmek için gelmiyor. Bu insani bir vazife. Buranın ve Gazze'nin bütün insanlığa, burada olan herkese yüklediği görevler var, misyonlar var. Burası bir…",
       "highlights": [],
@@ -16232,7 +16274,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/manisada-universiteli-genclerden-camide-ornek-davranis-4887726"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T17:24:23.273Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "12 dk önce",
       "body": "Manisa’nın Köprübaşı ilçesinde üniversite öğrencileri, gönüllülük çalışması kapsamında Özcan Uysal Camisi’nin temizliğini gerçekleştirdi. KYK yurdunda kalan gençler, camide kapsamlı temizlik yaparak toplumsal dayanışmaya katkı sağladı.Köprübaşı Gençlik ve Spor Müdürlüğü bünyesinde yürütülen çalışma, gençlik çalışanı Can Çekerek ile üniversite öğrencilerinin katılımıyla gerçekleştirildi. Harita ve Kadastro, İşletme Yönetimi ile Mahkeme ve Büro Hizmetleri bölümlerinde eğitim gören öğrenciler caminin temizliği için birlikte çalıştı.Köprübaşı Gençlik ve Spor Müdürü Ahmet Yıldırım, gençlerin sosyal, kültürel ve sportif gelişimlerinin yanı sıra toplumsal sorumluluk bilinci kazanmalarına yönelik faaliyetler yürüttüklerini söyledi. Gönüllülük ve…",
       "highlights": [],
@@ -17895,7 +17937,7 @@
         "photographerUrl": "https://unsplash.com/@geerald",
         "unsplashUrl": "https://unsplash.com/photos/a-crowd-of-people-outside-4jLlxutHFvg"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T16:44:27.695Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "38 dk önce",
       "body": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
       "highlights": [],
@@ -20045,7 +20087,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/galata-koprusunde-yuz-binler-gazze-icin-ellerini-semaya-acti-4887702"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T14:54:29.733Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "6 dk önce",
       "body": "İstanbul’da gerçekleştirilen Büyük Filistin Yürüyüşü kapsamında yüz binlerce kişi, Gazze’de yaşanan duruma dikkat çekmek ve Filistin halkına destek olmak amacıyla Galata Köprüsü'nde bir araya geldi. Yoğun katılımın olduğu etkinlikte, vatandaşlar Filistin ile dayanışma duygularını ifade etmek üzere buluştu.\n\nDüzenlenen etkinlik çerçevesinde, önceki Diyanet İşleri Başkanı Prof. Dr. Ali Erbaş kalabalığa toplu dua ettirdi. Katılımcılar, Erbaş'ın yaptığı dualara ellerini semaya açarak eşlik etti ve ortak bir dayanışma manzarası oluşturdu.\n\nProf. Dr. Ali Erbaş, gerçekleştirdiği duada Gazze’de yıkılan evlerden yükselen feryatlara, enkaz altında kalan çocuklara ve evlatlarını kaybeden ailelerin yaşadığı derin acılara vurgu yaptı. Bölgedeki trajedinin boyutlarına dikkat çeken ifadeler kullandı.\n\nErbaş, duası sırasında Gazze’de babasız kalan çocuklar için Allah’tan yardım niyaz etti. Ayrıca yaralıların şifa bulması, aç kalan insanların rızka kavuşması ve yerlerinden edilen Filistinlilerin kendi yurtlarına güvenle dönebilmesi temennisinde bulundu.\n\nKonuşmasının devamında Erbaş, Gazze’de evlerin yeniden inşa edildiği, ezanların yeniden huzur içinde okunduğu ve çocukların neşeyle güleceği günlerin yakın zamanda görülmesi için dileklerini iletti.\n\nDuada ayrıca zulmün bir an önce sona ermesi, Filistin’in özgürlüğüne kavuşması ve Kudüs’ün huzura ermesi için dualar edildi; bölgedeki barış ve adalet vurgusu yinelendi.\n\nProf. Dr. Ali Erbaş, Müslümanların birlik ve beraberliği için de temennilerde bulunarak, katılımcıların her daim mazlumların yanında duran kullardan olması için Allah’a yakarışta bulundu.\n\nErbaş duasını, “Gazze’yi yalnız bırakma Allah’ım. Filistin’i sahipsiz bırakma Allah’ım. Kudüs’ü mahzun bırakma Allah’ım. Mazlumları zalimlerin insafına bırakma ya Rabbi” sözleriyle tamamladı.\n\nGerçekleştirilen duanın ve toplanmanın ardından meydandakiler hep bir ağızdan tekbirler getirdi. Alanda Filistin lehine destek sloganları yükselerek etkinlik devam etti.",
       "highlights": [
@@ -20434,7 +20476,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/ersin-celikten-galata-koprusunde-israile-net-mesaj-siyonistler-istanbula-baksinlar-ve-bir-karar-versinler-4887699"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T14:44:25.405Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "7 dk önce",
       "body": "İstanbul’da Gazze’ye destek amacıyla gerçekleştirilen yürüyüş kapsamında çok sayıda vatandaş Galata Köprüsü’nde bir araya geldi. Yeni yılın ilk sabahında düzenlenen bu buluşma, geniş katılımla ve çeşitli etkinliklerle takip edildi. Alanda gerçekleştirilen faaliyetler arasında canlı yayınlar da yer aldı ve bu kapsamda TRT Haber’e konuk olan Yeni Şafak yazarı Ersin Çelik, günün anlamına ve Gazze’de yaşananlara dair değerlendirmelerde bulundu.\n\nErsin Çelik, canlı yayın konuğu olarak katıldığı yayında, Gazze’de 7 Ekim tarihinden bu yana yaşanan olayların insanlığa yüklediği sorumluluklara dikkat çekti. Çelik, bu süreçte yerine getirilmesi gereken vazifeler bulunduğunu belirterek, bu doğrultuda nerede ve nasıl durulması gerekiyorsa o şekilde hareket edilmesi gerektiğini ifade etti. Alanda tutulan nöbetin ve sergilenen duruşun önemine değinen yazar, bu iradenin ne anlama geldiğinin yalnızca orada bulunanlar tarafından bilinebileceğini vurguladı.\n\n1 Ocak sabahının erken saatlerinde, soğuk hava ve ayaz altında gerçekleştirilen buluşmanın zamanlamasına da dikkat çeken Çelik, dünyanın tatilde olduğu ve Noel yorgunluğunu yaşadığı bir dönemde vatandaşların bu alanda olmasının anlamlı olduğunu belirtti. Sabahın erken saatlerinde uyumayıp Galata Köprüsü’ne gelen kalabalığın ortaya koyduğu iradenin, ilerleyen süreçte neye dönüşeceğinin bu katılımcılar tarafından bilindiğini kaydetti.\n\nGalata Köprüsü’nde kurulan dayanışma ortamı üzerinden doğrudan İsrail’e yönelik mesajlar veren Ersin Çelik, İsrail yönetiminin ve İsrail toplumunun bu kalabalığa ve ortaya çıkan fotoğrafa dikkatle bakması gerektiğini söyledi. Siyonistlerin İstanbul’da görülen bu tabloyu incelemesi ve bunun üzerinden bir karar vermesi gerektiğini belirten Çelik, alandaki duruşun muhatapları tarafından okunması lüzumuna işaret etti.\n\nÇelik, çağrısının devamında İsrail toplumunun ve siyonist kesimlerin İstanbul’dan yükselen ses karşısında “Bu yıl bizim başımıza bir şeyler gelebilir. Çünkü insanlık bize doğru geliyor” şeklinde bir düşünceye vararak buna göre bir karar almaları gerektiğini ifade etti. Galata Köprüsü’ndeki buluşma ve yapılan bu değerlendirmeler, 1 Ocak sabahı Gazze ile dayanışma amacıyla toplanan kalabalığın gündemindeki başlıklar arasında yer aldı.",
       "highlights": [
@@ -21420,7 +21462,7 @@
         "photographerUrl": "https://unsplash.com/@numericcitizen",
         "unsplashUrl": "https://unsplash.com/photos/people-walking-on-street-during-daytime-_MljkIzvcHw"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T15:04:30.029Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "44 dk önce",
       "body": "Küba halkı, Havana'da gerçekleşen bir ABD saldırısının ardından belirsizlikle karşı karşıya kalmış durumda. Yaşanan bu askeri hareketliliğin gölgesinde, bölgede olası yeni saldırıların yaşanabileceğine dair henüz doğrulanmamış raporlar bulunuyor. Havana'daki bu gelişmeler, halk arasında endişenin artmasına yol açıyor. Mevcut durum, olası yeni saldırı korkularıyla birlikte adada gerilimin tırmanmasına neden olmaktadır.",
       "highlights": [
@@ -21955,7 +21997,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/sehit-rimin-babasindan-galatada-yurekleri-titreten-cagri-turk-askerini-mescid-i-aksanin-avlusunda-gormek-istiyoruz-4887693"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T14:14:20.266Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "11 dk önce",
       "body": "İstanbul’da Gazze’ye destek amacı güden bir yürüyüş tertip edildi ve bu kapsamda çok sayıda vatandaş Galata Köprüsü’nde bir araya geldi. Gerçekleştirilen bu programa katılanlar arasında, Gazze’nin simge isimlerinden biri haline gelen ve dedesinin “ruhumun ruhu” şeklinde hitap ettiği üç yaşındaki şehit Rim’in babası Ali Badwan da yer aldı. Program sırasında sahneye çıkan Ali Badwan, alandaki kalabalığa hitaben bir konuşma gerçekleştirdi.\n\nKonuşmasında Gazze ve Kudüs coğrafyasının Osmanlı sancağı altında güven ve huzur içerisinde yaşadığı dönemlerin hafızalarda hâlâ taze olduğunu vurgulayan Badwan, ecdadın yüzyıllar boyunca koruduğu bu toprakların Türk milletini özlediğini ifade etti. Bu coğrafyanın geçmişi unutmadığını belirten Badwan, günümüzde ise bölgede yaşananlardan ötürü kendi kanlarının deniz suyunun rengini değiştirdiğini dile getirdi.\n\nGazzeli bir baba sıfatıyla en büyük arzusunu Türk halkıyla paylaşan Ali Badwan, Türk askerini mübarek Mescid-i Aksa’nın avlusunda görmeyi istediklerini aktardı. Badwan, bugün Galata Köprüsü’nde yan yana duran kalabalığın, Allah’ın izniyle gelecekte Mescid-i Aksa’nın avlusunda da omuz omuza saf tutacağı günün yakın olduğuna inandığını belirtti.\n\nKudüs ile Mescid-i Aksa’nın bir an evvel özgürlüğüne kavuşması yönünde çağrılarda bulunan Ali Badwan, konuşmasını dinleyicilere yönelik anlamlı bir hatırlatmayla bitirdi. Badwan, katılımcılardan Gazze’yi, buradaki kadınları, çocukları ve şehitleri hiçbir zaman unutmamalarını isteyerek sözlerine son verdi.",
       "highlights": [
@@ -23155,7 +23197,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/galata-koprusundeki-gazze-bulusmasina-destek-icin-200u-askin-motosikletli-yola-cikti-4887682"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T19:24:20.441Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "5 dk önce",
       "body": "İstanbul’da Gazze’ye destek amacıyla düzenlenen yürüyüş kapsamında vatandaşlar Galata Köprüsü’nde bir araya geldi. Galata Köprüsü’ndeki Gazze buluşmasına destek vermek amacıyla 200’ü aşkın motosikletli, tarihi İstanbul surları boyunca uzun bir konvoy oluşturdu. Türk, Filistin ve Doğu Türkistan bayrakları ile kefiyeler taşıyan sürücüler, korna sesleri eşliğinde Sarayburnu’ndan Galata Köprüsü yönüne ilerledi.",
       "highlights": [],
@@ -23824,7 +23866,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/bilal-erdogandan-galata-koprusunde-dunyaya-net-mesaj-filistini-yok-edemeyeceksiniz-4887677"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T18:57:36.015Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "9 dk önce",
       "body": "İstanbul’da Gazze’ye destek amacıyla düzenlenen yürüyüş kapsamında vatandaşlar Galata Köprüsü’nde bir araya geldi. Türkiye Gençlik Vakfı (TÜGVA) Yüksek İstişare Kurulu Üyesi Necmeddin Bilal Erdoğan, alanda yaptığı konuşmada İsrail’in Filistinlilere yönelik zulmüne sert tepki gösterdi. Gazze’ye ulaştırılması gereken insani yardımın üçte birine dahi izin verilmediğini ve Batı Şeria’da Filistinlilerin temel haklarının gasbedilmeye devam edildiğini belirten Erdoğan, “Şunu buradan tüm dünyaya haykırmak isterim, Filistin’i yok edemeyeceksiniz. Filistin’in bağımsızlık ateşini söndüremeyeceksiniz, Filistin Devleti’ni engelleyemeyeceksiniz.” ifadelerini kullandı. Yaşanan zulme rağmen Filistin davasının insanlığın kalbinde giderek büyüdüğünü…",
       "highlights": [],
@@ -23845,7 +23887,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/tugva-baskani-besinci-galatadan-seslendi-dunya-sussa-da-biz-konusacagiz-gazzeyi-asla-yalniz-birakmayacagiz-4887676"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T18:57:36.015Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "9 dk önce",
       "body": "Türkiye Gençlik Vakfı (TÜGVA) Genel Başkanı İbrahim Beşinci, İstanbul'da Galata Köprüsü'nde düzenlenen Büyük Filistin Yürüyüşü'nde konuştu. Katılımcılara teşekkür ederek sözlerine başlayan Beşinci, yürüyüşe katılanların yalnızca bir kalabalık oluşturmadığını, aynı zamanda Filistin için dayanışma mesajı verdiğini söyledi.Galata Köprüsü'ndeki buluşmayı \"vicdan kürsüsü\" olarak nitelendiren Beşinci, \"Bugün burada insanlığın ittifakı kuruluyor, suskunluğun duvarı yıkılıyor, alışkanlığın zinciri kırılıyor. İnsanlık yeniden vicdanıyla buluşuyor.\" ifadelerini kullandı. İsrail'in Gazze'deki uygulamalarını eleştiren Beşinci, insan hakları ve medeniyet söylemlerine rağmen bölgede yaşananlara tepki gösterdi. Beşinci, \"İnsan haklarından söz ettiniz,…",
       "highlights": [],
@@ -24678,7 +24720,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/gazze-icin-galata-koprusunde-tarihi-bulusma-4887672"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T18:34:23.619Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "9 dk önce",
       "body": "Yeni Şafak'ı Google'da takip edin Haberlerimiz aramada ve Keşfet akışınızda öne çıksın. Favori Kaynaklara Ekleyin Favorilere Ekle Keşfet'te Takip Edin Keşfet'te Takip Et 09:07, 01/01/2027 , Cuma DHA Gazze için Galata Köprüsü'nde tarihi buluşma İstanbul'da Gazze'ye destek amacıyla düzenlenen yürüyüş kapsamında vatandaşlar Galata Köprüsü'nde bir araya geldi. Ayasofya, Sultanahmet, Fatih, Süleymaniye ve Eminönü Yeni Cami çevresinden yürüyüşe geçenlerin oluşturduğu yoğunluk dronla havadan görüntülendi. \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla düzenlenen etkinlikte köprüde dikkat çeken kalabalık oluştu. Galata Köprüsü'nde Filistin yürüyüşü yoğunluğu havadan görüntülendi İstanbul'da Gazze'ye destek amacıyla düzenlenen…",
       "highlights": [],
@@ -24803,7 +24845,7 @@
         "photographerUrl": "https://unsplash.com/@yasminpeyman",
         "unsplashUrl": "https://unsplash.com/photos/soldiers-in-black-uniform-standing-near-gray-concrete-building-during-daytime-3iuLYrKJukA"
       },
-      "videoEmbedAttemptedAt": "2027-01-01T18:24:16.586Z",
+      "videoEmbedAttemptedAt": "2027-01-02T07:06:14.854Z",
       "timeAgo": "5 dk önce",
       "body": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
       "highlights": [],
@@ -102414,46 +102456,6 @@
       "highlights": [],
       "externalUrl": "https://www.webtekno.com/apple-surpriz-kutu-airtag-kilifi-h231334.html",
       "publishedAt": "2026-12-29T08:19:18.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296",
-      "headline": "ATAK helikopterinin ihracat başarılarına Bangladeş eklendi",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_d1f8cc2e917537eda1008dbbbc278fc7.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296"
-      },
-      "timeAgo": "6 sa önce",
-      "body": "Türk savunma sanayisinin yerlileşme ve özgün platform geliştirme yolculuğunun öncü kilometre taşlarından T129 ATAK Taktik Keşif ve Taarruz Helikopteri, yeni ihracat başarısına imza attı.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296",
-      "publishedAt": "2026-12-29T08:18:00.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-turkiyenin-simge-noktalarini-uzaydan-fotografladi/4174294",
-      "headline": "GÖKTÜRK-1, Türkiye'nin simge noktalarını uzaydan fotoğrafladı",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_c0159263be49701d851dedb8d7b4c2cb.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-turkiyenin-simge-noktalarini-uzaydan-fotografladi/4174294"
-      },
-      "timeAgo": "6 sa önce",
-      "body": "Türk Silahlı Kuvvetlerinin (TSK) hedef istihbaratı ihtiyacını karşılayan GÖKTÜRK-1 uydusu, Türkiye'nin simge yapılarının yanı sıra tarihi ve doğal güzelliklerini uzaydan görüntüledi.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-turkiyenin-simge-noktalarini-uzaydan-fotografladi/4174294",
-      "publishedAt": "2026-12-29T08:17:03.000Z",
       "category": "Teknoloji",
       "isBreaking": false,
       "lang": "tr"
