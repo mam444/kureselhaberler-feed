@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:05:16.130Z",
+  "generatedAt": "2027-01-02T14:09:37.690Z",
   "articles": [
     {
       "id": "https://www.cnnturk.com/spor/futbol/galatasarayda-arda-unyaya-veda-yeni-takimi-aciklandi-3520128",
@@ -60,6 +60,26 @@
       "externalUrl": "https://www.cnnturk.com/turkiye/uludagda-yilbasi-tatili-hareketliligi-teleferik-seferlerine-ruzgar-engeli-3520127",
       "publishedAt": "2027-01-02T14:06:51.000Z",
       "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/dunya/yunanistanin-gkryye-patriot-bataryasi-gondermeyi-degerlendirdigi-iddiasi-969027.html",
+      "headline": "Yunanistan'ın GKRY'ye Patriot bataryası göndermeyi değerlendirdiği iddiası",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2046000/patriot-a-2046571.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/yunanistanin-gkryye-patriot-bataryasi-gondermeyi-degerlendirdigi-iddiasi-969027.html"
+      },
+      "timeAgo": "5 dk önce",
+      "body": "Yunanistan'ın, ABD ve İsrail'in İran'a yönelik saldırıları ve İran'ın misillemelerinin başlamasının ardından Güney Kıbrıs Rum Yönetimi'ne (GKRY) Patriot hava savunma sistemi bataryası göndermeyi değerlendirdiği öne sürüldü. 02/01/2027 17:04 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/yunanistanin-gkryye-patriot-bataryasi-gondermeyi-degerlendirdigi-iddiasi-969027.html",
+      "publishedAt": "2027-01-02T14:04:00.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -200,6 +220,26 @@
       "externalUrl": "https://www.cnnturk.com/yerel-haberler/adana/seyhan/tartistigi-sevgilisini-bogan-kadin-tutuklandi-3520126",
       "publishedAt": "2027-01-02T13:59:41.000Z",
       "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.haberturk.com/dunya/israil-den-aciklama-eisenkot-ve-trump-florida-da-anlasmisti-3939646",
+      "headline": "\"Eisenkot ve Trump, Florida'da anlaşmıştı\"",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2027/01/02/ver1798898287/3939646/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/dunya/israil-den-aciklama-eisenkot-ve-trump-florida-da-anlasmisti-3939646"
+      },
+      "timeAgo": "10 dk önce",
+      "body": "Haberler Dünya İsrail'den açıklama: Eisenkot ve Trump, Florida'da anlaşmıştı İsrail'den açıklama: Eisenkot ve Trump, Florida'da anlaşmıştı İsrail Ulusal Sözcüsü ve Kamu Diplomasisi Direktörlüğü Başkanı Daniel Hagari, İsrail Başbakanı Gadi Eisenkot ile ABD Başkanı Donald Trump'ın Mar-a-Lago'daki yüz yüze görüşmelerinde İran'a ortak saldırılar başlatılması konusunda anlaştıklarını bildirdi. Eisenkot'un da önceki başbakan Netanyahu'yu saldırılar öncesinde bilgilendirdiği iddia edildi. Habertürk Giriş: 02 Ocak 2027 - 16:58 Güncelleme: 02 Ocak 2027 - 16:59 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın \"Eisenkot ve Trump, Florida'da anlaşmıştı\" İran'a yönelik…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/dunya/israil-den-aciklama-eisenkot-ve-trump-florida-da-anlasmisti-3939646",
+      "publishedAt": "2027-01-02T13:59:04.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -540,6 +580,30 @@
       "externalUrl": "https://www.sabah.com.tr/ekonomi/kidem-tazminati-2027-isten-ayrilana-16-milyon-tl-iste-101520-yil-calisan-icin-ayrintili-hesap-7734950",
       "publishedAt": "2027-01-02T13:43:01.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "headline": "ABD, İran'ın Farsi Adası'na 'Bütün Bombaların Anası' Olarak Bilinen MOAB'ı Attı",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "27 dk önce",
+      "body": "ABD ve İsrail’in bu hafta sonu İran’a yönelik düzenlediği saldırılar, geçtiğimiz şubat ayında başlayan savaşı yeniden başlattı. Bu saldırıların bir parçası olarak ABD ordusu, cephaneliğindeki en güçlü nükleer olmayan mühimmatlardan biri kabul edilen ve \"Bütün Bombaların Anası\" (MOAB) olarak bilinen dev mühimmatı Basra Körfezi'ndeki ıssız Farsi Adası'na attı. Silahın çatışmalarda son derece nadir kullanıldığı ve daha önce İran'da hiç kullanılmadığı belirtildi.\n\nABD Merkez Kuvvetler Komutanlığı (Centcom), sosyal medya platformu X üzerinden yaptığı paylaşımda mühimmatın gece kullanıldığını doğruladı ve bombanın adaya düştüğü anlara ait bir video yayınladı. Centcom yaptığı açıklamada, \"CENTCOM'un Destansı Öfke Operasyonu'nu (Operation Epic Fury) yeniden başlatmasının ilk saatinde ABD kuvvetleri, İran İslam Devrim Muhafızları Ordusu (IRGC) tarafından bölge komşularını ve Hürmüz Boğazı'ndan transit geçen ticari gemileri tehdit etmek için kullanılan bir İran adasına GBU-43 Devasa Mühimmat Hava Patlamalı silahı atmıştır\" ifadelerine yer vererek saldırının adadaki Devrim Muhafızları varlığını hedef aldığını kaydetti.\n\nResmi adı GBU-43 Massive Ordnance Air Blast olan MOAB; 9 metre (30ft) uzunluğunda, 9 bin 800 kilogram (21,600lb) ağırlığında ve GPS güdümlü devasa bir mühimmattır. Bir nakliye uçağının kargo kapısından atılan silah, yere çarpmadan kısa bir süre önce patlamaktadır. Bombanın ana etkisi, 8 bin 165 kilogramlık (18,000lb) TNT patlayıcısının oluşturduğu ve her yöne bir mil boyunca uzandığı belirtilen devasa bir patlama dalgasıdır.\n\nABD kuvvetlerinin bu silahı daha önce bilinen tek kullanımı 2017 yılında gerçekleşmişti. Söz konusu saldırıda silah, Afganistan'ın Nangarhar vilayetinde bulunan bir İslam Devleti örgütü tünel kompleksini hedef almıştı. Ekim ayında İran'a karşı nükleer silah kullanımını reddeden ABD Başkanı Donald Trump, Newsmax ile yaptığı söyleşide MOAB'ın gücünü küçük bir nükleer silaha benzeterek, \"Bu küçük bir nükleer bomba gibi. Bombaların anası büyük bir bombadır ama nükleer değildir. Nükleer kullanmazdım, buna gerek yok\" açıklamasında bulunmuştu.\n\nEşi benzeri görülmemiş saldırının hedefi olan Farsi Adası, Basra Körfezi'nde yer alan uzak bir İran adasıdır. İran medyasında yer alan haberlere göre adada yerli nüfus veya kalıcı olarak ikamet eden kimse bulunmamaktadır. Küçük boyutuna rağmen ada, 1980'lerin ortasından bu yana Devrim Muhafızları Ordusu için körfezde temel bir üs işlevi görmüştür. Askeri kullanımı nedeniyle adaya erişim genelde kısıtlıdır ve özel izin gerektirmektedir.\n\nAdanın tam olarak ne amaçla ve ne boyutta kullanıldığı kesin olarak bilinmemekle birlikte, analistler daha önce verdikleri demeçlerde MOAB'ın muhtemelen tahkim edilmiş yer altı tesislerini hedef almak amacıyla kullanılacağını değerlendirmişlerdi.",
+      "highlights": [
+        "ABD ordusu, Basra Körfezi'ndeki Farsi Adası'nda yer alan Devrim Muhafızları varlığını hedef almak için nükleer olmayan devasa silahı MOAB'ı kullandı.",
+        "GBU-43 (MOAB), 9 bin 800 kilogram ağırlığında, GPS güdümlü bir mühimmat olup en son 2017'de Afganistan'da kullanılmıştı.",
+        "İran medyasında yer alan bilgilere göre hedef alınan Farsi Adası'nda yerli veya kalıcı bir nüfus bulunmuyor."
+      ],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T13:42:07.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -10488,7 +10552,7 @@
         "photographerUrl": "https://unsplash.com/@sadafvakilzadeh",
         "unsplashUrl": "https://unsplash.com/photos/smoke-billows-over-a-cityscape-and-mountain-range-ALRmRvFw_I0"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T08:04:21.236Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "8 dk önce",
       "body": "ABD ve İsrail'in İran üzerindeki saldırılarında en az üç çocuğun hayatını kaybettiği bildirildi. Kaynaklar, ölen çocuklardan birinin Bandar Abbas'ta yaşayan 1 yaşındaki bir bebek olduğunu belirtti. Saldırılarla ilgili daha fazla ayrıntı, ölü sayısı veya hedefler hakkında resmi açıklama henüz yapılmamış durumda.",
       "highlights": [
@@ -60511,7 +60575,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/tugva-ankaradan-filistine-destek-icin-atakuleye-dev-kefiye-asildi-4887471"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:44:18.487Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "7 sa önce",
       "body": "TÜGVA Ankara İl Temsilciliği tarafından gerçekleştirilen çalışmada, Filistin ve Arap dünyasında kültürel bir simge olarak kullanılan kefiye Atakule’ye asılarak, Filistin halkıyla dayanışma mesajı verildi. Çalışmayla ayrıca 1 Ocak’ta İstanbul Galata Köprüsü’nde düzenlenecek Filistin’e destek yürüyüşü hatırlatılarak, vatandaşlar yürüyüşe davet edildi. O anları TRT Haber kameraları görüntüledi.",
       "highlights": [],
@@ -60712,7 +60776,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/erzurumda-feci-otobus-kazasi-23-kisinin-hayatini-kaybettigi-facianin-ilk-goruntuleri-ortaya-cikti-4887469"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:44:18.487Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "7 sa önce",
       "body": "Erzurum’un Tortum ilçesinde yılbaşı tatili için Diyarbakır’dan Gürcistan’a giden tur otobüsü, yoğun kar yağışı ve buzlanma nedeniyle yaklaşık 50 metrelik uçuruma yuvarlandı. Feci kazada 23 kişi hayatını kaybederken 25 kişi yaralandı. Kazanın ardından bölgeden ilk görüntüler ortaya çıktı.",
       "highlights": [],
@@ -61013,7 +61077,7 @@
         "photographerUrl": "https://unsplash.com/@omerhaktan",
         "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-field-xcQMJRJbHm0"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:44:18.487Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "8 sa önce",
       "body": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
       "highlights": [],
@@ -61214,7 +61278,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/spor/musluman-olan-kingsley-coman-takim-arkadaslariyla-namaz-kildi-4887464"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:44:18.487Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "8 sa önce",
       "body": "Geçtiğimiz aylarda Müslüman olduğu belirtilen Fransız futbolcu Kingsley Coman, Al Nassr'daki takım arkadaşlarıyla birlikte namaz kıldı. Karşılaşma öncesinde kaydedilen görüntüler sosyal medyada paylaşıldı. Bir Arap sosyal medya kullanıcısı, Coman'ın namaz görüntülerini paylaşarak İslam'ı ve Müslümanları yücelten ifadeler kullandı, Cristiano Ronaldo'nun da Müslüman olmasını temenni etti.",
       "highlights": [],
@@ -61295,7 +61359,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/hayat/kuran-i-kerime-gecen-kucuk-kiz-mutluluktan-agladi-babasina-boyle-tesekkur-etti-4887462"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:44:18.487Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "8 sa önce",
       "body": "Kur’an-ı Kerim okumaya başlayan küçük kız, yaşadığı mutluluğu babasıyla paylaştı. Müjdeli haberi gözyaşları içinde veren minik öğrencinin “Ben Kur’an-ı Kerim’e geçtim. Allah senden razı olsun” sözleri duygulandırdı.",
       "highlights": [],
@@ -62056,7 +62120,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/gorev-yerleri-farkli-yurekleri-bir-mehmetcikten-turk-milletini-yeni-yil-mesaji-4887454"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:44:18.487Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "8 sa önce",
       "body": "Karla kaplı dağların zirvesinde, hudut hattında ve sınır ötesinde görev yapan Mehmetçik, Türk milletinin yeni yılını kutladı. Milletin huzur ve güvenliği için gece gündüz görev başında olan askerler, 2027 yılının sağlık, huzur ve mutluluk getirmesi temennisinde bulundu.",
       "highlights": [],
@@ -62318,7 +62382,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/anadolu-otoyolunu-sis-kapladi-gorus-mesafesi-dustu-4887451"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:44:18.487Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "8 sa önce",
       "body": "İstanbul ile Ankara arasında ulaşımı sağlayan Anadolu Otoyolu’nun Düzce kesiminde yoğun sis etkili oldu. Görüş mesafesinin azalması nedeniyle sürücüler dikkatli ilerlerken kenti kaplayan sis tabakası dronla görüntülendi.",
       "highlights": [],
@@ -62359,7 +62423,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/erzurumda-yogun-kar-ulasimi-vurdu-suruculer-rampayi-cikmakta-zorlandi-4887450"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:54:17.205Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "8 sa önce",
       "body": "Erzurum’un Tekman ilçesinde etkili olan yoğun kar yağışı, ulaşımda aksamalara neden oldu. Gökoğlan Ziyaret Rampası’nda ilerlemekte güçlük çeken sürücüler, araçlarını hareket ettirebilmek için yola kül serpti.",
       "highlights": [],
@@ -62980,7 +63044,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasi-oncesi-yolcularin-son-goruntuleri-ortaya-cikti-4887443"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:54:17.205Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "9 sa önce",
       "body": "Erzurum'da 23 kişinin hayatını kaybettiği, 25 kişinin yaralandığı tur otobüsü kazası öncesinde çekilen görüntüler ortaya çıktı. Tur şirketinin sosyal medya hesabında paylaştığı görüntülerde yolcuların dinlenme tesisindeki anları ve otobüslerin yola çıkışı yer aldı. Kazanın fren arızası nedeniyle meydana geldiği yönündeki iddia gündeme gelirken, Erzurum Valisi Aydın Baruş ilk açıklamasında yol ve hava şartlarına uygun sürüş yapılmamasını muhtemel neden olarak değerlendirdiklerini belirtmişti.",
       "highlights": [],
@@ -63041,7 +63105,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/23-kisiye-mezar-olmustu-erzurumda-sarampole-yuvarlanan-otobusun-son-goruntuleri-4887441"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:54:17.205Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "9 sa önce",
       "body": "Yılbaşı tatili için Diyarbakır’dan Gürcistan’a giderken Erzurum’un Tortum ilçesinde şarampole yuvarlanan ve 23 kişinin hayatını kaybettiği, 25 kişinin yaralandığı tur otobüsünün Diyarbakır’dan kalkış anına ait güvenlik kameraların görüntüleri ortaya çıktı. Tura katılanların, bavulları ile birlikte otobüslere bindiği anlar kameralara yansıdı.",
       "highlights": [],
@@ -63464,7 +63528,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/bursada-kamyonet-alev-alev-yandi-patlamalar-korkuttu-4887431"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:54:17.205Z",
+      "videoEmbedAttemptedAt": "2027-01-02T14:07:54.952Z",
       "timeAgo": "9 sa önce",
       "body": "Bursa'nın Nilüfer ilçesinde Arif G.'nin kullandığı 16 ES plakalı kamyonet, Eğitimciler Sokak girişindeki elektrik trafosunun önünde yanmaya başladı. Koltuk altından çıkan alevler bir anda aracı sardı. Hemen kendini dışarı atan sürücü, itfaiye ekiplerini arayarak yardım istedi. Elektrik trafosunun hemen yanında alev alev yanan aracı görünler yardıma koştu. Fakat kimse aracın patlama ihtimali üzerine yangına müdahale etmeye cesaret edemedi. Alevlerden etkilenen park halindeki diğer araç sürücülerine ulaşmak için hummalı bir çalışma başlatıldı. Vatandaşlar, yanan kamyonetim önündeki aracın sürücüsünü arayarak hemen otomobilini çekmesini istedi. Kısa sürede olay yerine gelen 16 KM plakalı otomobilin sahibi Furkan K. aracını çekerek alevlerden…",
       "highlights": [],
@@ -102413,72 +102477,6 @@
       "category": "Gündem",
       "isBreaking": false,
       "lang": "tr"
-    },
-    {
-      "id": "https://www.diken.com.tr/youtuber-arif-kocabiyik-hakkinda-tahliye-karari/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=youtuber-arif-kocabiyik-hakkinda-tahliye-karari",
-      "headline": "YouTuber Arif Kocabıyık hakkında tahliye kararı",
-      "source": "Diken",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diken.com.tr",
-      "imageUrl": "https://images.unsplash.com/photo-1560121034-e0fdf095f196?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8WW91VHViZXIlMjBBcmlmJTIwS29jYWIlQzQlQjF5JUM0JUIxayUyMGhha2slQzQlQjFuZGElMjB0YWhsaXllJTIwa2FyYXIlQzQlQjF8ZW58MXwwfHx8MTc5ODU1Njg3MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Bahadır",
-        "photographerUrl": "https://unsplash.com/@bahadirtunaunal",
-        "unsplashUrl": "https://unsplash.com/photos/man-wearing-black-and-white-pullover-hoodie-standing-near-body-of-water-beside-green-open-field-under-white-and-blue-skies-L_IkyhF1KmU"
-      },
-      "timeAgo": "21 dk önce",
-      "body": "YouTuber Arif Kocabıyık hakkında tahliye kararı 29/12/2026 17:46 Okuma süresi: 1 dk. WhatsApp X Facebook Telegram Linkedin Copy URL Pinterest ReddIt Flip Email Yazdır Edirne’de tır dorsesinin altında Bulgaristan’a geçmeye çalışırken yakalanan ve bir gün sonra (1 Eylül) tutuklanan YouTuber Arif Kocabıyık hakkında tahliye kararı verildi. Arif Kocabıyık. Fotoğraf: İlave TV 31 Ağustos’ta Kapıkule Gümrük Sahası’ndan Bulgaristan’a geçecek bir tır aranmış, dorsenin altında iki kişinin gizlendiği tespit edilmişti. Sonra ikilinin Arif Kocabıyık ve İran uyruklu S.P.S. olduğu belirlenmişti. Kocabıyık hakkında ‘cumhurbaşkanına hakaret’ suçlaması nedeniyle yurt dışına çıkış yasağı vardı. 1 Eylül’de Kocabıyık ve tır sürücüsü tutuklanmıştı. Antalya…",
-      "highlights": [],
-      "externalUrl": "https://www.diken.com.tr/youtuber-arif-kocabiyik-hakkinda-tahliye-karari/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=youtuber-arif-kocabiyik-hakkinda-tahliye-karari",
-      "publishedAt": "2026-12-29T14:46:46.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
-      "headline": "Crans-Montana Yangını: Hayatta Kalanlar Bir Yıl Sonra Hayatlarını Yeniden Kurmaya Çalışıyor",
-      "source": "France 24",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=france24.com",
-      "imageUrl": "https://s.france24.com/media/display/158f5c3a-0396-11f2-92a8-c96e65c7c051/w:1024/p:16x9/EN-20261229-151019-151240-CS.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "France 24",
-        "sourceUrl": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild"
-      },
-      "videoEmbedUrl": "https://embed.france24.com/en/video/54E404EE-D037-4B7C-8A0F-30437BE60238",
-      "videoEmbedAttemptedAt": "2026-12-29T14:57:17.079Z",
-      "timeAgo": "11 dk önce",
-      "body": "İsviçre'nin Crans-Montana kentinde meydana gelen ölümcül yangının üzerinden bir yıl geçti. Bu büyük felaketin ardından hayatta kalanlar, yaşadıkları trajedinin izleriyle başa çıkmaya ve hayatlarını yeniden kurmaya çalışıyor.\n\n29 Aralık 2026 tarihinde paylaşılan bilgilere göre, bir yıl önce gerçekleşen bu yıkıcı olayda 41 kişi hayatını kaybetti. Facia aynı zamanda 115 kişinin yaralanmasına yol açtı.\n\nFrance 2 meslektaşları, felaketten sağ kurtulan bazı kişilerle görüşerek yaşadıkları süreçleri ve hayatta kalma mücadelenini ele aldı. Olay gecesinin üzerinden tam bir yıl geçmesine rağmen, kazazedeler yaşananların etkilerini atlatmakta ve geride kalanlarla birlikte yaşamlarını yeniden inşa etmekte büyük zorluklar yaşıyor.",
-      "highlights": [
-        "Crans-Montana yangınının üzerinden bir yıl geçti",
-        "Felakette 41 kişi hayatını kaybetti ve 115 kişi yaralandı",
-        "Hayatta kalanlar hayatlarını yeniden kurmaya çalışıyor"
-      ],
-      "externalUrl": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
-      "publishedAt": "2026-12-29T14:46:42.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847",
-      "headline": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_7175f7f1c9ed71cbc1f99e3a7129dc2d.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847"
-      },
-      "timeAgo": "11 dk önce",
-      "body": "Konya'nın Karatay ilçesinde 3 kişinin yaşamını yitirmesine, 10 kişinin yaralanmasına neden olan binanın çökmesiyle ilgili 3 şüpheli daha gözaltına alındı.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847",
-      "publishedAt": "2026-12-29T14:46:40.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
     }
   ],
   "rejectedIds": [
@@ -103490,6 +103488,7 @@
     "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
     "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-174-santimetreyle-palandokende-olculdu/4179958",
-    "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss"
+    "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+    "https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-02-ocak-2027/4180071"
   ]
 }
