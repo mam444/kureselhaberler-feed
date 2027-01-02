@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2027-01-02T13:46:40.617Z",
+  "generatedAt": "2027-01-02T13:55:21.566Z",
   "articles": [
+    {
+      "id": "https://www.cnnturk.com/turkiye/uludagda-yeni-yil-tatili-yogunlugu-3520124",
+      "headline": "Uludağ'da yeni yıl tatili yoğunluğu",
+      "source": "CNN Türk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cnnturk.com",
+      "imageUrl": "https://image.cnnturk.com/i/cnnturk/75/720x490/6b38d6f3fc62bb7aeb0bbf45.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "CNN Türk",
+        "sourceUrl": "https://www.cnnturk.com/turkiye/uludagda-yeni-yil-tatili-yogunlugu-3520124"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Uludağ'da yeni yıl tatili yoğunluğu Paylaş Günün Önemli Haberleri Uludağ'da yeni yıl tatili yoğunluğu 02.01.2027 - 13:53 Son Güncelleme 02.01.2027 - 13:53 Kaynak DHA Paylaş Türkiye'nin önemli kış turizm merkezlerinden Uludağ'da, yeni yıl tatilinin hafta sonuyla birleşmesiyle yoğunluk yaşanıyor. Tatilciler, kayak ve snowboard yaparak karın keyfini çıkarırken, olumsuz hava koşulları nedeniyle teleferik seferleri durduruldu. Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Google’da tercih edilen kaynak olarak ekleyin Haberlerimizi Google’da Takip Edin Gelişmelerden anında haberdar olun. Reklam Reklam Reklam Reklam Kayakseverlerin, 'Beyaz Cennet' olarak tanımladığı Uludağ 'da, yeni yıl tatilinin hafta sonuyla birleşmesi…",
+      "highlights": [],
+      "externalUrl": "https://www.cnnturk.com/turkiye/uludagda-yeni-yil-tatili-yogunlugu-3520124",
+      "publishedAt": "2027-01-02T13:53:17.000Z",
+      "category": "Yaşam",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://shiftdelete.net/frankenstein-reborn-cut-netflix-yayinlandi",
+      "headline": "Frankenstein Reborn Cut Netflix'te yayınlandı",
+      "source": "ShiftDelete",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
+      "imageUrl": "https://ares.shiftdelete.net/static/img/content/27-01/02/frankenstein-reborn-cut-kapak-0201.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "ShiftDelete",
+        "sourceUrl": "https://shiftdelete.net/frankenstein-reborn-cut-netflix-yayinlandi"
+      },
+      "timeAgo": "2 dk önce",
+      "body": "Guillermo del Toro'nun uzun kurgusu yaklaşık 8,5 dakikalık yeni bölümler ve yönetmen yorumuyla geldi. Sinema versiyonu da Türkçe altyazıyla Netflix Türkiye'de izlenebiliyor.",
+      "highlights": [],
+      "externalUrl": "https://shiftdelete.net/frankenstein-reborn-cut-netflix-yayinlandi",
+      "publishedAt": "2027-01-02T13:52:54.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/litvanyada-2-9-milyon-kisi-ve-sirkete-ait-verilerin-siber-saldirida-ele-gecirildigi-belirtildi/4180211",
+      "headline": "Litvanya'da 2,9 milyon kişi ve şirkete ait verilerin siber saldırıda ele geçirildiği belirtildi",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_10847f226d121f9cb64740e45c1f1e97.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/litvanyada-2-9-milyon-kisi-ve-sirkete-ait-verilerin-siber-saldirida-ele-gecirildigi-belirtildi/4180211"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "Litvanya'da \"Elektronik Devlet Portalı\" sistemine yönelik gerçekleşen siber saldırıda yaklaşık 2,9 milyon kişi ve şirkete ait verilerin ele geçirildiği bildirildi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/litvanyada-2-9-milyon-kisi-ve-sirkete-ait-verilerin-siber-saldirida-ele-gecirildigi-belirtildi/4180211",
+      "publishedAt": "2027-01-02T13:51:22.000Z",
+      "category": "Teknoloji",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.milliyet.com.tr/gundem/ak-parti-sozcusu-celikten-abd-ve-israilin-iran-saldirilarina-tepki-7838216",
+      "headline": "AK Parti Sözcüsü Çelik'ten ABD ve İsrail'in İran saldırılarına tepki",
+      "source": "Milliyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
+      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b38ff6a7c5d0ea3eb2ff80a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Milliyet",
+        "sourceUrl": "https://www.milliyet.com.tr/gundem/ak-parti-sozcusu-celikten-abd-ve-israilin-iran-saldirilarina-tepki-7838216"
+      },
+      "timeAgo": "4 dk önce",
+      "body": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, sosyal medya hesabından yaptığı açıklamada şu ifadeleri kullandı: \"Yeni yılın ilk günlerinde ABD ve İsrail’in İran’a dönük saldırılarının yeni bir aşaması başladı. Ateşkes ve barış çabaları için son derece olumsuz bir durumdur bu. Bu saldırıların devam etmesi, bölge barışını ve uluslararası hukuku kalıcı şekilde yaralamaktadır. Hukukun kalktığı yerde uluslararası düzenin tüm unsurları meşruiyetini kaybeder. Bu saldırılar bölge barışı ve dünya için daha olumsuz sonuçları tetikleyecektir. Gelinen noktadan geri dönülmesi ve diplomasi masası dışında çözüm olmadığının görülmesi gerekir. Sayın Cumhurbaşkanımızın barışın sağlanması için şimdiye kadar ortaya koyduğu irade herkes için…",
+      "highlights": [],
+      "externalUrl": "https://www.milliyet.com.tr/gundem/ak-parti-sozcusu-celikten-abd-ve-israilin-iran-saldirilarina-tepki-7838216",
+      "publishedAt": "2027-01-02T13:50:50.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
     {
       "id": "https://www.cnnturk.com/ekonomi/emekli-zammi-son-gelisme-ocak-2027-ssk-ve-bag-kur-emekli-maas-zammi-ne-kadar-olacak-2027-emekli-maas-zammi-ne-zaman-aciklanacak-ssk-3520123",
       "headline": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
@@ -18,6 +98,66 @@
       "externalUrl": "https://www.cnnturk.com/ekonomi/emekli-zammi-son-gelisme-ocak-2027-ssk-ve-bag-kur-emekli-maas-zammi-ne-kadar-olacak-2027-emekli-maas-zammi-ne-zaman-aciklanacak-ssk-3520123",
       "publishedAt": "2027-01-02T13:49:22.000Z",
       "category": "Ekonomi",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/dunya/kuveyt-ordusu-iranin-fuze-saldirilarina-karsi-hava-savunma-sistemlerimiz-devreye-girdi-969020.html",
+      "headline": "Kuveyt ordusu: İran'ın füze saldırılarına karşı hava savunma sistemlerimiz devreye girdi",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2476000/kuveyt-reu-2476226.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/kuveyt-ordusu-iranin-fuze-saldirilarina-karsi-hava-savunma-sistemlerimiz-devreye-girdi-969020.html"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "Kuveyt ordusu, İran'ın ülkeye yönelik füze saldırılarına karşı hava savunma sistemlerinin devreye girdiğini duyurdu. 02/01/2027 16:47 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/kuveyt-ordusu-iranin-fuze-saldirilarina-karsi-hava-savunma-sistemlerimiz-devreye-girdi-969020.html",
+      "publishedAt": "2027-01-02T13:47:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/israilli-sozcu-eisenkot-ile-trumpin-irana-saldiri-konusunda-abdde-anlastiklarini-soyledi/4180199",
+      "headline": "İsrailli sözcü, Eisenkot ile Trump'ın İran'a saldırı konusunda ABD'de anlaştıklarını söyledi",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_0961fd038f9a25a61388b9d1b3e6b19a.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/israilli-sozcu-eisenkot-ile-trumpin-irana-saldiri-konusunda-abdde-anlastiklarini-soyledi/4180199"
+      },
+      "timeAgo": "8 dk önce",
+      "body": "İsrail Ulusal Sözcüsü ve Kamu Diplomasisi Direktörlüğü Başkanı Daniel Hagari, İsrail Başbakanı Gadi Eisenkot ile ABD Başkanı Donald Trump'ın Mar-a-Lago'daki yüz yüze görüşmelerinde İran'a ortak saldırı başlatılması konusunda anlaştıklarını bildirdi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/israilli-sozcu-eisenkot-ile-trumpin-irana-saldiri-konusunda-abdde-anlastiklarini-soyledi/4180199",
+      "publishedAt": "2027-01-02T13:46:51.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/israil-ordusu-dmmnin-aciklamasinin-ardindan-irana-saldirilarla-ilgili-paylasimini-kaldirdi/4180189",
+      "headline": "İsrail ordusu, DMM'nin açıklamasının ardından İran'a saldırılarla ilgili paylaşımını kaldırdı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_3d822229efe3ff38bd40ce522a7c4f34.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/israil-ordusu-dmmnin-aciklamasinin-ardindan-irana-saldirilarla-ilgili-paylasimini-kaldirdi/4180189"
+      },
+      "timeAgo": "10 dk önce",
+      "body": "İsrail ordusu, İletişim Başkanlığı Dezenformasyonla Mücadele Merkezinin (DMM) Türkiye'nin İran sınırındaki hudut kapılarına ilişkin açıklamasının ardından, İran'a yönelik hava saldırılarını gösteren çizimin yer aldığı paylaşımını kaldırdı.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/israil-ordusu-dmmnin-aciklamasinin-ardindan-irana-saldirilarla-ilgili-paylasimini-kaldirdi/4180189",
+      "publishedAt": "2027-01-02T13:44:48.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -42,6 +182,46 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.haberturk.com/saglik/bitki-cayinin-bilincsiz-kullanimi-mezara-goturebilir-3939644",
+      "headline": "Dikkat! Yanlış kullanımı mezara kadar götürebilir",
+      "source": "Habertürk",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
+      "imageUrl": "https://im.haberturk.com/l/2027/01/02/ver1798897391/3939644/jpg/1920x1080",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Habertürk",
+        "sourceUrl": "https://www.haberturk.com/saglik/bitki-cayinin-bilincsiz-kullanimi-mezara-goturebilir-3939644"
+      },
+      "timeAgo": "12 dk önce",
+      "body": "Haberler Sağlık Bitki çayının bilinçsiz kullanımı mezara götürebilir Bitki çayının bilinçsiz kullanımı mezara götürebilir Bilinçli bitki çayı kullanımının şifaya, bilinçsiz kullanımın ise bitkisel hayata, hatta mezara kadar götürebileceğini vurgulayan uzmanlar, özellikle düzenli ilaç kullananların bitki çayı tüketmeden önce doktor ve eczacılarına danışmaları gerektiğini söyledi İhlas Haber Ajansı Giriş: 02 Ocak 2027 - 16:43 Güncelleme: 02 Ocak 2027 - 16:43 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Dikkat! Yanlış kullanımı mezara kadar götürebilir Bitki çaylarının hazırlanma yönteminin ve tüketim miktarının önemli olduğunu belirten uzmanlar, özellikle sarı…",
+      "highlights": [],
+      "externalUrl": "https://www.haberturk.com/saglik/bitki-cayinin-bilincsiz-kullanimi-mezara-goturebilir-3939644",
+      "publishedAt": "2027-01-02T13:43:33.000Z",
+      "category": "Sağlık",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-iran-liderinin-oldugu-iddialarini-reddetti-969018.html",
+      "headline": "İran Dışişleri Bakanı Arakçi, İran liderinin öldüğü iddialarını reddetti",
+      "source": "TRT Haber",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
+      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/abbas-erakciaa-2446525.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "TRT Haber",
+        "sourceUrl": "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-iran-liderinin-oldugu-iddialarini-reddetti-969018.html"
+      },
+      "timeAgo": "13 dk önce",
+      "body": "İran Dışişleri Bakanı Abbas Arakçi, İran lideri Mücteba Hamaney'in \"iyi\" olduğunu belirtirken kendisiyle ABD-İsrail saldırılarının başlamasının ardından temas kurmadığını söyledi. 02/01/2027 16:42 © TRT HABER",
+      "highlights": [],
+      "externalUrl": "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-iran-liderinin-oldugu-iddialarini-reddetti-969018.html",
+      "publishedAt": "2027-01-02T13:42:00.000Z",
+      "category": "Dünya",
+      "isBreaking": true,
+      "lang": "tr"
+    },
+    {
       "id": "https://www.cnnturk.com/yerel-haberler/hakkari/yuksekova/kar-kureyicilerinin-zorlu-mesaisi-3520121",
       "headline": "Kar küreyicilerinin zorlu mesaisi",
       "source": "CNN Türk",
@@ -58,6 +238,26 @@
       "externalUrl": "https://www.cnnturk.com/yerel-haberler/hakkari/yuksekova/kar-kureyicilerinin-zorlu-mesaisi-3520121",
       "publishedAt": "2027-01-02T13:41:41.000Z",
       "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddetti/4180176",
+      "headline": "İran Dışişleri Bakanı Erakçi, İran liderinin öldüğü iddialarını reddetti",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_008b1e6b7911b3dcd80be17109eb3e33.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddetti/4180176"
+      },
+      "timeAgo": "14 dk önce",
+      "body": "İran Dışişleri Bakanı Abbas Erakçi, İran lideri Mücteba Hamaney'in \"iyi\" olduğunu belirtirken kendisiyle ABD-İsrail saldırılarının başlamasının ardından temas kurmadığını söyledi.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddetti/4180176",
+      "publishedAt": "2027-01-02T13:41:05.000Z",
+      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -98,6 +298,26 @@
       "externalUrl": "https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436",
       "publishedAt": "2027-01-02T13:39:33.000Z",
       "category": "Türkiye",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.ntvspor.net/futbol/galeri-trabzonsporda-richarlisondan-imzayi-atar-atmaz-fenerbahce-sozleri-435786",
+      "headline": "Trabzonspor'da Richarlison'dan imzayı atar atmaz Fenerbahçe sözleri",
+      "source": "NTV Spor",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ntvspor.net",
+      "imageUrl": "https://images.ntvspor.net/images/richarlison-zeyyat-kafkas-858710.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "NTV Spor",
+        "sourceUrl": "https://www.ntvspor.net/futbol/galeri-trabzonsporda-richarlisondan-imzayi-atar-atmaz-fenerbahce-sozleri-435786"
+      },
+      "timeAgo": "17 dk önce",
+      "body": "Trabzonspor'un yeni transferi Brezilyalı forvet Richarlison de Andrade için bir imza töreni düzenlendi. Törene katılan bordo mavili kulübün asbaşkanı Zeyyat Kafkas'ın açıklamaları şöyle: “RICHARLISON'UN İLK GÜNÜNDE VERDİĞİ İZLENİM BİZİ ÇOK MUTLU ETTİ” \"Trabzonspor olarak Sayın Başkanımız Ertuğrul Doğan'ın öncülüğünde Türk futbolunun marka değerini artırma çalışmalarımız bugün de devam ediyor. Richarlison kariyeri boyunca İngiltere’nin önemli kulüplerinde forma giymiş. Avrupa futbolunda kendisini kanıtlamış ve uluslararası düzeyde çok önemli, tecrübeli bir oyuncu olmuştur. Trabzonspor'daki ilk gününde verdiği izlenim bizi çok mutlu etti. Gerçekten iyi ve başarılı günler bizleri bekliyor\" 2.5+1 yıllık sözleşme imzalayan Richarlison'un…",
+      "highlights": [],
+      "externalUrl": "https://www.ntvspor.net/futbol/galeri-trabzonsporda-richarlisondan-imzayi-atar-atmaz-fenerbahce-sozleri-435786",
+      "publishedAt": "2027-01-02T13:38:15.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -282,6 +502,26 @@
       "lang": "tr"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "headline": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "source": "BBC News",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "BBC News",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss"
+      },
+      "timeAgo": "22 dk önce",
+      "body": "Image source, EPA/Shutterstock Image caption, Iranians took to the streets in protest in Tehran following strikes across the country By Jeremy Bowen International editor Published 20 minutes ago The United States and Israel have started the new year by conjuring up the ghosts of the old one, with a new assault on Iran starting with an attempt to kill the Supreme Leader of the Islamic Republic. The US and Israel proved when they started the war on 28 February last year that they could cause great damage - and secure tactical victories. Last year they killed Ayatollah Ali Khamenei and most of his closest associates. This year Iran has said the raid killed Saeed Jalili, a leading ultra hardliner, his wife and son. On the first morning of the…",
+      "highlights": [],
+      "externalUrl": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T13:33:15.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
+    },
+    {
       "id": "https://www.yenisafak.com/gundem/turkiyeden-abd-israil-ve-irana-net-mesaj-saldirilari-durdurun-4887951",
       "headline": "Türkiye'den ABD, İsrail ve İran'a net mesaj: Saldırıları durdurun",
       "source": "Yeni Şafak",
@@ -359,6 +599,26 @@
       "externalUrl": "https://medyascope.tv/2027/01/02/demirtas-i-hangi-olcutlerle-degerlendirmeliyiz-nur-mehmet-guler/",
       "publishedAt": "2027-01-02T13:30:10.000Z",
       "category": "Gündem",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/gundem/turkiyeden-abd-israil-ve-irana-ateskes-cagrisi/4180137",
+      "headline": "Türkiye'den ABD, İsrail ve İran'a ateşkes çağrısı",
+      "source": "Anadolu Ajansı",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
+      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2027/01/02/thumbs_b_c_16b67c5756523b2f2c76f6dd484d4ce7.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Anadolu Ajansı",
+        "sourceUrl": "https://www.aa.com.tr/tr/gundem/turkiyeden-abd-israil-ve-irana-ateskes-cagrisi/4180137"
+      },
+      "timeAgo": "25 dk önce",
+      "body": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin \"Türkiye, bölgemizde her türlü savaşa karşıdır. Taraflara süratle ateşkes ilan etmeleri, diyalog ve diplomasiye fırsat tanımaları çağrısında bulunuyoruz\" ifadelerini kullandı.",
+      "highlights": [],
+      "externalUrl": "https://www.aa.com.tr/tr/gundem/turkiyeden-abd-israil-ve-irana-ateskes-cagrisi/4180137",
+      "publishedAt": "2027-01-02T13:30:04.000Z",
+      "category": "Türkiye",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -525,6 +785,27 @@
       "category": "Türkiye",
       "isBreaking": true,
       "lang": "tr"
+    },
+    {
+      "id": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "headline": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "source": "Al Jazeera",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
+      "imageUrl": "https://images.unsplash.com/photo-1710070213761-acefc882bba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4ODczNTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Tim  Dennert",
+        "photographerUrl": "https://unsplash.com/@tim_denn",
+        "unsplashUrl": "https://unsplash.com/photos/an-aerial-view-of-a-city-and-a-bridge-vW8THslciLA"
+      },
+      "videoEmbedAttemptedAt": "2027-01-02T13:55:12.721Z",
+      "timeAgo": "31 dk önce",
+      "body": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+      "highlights": [],
+      "externalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "publishedAt": "2027-01-02T13:24:32.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "en"
     },
     {
       "id": "https://shiftdelete.net/gmail-pop-gmailify-kapaniyor-ne-yapmali",
@@ -1643,6 +1924,26 @@
       "category": "Dünya",
       "isBreaking": false,
       "lang": "en"
+    },
+    {
+      "id": "https://www.dw.com/tr/abd-ve-i̇srail-yeniden-i̇ran-ı-vurdu-hamaney-öldü-mü/a-80334560?maca=tur-rss-tur-all-1495-xml-mrss",
+      "headline": "ABD ve İsrail yeniden İran'ı vurdu: Hamaney öldü mü?",
+      "source": "DW Türkçe",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
+      "imageUrl": "https://images.unsplash.com/photo-1579525612525-053cd3e8cbd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8MXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4ODczNTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": {
+        "photographer": "Nick Fewings",
+        "photographerUrl": "https://unsplash.com/@jannerboy62",
+        "unsplashUrl": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-v3F5gFBRwCA"
+      },
+      "timeAgo": "1 sa önce",
+      "body": "https://p.dw.com/p/5R4gi Google'da DW'yi tercih edin İran'a yönelik saldırılarda siviller dahil onlarca kişi yaşamını yitirdi Fotoğraf: Hasan Salavati/Shahraranews/dpa/picture alliance Reklam ABD ve İsrail, İran'a yönelik yeni bir saldırı dalgası başlattı. Tahran yönetimi, ülkenin farklı kentlerine düzenlenen saldırılarda can kayıpları yaşandığını açıklarken, Fordow nükleer tesisinin de hedef alındığını duyurdu. İran devlet medyasına göre, başkent Tahran 'ın yanı sıra Meşhed, Kum, İsfahan ve Bender Abbas gibi kentler de hedef alındı. Misilleme olarak İran ise, İsrail'in yanı sıra Körfez ülkelerindeki ABD bağlantılı hedeflere füze ve İHA saldırılarıyla karşılık verdi. İran Devrim Muhafızları, misilleme saldırılarının İsrail'in yanı sıra…",
+      "highlights": [],
+      "externalUrl": "https://www.dw.com/tr/abd-ve-i̇srail-yeniden-i̇ran-ı-vurdu-hamaney-öldü-mü/a-80334560?maca=tur-rss-tur-all-1495-xml-mrss",
+      "publishedAt": "2027-01-02T12:31:00.000Z",
+      "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
     },
     {
       "id": "https://www.dw.com/tr/abd-ve-i̇srail-yeniden-i̇ran-ı-vurdu-100-den-fazla-can-kaybı/a-80334560?maca=tur-rss-tur-all-1495-xml-mrss",
@@ -10571,6 +10872,26 @@
       "externalUrl": "https://www.cnnturk.com/dunya/irana-yonelik-saldirilarin-ardindan-bazi-ulkeler-hava-sahasini-kapatti-3519987",
       "publishedAt": "2027-01-02T07:33:28.000Z",
       "category": "Dünya",
+      "isBreaking": false,
+      "lang": "tr"
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-leroy-sane-icin-b-plani-kiralama-formulu-gundemde-43434967",
+      "headline": "Galatasaray'dan Leroy Sane için B planı! Kiralama formülü gündemde",
+      "source": "Hürriyet",
+      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hurriyet.com.tr",
+      "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b38a7921b607ce7384f0e88.jpg",
+      "imageCredit": {
+        "sourceType": "publisher_rss",
+        "sourceName": "Hürriyet",
+        "sourceUrl": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-leroy-sane-icin-b-plani-kiralama-formulu-gundemde-43434967"
+      },
+      "timeAgo": "6 sa önce",
+      "body": "Ara transfer döneminde kadro mühendisliğini hızlandıran Galatasaray'da Leroy Sane dosyası yeni bir boyut kazandı. Daha önce masadaki tekliflerden memnun olmadığı gerekçesiyle takımda kalmayı düşündüğü konuşulan 30 yaşındaki futbolcuya yönetimin yeni bir formül sunduğu öğrenildi. SEZON SONUNA KADAR KİRALAMA SEÇENEĞİ Sarı-kırmızılıların, bonservisle satışta tıkanan süreci aşmak adına Leroy Sane'yi sezon sonuna kadar başka bir kulübe kiralamayı değerlendirdiği belirtiliyor. Kulislerde adı daha önce İngiltere ve Suudi Arabistan seçenekleriyle anılan Alman yıldız için kiralık senaryosunun masadaki en pratik çıkış yolu olarak öne çıktığı ifade ediliyor. AMAÇ KONTENJAN Yönetimin kiralama planındaki temel hedef, yabancı kontenjanında yer açarak…",
+      "highlights": [],
+      "externalUrl": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-leroy-sane-icin-b-plani-kiralama-formulu-gundemde-43434967",
+      "publishedAt": "2027-01-02T07:33:00.000Z",
+      "category": "Spor",
       "isBreaking": false,
       "lang": "tr"
     },
@@ -46118,7 +46439,7 @@
         "photographerUrl": "https://unsplash.com/@nampoh",
         "unsplashUrl": "https://unsplash.com/photos/a-group-of-people-standing-around-a-display-of-video-screens-IayKLkmz6g0"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:24:17.976Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "13 dk önce",
       "body": "2026 yılı, küresel çapta yaşanan önemli gelişmeler, çatışmalar ve krizlerle şekillenmektedir. Kaynaklara yansıyan olaylar arasında, Amerika Birleşik Devletleri'nin Venezuela'da gerçekleştirdiği baskın ve Küba'ya düzenlediği saldırı yer almaktadır.\n\nAyrıca devam eden çatışmalar ve krizler başlıklar arasında öne çıkmaktadır. İran'ın dahil olduğu savaş, yılın önemli gündem maddelerinden biri olarak dikkat çekmektedir.\n\nBununla birlikte, Gazze'deki soykırım süreci ve Ukrayna'daki savaş, küresel gündemi meşgul etmeyi sürdüren diğer büyük ve kritik hikayeler arasında bulunmaktadır.",
       "highlights": [
@@ -47117,7 +47438,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/kayseride-iha-destekli-operasyon-30-yil-kesinlesmis-cezasi-bulunan-firari-tas-ocaginda-yakalandi-4887582"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:24:17.976Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "11 dk önce",
       "body": "Kayseri İl Emniyet Müdürlüğü bünyesinde faaliyet gösteren Asayiş Şube Müdürlüğü Aranan Şahıslar Büro Amirliği ile İstihbarat Şube Müdürlüğü ekipleri, haklarında kesinleşmiş hapis cezası bulunan kişilerin yakalanması amacıyla ortak bir operasyon süreci başlattı.\n\nSürdürülen bu ortak çalışmalar neticesinde, “herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle hırsızlık” suçundan hakkında 30 yıl kesinleşmiş hapis cezası bulunan Ş.K. isimli şahsın saklandığı konum belirlendi.\n\nEmniyet birimleri tarafından yapılan incelemelerde, 42 yaşındaki Ş.K.'nin ayrıca “kasten yaralama ile hırsızlık” suçlarından toplam 15 adet suç kaydının bulunduğu tespit edildi.\n\nTespit edilen şahsın yakalanması için yürütülen takip faaliyetlerinde insansız hava aracı (İHA) teknolojisinden yararlanıldı ve şüpheli havadan anbean izlendi.\n\nİHA destekli takip sonrasında yaşanan kovalamacanın ardından Ş.K., Melikgazi ilçesine bağlı Gesi Mahallesi sınırları içerisinde bulunan bir taş ocağında saklandığı sırada yakalandı.\n\nOperasyon sonucunda gözaltına alınan şüpheli Ş.K., yasal işlemlerinin tamamlanması amacıyla emniyet müdürlüğüne nakledildi.",
       "highlights": [
@@ -47239,7 +47560,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/ak-partiden-2026-yilina-ozel-video-hurjetten-kaana-bir-yilda-267-temas-4887581"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:24:17.976Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "5 dk önce",
       "body": "AK Parti, Türkiye'de 2026 yılı boyunca hayata geçirilen projeleri, savunma sanayisindeki stratejik hamleleri ve diplomatik başarıları kapsayan özel bir video hazırlayarak kamuoyuyla paylaştı. Partinin NSosyal hesabı üzerinden yayımlanan bu özel çalışma, Türkiye'nin son bir yıllık süreçte elde ettiği teknolojik ve uluslararası gelişmeleri gözler önüne serdi.\n\nPaylaşılan videoda, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderliğinde yürütülen çalışmalara özel bir vurgu yapıldı. Yapılan resmî paylaşımda, ülkenin bir yıl içindeki stratejik adımlarına dikkat çekilerek şu ifadeler yer aldı: “HÜRJET'ten KAAN'a, imzaladığımız 40 anlaşmadan ev sahipliği yaptığımız uluslararası buluşmalara; bir yıl 267 temas diyerek 2026'yı stratejik yatırımlar ve önemli adımlarla tamamladık. Genel Başkanımız ve Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan'ın ifade ettiği gibi, Türkiye'nin gücüne güç katmaya inşallah devam edeceğiz.”\n\nYayımlanan videonun içeriğinde çok sayıda farklı alandaki yatırımlara geniş yer ayrıldı. Sağlık ve enerji alanında gerçekleştirilen yatırımların yanı sıra konut projeleri, Terörsüz Türkiye çalışmaları ve hayata geçirilen yasal düzenlemeler videoda işlenen başlıklar arasında bulunuyor.\n\nVideoda teknoloji ve savunma sanayisi alanındaki gelişmeler dikkat çeken unsurlar arasında yer aldı. Bu kapsamda, özellikle Millî Muharip Uçak KAAN’ın P1 prototipinin gerçekleştirdiği ilk uçuşa ait görüntüler videoda öne çıkarılan anlar arasında gösterildi.\n\nÇalışmada ayrıca Türkiye'nin diplomatik temaslarına, uluslararası anlaşmalarına ve barış diplomasisi faaliyetlerine de ayrıntılı biçimde yer verildi. Türkiye'nin ev sahipliğinde düzenlenen NATO Devlet ve Hükümet Başkanları Zirvesi ile ülkenin ev sahipliği yaptığı diğer uluslararası zirveler videodaki diplomatik başlıkları oluşturdu.\n\nSon olarak, Cumhurbaşkanı Recep Tayyip Erdoğan’ın katılım sağladığı Miami’deki G20 Liderler Zirvesi’ne ilişkin görüntüler de paylaşılan videoda öne çıkan uluslararası faaliyetler arasında yer aldı.",
       "highlights": [
@@ -48026,7 +48347,7 @@
         "photographerUrl": "https://unsplash.com/@raflfc",
         "unsplashUrl": "https://unsplash.com/photos/high-rise-buildings-2eGEdSt5waA"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:24:17.976Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "23 dk önce",
       "body": "Al Jazeera personeli, Sudan'ın Gedaref şehrindeki bir otele yapılan drone saldırısında hayatını kaybeden kameraman Eltayib Hassan'ı anmak için bir tören düzenledi. Meslektaşlar, Hassan'ın ölümüne derin üzüntü duyduklarını ve ona saygı duyduklarını belirtti.\n\nSaldırı, Gedaref'te bulunan bir oteli hedef alarak gerçekleştirilmişti. Al Jazeera ekibi, çalışma arkadaşlarının kaybı karşısında bir araya gelerek onuruna saygı gösterdi.",
       "highlights": [
@@ -48239,7 +48560,7 @@
         "photographerUrl": "https://unsplash.com/@xlnyc",
         "unsplashUrl": "https://unsplash.com/photos/city-skyline-under-blue-sky-during-daytime-FZKvy7i1j4o"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:24:17.976Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "13 dk önce",
       "body": "Rusya ve Ukrayna arasında önemli bir savaş esiri takası gerçekleştirildi. Yapılan bu son takas, 2026 yılının son esir değişimi olarak kayıtlara geçti.\n\nGerçekleştirilen operasyon kapsamında toplam 700 asker serbest kaldı. Taraflar arasındaki bu esir değişimi süreci iki gün sürdü.\n\nİki ülke arasında tamamlanan bu büyük çaplı takasta serbest bırakılan askerlerin sayısı resmi olarak 700 olarak açıklandı.",
       "highlights": [
@@ -51504,7 +51825,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/kars-harakani-havalimaninin-yeni-pisti-ilk-ucusla-hizmete-girdi-4887563"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:24:17.976Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "1 sa önce",
       "body": "Kars Harakani Havalimanı'nda 3 bin 500 metre uzunluğunda ve 60 metre genişliğinde inşa edilen yeni pist hizmete alındı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni piste ilk uçuşun 31 Aralık'ta gerçekleştirildiğini açıkladı. Proje kapsamında taksi yolları ile pist elektrik sistemleri ve seyrüsefer yardımcı sistemleri de yenilendi.",
       "highlights": [],
@@ -51805,7 +52126,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasi-23-kisiye-mezar-olan-otobus-vincle-kaldirildi-4887561"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:24:17.976Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "2 sa önce",
       "body": "Erzurum’da 23 kişinin hayatını kaybettiği, 26 kişinin yaralandığı feci kazada şarampole devrilen tur otobüsü, olay yerindeki incelemelerin tamamlanmasının ardından vinç yardımıyla bulunduğu yerden kaldırıldı.",
       "highlights": [],
@@ -52291,7 +52612,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/telefonunuza-boyle-bir-mesaj-gelirse-dikkat-dolandiricilarin-tuzagina-dusmeyin-4887558"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:34:20.451Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "2 sa önce",
       "body": "Türk Polis Teşkilatı, vatandaşları sahte bilgilendirme, hediye ve kampanya mesajları üzerinden gerçekleştirilen siber dolandırıcılığa karşı uyardı. Dolandırıcıların çeşitli bahanelerle kişisel bilgileri ele geçirmeye çalıştığına dikkat çekilen açıklamada, şüpheli bağlantılara tıklanmaması ve doğrulama kodlarının kimseyle paylaşılmaması gerektiği vurgulandı.",
       "highlights": [],
@@ -52352,7 +52673,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/kastamonuda-korkutan-yangin-alevlerin-sardigi-iki-ev-kullanilamaz-hale-geldi-4887557"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:34:20.451Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "2 sa önce",
       "body": "Kastamonu’nun Pınarbaşı ilçesinde bir evde çıkan yangın, kısa sürede büyüyerek komşu eve sıçradı. Çevre ilçelerden de sevk edilen ekiplerin müdahalesiyle kontrol altına alınan yangında iki ev kullanılamaz hale geldi.",
       "highlights": [],
@@ -53201,7 +53522,7 @@
         "photographerUrl": "https://unsplash.com/@mizu2711",
         "unsplashUrl": "https://unsplash.com/photos/houses-at-base-of-snow-capped-mountain-6eVNRIu9v10"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:34:20.451Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "3 sa önce",
       "body": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
       "highlights": [],
@@ -53222,7 +53543,7 @@
         "photographerUrl": "https://unsplash.com/@ishaanthephotoman",
         "unsplashUrl": "https://unsplash.com/photos/people-gather-near-the-gateway-of-india-monument-oSq7SACupHM"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:34:20.451Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "3 sa önce",
       "body": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
       "highlights": [],
@@ -53263,7 +53584,7 @@
         "sourceName": "Yeni Şafak",
         "sourceUrl": "https://www.yenisafak.com/video/gundem/mescid-i-nebevide-cecenlerden-gonullere-dokunan-salat-i-kemaliye-4887552"
       },
-      "videoEmbedAttemptedAt": "2027-01-02T07:34:20.451Z",
+      "videoEmbedAttemptedAt": "2027-01-02T13:54:17.258Z",
       "timeAgo": "3 sa önce",
       "body": "Medine'deki Mescid-i Nebevi'de bir araya gelen Çeçenler, halka oluşturarak Salat-ı Kemaliye okudu. Birlikte ve ahenk içinde seslendirdikleri salavat, camide manevi anların yaşanmasına vesile oldu. Görüntüler sosyal medyada paylaşılırken izleyenlerin ilgisini çekti.",
       "highlights": [],
@@ -102163,343 +102484,6 @@
       "externalUrl": "https://www.bloomberght.com/abd-konut-fiyat-artisinda-yavaslama-3799168",
       "publishedAt": "2026-12-29T14:42:44.000Z",
       "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/saglik/kanserden-degil-kanser-hakkindaki-yanlis-bilgilerden-korkun-3938740",
-      "headline": "“Kanserden değil, kanser hakkındaki yanlış bilgilerden korkun!”",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798555329/3938740/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/saglik/kanserden-degil-kanser-hakkindaki-yanlis-bilgilerden-korkun-3938740"
-      },
-      "timeAgo": "15 dk önce",
-      "body": "Haberler Sağlık “Kanserden değil, kanser hakkındaki yanlış bilgilerden korkun!” “Kanserden değil, kanser hakkındaki yanlış bilgilerden korkun!” Kanserle ilgili toplumda doğru sanılan yanlışlar, tanı ve tedavi sürecini olumsuz etkileyebiliyor. Kanserin her zaman ölümcül olmadığına, her hastanın aynı tedaviyi görmeyeceğine dikkat çeken Prof. Dr. Okan Kuzhan, beslenmeden bitkisel ürünlere kadar kanser hakkında doğru bilinen 6 yanlışı ve bilimsel gerçekleri anlattı Habertürk Giriş: 29 Aralık 2026 - 17:42 Güncelleme: 29 Aralık 2026 - 17:42 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın \"Kanserden değil, kanser hakkındaki yanlış bilgilerden korkun!\" Çağımızın…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/saglik/kanserden-degil-kanser-hakkindaki-yanlis-bilgilerden-korkun-3938740",
-      "publishedAt": "2026-12-29T14:42:41.000Z",
-      "category": "Sağlık",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.yenisafak.com/gundem/konyadaki-bina-faciasinda-yeni-gelisme-3-supheli-daha-gozaltinda-4887018",
-      "headline": "Konya'daki bina faciasında yeni gelişme: 3 şüpheli daha gözaltında",
-      "source": "Yeni Şafak",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yenisafak.com",
-      "imageUrl": "https://img.piri.net/piri/ys/img/2026/12/29/f2d50ecc-konyadaki-bina-faciasinda-yeni-gelisme-3-supheli.webp",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Yeni Şafak",
-        "sourceUrl": "https://www.yenisafak.com/gundem/konyadaki-bina-faciasinda-yeni-gelisme-3-supheli-daha-gozaltinda-4887018"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "Konya'nın Karatay ilçesinde 21 Aralık gecesi Talha Apartmanı'nın kısmen çökmesiyle 3 kişi hayatını kaybetmiş, 10 kişi yaralanmıştı. Olayın ardından yürütülen soruşturma kapsamında, şantiye şefi Ramazan Ç. ve fenni mesul Mevlüt P. dahil olmak üzere 3 kişi daha gözaltına alındı. Gözaltındaki şüphelilerin emniyetteki işlemlerinin sürdüğü bildirildi. Talha Apartmanı'nın 6 katlı yapısının 6. katı çökerek binanın kısmen yıkılmasına yol açmıştı. Önceki baskınlarda 6 şüpheliden 1'i sevk edildiği adliyede çıkarılan sulh ceza hakimliğince tutuklanmış, 5'i ise adli kontrol şartıyla serbest bırakılmıştı. Yeni gözaltılar, olayın sorumluluklarının belirlenmesi amacıyla devam eden soruşturmanın bir parçası olarak değerlendiriliyor.",
-      "highlights": [
-        "3 kişi hayatını kaybetti",
-        "10 kişi yaralandı",
-        "3 şüpheli daha gözaltına alındı"
-      ],
-      "externalUrl": "https://www.yenisafak.com/gundem/konyadaki-bina-faciasinda-yeni-gelisme-3-supheli-daha-gozaltinda-4887018",
-      "publishedAt": "2026-12-29T14:42:41.000Z",
-      "category": "Türkiye",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-      "headline": "ABD'nin Küba Hamlesinin Arkasındaki Marco Rubio'yu Ne Yönlendiriyor?",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1553045365-405d75c53dd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4NDA3MzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Rafael Leão",
-        "photographerUrl": "https://unsplash.com/@raflfc",
-        "unsplashUrl": "https://unsplash.com/photos/high-rise-buildings-2eGEdSt5waA"
-      },
-      "timeAgo": "5 dk önce",
-      "body": "ABD Dışişleri Bakanı'nın Kübalı kökleriyle şekillenen anti-komünist duruşu, Havana'ya yönelik sert stratejisini besliyor. Rubio'nun geçmişinden gelen bu yaklaşım, ABD'nin Küba'ya dönük politikalarındaki sert çizginin temelini oluşturuyor.",
-      "highlights": [
-        "Marco Rubio'nun anti-komünist duruşu Kübalı kökleriyle şekilleniyor.",
-        "Bu duruş, ABD'nin Havana'ya yönelik sert stratejisini besliyor.",
-        "Rubio, ABD'nin Küba hamlesinin arkasındaki yönlendirici güç olarak öne çıkıyor."
-      ],
-      "externalUrl": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-      "publishedAt": "2026-12-29T14:41:51.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "en"
-    },
-    {
-      "id": "https://shiftdelete.net/switch-2-pc-oyunlari-god-of-war-skyrim-ounce86",
-      "headline": "Nintendo Switch 2'de God of War çalıştırıldı",
-      "source": "ShiftDelete",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=shiftdelete.net",
-      "imageUrl": "https://shiftdelete.net/static/img/content/26-12/29/nintendo-switch-2de-god-of-war.jpeg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "ShiftDelete",
-        "sourceUrl": "https://shiftdelete.net/switch-2-pc-oyunlari-god-of-war-skyrim-ounce86"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "Bir modder, hacklenmiş Switch 2'de 21 PC oyununu doğrudan konsolda çalıştırdı. ounce86 adlı araç henüz yayınlanmadı ve normal konsollarda çalışmayacak.",
-      "highlights": [],
-      "externalUrl": "https://shiftdelete.net/switch-2-pc-oyunlari-god-of-war-skyrim-ounce86",
-      "publishedAt": "2026-12-29T14:41:44.000Z",
-      "category": "Teknoloji",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.ekonomidunya.com/abd-konut-piyasasinda-soguma-fiyat-artisi-19da/116814",
-      "headline": "ABD konut piyasasında soğuma: Fiyat artışı %1,9'da",
-      "source": "Ekonomi Dünya",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ekonomidunya.com",
-      "imageUrl": "https://images.ekonomidunya.com/media/2026/12/abdde-konut-fiyatlarindaki-yillik-artis-ekimde-yuzde-19-oldu_6b33c6436d2bc.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Ekonomi Dünya",
-        "sourceUrl": "https://www.ekonomidunya.com/abd-konut-piyasasinda-soguma-fiyat-artisi-19da/116814"
-      },
-      "timeAgo": "6 dk önce",
-      "body": "ABD'de konut fiyatlarındaki yıllık artış ekimde yüzde 1,9 oldu ABD'de S&P Cotality Case-Shiller Ulusal Konut Fiyat Endeksi'nin, ekimde yıllık bazda yüzde 1,9 arttığına, konut fiyatlarındaki artışın yavaşladığına işaret etti. S&P Dow Jones Indices, ekim ayına ilişkin ulusal konut fiyat endeksi verilerini açıkladı. Buna göre, ABD genelindeki konut fiyatlarını yansıtan ulusal endeks, ekimde yıllık bazda yüzde 1,9 yükseldi. Endeks, eylülde yıllık bazda yüzde 2,1 artmıştı. ABD'nin 20 büyük kentindeki konut fiyatlarını ölçen endeks de ekimde yıllık bazda yüzde 2,4 arttı. Ekimde piyasa beklentisine paralel artış kaydeden endeks, eylülde yıllık bazda yüzde 2,6 yükselmişti. Endekste yer alan 20 kent arasında konut fiyatlarının yıllık bazda en fazla…",
-      "highlights": [],
-      "externalUrl": "https://www.ekonomidunya.com/abd-konut-piyasasinda-soguma-fiyat-artisi-19da/116814",
-      "publishedAt": "2026-12-29T14:41:14.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/31-aralik-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-kargo-3938220",
-      "headline": "31 Aralık kargolar açık mı, kargo teslimi ve dağıtımı yapılacak mı?",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/27/ver1798396729/3938220/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/31-aralik-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-kargo-3938220"
-      },
-      "timeAgo": "18 dk önce",
-      "body": "Haberler Bilgi 31 Aralık kargolar açık mı, kargo teslimi ve dağıtımı yapılacak mı? (PTT Kargo - MNG - Yurtiçi - Sürat – Aras Kargo) 31 Aralık kargolar açık mı, kargo teslimi ve dağıtımı yapılacak mı? (PTT Kargo - MNG - Yurtiçi - Sürat – Aras Kargo) Yeni yıla kısa süre kala 31 Aralık Perşembe kargoların çalışma durumu merak ediliyor. Kargo göndermek veya almak isteyenler PTT Kargo, MNG, Yurtiçi, Sürat, Aras kargoların açık olup olmadığına göre hareket etmek istiyor. Kargo şirketlerinin tam gün çalışması beklenirken firmaların yılbaşına özel düzenlemeleri kapsamında gönderi kabul ve şube kapanış saatlerinde değişiklik yaşanabiliyor. Peki, 31 Aralık kargolar açık mı, kargo teslimi ve dağıtımı yapılacak mı? Habertürk Giriş: 29 Aralık 2026 -…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/31-aralik-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-kargo-3938220",
-      "publishedAt": "2026-12-29T14:39:58.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-      "headline": "Güney Afrika, Centurion’da Anrich Nortje ve Kagiso Rabada’nın önderliğinde 191 koşu farkıyla İngiltere’yi yenerek seriyi 1-1’e getirdi",
-      "source": "Al Jazeera",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aljazeera.com",
-      "imageUrl": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8M3x8Zm9vdGJhbGwlMjBzdGFkaXVtfGVufDF8MHx8fDE3OTg1NzI0NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Abigail  Keenan",
-        "photographerUrl": "https://unsplash.com/@akeenster",
-        "unsplashUrl": "https://unsplash.com/photos/group-of-people-playing-soccer-on-soccer-field-8-s5QuUBtyM"
-      },
-      "timeAgo": "8 dk önce",
-      "body": "Güney Afrika, Centurion’da oynanan ikinci Test maçında Anrich Nortje ve Kagiso Rabada’nın hızlı atışlarıyla 191 koşu farkıyla İngiltere’yi mağlup etti. Maç, seriyi 1-1 eşitliğe getirerek iki takım arasında rekabeti sürdürdü.\n\nMaçın ilk yarısında, Güney Afrika’nın hızlı atışçılarının etkili performansı öne çıktı. Anrich Nortje ve Kagiso Rabada, İngiltere’nin bataklıkta zorlanmasına yol açarak Güney Afrika’ için avantaj sağladı.\n\nİngiltere, ikinci yarıda toparlanma çabası gösterdi ancak Güney Afrika’nın hızlı atışlarıyla karşı karşıya kaldı. Maçın son dakikalarında, Güney Afrika’nın savunması İngiltere’yi 191 koşu farkıyla mağlup etti.\n\nBu zafer, Güney Afrika’nın serideki performansını güçlendirdi ve İngiltere ile seriyi 1-1 eşitliğe getirdi.\n\nMaçın ardından, Güney Afrika’nın hızlı atışçıları ve savunma hattı övgü aldı.\n\nİngiltere ise, ikinci Test’teki kaybıyla serideki geride kalma durumunu gözden geçirdi.\n\nGüney Afrika’nın bu galibi, serideki dengeli rekabeti sürdürmesine katkı sağladı.\n\nMaçın detayları, iki takımın performansını ve serinin geleceğini şekillendirecek önemli bir dönüm noktası olarak değerlendiriliyor.",
-      "highlights": [
-        "Güney Afrika 191 koşu farkıyla İngiltere’yi yendi",
-        "Anrich Nortje ve Kagiso Rabada’nın hızlı atışları öne çıktı",
-        "Seri 1-1 eşitliğe geldi"
-      ],
-      "externalUrl": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-      "publishedAt": "2026-12-29T14:39:27.000Z",
-      "category": "Spor",
-      "isBreaking": false,
-      "lang": "tr",
-      "imageSearchAttemptedAt": "2026-12-29T21:13:18.630Z"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/31-aralik-yarin-migros-ve-migros-jet-acik-mi-kaca-kadar-acik-31-aralik-persembe-migros-ve-migros-calisiyor-mu-3938243",
-      "headline": "31 Aralık Migros ve Migros Jet açık mı, kaça kadar açık?",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798406073/3938243/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/31-aralik-yarin-migros-ve-migros-jet-acik-mi-kaca-kadar-acik-31-aralik-persembe-migros-ve-migros-calisiyor-mu-3938243"
-      },
-      "timeAgo": "19 dk önce",
-      "body": "Haberler Bilgi 31 Aralık Migros ve Migros Jet açık mı, kaça kadar açık? 31 Aralık Perşembe Migros ve Migros çalışıyor mu? 31 Aralık Migros ve Migros Jet açık mı, kaça kadar açık? 31 Aralık Perşembe Migros ve Migros çalışıyor mu? Yılbaşı hazırlıkları sürerken 31 Aralık Migros ve Migros Jet'in çalışma durumu merak ediliyor. Gıda ürünlerinden içeceklere, atıştırmalıklardan yılbaşı sofrasının diğer ihtiyaçlarına kadar pek çok ürünün satışa sunulduğu Migros ve Migros Jet mağazalarında yılın son günü alışveriş yoğunluğu yaşanabiliyor. Peki 31 Aralık Migros ve Migros Jet açık mı, kaça kadar açık? 31 Aralık Perşembe Migros ve Migros çalışıyor mu? Habertürk Giriş: 29 Aralık 2026 - 17:39 Güncelleme: 29 Aralık 2026 - 17:39 facebook twitter-x nsosyal…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/31-aralik-yarin-migros-ve-migros-jet-acik-mi-kaca-kadar-acik-31-aralik-persembe-migros-ve-migros-calisiyor-mu-3938243",
-      "publishedAt": "2026-12-29T14:39:18.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.trthaber.com/haber/turkiye/bireysel-sosyal-hizmet-danismanligi-ile-4-bin-878-aileye-destek-saglaniyor-968316.html",
-      "headline": "Bireysel Sosyal Hizmet Danışmanlığı ile 4 bin 878 aileye destek sağlanıyor",
-      "source": "TRT Haber",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=trthaber.com",
-      "imageUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/mahinur-ozdemir-goktasaa-2506262.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "TRT Haber",
-        "sourceUrl": "https://www.trthaber.com/haber/turkiye/bireysel-sosyal-hizmet-danismanligi-ile-4-bin-878-aileye-destek-saglaniyor-968316.html"
-      },
-      "timeAgo": "9 dk önce",
-      "body": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, engelli vatandaşların hayatın her alanında hak ve fırsat eşitliğine sahip olması için çalıştıklarını belirterek, \"Bireysel Sosyal Hizmet Danışmanlığı hizmetimizle 34 ilimizde 888 danışmanımız aracılığıyla 4 bin 878 ailemizle aktif danışmanlık sürecini yürütüyoruz\" dedi. 29/12/2026 17:38 © TRT HABER",
-      "highlights": [],
-      "externalUrl": "https://www.trthaber.com/haber/turkiye/bireysel-sosyal-hizmet-danismanligi-ile-4-bin-878-aileye-destek-saglaniyor-968316.html",
-      "publishedAt": "2026-12-29T14:38:00.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.milliyet.com.tr/gundem/konyada-talha-sitesinin-cokmesine-iliskin-3-kisi-daha-gozaltina-alindi-7833513",
-      "headline": "Konya'da Talha sitesinin çökmesine ilişkin 3 kişi daha gözaltına alındı",
-      "source": "Milliyet",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=milliyet.com.tr",
-      "imageUrl": "https://image.milimaj.com/i/milliyet/75/460x340/6b33c58bfc3af1f170abd82c.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Milliyet",
-        "sourceUrl": "https://www.milliyet.com.tr/gundem/konyada-talha-sitesinin-cokmesine-iliskin-3-kisi-daha-gozaltina-alindi-7833513"
-      },
-      "timeAgo": "9 dk önce",
-      "body": "Kalenderhane Mahallesi'ndeki olayın ardından yürütülen soruşturma kapsamında, şantiye şefi Ramazan Ç. ile fenni mesul Mevlüt P'nin de aralarında bulunduğu 3 kişi daha gözaltına alındı. Şüphelilerin emniyetteki işlemlerinin sürdüğü öğrenildi. Karaman Caddesi Kordon Sokak'taki 6 katlı Talha Apartmanı'nın 21 Aralık'ta gece kısmen çökmesi sonucu 3 kişi hayatını kaybetmiş, 10 kişi yaralanmıştı. Binanın yıkılmasına ilişkin yürütülen soruşturma kapsamında gözaltına alınan 6 şüpheliden 1'i sevk edildiği adliyede çıkarıldığı sulh ceza hakimliğince tutuklanmış, 5'i adli kontrol şartıyla serbest bırakılmıştı. İsrail ve Yunanistan'da gündem TAYFUN! 'Tehlike çıtası yükseliyor, Türkiye'den yeni meydan okuma'",
-      "highlights": [],
-      "externalUrl": "https://www.milliyet.com.tr/gundem/konyada-talha-sitesinin-cokmesine-iliskin-3-kisi-daha-gozaltina-alindi-7833513",
-      "publishedAt": "2026-12-29T14:37:50.000Z",
-      "category": "Türkiye",
-      "isBreaking": true,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/bilgi/foto/ekpss-tercihleri-ne-zaman-ekpss-tercih-kilavuzu-yayinlandi-mi-kadrolar-belli-oldu-mu-3938737",
-      "headline": "EKPSS tercihleri ne zaman?",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798554869/3938737/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/bilgi/foto/ekpss-tercihleri-ne-zaman-ekpss-tercih-kilavuzu-yayinlandi-mi-kadrolar-belli-oldu-mu-3938737"
-      },
-      "timeAgo": "12 dk önce",
-      "body": "Haberler Bilgi EKPSS tercihleri ne zaman? EKPSS tercih kılavuzu yayınlandı mı, kadrolar belli oldu mu? EKPSS tercihleri ne zaman? EKPSS tercih kılavuzu yayınlandı mı, kadrolar belli oldu mu? Engelli Kamu Personeli Seçme Sınavı (EKPSS) kapsamında kamu kurum ve kuruluşlarına yapılacak yeni memur alımları için heyecanlı bekleyiş sürüyor. Sınav puanı veya kura yöntemiyle kamuya yerleşmek isteyen adaylar, ÖSYM'nin yayımlayacağı tercih kılavuzuna odaklandı. Peki EKPSS tercihleri ne zaman? EKPSS tercih kılavuzu yayınlandı mı, kadrolar belli oldu mu? Habertürk Giriş: 29 Aralık 2026 - 17:35 Güncelleme: 29 Aralık 2026 - 17:35 facebook twitter-x nsosyal linkedin whatsapp mail copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın 1…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/bilgi/foto/ekpss-tercihleri-ne-zaman-ekpss-tercih-kilavuzu-yayinlandi-mi-kadrolar-belli-oldu-mu-3938737",
-      "publishedAt": "2026-12-29T14:35:05.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.ekonomidunya.com/rusyanin-enerji-gelirlerinde-1-trilyon-rublelik-acik/116813",
-      "headline": "Rusya’nın Enerji Gelirlerinde 1 Trilyon Rublelik Açık",
-      "source": "Ekonomi Dünya",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=ekonomidunya.com",
-      "imageUrl": "https://images.ekonomidunya.com/media/2026/12/rusyanin-enerji-gelirlerinde-1-trilyon-rublelik-acik_6b33c41b26392.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Ekonomi Dünya",
-        "sourceUrl": "https://www.ekonomidunya.com/rusyanin-enerji-gelirlerinde-1-trilyon-rublelik-acik/116813"
-      },
-      "timeAgo": "4 dk önce",
-      "body": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde edeceği bütçe gelirlerinin bu yıl hedeflenen rakamın 1 trilyon ruble, diğer bir ifadeyle yaklaşık 12,1 milyar dolar altında kalacağını açıkladı. Moskova'da gazetecilere açıklamalarda bulunan Siluanov, Rusya'nın 2026 yılı bütçe gerçekleşmeleri ile gelecek döneme dair beklentilerini paylaştı.\n\nYapılan değerlendirmelere göre, petrol ve doğal gaz dışı gelirlerde ise beklentilerin aşıldığı görüldü. Siluanov, bu alandaki gelirlerin bütçe yasasında öngörülen seviyenin 3,2 trilyon ruble üzerinde gerçekleşeceğini belirtti. Söz konusu artışın 860 milyar rublelik kısmını katma değer vergisinin oluşturduğu kaydedildi.\n\nBütçe gelirlerine ilişkin bir diğer kalem olan devlet varlıklarının özelleştirilmesi konusunda da bilgi veren Siluanov, bu yıl özelleştirmelerden bütçeye 391 milyar ruble gelir sağlandığını ifade etti.\n\nRus enerji devi Gazprom'un temettü ödemeleri ve piyasa durumuna değinen Siluanov, piyasaların değiştiğine dikkat çekti. Gaz fiyatlarındaki artışın bütçeye ek gelir sağladığını belirten Maliye Bakanı, ancak bu durumun Avrupa pazarlarının açık olması durumunda elde edilecek seviyede olmadığını vurguladı.\n\nGazprom'un ülkenin doğusundaki projelere yönelik kapsamlı bir yatırım programı yürüttüğünü aktaran Siluanov, şirketin yüksek kar elde edeceğini söylemek için henüz erken olduğunu ve bu konuyu gelecek yıl yeniden ele alabileceklerini dile getirdi. Ayrıca piyasalardaki fiyat dalgalanmaları ve ihracat alternatiflerinin sınırlılığı nedeniyle akaryakıt üreticilerine yönelik telafi mekanizmasında değişikliğe gidilmesi gerektiğini kaydetti.\n\nBorçlanma politikalarına da değinen Anton Siluanov, gelecek yılın başında mevcut faiz oranlarıyla borçlanma yapmayacaklarını açıkladı. Bu süreçte ya değişken faizli tahvillerin değerlendirileceğini ya da piyasanın bu tür getiri oranlarının sürdürülemeyeceğine ikna edileceğini belirtti. Devlet tahvillerinde yüzde 16 civarındaki getiri oranını uygun bulduklarını aktaran Siluanov, borç servisi giderlerinin bu yıl toplam bütçe harcamalarının yaklaşık yüzde 7,5'ine denk geldiğini bildirdi.\n\nGelecek yılın bütçesinin politika faizinin yüzde 13 seviyesinde olacağı varsayımıyla hazırlandığını belirten Maliye Bakanı Siluanov, söz konusu oranın aşağı yönlü değişmesi için ellerinden gelen çabayı göstereceklerini sözlerine ekledi.",
-      "highlights": [
-        "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak.",
-        "Petrol ve doğal gaz dışı gelirler, bütçe yasasında öngörülenden 3,2 trilyon ruble daha yüksek olacak.",
-        "Gelecek yılın başında mevcut faiz oranlarından borçlanılmayacak."
-      ],
-      "externalUrl": "https://www.ekonomidunya.com/rusyanin-enerji-gelirlerinde-1-trilyon-rublelik-acik/116813",
-      "publishedAt": "2026-12-29T14:33:58.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss",
-      "headline": "Yeni yıl zamları: 2027'de vergi, ceza ve harçlar ne kadar artacak?",
-      "source": "BBC Türkçe",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=bbc.com",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/131c/live/36653700-0395-11f2-961e-b970dd85c568.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "BBC Türkçe",
-        "sourceUrl": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss"
-      },
-      "timeAgo": "14 dk önce",
-      "body": "Yeni yıl zamları: 2027'de vergi, ceza ve harçlar ne kadar artacak? Kaynak, Getty Images Fotoğraf altı yazısı, Yeni yıldaki vergi, ceza ve harç zamları yeniden değerleme oranına göre belirleniyor Haber bilgisi Yazan, BBC News Türkçe Bildirdiği yer, İstanbul Yayın tarihi 11 dakika önce Okuma süresi 3 dk Vergi, harç ve cezalar yeni yılda yüzde 27,83 artacak. Bu zam her yıl Kasım'da açıklanan \"yeniden değerleme oranı\" üzerinden belirleniyor. Üretici Fiyat Endeksi'ndeki (ÜFE) değişimlerin aritmetik ortalaması üzerinden hesaplanıyor. Cumhurbaşkanının bu oranı düşürme yetkisi bulunuyor. Fakat Cumhurbaşkanı Recep Tayyip Erdoğan bu yıl henüz bu yetkiyi kullanmadı. Geçtiğimiz yıl yeniden değerleme oranı yüzde 25,49 olarak hesaplanmış, Erdoğan'ın…",
-      "highlights": [],
-      "externalUrl": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T14:33:42.000Z",
-      "category": "Ekonomi",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.haberturk.com/gundem/nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-3938733",
-      "headline": "NATO boru hattı delindi, yakıt mahalleye aktı",
-      "source": "Habertürk",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=haberturk.com",
-      "imageUrl": "https://im.haberturk.com/l/2026/12/29/ver1798554783/3938733/jpg/1920x1080",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Habertürk",
-        "sourceUrl": "https://www.haberturk.com/gundem/nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-3938733"
-      },
-      "timeAgo": "14 dk önce",
-      "body": "Haberler Gündem NATO boru hattı delindi, jet yakıtı mahalleye aktı NATO boru hattı delindi, jet yakıtı mahalleye aktı Antalya'nın Kepez ilçesinde ormanlık alan başlangıcında çalışma yapan Orman Bölge Müdürlüğü ekipleri, yanlışlıkla NATO'ya ait boru hattına zarar verdi. Hattın delinmesi sonucu sızan Jet A1 yakıtı eğimli araziden akarak mahalle sokaklarına ulaştı. Kokudan etkilenen 1'i çocuk 3 kişi hastaneye kaldırıldı Demirören Haber Ajansı Giriş: 29 Aralık 2026 - 17:33 Güncelleme: 29 Aralık 2026 - 17:33 facebook twitter-x nsosyal linkedin whatsapp mail print copy Google’da haber kaynağınızı Habertürk olarak seçmek için tıklayın Olay, Kepez ilçesi Ünsal Mahallesi'ndeki ormanlık alan başlangıcında saat 15.30'da meydana geldi. Bölgede çalışma…",
-      "highlights": [],
-      "externalUrl": "https://www.haberturk.com/gundem/nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-3938733",
-      "publishedAt": "2026-12-29T14:33:20.000Z",
-      "category": "Gündem",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.dw.com/tr/mahkeme-kürt-anne-ve-kızının-suriye-ye-gönderilmesi-hukuka-uygun/a-80314923?maca=tur-rss-tur-all-1495-xml-mrss",
-      "headline": "Mahkeme: Kürt anne ve kızının Suriye'ye gönderilmesi hukuka uygun",
-      "source": "DW Türkçe",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dw.com",
-      "imageUrl": "https://images.unsplash.com/photo-1553045365-405d75c53dd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3OTQwfDB8MXxzZWFyY2h8NXx8d29ybGQlMjBjaXR5JTIwc2t5bGluZXxlbnwxfDB8fHwxNzk4NDA3MzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageCredit": {
-        "photographer": "Rafael Leão",
-        "photographerUrl": "https://unsplash.com/@raflfc",
-        "unsplashUrl": "https://unsplash.com/photos/high-rise-buildings-2eGEdSt5waA"
-      },
-      "timeAgo": "26 dk önce",
-      "body": "https://p.dw.com/p/5QzZz Google'da DW'yi tercih edin Münih Havalimanı'nda sınır dışı uygulamalarına karşı düzenlenen bir protesto gösterisi. Göstericiler, \"Hiçbir insan yasa dışı değildir\" yazılı pankart taşıyor Fotoğraf: Felix Hörhager/dpa/picture alliance Reklam Münih İdare Mahkemesi, Birleşmiş Milletler (BM) Çocuk Hakları Komitesi'nin itirazına rağmen Kürt anne ile 4 yaşındaki kızının Almanya'dan Suriye'ye geri gönderilmesi işlemini hukuka uygun buldu. Anne ve kızı, 26 Aralık'ta Suriye'ye geri gönderilmişti. Bir aydan fazla Münih Havalimanı'nın transit bölgesind e tutulan kadın ile kızı, Hristiyanların en önemli bayramlarından biri olan Noel'de Şam'a geri gönderilmiş , olay kamuoyunda yoğun tartışmalara ve tepkilere yol açmıştı. Ne…",
-      "highlights": [],
-      "externalUrl": "https://www.dw.com/tr/mahkeme-kürt-anne-ve-kızının-suriye-ye-gönderilmesi-hukuka-uygun/a-80314923?maca=tur-rss-tur-all-1495-xml-mrss",
-      "publishedAt": "2026-12-29T14:32:00.000Z",
-      "category": "Dünya",
-      "isBreaking": false,
-      "lang": "tr"
-    },
-    {
-      "id": "https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832",
-      "headline": "İsrail’in barınma malzemesi engeli sürerken Gazze’de çadırları yine su bastı",
-      "source": "Anadolu Ajansı",
-      "sourceIconUrl": "https://www.google.com/s2/favicons?sz=64&domain=aa.com.tr",
-      "imageUrl": "https://cdnuploads.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_4bdaaf6d05d457d8f9b85e214a352abf.jpg",
-      "imageCredit": {
-        "sourceType": "publisher_rss",
-        "sourceName": "Anadolu Ajansı",
-        "sourceUrl": "https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832"
-      },
-      "timeAgo": "16 dk önce",
-      "body": "İsrail'in barınma malzemesi ve prefabrik ev girişini engellemeyi sürdürdüğü Gazze Şeridi'nde, etkili olan yağışlar yerinden edilen Filistinlilerin çadırlarını bir kez daha sular altında bıraktı.",
-      "highlights": [],
-      "externalUrl": "https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832",
-      "publishedAt": "2026-12-29T14:31:38.000Z",
-      "category": "Dünya",
       "isBreaking": false,
       "lang": "tr"
     }
